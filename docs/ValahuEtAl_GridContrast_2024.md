@@ -28,6 +28,14 @@ under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Reading coverage
 
+The November internal review checked the trigonometric inequality in
+the historical comparison and consulted the article abstract. The
+authors' supplement describes the measured characteristic-function
+quadrant and the density-matrix reconstruction separately in the
+text accompanying Fig. S.1. Equations (S.52), (S.69) and (S.71) specify the
+measurement operators and probabilities. These passages identify the
+observables in the archived comparison. [Authors’ supplement, pp. 13–14](https://arxiv.org/pdf/2412.04865#page=13) · [Measurement formulas, pp. 24–26](https://arxiv.org/pdf/2412.04865#page=24)
+
 The axis and diagonal comparison uses row IDs 1200, 1210, 1690 and 1700 in
 `grid_chis_delta_061.csv`, `grid_chis_delta_037.csv` and
 `grid_chis_delta_030.csv`. They give the origin, two axes and their

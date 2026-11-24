@@ -9,8 +9,8 @@ the circular minimum. Increase the orbital frequency of the linear
 central force from $\omega$ to $b\omega$, $b>1$. Either ellipse
 can reach a final ellipse with the same excess $e$. Under any *one*
 change of strength applied to both, at least one finishes with excess
-at least $be$. The exact least possible worst error in preserving
-$e$ is $(b-1)e$, even for smooth positive forces.
+at least $be$. Over smooth positive isotropic changes of this linear
+force, the exact least possible worst error in preserving $e$ is $(b-1)e$.
 
 This answers two questions about Newton's revision. His comparison of
 nascent displacements has a joint classical realization. Implementing an
@@ -172,7 +172,7 @@ of two specified solutions. The established oscillator inequality
 for a uniform ensemble of initial phases uses the same transfer
 matrix. Equation (5) identifies two coalescing fixed-$J$ launches
 which already realize its mean exactly. [Robnik and Romanovski,
-equations (9)–(12) and the following mean-energy inequality](https://arxiv.org/pdf/nlin/0506033)
+equations (9) and (11), and the mean-energy inequality on p. 2](https://arxiv.org/pdf/nlin/0506033)
 (passage).
 
 The lower bound holds even before the trajectory limit. Each free drift
@@ -241,10 +241,12 @@ $$
                     e_f\ \ge\ \lambda^2 e.                          \tag{6}
 $$
 
-The disk argument uses conservation of phase volume, also used for the
-classical minimal-work principle. Here the observable is the maximum
-over initial phases at fixed radial action. [Allahverdyan and
-Nieuwenhuizen, Phys. Rev. E 75, 051124](https://doi.org/10.1103/PhysRevE.75.051124) (abstract).
+The disk argument uses Liouville's theorem on the reduced radial
+phase plane. Allahverdyan and Nieuwenhuizen use volume preservation
+in their minimal-work comparison for an initial Gibbs ensemble. Here
+(6) bounds the largest final excitation over the boundary of a single
+initial disk. [Allahverdyan and Nieuwenhuizen, p. 2,
+Liouville step and Eq. (9)](https://arxiv.org/pdf/cond-mat/0607579#page=2) (passage).
 
 Indeed $e_{\lambda\mu}(I)=\lambda^2 e_\mu(I)$. The target disk at
 that excitation has exactly the initial disk's area. If the entire
@@ -451,12 +453,15 @@ obtaining (11).
 ## Consequence for STATE
 
 The bare comparison in Lemma X survives joint refinement of time and
-of the two launches. Requiring a single change of force to preserve
-their common excess energy would add a condition that already fails in
-classical mechanics by (4). Its sharp relative error stays finite as
-the circle is approached, while its absolute action cost tends to zero. In the thermal problem the
-equilibrium work identity gives the ratio an entropy consequence and the
-Nernst heat theorem independently constrains that entropy. Planck's
+of the two launches. A common change of the isotropic linear force's
+strength misses their equal-excess target by at least $(b-1)e$ on one of
+the two specified ellipses. For a nonlinear Kepler drive (6) instead
+requires the whole initial radial orbit to locate a witness. Its sharp relative error stays finite as
+the circle is approached, while its absolute action cost tends to zero. In the thermal comparison
+the work identity fixes the classical entropy loss. At sharp $J>0$,
+Nernst holds for each fixed positive canonical trial and fails for the
+Newtonian law. Its physical justification must come from outside these
+two families. Planck's
 December 1900 paper introduced the energy element $h_P\nu$, with
 $\nu$ in cycles per unit time, when counting
 distributions of energy among resonators in equilibrium. [Thermal

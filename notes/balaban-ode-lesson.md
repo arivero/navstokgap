@@ -25,8 +25,8 @@ canonical products over a set of trial actions is equivalent to a
 positive infimum of that set. A positive lower width for classical
 ensembles gives the same refinement property. For shrinking classical Gaussian preparations the branch odds change
 when the impulse interval is comparable to the position width times its
-squared logarithm. The quantum calculation gives the same odds subject
-to the uniform WKB transport estimates in (C11)–(C12).
+squared logarithm. The same quantum odds would follow from the uniform
+WKB transport estimates in (C11)–(C12).
 
 The polygon proof uses standard stability, consistency and Gronwall arguments.
 The arrival test is a direct energy calculation, not the general first-order
@@ -985,7 +985,10 @@ before each flight. Put $d=\sqrt{a/S_0}$ in the quantum family and
 $d=\sqrt w$ in the classical ensemble. Let $\ell=\log(1/d)$ and take
 $d\downarrow0$ and $h\downarrow0$ with $h/(d\ell^2)\to\lambda$,
 $0\le\lambda\le\infty$.
-The classical calculation gives the following limit. For the quantum evolution the WKB transport argument (C10)–(C12) is a detailed sketch. Uniform constants, including the lower bound in (C11), require verification. The proposed common limit is
+The classical calculation gives the following limit. For the quantum
+evolution (C10)–(C12) are a detailed WKB sketch. The early pointwise
+force bound below is explicit. Uniform propagation and the integrated
+wave error on the retained modes are still required for the same limit:
 
 $$
  (1-P_\sigma)\delta_{1-Y(T)}+P_\sigma\delta_{1+Y(T)},\qquad
@@ -993,8 +996,8 @@ $$
  \tag{C7}
 $$
 
-Here $\operatorname{erf}(+\infty)=1$. In particular $h$ comparable
-to $d$ gives equal branch weights in both orders. An order bias
+Here $\operatorname{erf}(+\infty)=1$. In the classical calculation,
+$h$ comparable to $d$ gives equal branch weights in both orders. An order bias
 survives at $h$ comparable to $d\ell^2$, and complete separation
 holds exactly when $h/(d\ell^2)\to\infty$.
 
@@ -1132,10 +1135,30 @@ Define $t_1=2000\log\ell/\ell^2$ and $t_2=2t_1$ for large $\ell$.
 Up to $t_2$, summing (C8) for
 $|y_n|+|\Delta y_n|/(h\ell^2)$ gives
 $|y_n|\le C d\exp(C\ell^2 t_2)<\sqrt d$. Here the modified
-force term is bounded by $C\ell^4 |y_n|$ in the annulus. On this
-short interval the needed uniform estimate is $c_n\ge\ell^4/100$ for small $d$. After
-$u_*/\ell^2$ the signed nodal acceleration is also at least
-$\ell^4|y_n|/100$ until $t_2$. These inequalities give
+force term is bounded by $C\ell^4 |y_n|$ in the annulus.
+
+**Early force derivative.** On $s\le |y|\le\sqrt d$, $L\ge\ell/2$.
+For $L\ge12$ the derivative in (C1) satisfies
+$\alpha'=L^4(1-6/L+6/L^2)\ge L^4/2$. Inside $|y|\le s$ write
+$z=y/s$, $L_s=\ell+\log\ell+b_0(z)$ and
+$K=\sup_{|z|\le1}|zb_0'(z)|$. The cutoff is fixed, so for all
+sufficiently large $\ell$ we have both $L_s\ge\ell/2$ and
+$L_s\ge4+8K$. Differentiating $y(L_s^4-2L_s^3)$ gives
+$$
+ \widetilde\alpha'
+ = L_s^4-2L_s^3+(4L_s^3-6L_s^2)zb_0'(z)
+ \ge L_s^4-(2+4K)L_s^3\ge L_s^4/2.
+$$
+Consequently $-\widetilde g'=3r^{-4}+\widetilde\alpha'\ge\ell^4/32$
+throughout $|r-1|\le\sqrt d$, including the smoothed join. This
+establishes the $\ell^4/100$ lower bound at every node in that region,
+independently of the angular mode and kick order.
+
+For the remaining transport step one needs early localization there,
+and signed nodal acceleration at least $\ell^4|y_n|/100$ after
+$u_*/\ell^2$ up to $t_2$, uniformly on the retained rays. The latter
+also involves the angular-momentum and time-discretization terms
+in (C8). The proposed displacement and Jacobi bounds are
 
 $$
  |R_t-1|\ge d\ell^8\quad(t_1\le t\le T),\qquad
@@ -1155,7 +1178,9 @@ doubles $J$. Each of the intervals from $u_*/\ell^2$ to $t_1$ and
 from $t_1$ to $t_2$ contains $20\log\ell-O(1)$ blocks. Subsequently
 the signed nodal increments stay positive. During a flight the
 radius differs from linear interpolation by $O(h^2)$, by bounded
-centrifugal acceleration. This gives (C11) conditional on the uniform force and Jacobi bounds on these blocks.
+centrifugal acceleration. The pointwise force bound above settles one input. Applying (C11) to
+all retained rays still requires uniform exit and Jacobi growth over
+these blocks.
 
 For clarity about diffraction, put $E_2=d|H|/J^2$ and
 $E_3=d^2|I|/J^3$. Let $F_j$ denote the $j$th radial derivative

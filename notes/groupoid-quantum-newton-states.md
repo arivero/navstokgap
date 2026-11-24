@@ -1,6 +1,6 @@
 # Tangent-groupoid scaling and the quantum construction of Newton motion
 
-**Operational calibration, 2026-11-18.** A two-port matter-wave grating in
+**Historical experimental application, 2026-11-18, before the scope reset.** A two-port matter-wave grating in
 a harmonic trap gives a dimensionless observable proportional to
 $a\tau/(m\ell^2)$. The ruler fixes $\ell$, the clock fixes $\tau$, and
 the incoming motional state can be unknown. At fixed inertial mass $m$,
@@ -855,6 +855,8 @@ width or oscillator ground-state length enters (34).
 
 ### Preparation and readout
 
+*Historical experimental application before the 18 November scope reset.*
+
 Pass a fresh particle through an aperture of intensity transmission
 $A_\ell(x)^2=\exp[-x^2/(2\ell^2)]$, with $A_\ell$ the positive
 amplitude. On transmission the grating writes the normalized internal tag
@@ -918,6 +920,8 @@ only three position outcomes is treated below.
 
 ### The observed displacement
 
+*Historical experimental application before the 18 November scope reset.*
+
 At elapsed time $t=v-u$, oscillator evolution gives
 $$
  Q(t)=Q\cos(\omega t)+\frac{P_a}{m\omega}\sin(\omega t).
@@ -965,6 +969,8 @@ The outer outcomes collect all overflow. Discarding particles outside
 a field of view would change the conditional law.
 
 ### Dilation of the complete record
+
+*Historical experimental application before the 18 November scope reset.*
 
 Set $q=0$ in (20). Under $x=sX$ and $t=rT$, the incident state becomes
 $\rho'=D_{0,s}\rho D_{0,s}^{-1}$ and the apparatus settings become

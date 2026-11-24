@@ -18,21 +18,26 @@ separate unbounded slope from actual finite-time mergers. Enlarged
 [cusp histories](notes/newton-cusp-preparation-floor.md) retain classical
 branch information. Existence of a quantum family does not exclude those
 classical completions. [Two neighbouring Hooke ellipses](notes/newton-neighbouring-motions.md)
-retain Newton's force comparison under joint refinement. Their least
-common error in preserving excess energy under a change of linear force strength vanishes
-at the circle. The same paper gives an exact continuum fixed point for
-convergent one-step schemes with specified full states.
+retain Newton's force comparison under joint refinement. Under one common
+change of the isotropic linear force's strength, the least possible worst
+error in preserving the two excitations is $(b-1)e$ for a frequency
+increase by $b>1$. It vanishes at the circle. The Kepler bound takes its
+maximum over an entire radial orbit. The same note gives an exact
+continuum fixed point for convergent one-step schemes with specified full states.
 2. **Conditional floors.** [Cusp preparation laws](notes/newton-cusp-preparation-floor.md),
 [specified Gaussian marks](notes/mark-cost-and-statistical-floor.md) and
 [response ceilings](notes/newton-branch-response-action.md) have different
 hypotheses. Their positive constants are not automatically the same observable
 or the same physical scale. Classical density/entropy witnesses and complete
 apparatus records must accompany these implications.
-For a rotating thermal body, Nernst's heat theorem and the equilibrium work
-identity exclude every positive Newtonian trajectory law in the specified
-linear force or confined Kepler force. The [thermal action note](notes/thermal-action-central-force.md)
-gives a finite lower bound on the regular canonical reduced action. It
-retains the thermal premise and the scope of the force family.
+At sharp positive angular momentum, the equilibrium work identity forces
+the Newtonian oscillator energy law and, for the confined Kepler source,
+the radial marginal. In the compared oscillator families, Nernst holds
+for every fixed positive canonical trial and fails for the Newtonian
+law. A shared work response at two fixed temperatures bounds the regular
+canonical action from below when it is separated from the classical
+value. Independent justification of the thermal premise remains open.
+[Thermal action](notes/thermal-action-central-force.md)
 3. **Quantum structure.** The [bounded lifting theorem](notes/lipschitz-certificate-quantum-lift.md)
 constructs a noncommutative theory for a declared conservative $C^{1,1}$ class
 using a named analytic toolkit. The universal lifting conjecture remains open.

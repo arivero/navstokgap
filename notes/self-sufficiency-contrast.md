@@ -747,11 +747,10 @@ $L^2=a^2\ell(\ell+1)$ removes this particular shift.
 [Dehesa and Puertas-Centeno, equations (17), (26)](https://arxiv.org/pdf/2011.12242)
 (passage, with $D=2$, $k>0$ here).
 
-**One bounded readout.** Prescribe a radial bin width $\rho=R/1024$,
-a maximum reading $B=1024R$, and a uniform time of reading in
-$[1/\omega,2/\omega]$. Use these same length and time resolutions
-for every $a$. Stationarity permits any independently fixed clock window
-of positive duration. The observable and its mean reading are
+**A bounded radial observable.** Fix $\rho=R/1024$ and $B=1024R$ for
+all the preparations. Stationarity gives the same expectation at each
+time in $[1/\omega,2/\omega]$, or averaged over that interval. The
+bounded function of radius and its expectation are
 
 $$
  F(r)=\rho\left\lfloor\frac{\min(r,B)}{\rho}\right\rfloor,\qquad
@@ -1257,8 +1256,9 @@ not consequences to be inferred from a threshold formula.
 
 For the planar inverse-square source, Lemma X's mean force at fixed
 $E,J$ agrees with every state on an exact sequence $a\downarrow0$.
-At the example's sharp inputs the bounded radial reading selects $J/3$.
-At the stated finite tolerances it excludes every $a\le J/5$. A cycle
+At the example's sharp inputs the bounded-radius means for $a=J$,
+$a=J/3$ and $a\le J/5$ fall in disjoint ranges. A mean in the
+$J/3$ interval still excludes $a\le J/5$ at the stated finite tolerances. A cycle
 of the attraction extracts work from the $J/3$ state, while $a=J$ is
 passive at those inputs. More generally, the passive sharp classical
 orbits have $I_r=0$ and the passive regular planar canonical states
@@ -1277,4 +1277,9 @@ The October 1 referee acceptance applies to the original
 Theorem 1 as then printed. The October 2 localization, moment proof
 and replacement Proposition 2 are written, source-supported additions
 by Codex and have not received independent verification or referee
-acceptance. The November 19 stationary preparations, three radial readings and cyclic passivity sections received internal model checks of the orbital moments, readout bounds and work variations on November 20. They have had no independent peer review.
+acceptance. For the November 19 sections on stationary Kepler
+preparations, three radial readings and cyclic passivity, the November
+20 internal reviews checked the orbital moments, bounded-radius
+intervals and cyclic work variations. The second referee also checked
+the numerical examples for radial velocity and resonant transitions.
+Independent peer review of these sections remains open.

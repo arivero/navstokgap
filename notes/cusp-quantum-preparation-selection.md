@@ -371,7 +371,10 @@ amplitude includes $r^{-1/2}$. The angle is uniform. The incoming
 scaled radial position has limiting density $|\phi|^2$, and the radial
 velocity scale is $d\ell^2$. The product of the position and momentum
 units is the trial action. The actual standard deviations also depend
-on $\phi$. For all three exact continuum Schrödinger evolutions, the following detailed sketch depends on the uniform WKB bounds in (C11)–(C12) of the polygon argument, whose constants remain unchecked:
+on $\phi$. Equation (28) is a detailed sketch for the three continuum
+Schrödinger evolutions. It requires uniform Jacobi and amplitude bounds
+of the kind used in (C11)–(C12) of the polygon argument, here for a
+different width and effective action:
 
 $$
   p_\kappa\longrightarrow
@@ -444,8 +447,12 @@ derivatives of the velocity vanish. Write $F=-W'$ there. Then
 $J''=F'J$ with $F'=\kappa^2\alpha'-3(\gamma-1)/r^4>0$.
 Up to $t_2$, $|y|\le CD\exp(C\ell^2t_2)<\sqrt d$ since
 $|y|\ge\eta D$ and $F=O(\ell^4 |y|)$. In this interval
-$F'\ge\ell^4/200$ and the signed acceleration is at least
-$\ell^4|y|/200$ for large $\ell$. The same block summation, or
+the pointwise derivative bound follows from $L\ge\ell/2$ and
+$\alpha'\ge L^4/2$ for $L\ge12$. Since $\kappa\ge1/2$,
+$F'\ge\ell^4/128-3|\gamma-1|/r^4\ge\ell^4/200$ for sufficiently
+large $\ell$ on this support. The signed acceleration estimate
+$\ell^4|y|/200$ also requires the modal shift to be small relative to
+$|y|\ell^4$. The same block summation, or
 integration over blocks of length $100/\ell^2$, gives
 $|y|\ge D\ell^8$ after $t_1$ and $J(v)/J(t)=O(\ell^{-8})$
 for $v\le t_1,\ t\ge t_2$. Both $J$ and $|y|$ are increasing.

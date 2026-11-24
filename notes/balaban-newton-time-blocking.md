@@ -9,6 +9,8 @@ source profiles select the opposite returns, yet the fraction of incoming
 classical flux that reaches either core tends to zero as an exact power
 of its radius. [Central-force passage](#central-force-passage-under-point-insertion).
 
+*The following experimental comparisons were made before the 18 November 2026 scope reset. The live central-force question uses the cusp passage linked above.*
+
 For repulsive inverse-square scattering, three incident energies make a
 different test possible. A sum of measured angular yields must vanish
 for every common classical distribution of impact parameters, including
@@ -2303,6 +2305,8 @@ coverage stated. [Kumar and Thakkar, §§II–III and Table I](https://doi.org/1
 
 ### Two pulse tests for a freely moving charge
 
+*Historical experimental application before the 18 November scope reset.*
+
 **6.1 Sol Max, 2026-11-18.** Consider the reciprocal classical model
 defined below, with its internal modes initially at rest. Given the
 specified static work and two pulse readings, every incoming electron
@@ -2575,6 +2579,8 @@ requires elastic central motion.
 
 ### Action discrepancy for an elastic central branch
 
+*Historical experimental application before the 18 November scope reset.*
+
 Return here to the elastic $0.55$–$0.60$ nm annulus and its original
 energy and acceptance bands.
 For a deterministic elastic central branch use its radial characteristic
@@ -2622,6 +2628,8 @@ exceeded its errors. The reported attenuations alone establish neither
 that calibration nor a universal physical $\hbar$.
 
 ### Three work readings and the low-energy limit
+
+*Historical experimental application before the 18 November scope reset.*
 
 **6.1 Sol Max, 2026-11-18.** For an equilibrated spherical atom and a
 distinguishable negative test charge, the electrostatic binding energy
@@ -2979,6 +2987,8 @@ nor a value of physical $\hbar$.
 
 ### A thermal test with two shutters
 
+*Historical experimental application before the 18 November scope reset.*
+
 **6.1 Sol Max, 2026-11-18.** Pack and Phelps timed electrons between
 two shutters in argon. At $77$ K and reduced electric field
 $|\mathcal E|/n=6.25\,10^{-25}$ V m$^2$ their drift speed was
@@ -3290,6 +3300,8 @@ the gas is prepared at another temperature.
 
 ### A pressure inequality independent of the force profile
 
+*Historical experimental application before the 18 November scope reset.*
+
 Let $\rho$ be molar density, $R_{\rm g}=N_Ak_B$ the molar gas constant,
 $\beta=1/(k_BT)$ and $B(T)$ the coefficient of $\rho$ in
 $p/(\rho R_{\rm g}T)=1+\rho B(T)+O(\rho^2)$. Take canonical
@@ -3362,6 +3374,8 @@ comparison. The later table and the original bulb share these data.
 
 ### What the discrepancy measures about a trial action
 
+*Historical experimental application before the 18 November scope reset.*
+
 Convergence to the classical gas at these three temperatures would
 exclude a sequence of trial actions tending to zero that fits the
 separated data. A quantitative version allows a steep core. In the
@@ -3428,6 +3442,8 @@ per area. Refining the thermal trace changes none of these inputs. This
 experiment uses equilibrium and has no microscopic flight-time readout.
 
 ### A classical atom that reproduces the three coefficients
+
+*Historical experimental application before the 18 November scope reset.*
 
 For an explicit alternative give a classical atom three equilibrating
 internal states. For an integer $K>1$ give them multiplicities
@@ -3500,6 +3516,8 @@ class at the stated accuracy. Independent necessity of a positive
 physical action remains open.
 
 ### How many atomic motions can the measured heat support?
+
+*Historical experimental application before the 18 November scope reset.*
 
 **6.1 Sol Max, 2026-11-18.** Warming normal liquid helium-3 from
 30 to 50 mK at fixed molar volume
@@ -3755,6 +3773,8 @@ sampling calibration. This is the remaining physical step between
 the heat deficit and Newton's individual force readout.
 
 ### Isotope exchange as a test of central forces
+
+*Historical experimental application before the 18 November scope reset.*
 
 **6.1 Sol Max, 2026-11-18.** At 1.598 K the helium-3 to helium-4
 number ratio was about 31 times larger in vapour than in coexisting
@@ -4059,8 +4079,13 @@ source response and the Gaussian width proportional to $\hbar$. Its
 oscillator example separates boundary caustics from initial-value failure.
 The return-side detector gives a common observable for the two orders
 of the core and action limits. The incoming Liouville flux already
-controls the sensitive trajectories classically. The open physical
-question is whether observed return laws exclude zero action. The
+controls the sensitive trajectories classically. At the cusp, point insertion alone leaves both returns admissible at
+the same cell action. The incoming fraction entering a core of radius
+$b$ tends to zero as $(b/R)^{7/2}$ for the fixed-energy inward flux through the entry sphere. The trajectory limit leaves zero phase scale admissible.
+
+*Historical experimental applications before the 18 November scope reset.*
+
+The
 three-energy collision identity removes arbitrary common impact
 concentration from a classical comparison. Its use on real data
 requires control of the accessible force, of how the ensemble changes

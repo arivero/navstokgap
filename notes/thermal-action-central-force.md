@@ -19,7 +19,10 @@ The two-temperature work observable below defines a positive thermal
 action from the body's equation of state, given the usual high-temperature
 correspondence and harmonic virial relation. In the regular planar
 Schrödinger family it determines the reduced action $a$ uniquely,
-including a finite-observation lower bound. Applying the heat theorem to the constrained rotating sector is an additional thermodynamic assumption. The value
+including a lower bound from two finite temperatures. Within the rotating
+oscillator families compared here, the heat theorem holds precisely on
+the positive-action branch. Its application to this sector is an extra
+thermodynamic assumption. The value
 across different bodies, and an identification with quantum phase in
 other theories, remain open.
 
@@ -49,7 +52,8 @@ $$
                  +\frac{m\omega^2|{\bf q}|^2}{2}.
 $$
 
-Two equilibrium conditions have independent content.
+The comparison uses a constraint on source work and a low-temperature
+condition on equilibrium entropy.
 
 1. For an initial equilibrium and each smooth positive strength
    protocol from $\omega$ to $\omega_f$, inclusive work satisfies
@@ -66,24 +70,43 @@ Two equilibrium conditions have independent content.
    $S=-k_B\partial_\theta F$, and the Nernst heat theorem for the two
    strengths. In symbols $S(\theta,\omega)-S(\theta,2\omega)\to0$
    as $\theta\downarrow0$. It concerns entropy differences within the same
-   equilibrium sector. Within the two oscillator families compared here, this condition is
-   equivalent to positive trial action: (1) gives $B=\log 2$ on the
-   Newtonian branch, whereas (6) gives $e^{B_a}=1+\operatorname{sech}(a/x)\to1$
-   on cooling at every fixed $a>0$. Applying the heat theorem in this
-   sector therefore requires evidence outside this comparison. The converse
-   in the next section establishes that *every* positive stationary
-   Newtonian law obeying condition 1 has the same entropy loss. Independent copies give the
-   same test per copy by entropy additivity. [Nernst, Nobel lecture,
+   equilibrium sector. Given condition 1, the Newtonian branch has
+   entropy loss $k_B\log 2$ for every $\theta$. In the regular canonical
+   branch, differentiation of (6) gives, with $z=2a\omega/\theta$,
+
+   $$
+   \frac{S(\theta,\omega)-S(\theta,2\omega)}{k_B}
+     =\partial_\theta G_a
+     =\log(1+e^{-z})+\frac{z}{1+e^z}
+     \le (1+z)e^{-z}.
+   $$
+
+   Thus condition 2 holds for every fixed $a=J/k>0$ and fails on the
+   zero-action branch. This proves the equivalence directly for entropy.
+   The finite difference (4) has the same limits. Establishing Nernst
+   independently for a constrained rotating body would require another
+   physical argument. The converse below explains why changing the
+   stationary Newtonian ensemble cannot repair its entropy loss.
+   Independent copies give the same test per copy by entropy additivity.
+   [Nernst, Nobel lecture,
    pp. 358–359](https://www.nobelprize.org/uploads/2017/03/nernst-lecture2.pdf)
    and [Masanes and Oppenheim, opening discussion of the heat theorem
    and its degeneracy condition](https://arxiv.org/pdf/1412.3828) (passages).
 
-Quantized oscillators already supplied a low-temperature specific heat in
-the 1907 theory of solids. Nernst subsequently discussed the relation of
-the heat theorem to that quantum hypothesis. The converse work-law
-arguments below concern this restricted force family. Their priority is open.
-[Einstein, 1907](https://doi.org/10.1002/andp.19063270110) (metadata)
-and [Nernst, Nobel lecture](https://www.nobelprize.org/uploads/2017/03/nernst-lecture2.pdf) (historical discussion).
+Planck's resonator count uses energy elements $h_P\nu$ with frequency
+$\nu$ in cycles per unit time. Einstein applied the quantum oscillator
+to the specific heat of solids in 1907. Nernst proposed tangency of the
+free-energy and heat curves for reactions of condensed bodies in 1906.
+His Nobel lecture later discusses how the Einstein and Debye theories
+explain low-temperature specific heats. These results provide the
+historical setting. The two converses here start with stationary
+Newtonian laws, allow singular preparations, and constrain them by the
+work under prescribed force changes. Priority for those converses is open.
+[Planck, December 1900, pp. 82–83 in translation](https://www.ub.edu/hcub/hfq/sites/default/files/planck_1900_deduccio%281%29.pdf)
+(energy-counting passage), [Einstein, 1907](https://doi.org/10.1002/andp.19063270110)
+(bibliographic record), [Nernst, 1906, Eq. (8)](https://academicweb.nd.edu/~powers/ame.20231/nernst1906.pdf#page=5)
+(original passage), and [Nernst, Nobel lecture, pp. 358–360](https://www.nobelprize.org/uploads/2017/03/nernst-lecture2.pdf#page=6)
+(passages on the heat theorem and specific heat).
 
 ## What a quarter-period change forces on every Newtonian law
 
@@ -207,8 +230,9 @@ For a spinless regular planar oscillator with trial reduced action
 $a>0$ and $J=ka$, $k$ a positive integer, the exact radial
 energies are $E_n=\omega[J+(2n+1)a]$, $n\ge0$, each simple at
 fixed $k$. The Helmholtz difference follows from this equally spaced
-spectrum. [Mazhar et al., equation (56)](https://doi.org/10.3390/sym16030297)
-(passage) and [radial period and action](rivero-1998-conjecture-central-forces.md#5-hooke-and-kepler-radial-actions-and-maslov-phases).
+spectrum. [Mazhar et al., p. 9, Eq. (56)](https://mdpi-res.com/d_attachment/symmetry/symmetry-16-00297/article_deploy/symmetry-16-00297-v2.pdf#page=9)
+(passage, $E=\hbar\omega(2n+|m_{\rm ang}|+1)$ with integer angular
+index) and [radial period and action](rivero-1998-conjecture-central-forces.md#5-hooke-and-kepler-radial-actions-and-maslov-phases).
 Writing $z=2a\omega/\theta=a/x$ gives
 
 $$
@@ -264,17 +288,19 @@ the thermal energies $\theta,\theta/2$. $k_B$ converts temperature to
 energy. One may equivalently fix independent length and time units
 $L,\tau$ and set $J=mL^2/\tau,\ \omega=1/\tau$. The finite energy
 bins and plateau windows can then be fixed in those same units before
-choosing $a$. Both $B$ and the threshold in (5) are dimensionless.
+choosing $a$. The response $B$ and its threshold $\log(3/2)$ are
+dimensionless. The first-crossing value $A_*$ has units of action.
 With the mechanical reference $S_0=J$, the dimensionless trial is
 $\epsilon=a/J$. The physical trial $a$ tends to zero with $\epsilon$
 at fixed $J$. The time mesh is a separate regulator. In the canonical
 identification $a=\hbar$ the ordinary Planck action is $h_P=2\pi a$.
 
-**A radius reading with a fixed ruler and clock.** Take those same
+**A bounded radial observable.** Take those same
 independent $L,\tau$ and the same thermal preparation at
-$\theta=J\omega/\log2$. Sample its initial stationary radius at a
-uniform time in $[\tau,2\tau]$. Use bin width $\rho=L/1024$ and
-report $f(r)=\min\{64L,\rho\lfloor r/\rho\rfloor\}^2$. The equilibrium
+$\theta=J\omega/\log2$. Stationarity gives
+the same radial law at every time in $[\tau,2\tau]$. To compare the
+laws by a bounded function, fix $\rho=L/1024$ and set
+$f(r)=\min\{64L,\rho\lfloor r/\rho\rfloor\}^2$. The equilibrium
 virial relation gives $\langle r^2\rangle=U/(m\omega^2)$. The
 two geometric level populations give $U/(J\omega)=8/3,5/2$ at
 $a=J,J/2$, respectively. Their energy second moments in units of
@@ -477,9 +503,12 @@ once and is independent of the time subdivision in Newton's construction.
 
 ## Consequence for STATE
 
-The heat theorem and the finite-time work identity exclude the
-zero-action Newtonian trajectory description for a thermal rotating
-body in Proposition X's central force. The thermal action (5) is
+At sharp $J>0$ the finite-time work identity forces even a singular
+stationary Newtonian ensemble in Proposition X's force to have entropy
+loss $k_B\log 2$. In the comparison with the regular canonical family,
+imposing Nernst selects $a>0$. At each fixed temperature the sequence
+$a=J/k\downarrow0$ still has $B_a\to\log2$. A numerical lower bound
+uses a common work response strictly separated from that value. The thermal action (5) is
 positive under virial scaling and thermal correspondence. On a confined
 Kepler orbit (9) gives the exclusion directly from the short-time
 acceleration. Inequalities (7) and (11) bound the reduced action of

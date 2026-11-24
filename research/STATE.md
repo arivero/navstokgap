@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-11-20. New research is mathematical physics. The
+Updated 2026-11-24. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -18,13 +18,16 @@ uniqueness argument added to Proposition XIII. It concerns tangent
 inverse-square orbits at a given launch.
 [Edition passages and letter](../docs/Newton_Principia_Motte1846.md#corollary-1-to-proposition-xiii).
 
-Within the oscillator families compared, the Nernst heat theorem is equivalent to positive canonical trial action. Its application to a rotating sector is an extra thermodynamic hypothesis. In a fixed Kepler annulus, two changes of the
-attraction and the short-time acceleration force a radial equilibrium
-law whose entropy loss stays nonzero on cooling. Proposition X's linear
-central force gives an exact comparison without walls. In both problems
-a fixed finite-temperature work difference excludes the zero-action
-Newtonian law and bounds the regular canonical reduced action.
-[Thermal action and the Kepler proof](../notes/thermal-action-central-force.md#two-short-force-changes-on-a-kepler-orbit).
+At sharp $J>0$, stationarity and the work identity force every
+Newtonian ensemble in Proposition X's linear force to lose $k_B\log 2$
+of entropy on doubling the frequency. In the oscillator families
+compared, Nernst holds exactly for the positive canonical trials $a=J/k$.
+Its application to that sector needs an independent physical premise.
+In a fixed Kepler annulus two changes of attraction and the short-time
+acceleration force the classical radial marginal. In either comparison, a lower bound on a matching
+canonical action uses the same two positive temperatures in every trial
+and a work response below its classical value.
+[Oscillator entropy](../notes/thermal-action-central-force.md#from-the-finite-force-to-a-thermodynamic-question) · [Kepler converse](../notes/thermal-action-central-force.md#two-short-force-changes-on-a-kepler-orbit).
 
 For one continuous inward force at nonzero speed, placing each impulse
 before or after free flight gives opposite limiting departures from a
@@ -34,7 +37,9 @@ motion under joint source and time refinement.
 
 At sharp energy and $J>0$, passive Kepler circles have $I_r=0$ and
 passive regular radial grounds have $I_r=a/2$. When $I=3J/2$ the mean
-force agrees across trials, the bounded radius reading distinguishes the preparations with $J$, $J/3$ and $a\le J/5$ under the stated cuts.
+force agrees across trials. A bounded radius observable distinguishes
+$a=J$, $a=J/3$ and $a\le J/5$ at sharp energy. A mean in the $J/3$
+interval still excludes $a\le J/5$ at the stated finite tolerances.
 [Cyclic work and countermodels](../notes/self-sufficiency-contrast.md#passivity-under-cyclic-changes-of-the-attraction)
 and [stationary radius and force](../notes/self-sufficiency-contrast.md#stationary-kepler-preparations).
 
@@ -46,9 +51,10 @@ real-time squared displacement. A positive jump transfer keeps both frequencies.
 and [three-time Kepler preparations](../notes/self-sufficiency-contrast.md#three-radial-readings-on-a-near-circular-kepler-orbit).
 
 Two ellipses approaching the same moving circle recover the force
-gradient on a common subdivision. Either can keep its excess energy
-$e$ after a frequency increase by $b>1$. A common change of the linear force strength misses by at
-least $(b-1)e$ on one of them, and this sharp error vanishes at the circle.
+gradient on a common subdivision. Each separately can keep its
+excitation $e$ on increasing the frequency by $b>1$. For a common change
+of the isotropic linear force's strength the sharp worst error is
+$(b-1)e$. It vanishes at the circle.
 [Neighbouring motions and trajectory renormalization](../notes/newton-neighbouring-motions.md).
 What additional mechanical requirement excludes zero phase scale, and
 can interactions fix a common $\hbar$ across bodies?
@@ -73,8 +79,8 @@ retain separate obligations. The [valley correction](../notes/torus-valley-poten
 removes the unsupported global perturbation inference. The committee's
 [10 November assessment of the October pure-gauge submission](https://github.com/yang-mills-group/YM)
 accepts a Wightman scaling limit and leaves infinite-volume uniqueness
-and the physical mass gap open. On 18 November the group still lists
-the 4 and 15 November submissions as under assessment.
+and the physical mass gap open. On 24 November the group still lists the assessments
+of the 4 and 15 November submissions as work in progress.
 
 Use [dependencies](dependencies.md) for reading order and
 [obstructions](obstructions.md) before reviving a failed route.

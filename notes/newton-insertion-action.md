@@ -20,6 +20,9 @@ fast the force changes restores uniform recovery with sufficient
 differential position accuracy. A separate test using three position
 probabilities gives a conditional lower bound on the trial action,
 with an explicit allowance for a recoiling source.
+
+*The following measurement examples are historical applications from before the 18 November 2026 scope reset.*
+
 For two trapped ions there is already a measured spin signal. Its
 attribution to a force transmitted through the ions' motion admits a
 quantitative test using the optical wavelength and the trap clock.
@@ -520,6 +523,8 @@ mechanical energy tag. The measured helium fraction and the calibrated
 Kepler radius count above test different premises.
 
 ### The field of one outgoing beta
+
+*Historical experimental application before the 18 November scope reset.*
 
 **6.1 Sol Max, 2026-11-18.** An individual point beta can give the
 electron a large impulse if it heads sufficiently close to it. For the
@@ -2317,7 +2322,11 @@ record resolution and $\epsilon=\hbar/S_0$ are separate limits. A consistent
 classical geometric refinement and a supplied quantum phase benchmark are
 both constructed here; independent exclusion of zero action remains open.
 For Lemma X, a bound on the force gradient and relative speed of a
-reciprocal source gives a testable $L$. The three-time experiment instead
+reciprocal source gives a bound on the rate $L$ of force variation.
+
+*Historical experimental applications before the 18 November scope reset.*
+
+The three-time experiment instead
 tests a common distribution of trajectories directly. Independent
 evidence for the calibrated probability excess remains open. In the
 two-ion experiment the spin excess is observed. Its attribution to
