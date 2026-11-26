@@ -66,6 +66,11 @@ give uniform matching under cumulative defect control. A positive floor
 also needs a uniform positive reference. A shared positive physical
 $\hbar$ remains open.
 
+The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
+gives fixed-mesh momentum-window recovery and an equal-action obstruction
+to coherent quartic blocking. Joint real-time refinement still needs
+mesh-uniform determinant and branch control.
+
 ## Four-dimensional Yang–Mills
 
 The goal is continuum pure $SU(3)$ on $\mathbb R^4$ with a finite positive

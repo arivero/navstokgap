@@ -80,15 +80,21 @@ src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 </nav></div></header>
 <main class="wrap">
 <h1>Rivero’s consistency conjecture: quartic paths and central-force
-angles</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/rivero-1998-conjecture-central-forces.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/rivero-1998-conjecture-central-forces.pdf">PDF</a></p><p>The quartic oscillator supplies three precise tests of the user’s
-1998 proposal. Its real-time path integral exists as a strong operator
-limit for every supplied action constant <span
-class="math inline">\(h&gt;0\)</span>. Its halved critical-point
-functional already fails to recover the classical Dirac measure on a
-two-cell partition with three stationary paths (Theorem 1). Branch
-selection repairs the classical iterated limit; in Euclidean time there
-is also a positive, non-quadratic construction in which both iterated
-limits and every joint zero-resolution limit agree (Theorems 2–3).</p>
+angles</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/rivero-1998-conjecture-central-forces.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/rivero-1998-conjecture-central-forces.pdf">PDF</a></p><p>A normalized Wigner momentum window recovers the inverse-Hessian
+weights of <span class="math inline">\(\delta(S&#39;)\)</span> at a
+fixed mesh when the dimensionless trial action obeys <span
+class="math inline">\(\epsilon=o(\sigma^2)\)</span>, where <span
+class="math inline">\(\sigma\)</span> is the window width. Localizing
+the vertex mismatch before elimination agrees with eliminating the
+amplitude before localizing the retained momentum for a free vertex. On
+two quartic cells, two equal-action branches give a nonzero off-diagonal
+weight even after the retained momentum is localized (Theorem 1).</p>
+<p>The quartic oscillator’s real-time path integral exists as a strong
+operator limit for every supplied action constant <span
+class="math inline">\(h&gt;0\)</span>. Branch selection gives the
+classical iterated limit. In Euclidean time a positive quartic
+construction has agreeing iterated limits and joint zero-resolution
+limits (Theorems 2–3).</p>
 <p>For Newton’s central-force polygon, angular momentum and equal areas
 survive every central kick. Requiring a separated angular phase to
 descend to the angle circle gives <span class="math inline">\(L=n
@@ -112,11 +118,10 @@ product formulas and semiclassical quantization.</p>
 <p>Source scope for the 1998 paper: (i) Theorem 1 tests a case the paper
 excludes: its eq. (3) is introduced “if f has only an extremal point”,
 so Theorem 1 shows that the restriction is sharp, and that the dynamical
-eq. (5), which drops it, inherits the problem; in fact the amplitude
-<span class="math inline">\(A_\varepsilon\)</span> itself has no limit,
-since the term <span
-class="math inline">\(2b_1e^{is_*/\varepsilon}\)</span> oscillates. (ii)
-The paper’s eq. (2), with its stated control <span
+eq. (5), which drops it, inherits the problem. With unit amplitudes at
+the three roots the common outer phase makes <span
+class="math inline">\(A_\varepsilon\)</span> itself oscillate. (ii) The
+paper’s eq. (2), with its stated control <span
 class="math inline">\(y\to x\)</span>, returns eq. (1) by the
 substitution <span class="math inline">\(y=x+\varepsilon z\)</span>: a
 diagonal sum with no cross terms for any number of critical points. The
@@ -295,58 +300,513 @@ signature and higher corrections.</p>
 <p>Thus even quadratic exactness presupposes a Gaussian normalization
 and appropriate topology; focal times require distributional kernels.
 The quartic test below separates the three theorem forms explicitly.</p>
+<h3 id="a-momentum-window-for-the-critical-point-functional">A momentum
+window for the critical-point functional</h3>
+<p>At fixed endpoint times and on smooth branches of the principal
+action, write the action at the inserted position <span
+class="math inline">\(q\)</span> as <span
+class="math inline">\(F(q)=S_1(q_i,q)+S_2(q,q_f)\)</span>. The
+fixed-time boundary variation of each stationary leg is <span
+class="math inline">\(p_{\rm out}\,\delta q_{\rm out}-p_{\rm in}\,\delta
+q_{\rm in}\)</span>. Hence <span
+class="math inline">\(F&#39;(q)=p_{1,\rm out}-p_{2,\rm in}\)</span>. For
+the discrete action (1), the two derivatives give the same identity with
+the discrete endpoint momenta</p>
+<p><span class="math display">\[
+p_{1,\rm out}=\frac{m(q-q_i)}{\tau_1}-\frac{\tau_1}{2}V&#39;(q),\qquad
+p_{2,\rm in}=\frac{m(q_f-q)}{\tau_2}+\frac{\tau_2}{2}V&#39;(q).
+\]</span></p>
+<p>The delta of the mismatch selects equality of these momenta at the
+vertex. This gives a fixed-endpoint variation for the connection between
+the action principle and canonical transformations asked about in <a
+href="https://arivero.github.io/blog/delta-de-feynman/">Rivero’s 2013
+retrospective</a> (passage).</p>
+<p>Put <span class="math inline">\(q=bz\)</span> with reference length
+<span class="math inline">\(b&gt;0\)</span>, and let <span
+class="math inline">\(S(z)=F(bz)/S_0\)</span> for a fixed reference
+action <span class="math inline">\(S_0&gt;0\)</span>. Use <span
+class="math inline">\(\epsilon=\varepsilon/S_0\)</span> for the
+dimensionless trial action and <span
+class="math inline">\(\sigma&gt;0\)</span> for the dimensionless
+momentum width. Here <span
+class="math inline">\(S&#39;(z)=(b/S_0)(p_{1,\rm out}-p_{2,\rm
+in})\)</span>, so the physical window width is <span
+class="math inline">\(S_0\sigma/b\)</span>. The time steps <span
+class="math inline">\(\tau_j\)</span> and mesh <span
+class="math inline">\(|\pi|\)</span> are independent of both
+parameters.</p>
+<p>Let <span class="math inline">\(a,g\in C_c^\infty(\mathbb
+R)\)</span>, <span class="math inline">\(S\)</span> be real and <span
+class="math inline">\(C^3\)</span>, and <span
+class="math inline">\(\psi_\epsilon=a e^{iS/\epsilon}\)</span>. Use the
+Fourier transform <span class="math inline">\(\widehat\chi(v)=\int
+e^{-ivp}\chi(p)\,dp\)</span>, with inverse prefactor <span
+class="math inline">\((2\pi)^{-1}\)</span>. For a real Schwartz window
+with <span class="math inline">\(\int\chi=1\)</span>, define <span
+class="math inline">\(\chi_\sigma(p)=\sigma^{-1}\chi(p/\sigma)\)</span>
+and</p>
+<p><span class="math display">\[
+W_\epsilon[\psi]\,(z,p)=\frac1{2\pi}\int e^{-ivp}
+\psi(z+\epsilon v/2)\overline{\psi(z-\epsilon v/2)}\,dv.
+\]</span></p>
+<p>This is a normalized version of the doubled phase in eq. (2) of the
+<a href="https://arxiv.org/pdf/quant-ph/9803035">1998 paper</a>
+(passage). The following estimate uses the window proposed in the <a
+href="https://github.com/arivero/navstokgap/issues/10#issuecomment-7143243475">issue
+follow-up</a> (passage). Denote the pairing with <span
+class="math inline">\(g(z)\chi_\sigma(p)\)</span> by <span
+class="math inline">\(\mathcal W_{\epsilon,\sigma}(g;a,S)\)</span>.
+Integration in <span class="math inline">\(p\)</span> gives <span
+class="math inline">\(\widehat\chi(\sigma v)\)</span>. Write <span
+class="math inline">\(A_\epsilon=a(z+\epsilon v/2)\overline{a(z-\epsilon
+v/2)}\)</span> and <span
+class="math inline">\(\theta_\epsilon=[S(z+\epsilon v/2)-S(z-\epsilon
+v/2)]/\epsilon\)</span>. The difference from <span
+class="math inline">\(|a(z)|^2 e^{ivS&#39;(z)}\)</span> is</p>
+<p><span class="math display">\[
+(A_\epsilon-|a(z)|^2)e^{ivS&#39;(z)}
++A_\epsilon(e^{i\theta_\epsilon}-e^{ivS&#39;(z)}).
+\]</span></p>
+<p>The mean value bound on the first factor is <span
+class="math inline">\(|A_\epsilon-|a(z)|^2|\le\epsilon
+|v|\|a\|_\infty\|a&#39;\|_\infty\)</span>. In the second term, <span
+class="math inline">\(A_\epsilon\ne0\)</span> confines the chord to the
+convex hull of <span
+class="math inline">\(\operatorname{supp}a\)</span>. Let <span
+class="math inline">\(M\)</span> bound <span
+class="math inline">\(|S&#39;&#39;&#39;|\)</span> there. The two Taylor
+remainders about <span class="math inline">\(z\)</span> have combined
+absolute value at most <span class="math inline">\(2M|\epsilon
+v/2|^3/6\)</span> before dividing by <span
+class="math inline">\(\epsilon\)</span>. Thus <span
+class="math inline">\(|e^{i\theta_\epsilon}-e^{ivS&#39;(z)}|\le
+M\epsilon^2 |v|^3/24\)</span> on those chords. Fourier inversion gives
+the classical window <span
+class="math inline">\(\chi_\sigma(S&#39;(z))\)</span>. Changing
+variables <span class="math inline">\(w=\sigma v\)</span> in the error
+yields</p>
+<p><span class="math display">\[
+\left|\mathcal W_{\epsilon,\sigma}(g;a,S)
+-\int g|a|^2\chi_\sigma(S&#39;)\,dz\right|
+\le C_1\frac{\epsilon}{\sigma^2}+C_2\frac{\epsilon^2}{\sigma^4},
+\]</span> <span class="math display">\[
+C_1=\frac{\|g\|_1\|a\|_\infty\|a&#39;\|_\infty}{2\pi}
+       \int |w|\,|\widehat\chi(w)|\,dw,\qquad
+C_2=\frac{\|g\|_1\|a\|_\infty^2 M}{48\pi}
+       \int |w|^3|\widehat\chi(w)|,dw.
+\]</span></p>
+<p>Assume each zero <span class="math inline">\(z_j\)</span> of <span
+class="math inline">\(S&#39;\)</span> on <span
+class="math inline">\(\operatorname{supp}(g|a|^2)\)</span> is simple.
+There are finitely many on this compact set. In disjoint neighborhoods
+of the zeros take <span class="math inline">\(p=S&#39;(z)\)</span>, with
+inverse <span class="math inline">\(z_j(p)\)</span> and absolute
+Jacobian <span class="math inline">\(1/|S&#39;&#39;(z_j(p))|\)</span>.
+In each neighborhood, the window samples the value of <span
+class="math inline">\(g(z_j(p))|a(z_j(p))|^2/|S&#39;&#39;(z_j(p))|\)</span>
+at <span class="math inline">\(p=0\)</span>. This follows by <span
+class="math inline">\(p=\sigma w\)</span> and dominated convergence
+using <span class="math inline">\(\chi\in L^1\)</span>. On the rest of
+the test support <span class="math inline">\(|S&#39;|\)</span> is
+bounded away from zero, so Schwartz decay gives a vanishing
+contribution. Consequently, as <span
+class="math inline">\(\sigma\downarrow0\)</span> and <span
+class="math inline">\(\epsilon=o(\sigma^2)\)</span>,</p>
+<p><span class="math display">\[
+\mathcal W_{\epsilon,\sigma}(g;a,S)\longrightarrow
+\sum_j\frac{g(z_j)|a(z_j)|^2}{|S&#39;&#39;(z_j)|}.
+\]</span></p>
+<p>For one quadratic root, <span
+class="math inline">\(S&#39;(z)=\kappa(z-z_*)\)</span> with <span
+class="math inline">\(\kappa\ne0\)</span>, the classical integral is
+exactly <span
+class="math inline">\(|\kappa|^{-1}\int\chi(w)(g|a|^2)(z_*+\sigma
+w/\kappa)\,dw\)</span>. This displays the inverse Hessian for either
+sign of curvature.</p>
 <h2 id="quartic-real-time-a-finite-interference-obstruction">2. Quartic
 real time: a finite interference obstruction</h2>
-<p>Fix <span class="math inline">\(V(q)=\lambda q^4\)</span>, <span
-class="math inline">\(\lambda&gt;0\)</span>, so <span
-class="math inline">\(F(q)=-4\lambda q^3\)</span>. Take endpoints zero,
-two cells of length <span class="math inline">\(T/2\)</span>, and
-internal coordinate <span class="math inline">\(y\)</span>. Work in the
-physical <span class="math inline">\(y\)</span> coordinate; choosing
-<span class="math inline">\(z=y/b\)</span> multiplies the following
-functionals by common coordinate factors and leaves the failure of
-convergence unchanged. Equation (1) becomes</p>
+<h3 id="the-two-test-functionals">The two test functionals</h3>
+<p>Take two cells of duration <span
+class="math inline">\(\tau=T/2\)</span>, with physical endpoints <span
+class="math inline">\(-bx,bx\)</span> and vertex <span
+class="math inline">\(q=bz\)</span>. The parameter <span
+class="math inline">\(x\)</span> records half the signed endpoint
+separation in units of <span class="math inline">\(b\)</span>. Keeping
+<span class="math inline">\(x\)</span> lets us apply a momentum window
+to an actual retained variable after eliminating <span
+class="math inline">\(z\)</span>. The original zero-endpoint quartic is
+the member <span class="math inline">\(x=0\)</span>. On a stationary
+branch the conjugate momentum for <span class="math inline">\(x\)</span>
+is <span class="math inline">\((b/S_0)(p_{1,\rm in}+p_{2,\rm
+out})\)</span> by the fixed-time endpoint variation.</p>
+<p>For the free action and for <span class="math inline">\(V(q)=\lambda
+q^4\)</span>, <span class="math inline">\(\lambda&gt;0\)</span>, the
+dimensionless action (1) is <span
+class="math inline">\(F(x)+F(z)\)</span>, where</p>
 <p><span class="math display">\[
-f(y)=\frac{2my^2}{T}-\frac{\lambda T}{2}y^4.
+F(u)=\frac{\kappa}{2}u^2-\gamma u^4,\qquad
+\kappa=\frac{4mb^2}{TS_0},\qquad \gamma=\frac{\lambda T b^4}{2S_0}.
 \]</span></p>
-<p><strong>Theorem 1.</strong> A compact cutoff equal to one near the
-three critical points gives a finite <span
-class="math inline">\(\delta(f&#39;)\)</span>, while the squared halved
-functional fails to converge as <span
-class="math inline">\(\varepsilon\downarrow0\)</span>.</p>
-<p><em>Proof.</em> The critical points and their data are</p>
+<p>For the free case set <span class="math inline">\(\gamma=0\)</span>.
+The sum of the squared increments is <span
+class="math inline">\(b^2[(z+x)^2+(x-z)^2]=2b^2(z^2+x^2)\)</span>. The
+trapezoidal potential sum is <span class="math inline">\(\lambda T
+b^4(z^4+x^4)/2\)</span>. This proves the separation and gives the
+Hessian <span class="math inline">\(\kappa\)</span> for the free
+vertex.</p>
+<p>Use a compact smooth vertex insertion <span
+class="math inline">\(O(z)\)</span> and a compact smooth retained
+amplitude <span class="math inline">\(B(x)\)</span> with <span
+class="math inline">\(B(0)=1\)</span>. Choose the support of <span
+class="math inline">\(B\)</span> within an interval whose only zero of
+<span class="math inline">\(F&#39;\)</span> is zero. Let <span
+class="math inline">\(g\)</span> be any compact smooth retained test.
+Set</p>
 <p><span class="math display">\[
-y_0=0,\qquad y_\pm=\pm\sqrt{\frac{2m}{\lambda T^2}},\qquad
-f(y_\pm)=s_*:=\frac{2m^2}{\lambda T^3},
-\]</span> <span class="math display">\[
-f&#39;&#39;(0)=\frac{4m}{T},\qquad f&#39;&#39;(y_\pm)=-\frac{8m}{T}.
+R_{\epsilon,\sigma}(g)=\mathcal W_{\epsilon,\sigma}(g;B,F),\qquad
+L_{\epsilon,\sigma}(O)=\mathcal W_{\epsilon,\sigma}(1;O,F),\qquad
+I_\epsilon(O)=\frac{1}{\sqrt{2\pi\epsilon}}\int
+O(z)e^{iF(z)/\epsilon}\,dz.
 \]</span></p>
-<p>For <span class="math inline">\(O=1\)</span> on the cutoff support,
-put <span class="math inline">\(a=\sqrt{T/(4m)}\)</span> and <span
-class="math inline">\(b_1=\sqrt{T/(8m)}\)</span>. Equation (3) reads</p>
+<p>In <span class="math inline">\(L_{\epsilon,\sigma}\)</span>, the
+position test can be any compact smooth function equal to one on the
+convex hull of <span
+class="math inline">\(\operatorname{supp}O\)</span>, which contains the
+midpoints of all contributing chords.</p>
+<p><em>Localize first.</em> The Wigner transform of <span
+class="math inline">\(B(x)O(z)e^{i[F(x)+F(z)]/\epsilon}\)</span> factors
+into the two one-variable Wigner transforms by separate integration over
+their chords. Test it against <span
+class="math inline">\(g(x)\chi_\sigma(p_x)\chi_\sigma(p_z)\)</span> and
+integrate out <span class="math inline">\((z,p_z)\)</span>. The
+resulting scalar functional is <span
+class="math inline">\(P_{\epsilon,\sigma}(g,O)=R_{\epsilon,\sigma}(g)L_{\epsilon,\sigma}(O)\)</span>.
+The <span class="math inline">\(p_z\)</span> window probes the
+dimensionless vertex momentum mismatch <span
+class="math inline">\(F&#39;(z)\)</span>.</p>
+<p><em>Integrate first.</em> Integrate the oscillatory kernel in <span
+class="math inline">\(z\)</span> with the normalization in <span
+class="math inline">\(I_\epsilon\)</span>, obtaining <span
+class="math inline">\(I_\epsilon(O)B(x)e^{iF(x)/\epsilon}\)</span>. Test
+its Wigner transform against <span
+class="math inline">\(g(x)\chi_\sigma(p_x)\)</span>. A constant
+multiplier of the wave multiplies its Wigner transform by the squared
+modulus, so this functional is <span
+class="math inline">\(Q_{\epsilon,\sigma}(g,O)=R_{\epsilon,\sigma}(g)|I_\epsilon(O)|^2\)</span>.
+For the fixed-endpoint vertex coefficients alone the comparison is <span
+class="math inline">\(L_{\epsilon,\sigma}(O)\)</span> versus <span
+class="math inline">\(|I_\epsilon(O)|^2\)</span>.</p>
+<p>In both orderings the retained window has limit <span
+class="math inline">\(R_{\epsilon,\sigma}(g)\to g(0)/\kappa\)</span>
+when <span class="math inline">\(\sigma\downarrow0\)</span>, <span
+class="math inline">\(\epsilon=o(\sigma^2)\)</span>. This follows from
+the simple-root formula with <span class="math inline">\(a=B\)</span>.
+The two orderings differ only in their vertex coefficients for this
+endpoint family.</p>
+<h3 id="the-free-vertex-and-the-gaussian-normalization">The free vertex
+and the Gaussian normalization</h3>
+<p>For <span class="math inline">\(F(z)=\kappa z^2/2\)</span>, the
+vertex mismatch is <span class="math inline">\(\kappa z\)</span>. In the
+localize-first ordering, <span class="math inline">\(p=\kappa z\)</span>
+gives the classical window exactly as</p>
 <p><span class="math display">\[
-A_\varepsilon=a e^{i\pi/4}
-+2b_1 e^{is_*/\varepsilon-i\pi/4}+O(\varepsilon),
-\]</span> <span class="math display">\[
-|A_\varepsilon|^2=
-\frac{3T}{4m}+\frac{T}{\sqrt2\,m}
-\sin(s_*/\varepsilon)+O(\varepsilon). \tag{4}
+\int |O(z)|^2\chi_\sigma(\kappa z)\,dz
+=\frac1\kappa\int |O(\sigma w/\kappa)|^2\chi(w)\,dw.
+\]</span></p>
+<p>The window estimate and dominated convergence give <span
+class="math inline">\(L_{\epsilon,\sigma}(O)\to
+|O(0)|^2/\kappa\)</span>.</p>
+<p>For the integrate-first ordering, insert <span
+class="math inline">\(e^{-\rho z^2}\)</span>, <span
+class="math inline">\(\rho&gt;0\)</span>, and apply Fourier inversion to
+<span class="math inline">\(O\)</span>. The Gaussian integral of <span
+class="math inline">\(e^{-(\rho-i\kappa/(2\epsilon))z^2+ikz}\)</span> is
+<span class="math inline">\(\sqrt{\pi/(\rho-i\kappa/(2\epsilon))}
+\exp[-k^2/(4(\rho-i\kappa/(2\epsilon)))]\)</span>, with the square root
+continued from a positive real Gaussian. Its exponential has modulus at
+most one. Absolute integrability of <span class="math inline">\(\widehat
+O\)</span> permits taking <span
+class="math inline">\(\rho\downarrow0\)</span> inside the Fourier
+integral. With the same Fourier convention as the window,</p>
+<p><span class="math display">\[
+I_\epsilon(O)=\frac{e^{i\pi/4}}{2\pi\sqrt\kappa}
+\int \widehat O(k)e^{-i\epsilon k^2/(2\kappa)}\,dk
+\longrightarrow \frac{e^{i\pi/4}}{\sqrt\kappa}O(0).
+\]</span></p>
+<p>Squaring gives the same weight <span
+class="math inline">\(|O(0)|^2/\kappa\)</span>. Thus both <span
+class="math inline">\(P_{\epsilon,\sigma}\)</span> and <span
+class="math inline">\(Q_{\epsilon,\sigma}\)</span> tend to <span
+class="math inline">\(g(0)|O(0)|^2/\kappa^2\)</span>. For the uncut free
+vertex the equality of vertex coefficients is exact. Its quadratic chord
+phase is <span class="math inline">\(v\kappa z\)</span>, so the Wigner
+transform is <span class="math inline">\(\delta(p_z-\kappa z)\)</span>
+and its window integral is <span
+class="math inline">\(1/\kappa\)</span>. The damped Fresnel integral for
+<span class="math inline">\(O=1\)</span> gives <span
+class="math inline">\(I_\epsilon(1)=e^{i\pi/4}/\sqrt\kappa\)</span>.</p>
+<p>In physical kernel units each free cell has prefactor <span
+class="math inline">\(N_\tau=(m/(2\pi i\varepsilon\tau))^{1/2}\)</span>,
+where <span class="math inline">\(i^{-1/2}=e^{-i\pi/4}\)</span>. This
+prefactor follows from the Fourier Gaussian for the free propagator in
+(5). Inserting <span class="math inline">\(O\)</span> between the cells
+and using <span class="math inline">\(dq=b\,dz\)</span> gives the common
+amplitude multiplier <span class="math inline">\(N_\tau^2
+b\sqrt{2\pi\epsilon}\)</span> in front of <span
+class="math inline">\(I_\epsilon(O)\)</span>. The normalized intensity
+functionals above use units of the squared modulus of this multiplier.
+Restoring it in the uncut free case gives</p>
+<p><span class="math display">\[
+N_\tau^2 b\sqrt{2\pi\epsilon}\,\frac{e^{i\pi/4}}{\sqrt\kappa}
+=\frac{m}{2\pi i\varepsilon\tau}
+\sqrt{\frac{2\pi\varepsilon T}{4m}}\,e^{i\pi/4}
+=\left(\frac{m}{2\pi i\varepsilon T}\right)^{1/2}.
+\]</span></p>
+<p>The remaining phase <span
+class="math inline">\(F(x)/\epsilon=m(2bx)^2/(2\varepsilon T)\)</span>
+is the free endpoint phase at time <span
+class="math inline">\(T\)</span>. The real-time quartic cells have the
+same kinetic prefactors because the potential factors in (5) act by
+multiplication. The two normalized tests therefore compare the same
+determinant convention in both models.</p>
+<h3 id="the-equal-action-quartic-pair">The equal-action quartic
+pair</h3>
+<p><strong>Theorem 1.</strong> For the two-cell real-time quartic, all
+three vertex roots are nondegenerate. A compact test seeing the two
+outer roots gives a localize-first limit and an integrate-first limit
+differing by a positive off-diagonal term. A test seeing all three can
+give a finite localize-first limit and an oscillating integrate-first
+functional.</p>
+<p><em>Proof.</em> The physical action at endpoints zero is <span
+class="math inline">\(f(q)=2mq^2/T-\lambda Tq^4/2\)</span>. In
+dimensionless coordinates,</p>
+<p><span class="math display">\[
+F&#39;(z)=z(\kappa-4\gamma z^2),\qquad F&#39;&#39;(z)=\kappa-12\gamma
+z^2.
+\]</span></p>
+<p>The roots are <span class="math inline">\(z_0=0\)</span> and <span
+class="math inline">\(z_\pm=\pm\sqrt{\kappa/(4\gamma)}\)</span>. The
+Hessians are <span class="math inline">\(\kappa\)</span> at zero and
+<span class="math inline">\(-2\kappa\)</span> at both outer roots.
+Substitution gives <span class="math inline">\(F(0)=0\)</span> and <span
+class="math inline">\(F(z_\pm)=s=\kappa^2/(16\gamma)
+=2m^2/(\lambda T^3 S_0)\)</span>. In physical coordinates the outer
+roots are <span class="math inline">\(q_\pm=\pm\sqrt{2m/(\lambda
+T^2)}\)</span>. The window result gives</p>
+<p><span class="math display">\[
+L_{\epsilon,\sigma}(O)\longrightarrow
+\frac{|O(0)|^2}{\kappa}+
+\frac{|O(z_+)|^2+|O(z_-)|^2}{2\kappa}.
+\]</span></p>
+<p>For integration first, separate the integral with smooth cutoffs
+equal to one near each root. At a root <span
+class="math inline">\(z_j\)</span> with Hessian <span
+class="math inline">\(H_j\)</span>, make the local change of
+variable</p>
+<p><span class="math display">\[
+v=(z-z_j)\sqrt{\frac{2(F(z)-F(z_j))}{H_j(z-z_j)^2}}.
+\]</span></p>
+<p>The ratio extends smoothly with value one. Thus <span
+class="math inline">\(dv/dz=1\)</span> at <span
+class="math inline">\(z_j\)</span> and the phase becomes <span
+class="math inline">\(F(z_j)+H_j v^2/2\)</span>. The compact amplitude
+in <span class="math inline">\(v\)</span> takes value <span
+class="math inline">\(O(z_j)\)</span> at zero. The Fourier Gaussian
+formula above with <span class="math inline">\(\kappa\)</span> replaced
+by <span class="math inline">\(H_j\)</span> and phase <span
+class="math inline">\(e^{i\pi\operatorname{sgn}(H_j)/4}\)</span> gives
+the leading amplitude below. The error is <span
+class="math inline">\(O(\epsilon)\)</span> by <span
+class="math inline">\(|e^{-i\epsilon k^2/(2H_j)}-1|\le\epsilon
+k^2/(2|H_j|)\)</span> and the rapid decay of the transformed cutoff
+amplitude. On the remaining compact support <span
+class="math inline">\(F&#39;\)</span> is bounded away from zero. Two
+integrations by parts using <span
+class="math inline">\((e^{iF/\epsilon})&#39;=(i/\epsilon)F&#39;e^{iF/\epsilon}\)</span>
+give <span class="math inline">\(O(\epsilon^2)\)</span> before the
+prefactor <span class="math inline">\((2\pi\epsilon)^{-1/2}\)</span>. We
+obtain</p>
+<p><span class="math display">\[
+I_\epsilon(O)=c_0+c_+ e^{is/\epsilon}+c_-e^{is/\epsilon}+O(\epsilon),
+\quad
+c_0=\frac{O(0)e^{i\pi/4}}{\sqrt\kappa},\qquad
+c_\pm=\frac{O(z_\pm)e^{-i\pi/4}}{\sqrt{2\kappa}}.
+\]</span></p>
+<p>Choose <span class="math inline">\(O\)</span> supported in two
+disjoint small neighborhoods of <span
+class="math inline">\(z_\pm\)</span>, equal to one near each. This gives
+<span class="math inline">\(L_{\epsilon,\sigma}(O)\to1/\kappa\)</span>.
+Each outer amplitude supplies <span
+class="math inline">\(1/(2\kappa)\)</span> to the diagonal of <span
+class="math inline">\(|I_\epsilon(O)|^2\)</span>. Their relative action
+and their relative signature phase both vanish, so the sum of the two
+off-diagonal terms is</p>
+<p><span class="math display">\[
+c_+\overline{c_-}+c_-\overline{c_+}
+=\frac{\operatorname{Re}[O(z_+)\overline{O(z_-)}]}{\kappa}
+=\frac1\kappa
+\]</span></p>
+<p>for this test. Consequently <span
+class="math inline">\(|I_\epsilon(O)|^2\to2/\kappa\)</span> and the two
+retained functionals have limits</p>
+<p><span class="math display">\[
+P_{\epsilon,\sigma}(g,O)\longrightarrow \frac{g(0)}{\kappa^2},
+\qquad
+Q_{\epsilon,\sigma}(g,O)\longrightarrow \frac{2g(0)}{\kappa^2}.
+\]</span></p>
+<p>Taking <span class="math inline">\(g(0)=1\)</span> detects the
+discrepancy. The equality of the outer actions holds for every <span
+class="math inline">\(x\)</span> in the test support, so the retained
+momentum window leaves the cross term in the limit. The fixed-endpoint
+vertex coefficient in physical units is <span
+class="math inline">\(T/(4m)\)</span> for the off-diagonal pair. Indeed,
+changing <span class="math inline">\(dz\)</span> to <span
+class="math inline">\(dq=b\,dz\)</span> and using the prefactor <span
+class="math inline">\((2\pi\varepsilon)^{-1/2}\)</span> multiplies the
+amplitude by <span class="math inline">\(b/\sqrt{S_0}\)</span>, so the
+weight is <span class="math inline">\((b^2/S_0)/\kappa=T/(4m)\)</span>.
+The classical <span class="math inline">\(\delta(f&#39;)\,dq\)</span>
+has the same conversion factor since <span
+class="math inline">\(f&#39;(q)=(S_0/b)F&#39;(q/b)\)</span>.</p>
+<p>For <span class="math inline">\(O\)</span> equal to one near all
+three roots the vertex diagonal is <span
+class="math inline">\(2/\kappa\)</span>. The constant part of <span
+class="math inline">\(|I_\epsilon(O)|^2\)</span> is <span
+class="math inline">\(3/\kappa\)</span>. The center-to-outer cross terms
+are <span
+class="math inline">\(2\operatorname{Re}[c_0(\overline{c_+}+\overline{c_-})e^{-is/\epsilon}]
+=(2\sqrt2/\kappa)\sin(s/\epsilon)\)</span>. Restoring physical units,
+set <span class="math inline">\(s_*=S_0 s\)</span> and <span
+class="math inline">\(A_\varepsilon=(b/\sqrt{S_0})I_\epsilon(O)\)</span>
+to recover</p>
+<p><span class="math display">\[
+|A_\varepsilon|^2=\frac{3T}{4m}
++\frac{T}{\sqrt2\,m}\sin(s_*/\varepsilon)+O(\varepsilon). \tag{4}
 \]</span></p>
 <p>Sequences with <span class="math inline">\(s_*/\varepsilon=2\pi
 k+\pi/2\)</span> and <span class="math inline">\(2\pi k+3\pi/2\)</span>
-give different limits. Meanwhile <span
-class="math inline">\(\int\chi\,\delta(f&#39;)dy=T/(2m)\)</span> by (2).
-Even averaging away the sine in (4) retains interference between <span
-class="math inline">\(y_+\)</span> and <span
-class="math inline">\(y_-\)</span>, whose actions coincide. A separate
-diagonalization or branch label would be needed. <span
+give different limits. They can both be taken with <span
+class="math inline">\(\sigma=\epsilon^{1/3}\)</span>, so the
+localize-first limit still holds. In physical vertex units that limit is
+<span class="math inline">\(T/(2m)\)</span>. Removing the sine by
+averaging leaves <span class="math inline">\(3T/(4m)\)</span>, which
+still contains the outer-pair weight <span
+class="math inline">\(T/(4m)\)</span>. <span
 class="math inline">\(\square\)</span></p>
-<p>This is an obstruction to extending the halving identity to all
-critical paths by one overall normalization. It appears before a
-continuum limit or a choice of <span class="math inline">\(h\)</span>.
-Retaining the pair of independent amplitudes also introduces
-off-diagonal terms; it cannot be identified with (2) without an
-additional prescription.</p>
+<p>Selecting one isolated branch gives <span
+class="math inline">\(|I_\epsilon|^2\to |c_j|^2\)</span>, the same
+weight as localizing first. For finitely many isolated branches,
+labeling them and testing diagonally in the label gives <span
+class="math inline">\(\sum_j|c_j|^2\)</span>, hence the same limit.
+Coherently summing the labeled amplitudes before squaring retains the
+off-diagonal terms. Nondegenerate Hessians suffice for the expansion and
+its diagonal weights. The equal-action pair shows that they do not
+suffice for coherent blocking. Distinct actions at a fixed endpoint can
+give oscillation, as in (4). Smearing a different retained coordinate
+can separate the branch momenta. With fixed initial position and
+variable final position the separation is proved for the position test
+in the <a
+href="zero-branch-reachability.html#theorem-2-determinate-preparations-with-several-paths">coherent-record
+calculation</a>.</p>
+<h3 id="estimates-needed-as-the-mesh-shrinks">Estimates needed as the
+mesh shrinks</h3>
+<p>For a sequence of refinements, write <span
+class="math inline">\(\epsilon_\pi=\varepsilon_\pi/S_0\)</span> and
+choose <span class="math inline">\(\sigma_\pi\)</span> independently of
+the time mesh. A one-vertex window error tends to zero when <span
+class="math inline">\(C_{1,\pi}\epsilon_\pi/\sigma_\pi^2+
+C_{2,\pi}\epsilon_\pi^2/\sigma_\pi^4\to0\)</span>. The constants above
+involve the amplitude and its first derivative, the test norm, and the
+third derivative of the phase on chords. In the classical window, the
+root charts need controlled inverse Hessians and a controlled change of
+Jacobian under momentum displacements of size <span
+class="math inline">\(\sigma_\pi\)</span>. Indeed, writing <span
+class="math inline">\(H=g|a|^2\)</span> and <span
+class="math inline">\(|S&#39;&#39;|\ge c_\pi&gt;0\)</span> on a chart,
+the derivative in <span class="math inline">\(p\)</span> of <span
+class="math inline">\(H(z(p))/|S&#39;&#39;(z(p))|\)</span> is bounded by
+<span
+class="math inline">\(\|H&#39;\|_\infty/c_\pi^2+\|H\|_\infty\|S&#39;&#39;&#39;\|_\infty/c_\pi^3\)</span>.
+Multiplying this bound by <span class="math inline">\(\sigma_\pi\int
+|w|\,|\chi(w)|\,dw\)</span> controls the change in the Jacobian-weighted
+test inside the chart. For a chart with momentum image <span
+class="math inline">\([-\eta_\pi,\eta_\pi]\)</span> the missing tail is
+bounded by <span
+class="math inline">\(|H(z_j)/S&#39;&#39;(z_j)|\)</span> times <span
+class="math inline">\(\int_{|w|&gt;\eta_\pi/\sigma_\pi}|\chi(w)|\,dw\)</span>.
+Outside all charts, a mismatch bound <span
+class="math inline">\(|S&#39;|\ge d_\pi&gt;0\)</span> gives the bound
+<span class="math inline">\(\|H\|_1\sigma_\pi^{-1}\sup_{|w|\ge
+d_\pi/\sigma_\pi}|\chi(w)|\)</span>.</p>
+<p>For oscillatory elimination, keep the stationary roots separated
+enough to choose cutoffs with controlled derivatives. Bound the inverse
+eliminated Hessians and the normalized determinant weights carried to
+the reduced action. In a larger block this includes control of the
+smallest singular values as well as the determinants and the reduced
+Schur Hessians. The quadratic-coordinate proof uses derivatives of the
+action and cutoff amplitudes in the root charts and a lower bound on the
+mismatch outside them. These bounds must control the stationary-phase
+remainder at the window resolution. For example, if <span
+class="math inline">\(\Phi=\Phi_0+r\)</span> is the reduced wave with
+leading branch sum <span class="math inline">\(\Phi_0\)</span>, the
+Wigner window changes by at most</p>
+<p><span class="math display">\[
+\frac{\|g\|_\infty\|\widehat\chi\|_1}{2\pi\sigma_\pi}
+(2\|\Phi_0\|_2+\|r\|_2)\|r\|_2.
+\]</span></p>
+<p>To get this bound, expand the Wigner product into its two mixed terms
+and the term quadratic in <span class="math inline">\(r\)</span>. Bound
+the <span class="math inline">\(x\)</span> integral of each shifted pair
+by Cauchy–Schwarz, then integrate <span
+class="math inline">\(|\widehat\chi(\sigma_\pi v)|\)</span> over the
+chord variable <span class="math inline">\(v\)</span>.</p>
+<p>Coherent blocking also needs a bound on the sum of mixed branch
+pairings. For a pair <span class="math inline">\(\beta_a
+e^{iG_a/\epsilon_\pi}\)</span>, <span class="math inline">\(\beta_b
+e^{iG_b/\epsilon_\pi}\)</span>, the phase in the mixed pairing is <span
+class="math inline">\(D_v(x)=G_a(x+\epsilon_\pi v/2)-G_b(x-\epsilon_\pi
+v/2)\)</span>. Suppose <span
+class="math inline">\(|G&#39;_a-G&#39;_b|\ge\delta_{ab,\pi}&gt;0\)</span>
+on the retained test support. Let <span
+class="math inline">\(M_{ab,\pi}\)</span> bound <span
+class="math inline">\(|G_a&#39;&#39;|+|G_b&#39;&#39;|\)</span> on a
+neighborhood of that support, using the sum of supremum norms. Choose a
+radius <span class="math inline">\(\ell_\pi\)</span> inside the
+neighborhood with <span class="math inline">\(\ell_\pi
+M_{ab,\pi}\le\delta_{ab,\pi}/2\)</span>. For <span
+class="math inline">\(|\epsilon_\pi v/2|\le\ell_\pi\)</span> the mean
+value bound gives <span
+class="math inline">\(|D_v&#39;|\ge\delta_{ab,\pi}/2\)</span>. Put <span
+class="math inline">\(H_v=g\,\beta_a(\,\cdot+\epsilon_\pi v/2)
+\overline{\beta_b(\,\cdot-\epsilon_\pi v/2)}\)</span>. Integration by
+parts in <span class="math inline">\(x\)</span> bounds the inner
+integral by</p>
+<p><span class="math display">\[
+\left|\int H_v e^{iD_v/\epsilon_\pi}\,dx\right|
+\le \epsilon_\pi\left(
+\frac{2\|H&#39;_v\|_1}{\delta_{ab,\pi}}+
+\frac{4M_{ab,\pi}\|H_v\|_1}{\delta_{ab,\pi}^2}\right).
+\]</span></p>
+<p>The short chords therefore cost at most this bound, taken uniformly
+in <span class="math inline">\(v\)</span>, times <span
+class="math inline">\(\|\widehat\chi\|_1/(2\pi\sigma_\pi)\)</span>.
+Longer chords cost at most</p>
+<p><span class="math display">\[
+\frac{\sup_v\|H_v\|_1}{2\pi\sigma_\pi}
+\int_{|w|&gt;2\ell_\pi\sigma_\pi/\epsilon_\pi}|\widehat\chi(w)|\,dw .
+\]</span></p>
+<p>This is one sufficient dephasing estimate if the sum of the bounds
+over pairs and blocks vanishes after the block normalizations. A
+diagonal prescription removes the mixed pairings from the test itself.
+In the quartic counterexample <span
+class="math inline">\(G_+=G_-\)</span> throughout the retained interval,
+so the momentum separation is zero and the mixed term is explicitly
+nonzero. A joint real-time refinement theorem remains open. It needs a
+choice of retained observable and bounds along the entire mesh sequence
+on window errors, normalized determinants, stationary-phase remainders
+and the accumulated coherent contribution.</p>
+<h3 id="selected-real-time-quartic-limits">Selected real-time quartic
+limits</h3>
 <p><strong>Theorem 2 (two existing limits for the quartic).</strong></p>
 <ol type="a">
 <li><p>On every partition, select only a small neighborhood of the zero
@@ -760,19 +1220,15 @@ class="math inline">\(m,k,c\)</span>, as proved in that note. Thus the
 singular-core threshold, the orbital action estimator, and the angular
 phase lattice each retain their distinct hypotheses.</p>
 <h2 id="consequence-for-state">7. Consequence for STATE</h2>
-<p>Item 2 gains a tested form of the 1998 conjecture: quartic
-interference requires a branch or diagonal prescription for
-critical-point recovery; fixed-<span class="math inline">\(h\)</span>
-real-time refinement exists for all <span
-class="math inline">\(h&gt;0\)</span>, and a Euclidean quartic test has
-commuting zero-resolution limits. Central-force angular descent gives an
-orbit-dependent integer relation whose allowed phase constants
-accumulate at zero, even with both EBK cycles imposed. The constructive
-next obligation is a physically justified control and observable
-prescription that addresses the interference in (4), together with a
-scale-selection premise surviving the sequences (8) and (12). These
-results settle the stated tests; the general controlled equivalence in
-Conjecture R retains those explicit open obligations.</p>
+<p>The normalized window closes the fixed-mesh critical-point recovery
+test. Free one-vertex elimination preserves the window limit, and the
+coherent two-cell quartic fails it. Joint real-time refinement in
+Conjecture R still needs a retained observable with mesh-uniform
+diagonal and interference control. The fixed-<span
+class="math inline">\(h\)</span> real-time product limit and the
+commuting Euclidean limits have their stated separate hypotheses.
+Physical phase-scale selection still needs a premise surviving the
+sequences (8) and (12).</p>
 
 </main>
 <footer class="site"><div class="wrap">
