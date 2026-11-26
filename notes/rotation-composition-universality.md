@@ -10,6 +10,12 @@ branch remains admissible. Mechanical angular closure gives a separate
 normalization test under faithful constituent observables; spatial covariance
 alone permits unequal constants.
 
+For a simultaneous force kick, dividing the central commutator defect by
+the tested duration and coupling gives the action mismatch on each edge.
+Shortest paths and effective resistance bound the accumulation of those
+mismatches on growing graphs. A common positive floor can then propagate
+from a separately supplied reference.
+
 The hierarchy begins with reciprocal spring calibration and ends with the
 extra phase premise on a spin sphere. Reciprocal forces fix inertia ratios.
 A supplied phase constant $K>0$ makes global spin patching require
@@ -398,6 +404,266 @@ it exposes the compatibility obligation of separate denominators.
 The common zero branch satisfies (A10) and supports ordinary classical
 Hamiltonian evolution by a Poisson derivation.
 
+### Simultaneous force kicks and time refinement
+
+For a finite undirected graph $G=(V,E)$, take one canonical pair $Q_i,P_i$
+per vertex on a common invariant dense domain $\mathcal D$ in a nonzero
+Hilbert space for all polynomials in the pairs. This is the scalar version
+of (A1), with
+$[Q_i,P_j]=i a_i\delta_{ij}\mathbf 1$ and
+$[Q_i,Q_j]=[P_i,P_j]=0$ on $\mathcal D$. The real $a_i$ have action units.
+Use common mechanical units for position, momentum and time. Choose
+real $g_{ij}=g_{ji}\ne0$ on each tested edge and put $g_{ij}=0$ off the
+edges, including $i=j$. For the potential
+$V(Q)=\sum_{\{i,j\}\in E}g_{ij}Q_iQ_j$, the pure force step holds $Q_i$
+fixed and prescribes $\dot P_i=-\partial_i V=-\sum_jg_{ij}Q_j$.
+Integrating this constant right hand side over a duration $\tau>0$
+on $\mathcal D$ gives $Q_i'=Q_i$ and
+$P_i'=P_i-\tau\sum_jg_{ij}Q_j$.
+
+The position and mixed commutators are preserved because the positions
+commute. For $i\ne j$, the only terms left in the momentum commutator
+are
+
+$$
+\begin{aligned}
+C_{ij}(\tau):=[P_i',P_j']
+  &=-\tau\sum_k g_{jk}[P_i,Q_k]
+    -\tau\sum_k g_{ik}[Q_k,P_j]\\
+  &=i\tau(g_{ji}a_i-g_{ij}a_j)\mathbf 1
+   =i\tau g_{ij}(a_i-a_j)\mathbf 1.
+\end{aligned} \tag{A10a}
+$$
+
+This is the finite force-step form of (A10). Only the bounded central
+extension of $C_{ij}(\tau)$ is normed. For each edge $e=\{i,j\}$,
+
+$$
+\eta_e=\frac{\|C_{ij}(\tau)\|}{|\tau g_{ij}|}
+      =|a_i-a_j|. \tag{A10b}
+$$
+
+The commutator has units of momentum squared and $\tau g_{ij}$ has
+units of momentum per length, so $\eta_e$ has action units. Exact
+preservation of all the displayed relations for one such kick is
+equivalent to equality of the constants on every tested edge. This
+gives one real constant per connected component, including zero.
+A zero coupling tests no relation. Along a sequence of nonzero
+couplings tending to zero, the raw norm can go to zero at fixed
+mismatch. The same loss of information occurs when $\tau$ tends to zero.
+
+For $m$ equal pure force steps over fixed $T>0$, set $\tau=T/m$. After
+$k$ steps the positions are still $Q_i$ and the momentum is
+$P_i-k\tau\sum_jg_{ij}Q_j$, by adding the same shift at each step.
+Thus (A10a) at the endpoint gives
+
+$$
+C_{ij}(T)=iTg_{ij}(a_i-a_j)\mathbf 1,\qquad
+\|C_{ij}(T)\|=m\|C_{ij}(T/m)\|. \tag{A10c}
+$$
+
+For a nonzero fixed coupling, a vanishing endpoint defect in this
+benchmark requires a cell defect $o(\tau)$, equivalently
+$\|C_{ij}(\tau)\|/|\tau g_{ij}|\to0$. Refining time with a fixed unequal
+pair gives an $O(\tau)$ cell defect and a nonzero endpoint defect.
+
+Alternating force and free steps require control of how later steps
+transport local defects on a common domain of the products. One sufficient
+estimate in a norm controlling the endpoint compatibility errors is
+$\|e_{k+1}\|\le(1+L\tau)\|e_k\|+\delta_k$, with $e_k$ the propagated
+error, $\delta_k$ a bound on the cell defect in that norm and $L\ge0$.
+Iteration bounds the initial error by $(1+L\tau)^m\|e_0\|$ and each $\delta_k$ by
+$(1+L\tau)^{m-1-k}\delta_k$. Hence
+$\|e_m\|\le e^{LT}(\|e_0\|+\sum_{k=0}^{m-1}\delta_k)$.
+Convergence follows if the initial error and the sum tend to zero and
+$L$ is bounded as the mesh shrinks. For joint time and graph refinement
+the right hand side must tend to zero along the joint sequence to use
+this estimate. Any inference about action mismatch still needs the edge
+calibration. Establishing these bounds for alternating products requires
+the actual step maps and a domain estimate.
+
+### Uniform matching on growing interaction graphs
+
+**Shortest paths.** For a connected finite graph, fix a reference vertex
+$r$. On a path $\gamma=(r=v_0,v_1,\ldots,v_\ell=v)$, the increments
+$a_{v_j}-a_{v_{j-1}}$ telescope to $a_v-a_r$. Taking absolute values and
+minimizing over paths gives
+
+$$
+|a_v-a_r|\le d_\eta(r,v):=\min_{\gamma:r\to v}\sum_{e\in\gamma}\eta_e,
+\qquad
+\max_v d_\eta(r,v)\le \operatorname{diam}(G)\max_e\eta_e . \tag{A10d}
+$$
+
+Here the nonnegative lengths $\eta_e$ are the normalized defects
+(A10b). The diameter bound uses a path of minimum edge count. On a singleton
+there are no differences to bound. On a fixed
+finite graph, convergence of every normalized edge defect to zero
+therefore gives uniform matching. For connected graphs $G_N$ with
+references $r_N$, $\max_v d_{\eta,N}(r_N,v)\to0$ suffices. In
+particular the diameter times the largest normalized defect may tend
+to zero. Edgewise convergence alone can fail even when the largest
+edge defect tends to zero, as the path below shows.
+
+**Sharp resistance bound.** Choose positive dimensionless weights $w_e$
+as graph conductances. These are declared inputs. For an arbitrary
+orientation, let $B$ be the incidence matrix with
+$(Ba)_e=a_{\rm head}-a_{\rm tail}$, and put $W=\operatorname{diag}(w_e)$.
+The graph Laplacian and the quadratic defect are
+
+$$
+L_w=B^{\mathsf T}WB,\qquad
+\mathcal E_w(a)=a^{\mathsf T}L_wa=\|W^{1/2}Ba\|_2^2
+  =\sum_{e=\{i,j\}}w_e\frac{\|C_{ij}(\tau)\|^2}{|\tau g_{ij}|^2}.
+  \tag{A10e}
+$$
+
+The quadratic form vanishes exactly on constant vectors by positivity of the
+weights and connectedness. Thus the Moore–Penrose inverse $L_w^+$
+is the inverse on $\mathbf 1^\perp$ and zero on constants. For
+$j=e_v-e_r$, where $e_v$ is the coordinate vector at $v$, set
+$x=L_w^+j$. Since $j\perp\mathbf 1$, we have $L_wx=j$ and
+
+$$
+\begin{aligned}
+a_v-a_r &= x^{\mathsf T}L_wa
+          =\langle W^{1/2}Bx,W^{1/2}Ba\rangle,\\
+\|W^{1/2}Bx\|_2^2 &= x^{\mathsf T}L_wx
+                    =j^{\mathsf T}L_w^+j=:R_w(r,v).
+\end{aligned}
+$$
+
+Cauchy–Schwarz now gives
+
+$$
+|a_v-a_r|^2\le R_w(r,v)\,\mathcal E_w(a). \tag{A10f}
+$$
+
+Here $R_w$ is the dimensionless effective resistance. For $r\ne v$,
+equality in Cauchy–Schwarz requires $W^{1/2}Ba$ to be a scalar
+multiple of $W^{1/2}Bx$. The kernel computation then gives exactly
+$a=c\mathbf 1+\lambda L_w^+(e_v-e_r)$ for real $c,\lambda$.
+Any nonzero $\lambda$ gives a nonconstant equality case, proving
+optimality of the coefficient. For $r=v$ both sides vanish.
+[Klein and Randić, *Resistance distance*, §3, Theorem A](https://math.pku.edu.cn/teachers/yaoy/Fall2011/KleinRandic1993.pdf#page=7)
+(passage) and [issue #7, resistance calculation](https://github.com/arivero/navstokgap/issues/7#issuecomment-7055117533)
+(full-read).
+
+For the growing graphs, let $R_N^{\max}=\max_v R_{w,N}(r_N,v)$.
+An application needs a physical estimate of the **total calibrated
+defect** in (A10e). For instance, suppose the force model supplies
+an action tolerance $\varepsilon_N$ with
+$\sum_e w_{N,e}\|C_{N,e}(\tau_N)\|^2/|\tau_N g_{N,e}|^2
+\le\varepsilon_N^2$, uniformly over the time refinements used at each
+$N$. The weights and the tolerance are separate from the tested couplings.
+Taking the maximum in (A10f) gives
+
+$$
+\max_v |a_{N,v}-a_{N,r_N}|
+ \le \sqrt{R_N^{\max}\mathcal E_{w,N}(a_N)}
+ \le \sqrt{R_N^{\max}}\varepsilon_N . \tag{A10g}
+$$
+
+In particular $R_N^{\max}\mathcal E_{w,N}(a_N)\to0$ suffices for
+uniform matching, and $R_N^{\max}\varepsilon_N^2\to0$ suffices
+when using the tolerance. Both use the nonzero duration and coupling
+of each tested edge. Convergence to a single action across the sequence
+also needs convergence of the reference values.
+
+**Unit path.** Take $N$ unit-weight edges on the vertices $0,\ldots,N$
+and let $a_j=A(1-j/(N+1))$ for fixed action $A>0$. Every constant is
+positive and every edge length is $A/(N+1)\to0$. The unique path
+from $0$ to $N$ gives $d_\eta(0,N)=NA/(N+1)=a_0-a_N\to A$,
+and $a_N=A/(N+1)\to0$. To compute $R_w(0,k)$ for $k>0$, take
+$x_j=\min(j,k)$ minus its mean over the path. The forward differences
+are one for $j<k$ and zero for $j\ge k$. The path Laplacian takes
+the incoming difference minus the outgoing one, with the missing
+endpoint differences zero. Thus $L_wx=e_k-e_0$, and the mean-zero
+solution has $x_k-x_0=k$. This gives $R_w(0,k)=k$ and
+
+$$
+R_N^{\max}=N,\qquad
+\mathcal E_{w,N}(a)=\frac{NA^2}{(N+1)^2},\qquad
+R_N^{\max}\mathcal E_{w,N}(a)=\frac{N^2 A^2}{(N+1)^2}\longrightarrow A^2.
+$$
+
+The endpoint saturates (A10f). This family has a fixed positive
+reference and loses both uniform matching and a uniform positive floor.
+
+**Unit complete graph.** For $K_n$, $n\ge2$, the diagonal of $L_w$
+is $n-1$ and each off-diagonal entry is $-1$. Hence
+$L_w=nI-\mathbf 1\mathbf 1^{\mathsf T}$ acts as $nI$ on
+$\mathbf 1^\perp$. For distinct $r,v$ this gives
+$L_w^+(e_v-e_r)=(e_v-e_r)/n$, and $R_w(r,v)=2/n$.
+Then $R_N^{\max}\mathcal E_{w,N}\to0$ holds if
+$\mathcal E_{w,N}=o(n)$ in common action units with $n=|V(G_N)|$.
+A single vertex shifted by $A$ from a common value costs $(n-1)A^2$ and keeps a
+maximal difference of $A$ from a reference among the unshifted vertices.
+
+### Conditional positivity from an oscillator reference
+
+Suppose independently that every reference coefficient satisfies
+$a_{N,r_N}\ge a_\star>0$ in common action units. Combining this with
+(A10g), for the calibrated defects (A10b), gives
+
+$$
+\min_v a_{N,v}
+ \ge a_\star-\sqrt{R_N^{\max}\mathcal E_{w,N}(a_N)}. \tag{A10h}
+$$
+
+If $R_N^{\max}\mathcal E_{w,N}(a_N)<a_\star^2/4$, every vertex
+has action $>a_\star/2$. All the kick defects depend on differences,
+so adding a common real constant changes none of the graph estimates.
+
+For one conditional source of the reference, assume that the isolated
+reference at each $N$ is a spinless regular planar oscillator at the
+same sharp $J>0$. Use its canonical reduced action $a=a_{N,r_N}$,
+with $J/a$ a positive integer, also as the coefficient tested by
+the mechanical kick. Use the equilibrium work convention of two
+endpoint energy readings and hold the two temperatures $\theta$ and $\theta/2$
+in energy units and the compression $\omega\to2\omega$ fixed as
+$N$ varies. Set $z=2a\omega/\theta$. The dimensionless response
+$B_a=[G_a(\theta,\omega)-G_a(\theta/2,\omega)]/(\theta/2)$
+for $G_a=F_a(\theta,2\omega)-F_a(\theta,\omega)$ satisfies
+$e^{B_a}=1+\operatorname{sech}z$. [Oscillator equations (4), (6)
+and (7)](thermal-action-central-force.md#the-reduced-action-in-the-regular-canonical-theory)
+(passage).
+
+Assume $B_a\le b$ at every reference for one fixed $0<b<\log 2$.
+Then $1/\cosh z\le e^b-1$, so
+$\cosh z\ge (e^b-1)^{-1}>1$. Inverting on $z\ge0$ gives the
+same positive lower bound on every graph,
+
+$$
+a_\star=\frac{\theta}{2\omega}
+ \operatorname{arcosh}\!\left(\frac{1}{e^b-1}\right)>0.
+  \tag{A10i}
+$$
+
+This uniform finite-temperature input is stronger than pointwise
+Nernst. To test the distinction, assign $a_{N,v}=J/N$ for every
+vertex on any sequence of connected graphs. This has the allowed
+integer $J/a=N$ and makes every calibrated defect and
+$\mathcal E_{w,N}$ zero. For each fixed $N$, $z\to\infty$ as
+$\theta\downarrow0$. Differentiating
+$G_a=\omega(J+a)+\theta\log(1+e^{-z})$ at fixed $a,\omega,J$ gives the
+entropy loss in units of $k_B$,
+$\log(1+e^{-z})+z/(1+e^z)\le(1+z)e^{-z}\to0$.
+At fixed positive $\theta,\omega$, $z=2J\omega/(N\theta)\to0$,
+so $B_{J/N}\to\log 2$ and eventually exceeds any fixed
+$b<\log 2$. The exactly matched positive action $J/N$ tends to
+zero. [Issue #7, thermal reference and counterexample](https://github.com/arivero/navstokgap/issues/7#issuecomment-7143241381)
+(full-read).
+
+The mechanical contact question in [issue #5](https://github.com/arivero/navstokgap/issues/5)
+concerns when the reciprocal force premise applies. The
+[two-oscillator exchange example](thermal-action-central-force.md#two-interacting-oscillators-and-a-common-action)
+(passage) allows unequal actions with equilibrium and cyclic work.
+Establishing the calibrated aggregate estimate for a specified
+alternating dynamics and justifying the uniform reference response
+remain physical obligations. Identifying the propagated action with a
+universal physical $\hbar$ requires further input.
+
 ## The common zero branch and angular representations
 
 **Corollary (universality and positivity).** Theorem 1 forces a common
@@ -679,7 +945,11 @@ claim.
 A connected reciprocal network fixes compatible mass ratios; canonical Newton
 derivations or mechanical rotation closure equate constituent algebra constants;
 a common spin phase imposes an integral ratio. These implications retain their
-different premises. Their common scale freedom, the classical zero branch and
-arbitrarily small local cap actions survive. Identification of a universal
+different premises. On growing interaction graphs, control of calibrated path
+lengths or of the resistance times the quadratic defect gives uniform
+matching. A positive floor propagates with a uniform positive reference
+and a sufficiently small graph error. The common scale freedom, the
+classical zero branch and arbitrarily small local cap actions survive.
+Identification of a universal
 nonzero physical $\hbar$ still needs independent physical preparation,
 state/dynamics and calibration laws.

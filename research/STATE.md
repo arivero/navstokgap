@@ -60,8 +60,11 @@ The [Jacobi comparison](../notes/newton-neighbouring-motions.md#what-the-jacobi-
 leaves a launch-normalization premise open. In the
 [two-body test](../notes/thermal-action-central-force.md#two-interacting-oscillators-and-a-common-action),
 equilibrium and cyclic work allow unequal actions with the specified
-exchange. A reciprocal force derivation equates the constants. A shared
-positive physical $\hbar$ remains open.
+exchange. A reciprocal force derivation equates the constants. On growing
+graphs, [normalized path or resistance bounds](../notes/rotation-composition-universality.md#uniform-matching-on-growing-interaction-graphs)
+give uniform matching under cumulative defect control. A positive floor
+also needs a uniform positive reference. A shared positive physical
+$\hbar$ remains open.
 
 ## Four-dimensional Yang–Mills
 
