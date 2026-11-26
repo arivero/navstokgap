@@ -283,6 +283,30 @@ The constant shift costs nothing; its energy dependence costs the
 factor $1/(1+\theta)$, and $\theta$ is the quantity that the cubic
 coupling makes large.
 
+### A one-energy bound with an arbitrary common shift
+
+**Proposition.** At finite regulator in a fixed physical sector, let $A,D,B$ be the blocks of Lemma 1, $D\ge\mu I$, and $a_1<\mu$. Suppose at the second eigenvalue $E_1$ of the full Hamiltonian
+$$
+ sI\le S(E_1)=B(D-E_1)^{-1}B^*
+ \le sI+\epsilon(A-a_0 I)+\eta I ,
+ \qquad s,\eta\ge0,\quad 0\le\epsilon<1 .
+$$
+Then
+$$
+ E_1-E_0\ge \tfrac12\big[(1-\epsilon)(a_1-a_0)-\eta\big]_+ .
+$$
+A uniform sandwich on a known interval containing $E_1$ suffices. With $\epsilon=0$, $s$ can be the smallest eigenvalue of the self-energy and $\eta$ its spectral diameter. The absolute common shift can be arbitrarily large.
+
+*Proof.* Variational restriction gives $E_1\le a_1<\mu$. Schur inertia at $E_j$ gives $\lambda_j(A-S(E_j))=E_j$, counting multiplicities from zero. Write $\delta=E_1-E_0$ and $r=(\mu-E_1)/(\mu-E_0)$. For $d\ge\mu$ one has $(d-E_1)/(d-E_0)\ge r$. Resolvent order and compression therefore give $S(E_0)\ge rS(E_1)\ge rsI$. The two min–max bounds are
+$$
+ E_0\le a_0-rs,\qquad E_1\ge a_0+(1-\epsilon)(a_1-a_0)-s-\eta .
+$$
+Their difference gives $\delta[1+s/(\mu-E_0)]\ge(1-\epsilon)(a_1-a_0)-\eta$. Also $E_1\le a_1-s$, so $s\le a_1-E_1<\mu-E_0$. This proves the factor $1/2$ without an independent derivative estimate. $\square$
+
+The factor is sharp. With $A=\operatorname{diag}(a_0,a_1)$, $D=\mu I_2$, $B=bI_2$ the self-energy is scalar. The lower root in channel $i$ is $(a_i+\mu-\sqrt{(\mu-a_i)^2+4b^2})/2$, so the spacing tends to $(a_1-a_0)/2$ as $|b|\to\infty$. Multiple identical omitted shells in the two channels also give a scalar self-energy. A divergent cutoff-dependent vacuum shift is compatible with a finite spacing after subtraction.
+
+The hypothesis concerns the actual gauge-compatible retained operator and its omitted resolvent. A small-volume Yang–Mills application still requires the ordering of the omitted thresholds and regulator-uniform control of the non-scalar relative form. [Finite-regulator derivation](https://github.com/arivero/navstokgap/issues/13#issuecomment-7192779798) · [Feshbach–Schur fixed-point framework, theorem-level reference](https://arxiv.org/abs/2105.02058)
+
 ### 4a.2. The fibered vacuum and its $a$-derivative on the abelian valley
 
 On the abelian valley of [the valley note](torus-valley-potential.md),
@@ -358,7 +382,7 @@ renormalization; its formal expected order does not establish a bound.
 
 ## 5. Consequence for STATE
 
-The Schur lemmas transfer a specified compressed gap; H1--H3, domains,
+The one-energy bound controls the non-scalar relative form at the second physical eigenvalue and retains at least half the remaining compressed spacing. H1--H3, domains,
 cutoff-uniform constants and physical reconstruction remain open.
 The [periodic holonomy countertest](torus-valley-potential.md#a-centre-odd-variational-countertest)
 has centre-odd Weyl-even states with an exponentially small upper gap,

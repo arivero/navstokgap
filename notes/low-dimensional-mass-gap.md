@@ -6,8 +6,7 @@ least two matrices have compact resolvent and a simple positive ground state.
 Their excitation gap is a positive finite number times
 ${E_*} =\hbar^{4/3}g^{2/3}m^{-2/3}$. The proof uses transverse oscillator
 bounds, compactness and positivity improvement. The gauge-invariant sector
-inherits a positive gap; its first excitation need not equal the unrestricted
-one. These are quantum-mechanical spectral theorems, not construction of a
+inherits a positive gap. Theorem 6a gives explicit excitation bounds for two through eleven matrices, including a bound above $0.013E_*$ at nine. These are quantum-mechanical spectral theorems, not construction of a
 continuum Yang--Mills theory.
 
 A supplied **classical** transverse orbit-area floor gives a different result:
@@ -255,6 +254,55 @@ for $d=2$ the single matrix has no partner, in agreement with §5,
 where two-dimensional Yang--Mills has no local excitations at all and its
 discrete flux spectrum comes from the compact holonomy, a different
 mechanism.
+
+### Explicit excitation bounds on the colour-singlet space
+
+**Theorem 6a.** In the normalization of Theorem 6, let $\Delta_{\rm inv}$ be the first excitation energy above the simple ground state of the Friedrichs Hamiltonian restricted to diagonal $SO(3)$ invariants. There is an explicit positive lower bound in units $E_*=\hbar^{4/3}g^{2/3}m^{-2/3}$ for every integer $2\le D\le11$. In particular the bounds for $D=2,3,4,9,10,11$ exceed $0.38,0.23,0.18,0.013,0.031,0.003$ respectively. The remaining integers are covered by the formula below. The constant $\hbar$ is supplied.
+
+**Confinement after averaging over colour.** Write the $D$ rows $x_i\in\mathbb R^3$ as a matrix with three columns $z_a\in\mathbb R^D$, and $\rho^2=\sum|x_i|^2$. Both $\sum_{i<j}|x_i\times x_j|^2$ and $\sum_{a<b}|z_a\wedge z_b|^2$ sum the squares of the same minors. With column kinetic terms $T_a$ and pair terms $V_{ab}$, retain half the kinetic energy and write the rest as $\tfrac12\sum_a(T_a+\sum_{b\ne a}V_{ab})$. The oscillator seen by $z_a$ with the other columns fixed has matrix $A=L I-\sum_{b\ne a}z_bz_b^T$, $L=\rho^2-|z_a|^2$. The eigenvalues belong to $[0,L]$ and sum to $(D-1)L$, hence $\operatorname{tr}\sqrt A\ge(D-1)\sqrt L$. This includes $L=0$.
+
+Average the resulting form bound over colour rotations. For $v$ uniform on $S^2$ and $p_i$ the Gram eigenvalues divided by $\rho^2$, concavity gives $\sqrt{1-\sum p_i v_i^2}\ge\sum p_i\sqrt{1-v_i^2}$. Each term has expectation $\pi/4$. Thus on the core and by form closure,
+$$
+H\ge -\frac{\hbar^2}{4m}\Delta_{\mathbb R^{3D}}
+       +\frac{3\pi(D-1)\hbar g}{16\sqrt m}\rho .
+$$
+Dilation gives $C_D E_*(-\Delta+r)$ with $C_D=[3\pi(D-1)/32]^{2/3}$. Inertia-matrix oscillator comparisons are established ingredients. [García del Moral et al., equations (20)–(25), passage](https://arxiv.org/pdf/hep-th/0607234#page=9)
+
+**First excitation of the radial comparison.** In dimension $p=3D$ and harmonic degree $j$, the radial operator is $h_s=-\partial_r^2+s(s-1)/r^2+r$, $s=j+(p-1)/2$. Numbering radial levels from $k=0$,
+$$
+\lambda_k(h_s)\ge 3\left(\frac{2p-1+4j+6k}{8}\right)^{2/3}.
+$$
+Set $c=1/\sqrt2$, $z=4cr^{3/2}/3$ and $f=r^s e^{-2cr^{3/2}/3}L_k^{(4s-2)/3}(z)$. The Laguerre equation gives $h_sf/f=(1-c^2)r+c(2s+1/2+3k)/\sqrt r$ off the $k$ simple positive zeros of $f$. Impose Dirichlet values at those nodes. On every resulting interval the positive comparison function $|f|$ and the ground-state transform bound the form below by the minimum of this ratio. The $k$ trace constraints have codimension $k$, so min–max gives the claimed lower bound on the $k$-th eigenvalue of the unsplit half-line. The singular endpoint has the Friedrichs boundary condition.
+
+Degree one consists of $D$ copies of the colour vector and contains no singlet. The lowest radial state is simple. Hence either $j=0,k\ge1$ or $j\ge2$ contributes the first invariant excitation, and
+$$
+ E_1^{\rm inv}/E_*\ge L_D=3[3\pi(D-1)(6D+5)/256]^{2/3}.
+$$
+
+**Independent upper bound on the ground energy.** Take $\alpha^3=mg^2(D-1)/\hbar^2$, $y=\sqrt\alpha\,x$, $\psi=\pi^{-3D/4}e^{-|y|^2/2}$, and $U=\sum_{i<j}|y_i\times y_j|^2$. Define $W=U-(D-1)|y|^2+3D(D-1)/4$. In units $(D-1)^{1/3}E_*$ the Hamiltonian is $\mathcal N+9D/8+W/[2(D-1)]$ with $\mathcal N=(-\Delta_y+|y|^2-3D)/2$. The Gaussian Wick polynomial $W$ has mean zero and $\mathcal N(W\psi)=4W\psi$. Its moments are
+$$
+ \langle W^2\rangle=9D(D-1)/8,\qquad
+ \langle W^3\rangle=3D(D-1)(D+11)/8 .
+$$
+For a check, write $U=T_{abcd}y_ay_by_cy_d$ with symmetric $T$ acting on pairs of indices. Symmetrizing the difference of squared trace and trace of the square of the Gram matrix, divided by two, gives coefficient $1/6$ for each identical pairing of matrix and colour indices and $-1/12$ for each different pairing. The scalar/scalar, scalar/traceless, traceless/scalar, traceless/traceless and alternating/alternating eigenvalues are $(D-1)/3,-(D-1)/6,-1/3,1/6,1/2$. Their multiplicities are $1,5,v,5v,3b$ with $v=D(D+1)/2-1$, $b=D(D-1)/2$. Wick contraction gives $24\,2^{-4}\operatorname{tr}T^2$ and $1728\,2^{-6}\operatorname{tr}T^3$ respectively.
+
+In the orthonormal singlet basis $\psi,W\psi/\|W\psi\|$, subtract $9D/8$ from the dimensionless matrix. Its two diagonal entries are $0,k_D=4+(D+11)/[6(D-1)]$, and its positive off-diagonal entry satisfies $\beta_D^2=9D/[32(D-1)]$. The trial $(1,-\beta_D/5)$ already gives
+$$
+ E_0^{\rm inv}/E_*\le U_D=G_D\!\left[1-\frac{4(35D-47)}{3(D-1)(809D-800)}\right],
+ \qquad G_D=\frac{9D}{8}(D-1)^{1/3}.
+$$
+
+**Range and checks.** For $4\le D\le9$, $(L_D/G_D)^3=\pi^2(36+24/D-35/D^2-25/D^3)/384$ decreases while $U_D/G_D$ increases, by differentiation. At $D=9$, $L_9=3(177\pi/32)^{2/3}>20.124$ and $U_9=(81/4)(1-1072/155544)<20.111$. This proves positivity over the whole interval.
+
+For the stronger four-matrix estimate and the ten- and eleven-matrix estimates, put $A=s(s-1)$ in the $j=0$ half-line. Fix one Dirichlet node $r_0$ and use two tangents to the convex potential $r+A/r^2$, with slopes $m_-<0$ inside and $0<m_+<1$ outside. A tangent of slope $m$ has intercept $c_m=3(A/4)^{1/3}(1-m)^{2/3}$. Measuring distance from the node gives the ground bound $c_m+mr_0+a_1|m|^{2/3}$ on either piece, where $a_1>2.338$ is the magnitude of the first negative Airy zero. On the inner piece extend the Dirichlet test function by zero to the half-line. Codimension one transfers the smaller bound to the first unsplit radial excitation. With slopes $-1,1/2$ choose the positive node at which the bounds agree. Their value is
+$$
+ (2^{2/3}+2^{1/3})(A/4)^{1/3}+(1+2^{1/3})a_1/3 .
+$$
+This exceeds $12.173$ for $D=10$ and $12.907$ for $D=11$. Respectively $C_D>1.914,2.0545$ and $U_D<23.268,26.514$. For $D=4$ use $A=99/4$, $r_0=101/25$ and tangent points $8/3,6$. Their slopes are $-1649/1024,37/48$ and intercepts $2673/256,33/16$. Both bounds exceed $7.135$, $C_4>0.92$, and $U_4=3^{1/3}\,898/203<6.382$. In each case the $j\ge2$ bound above exceeds the claimed radial floor. [Airy zeros, tabulated values](https://dlmf.nist.gov/9.9#T1)
+
+For $D=2,3$, keep the separated comparator: write $H=\frac12\sum T_i+\frac12\sum_{i\ne j}(T_j/(D-1)+V_{ij})$ in the original three-component rows. The two transverse oscillators give by dilation $H\ge [(D-1)/16]^{1/3}E_*\sum_i(-\Delta_i+|x_i|)$ in rescaled coordinates. The first all-radial excitation is $(D-1)a_1+a_2$ in these one-vector units. A singlet containing angular excitation has at least two nonzero individual angular momenta. The foregoing radial bound at $p=3,j=1,k=0$ gives each at least $b=(3/4)9^{2/3}$, with $2b>a_1+a_2$. Thus the all-radial comparator excitation gives the lower endpoint. Subtract the **lower Ritz eigenvalue as an upper bound on the true ground energy**. In units $(D-1)^{1/3}E_*$ these upper bounds are $(64-\sqrt{1450})/12$ for $D=2$ and $27/8+(62-\sqrt{4087})/24$ for $D=3$. Using $2.338<a_1<2.339$ and $4.087<a_2<4.088$ gives the bounds quoted in the theorem. $\square$
+
+These are written bounds for the finite bosonic matrix Hamiltonian, including its nine-matrix case. The supersymmetric completion changes the transverse zero-point energy. To transfer a spacing to a torus one must identify the retained physical sector and bound its coupling to the omitted modes. [Calculation and exact scope](https://github.com/arivero/navstokgap/issues/9#issuecomment-7192117296) · [Pavel, three-matrix variational comparison, equations (47)–(50)](https://arxiv.org/pdf/hep-th/0701283#page=4)
 
 ### 3.3 Conditional orbit-area bounds and state counting
 
@@ -734,5 +782,4 @@ pp. 210--212, passage) and his counting theorem (J. Funct. Anal. **53** (1983)
 supersymmetric de Wit--Lüscher--Nicolai comparisons were abstract-level reads;
 Reed--Simon theorem numbers were corroborated through citing passages rather
 than a full book audit. [B78](../references/batches/B78.md) and
-[B79](../references/batches/B79.md) preserve those source boundaries. No new
-research, independent review or priority claim follows from this consolidation.
+[B79](../references/batches/B79.md) preserve the reading boundaries for the original qualitative comparison. Theorem 6a adds the finite-dimensional excitation bounds by written derivation. Its independent review and historical priority remain open.

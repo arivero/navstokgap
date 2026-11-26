@@ -559,6 +559,63 @@ class="math inline">\(\square\)</span></p>
 factor <span class="math inline">\(1/(1+\theta)\)</span>, and <span
 class="math inline">\(\theta\)</span> is the quantity that the cubic
 coupling makes large.</p>
+<h3 id="a-one-energy-bound-with-an-arbitrary-common-shift">A one-energy
+bound with an arbitrary common shift</h3>
+<p><strong>Proposition.</strong> At finite regulator in a fixed physical
+sector, let <span class="math inline">\(A,D,B\)</span> be the blocks of
+Lemma 1, <span class="math inline">\(D\ge\mu I\)</span>, and <span
+class="math inline">\(a_1&lt;\mu\)</span>. Suppose at the second
+eigenvalue <span class="math inline">\(E_1\)</span> of the full
+Hamiltonian <span class="math display">\[
+sI\le S(E_1)=B(D-E_1)^{-1}B^*
+\le sI+\epsilon(A-a_0 I)+\eta I ,
+\qquad s,\eta\ge0,\quad 0\le\epsilon&lt;1 .
+\]</span> Then <span class="math display">\[
+E_1-E_0\ge \tfrac12\big[(1-\epsilon)(a_1-a_0)-\eta\big]_+ .
+\]</span> A uniform sandwich on a known interval containing <span
+class="math inline">\(E_1\)</span> suffices. With <span
+class="math inline">\(\epsilon=0\)</span>, <span
+class="math inline">\(s\)</span> can be the smallest eigenvalue of the
+self-energy and <span class="math inline">\(\eta\)</span> its spectral
+diameter. The absolute common shift can be arbitrarily large.</p>
+<p><em>Proof.</em> Variational restriction gives <span
+class="math inline">\(E_1\le a_1&lt;\mu\)</span>. Schur inertia at <span
+class="math inline">\(E_j\)</span> gives <span
+class="math inline">\(\lambda_j(A-S(E_j))=E_j\)</span>, counting
+multiplicities from zero. Write <span
+class="math inline">\(\delta=E_1-E_0\)</span> and <span
+class="math inline">\(r=(\mu-E_1)/(\mu-E_0)\)</span>. For <span
+class="math inline">\(d\ge\mu\)</span> one has <span
+class="math inline">\((d-E_1)/(d-E_0)\ge r\)</span>. Resolvent order and
+compression therefore give <span class="math inline">\(S(E_0)\ge
+rS(E_1)\ge rsI\)</span>. The two min–max bounds are <span
+class="math display">\[
+E_0\le a_0-rs,\qquad E_1\ge a_0+(1-\epsilon)(a_1-a_0)-s-\eta .
+\]</span> Their difference gives <span
+class="math inline">\(\delta[1+s/(\mu-E_0)]\ge(1-\epsilon)(a_1-a_0)-\eta\)</span>.
+Also <span class="math inline">\(E_1\le a_1-s\)</span>, so <span
+class="math inline">\(s\le a_1-E_1&lt;\mu-E_0\)</span>. This proves the
+factor <span class="math inline">\(1/2\)</span> without an independent
+derivative estimate. <span class="math inline">\(\square\)</span></p>
+<p>The factor is sharp. With <span
+class="math inline">\(A=\operatorname{diag}(a_0,a_1)\)</span>, <span
+class="math inline">\(D=\mu I_2\)</span>, <span
+class="math inline">\(B=bI_2\)</span> the self-energy is scalar. The
+lower root in channel <span class="math inline">\(i\)</span> is <span
+class="math inline">\((a_i+\mu-\sqrt{(\mu-a_i)^2+4b^2})/2\)</span>, so
+the spacing tends to <span class="math inline">\((a_1-a_0)/2\)</span> as
+<span class="math inline">\(|b|\to\infty\)</span>. Multiple identical
+omitted shells in the two channels also give a scalar self-energy. A
+divergent cutoff-dependent vacuum shift is compatible with a finite
+spacing after subtraction.</p>
+<p>The hypothesis concerns the actual gauge-compatible retained operator
+and its omitted resolvent. A small-volume Yang–Mills application still
+requires the ordering of the omitted thresholds and regulator-uniform
+control of the non-scalar relative form. <a
+href="https://github.com/arivero/navstokgap/issues/13#issuecomment-7192779798">Finite-regulator
+derivation</a> · <a
+href="https://arxiv.org/abs/2105.02058">Feshbach–Schur fixed-point
+framework, theorem-level reference</a></p>
 <h3
 id="a.2.-the-fibered-vacuum-and-its-a-derivative-on-the-abelian-valley">4a.2.
 The fibered vacuum and its <span
@@ -675,8 +732,10 @@ class="math inline">\(W_3\)</span> shift requires separate
 gauge-compatible renormalization; its formal expected order does not
 establish a bound.</p>
 <h2 id="consequence-for-state">5. Consequence for STATE</h2>
-<p>The Schur lemmas transfer a specified compressed gap; H1–H3, domains,
-cutoff-uniform constants and physical reconstruction remain open. The <a
+<p>The one-energy bound controls the non-scalar relative form at the
+second physical eigenvalue and retains at least half the remaining
+compressed spacing. H1–H3, domains, cutoff-uniform constants and
+physical reconstruction remain open. The <a
 href="torus-valley-potential.html#a-centre-odd-variational-countertest">periodic
 holonomy countertest</a> has centre-odd Weyl-even states with an
 exponentially small upper gap, so a local <span
