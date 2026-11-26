@@ -240,11 +240,19 @@ F)F]=\|v_F\|^2\ge0,\tag{10}\]</span> where for a single term with <span
 class="math inline">\(0\le t_1\le\cdots\le t_n\)</span>, <span
 class="math display">\[v_F=e^{-t_1A/\hbar}f_1(Q)e^{-(t_2-t_1)A/\hbar}
        \cdots f_n(Q)\Omega,\]</span> and <span
-class="math inline">\(v_F\)</span> is extended linearly. This is
-reflection positivity for the bounded cylinder algebra. The associated
-reconstruction gives the semigroup <span
-class="math inline">\(e^{-tA/\hbar}\)</span> and Hilbert space <span
-class="math inline">\(L^2(\mathbb R)\)</span>: the vectors <span
+class="math inline">\(v_F\)</span> is extended linearly. For two
+cylinders <span class="math inline">\(F,G\)</span> with earliest times
+<span class="math inline">\(t_1,s_1\)</span>, respectively, the central
+time interval in (9) has length <span
+class="math inline">\(t_1+s_1\)</span>. Its semigroup splits into the
+factors at <span class="math inline">\(t_1\)</span> and <span
+class="math inline">\(s_1\)</span>. The reflected multipliers are
+adjoints in reverse time order, so (9) gives <span
+class="math inline">\(\mathbb E[(\Theta F)G]=\langle
+v_F,v_G\rangle\)</span>. This proves (10) for the entire bounded
+cylinder algebra. The associated reconstruction gives the semigroup
+<span class="math inline">\(e^{-tA/\hbar}\)</span> and Hilbert space
+<span class="math inline">\(L^2(\mathbb R)\)</span>: the vectors <span
 class="math inline">\(f(Q)\Omega\)</span>, for bounded <span
 class="math inline">\(f\)</span>, are dense because <span
 class="math inline">\(\Omega&gt;0\)</span> almost everywhere. The
@@ -252,6 +260,74 @@ coordinate <span class="math inline">\(Q\)</span> is self-adjoint as
 multiplication by <span class="math inline">\(q\)</span> and <span
 class="math inline">\(e^{-itA/\hbar}\)</span> gives real-time unitary
 dynamics.</p>
+<h3 id="the-chiral-comparison">The chiral comparison</h3>
+<p>The chiral <span class="math inline">\(SU(5)\)</span> construction in
+the <a
+href="https://github.com/yang-mills-group/chiral/blob/main/docs/assessment-1.pdf">25
+November assessment, Appendix A</a> (reading: passage) obtains the
+limiting positive form by comparison. Fix a physical torus of side <span
+class="math inline">\(L\)</span> and a probe resolution. For admissible
+even tests <span class="math inline">\(F\)</span> supported in a
+positive-time band buffered from the reflection plane, let <span
+class="math inline">\(B_{L,k}(F,F)=\langle(\Theta
+F)F\rangle_{L,k}\)</span> be the actual cutoff form, where <span
+class="math inline">\(\Theta\)</span> includes time reflection and
+adjoint. The auxiliary functional with its own regulator data satisfies,
+at admissible cutoffs <span class="math inline">\(k\)</span>, <span
+class="math display">\[
+B^{\mathrm{aux}}_{L,k}(F,F)\ge0,\qquad
+\big|B_{L,k}(F,F)-B^{\mathrm{aux}}_{L,k}(F,F)\big|
+  \longrightarrow0
+\]</span> as <span class="math inline">\(k\to\infty\)</span> at this
+volume and resolution. The comparison holds eventually in <span
+class="math inline">\(k\)</span> under a volume-dependent cutoff
+condition. On the admitted ultraviolet sequence with convergent actual
+expectations, the auxiliary form has the same limit. The nonnegative
+real axis is closed, so the common fixed-volume limit <span
+class="math inline">\(B_L(F,F)\)</span> is nonnegative when the support
+fits the buffered band on the torus. Taking the volume subsequence on
+which these forms converge preserves nonnegativity for the admitted
+tests.</p>
+<p>For any finite family of allowed ordered products <span
+class="math inline">\(F_i\)</span> in positive-time slabs, test <span
+class="math inline">\(F=\sum_i c_iF_i\)</span> on their common
+admissible data. A finite sum of even tests is even and fits in the band
+when the union of the supports fits. The reflected forms are
+sesquilinear, so <span class="math display">\[
+B(F,F)=\sum_{i,j}\overline{c_i}c_j B(F_i,F_j)\ge0
+\]</span> after the two limits. This gives positive semidefiniteness of
+the reflection matrix on the admitted family. The final reconstruction
+identifies the selected state’s reflection matrices on its allowed words
+with Hilbert-space Gram matrices. At finite cutoff the sign argument
+applies to the auxiliary form. Its error bound permits a negative real
+part for the actual form of size at most the error. <a
+href="https://github.com/yang-mills-group/chiral/blob/main/docs/su5-reflection-positivity-trace.txt">Chiral
+source trace</a> (reading: passage).</p>
+<p>Lu and Shao’s version 1, §3.2, gives an obstruction on the
+<strong>full free overlap Weyl algebra</strong> on <span
+class="math inline">\(\mathbb Z^2\)</span> and <span
+class="math inline">\(\mathbb Z^4\)</span> at nonzero lattice spacing.
+Their hypotheses require an antilinear involution preserving the chiral
+projection, covariance under reflected translations, exponentially
+localized reflection kernels and compatibility with the global <span
+class="math inline">\(U(1)\)</span> charge. The charge and translation
+conditions make the reflection exchange the Weyl field and its barred
+field through a momentum-space matrix. Locality makes this matrix
+analytic and periodic. Preservation of the projection restricts it to a
+map from the Weyl bundle over the Brillouin torus to the fixed barred
+chiral space. Invertibility gives a basis in every fibre, pulled back
+from that fixed space. This contradicts the nonzero top Chern class of
+the Weyl bundle in each dimension. The four-dimensional argument also
+has a version without the <span class="math inline">\(U(1)\)</span>
+condition. <a href="https://arxiv.org/html/2611.20084v1#S3.SS2">Lu and
+Shao, arXiv:2611.20084v1, §3.2</a> (reading: passage).</p>
+<p>The chiral limiting argument uses a restricted set of even
+observables, with positivity passed through cutoff removal before the
+volume limit. The physical identification still requires a map from
+those limiting observables to the intended gauge-invariant fields and
+verification that the induced reflection implements their physical
+adjoint and time reflection.</p>
+<h3 id="non-gaussianity">Non-Gaussianity</h3>
 <p>The potential is even, so uniqueness and positivity make <span
 class="math inline">\(\Omega\)</span> even. The field is not Gaussian.
 If the one-time density <span class="math inline">\(\Omega^2\)</span>

@@ -136,12 +136,85 @@ $$\mathbb E[(\Theta F)F]=\|v_F\|^2\ge0,\tag{10}$$
 where for a single term with $0\le t_1\le\cdots\le t_n$,
 $$v_F=e^{-t_1A/\hbar}f_1(Q)e^{-(t_2-t_1)A/\hbar}
        \cdots f_n(Q)\Omega,$$
-and $v_F$ is extended linearly. This is reflection positivity for the
-bounded cylinder algebra. The associated reconstruction gives the
+and $v_F$ is extended linearly. For two cylinders $F,G$ with earliest
+times $t_1,s_1$, respectively, the central time interval in (9) has
+length $t_1+s_1$. Its semigroup splits into the factors at $t_1$ and
+$s_1$. The reflected multipliers are adjoints in reverse time order,
+so (9) gives $\mathbb E[(\Theta F)G]=\langle v_F,v_G\rangle$.
+This proves (10) for the entire bounded cylinder algebra. The
+associated reconstruction gives the
 semigroup $e^{-tA/\hbar}$ and Hilbert space $L^2(\mathbb R)$: the
 vectors $f(Q)\Omega$, for bounded $f$, are dense because $\Omega>0$
 almost everywhere. The coordinate $Q$ is self-adjoint as multiplication
 by $q$ and $e^{-itA/\hbar}$ gives real-time unitary dynamics.
+
+### The chiral comparison
+
+The chiral $SU(5)$ construction in the
+[25 November assessment, Appendix A](https://github.com/yang-mills-group/chiral/blob/main/docs/assessment-1.pdf)
+(reading: passage) obtains the limiting positive form by comparison.
+Fix a physical torus of side $L$ and a probe resolution. For
+admissible even tests $F$ supported in a positive-time band buffered
+from the reflection plane, let $B_{L,k}(F,F)=\langle(\Theta F)F\rangle_{L,k}$
+be the actual cutoff form, where $\Theta$ includes time reflection and
+adjoint. The auxiliary functional with its own regulator data
+satisfies, at admissible cutoffs $k$,
+$$
+B^{\mathrm{aux}}_{L,k}(F,F)\ge0,\qquad
+\big|B_{L,k}(F,F)-B^{\mathrm{aux}}_{L,k}(F,F)\big|
+  \longrightarrow0
+$$
+as $k\to\infty$ at this volume and resolution. The comparison holds
+eventually in $k$ under a volume-dependent cutoff condition. On the
+admitted ultraviolet sequence with convergent actual expectations,
+the auxiliary form has the same limit. The nonnegative real axis is
+closed, so the common fixed-volume limit $B_L(F,F)$ is nonnegative
+when the support fits the buffered band on the torus. Taking the
+volume subsequence on which these forms converge preserves
+nonnegativity for the admitted tests.
+
+For any finite family of allowed ordered products $F_i$ in
+positive-time slabs, test $F=\sum_i c_iF_i$ on their common
+admissible data. A finite sum of even tests is even and fits in the
+band when the union of the supports fits. The reflected forms are
+sesquilinear, so
+$$
+ B(F,F)=\sum_{i,j}\overline{c_i}c_j B(F_i,F_j)\ge0
+$$
+after the two limits. This gives positive semidefiniteness of the
+reflection matrix on the admitted family. The final reconstruction
+identifies the selected state's reflection matrices on its allowed
+words with Hilbert-space Gram matrices. At finite cutoff the sign
+argument applies to the auxiliary form. Its error bound permits a
+negative real part for the actual form of size at most the error.
+[Chiral source trace](https://github.com/yang-mills-group/chiral/blob/main/docs/su5-reflection-positivity-trace.txt)
+(reading: passage).
+
+Lu and Shao's version 1, §3.2, gives an obstruction on the **full free
+overlap Weyl algebra** on $\mathbb Z^2$ and $\mathbb Z^4$ at nonzero
+lattice spacing. Their hypotheses require an antilinear involution
+preserving the chiral projection, covariance under reflected
+translations, exponentially localized reflection kernels and
+compatibility with the global $U(1)$ charge. The charge and
+translation conditions make the reflection exchange the Weyl field
+and its barred field through a momentum-space matrix. Locality makes
+this matrix analytic and periodic. Preservation of the projection
+restricts it to a map from the Weyl bundle over the Brillouin torus
+to the fixed barred chiral space. Invertibility gives a basis in
+every fibre, pulled back from that fixed space. This contradicts the
+nonzero top Chern class of the Weyl bundle in each dimension. The
+four-dimensional argument also has a version without the $U(1)$
+condition. [Lu and Shao, arXiv:2611.20084v1, §3.2](https://arxiv.org/html/2611.20084v1#S3.SS2)
+(reading: passage).
+
+The chiral limiting argument uses a restricted set of even
+observables, with positivity passed through cutoff removal before the
+volume limit. The physical identification still requires a map from
+those limiting observables to the intended gauge-invariant fields
+and verification that the induced reflection implements their
+physical adjoint and time reflection.
+
+### Non-Gaussianity
 
 The potential is even, so uniqueness and positivity make $\Omega$ even.
 The field is not Gaussian. If the one-time density $\Omega^2$ were

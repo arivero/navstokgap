@@ -1825,13 +1825,13 @@
     {
       "path": "notes/constructive-qft-one-time.md",
       "title": "Constructing a 0+1 field theory: the quartic oscillator and the Yang--Mills matrix model",
-      "summary": "Assembles the known quartic oscillator into a continuous full-time Euclidean process with a unique vacuum, positive gap, bounded-cylinder reflection positivity and a non-Gaussian one-time marginal; ground-state boundary-weighted lattice measures converge for arbitrary time partitions. The construction applies to the prior SU(2) matrix gap and its singlet sector.",
+      "summary": "Constructs the stationary quartic process under arbitrary time refinement with ground-state boundary weights, a unique vacuum, positive gap, bounded-cylinder reflection positivity and a non-Gaussian marginal. The construction extends to the known SU(2) matrix gap and singlet sector. For chiral SU(5), auxiliary positivity passes through the cutoff and volume limits for admitted buffered even tests. Lu–Shao’s finite-spacing obstruction concerns the full free overlap Weyl algebra under locality and symmetry hypotheses. Physical identification of the restricted limiting observables and reflection remains open.",
       "thematic_area": "refinement/comparison",
       "strongest_result": "A stationary non-Gaussian P(phi)1 process and its vacuum Hilbert space are constructed using the quartic oscillator, with arbitrary finite-interval refinement, bounded-cylinder reflection positivity and a positive gap; the SU(2) matrix model and gauge-singlet construction use the previously established compact-resolvent theorem. Scope: hbar>0 and the weight are supplied; no full unbounded-field axiom hierarchy, 4D Yang–Mills, SU(3) matrix gap, relativistic covariance or positive-action necessity is derived.",
       "status": "result",
       "proof_status": "proved-unrefereed",
       "retrieval_priority": 3,
-      "current_relevance": "Retained for stationary quartic vacuum/process reconstruction, reflection positivity and gap at supplied action; coherent packet limits solve a different initial-state problem.",
+      "current_relevance": "Retained for stationary quartic vacuum and gap at supplied action and for comparing direct semigroup reflection positivity with the chiral auxiliary-functional transfer. Coherent packet limits solve a different initial-state problem.",
       "relations": [
         {
           "type": "uses",
@@ -1861,12 +1861,18 @@
         "non-Gaussian",
         "SU2 matrix",
         "Gauss law",
-        "relativistic worldline"
+        "relativistic worldline",
+        "chiral SU(5)",
+        "auxiliary reflection positivity",
+        "buffered even tests",
+        "Lu–Shao",
+        "free overlap Weyl algebra"
       ],
       "role": "result,synthesis",
       "value": "infrastructure,synthesis",
-      "limitations": "Supplied hbar>0 and established Feynman–Kac and spectral inputs; bounded-cylinder reconstruction only. Does not derive a full unbounded-field axiom hierarchy, 4D Yang–Mills, an SU(3) matrix gap, relativistic covariance or positive-action necessity.",
-      "content_coverage": "Full note read after writing; assembled from established semigroup and path-measure results without a separate referee check."
+      "limitations": "The oscillator uses supplied hbar>0 and established semigroup and spectral inputs. The reconstruction is on bounded cylinders. A full unbounded-field axiom hierarchy, 4D Yang–Mills, a positive SU(3) matrix gap, relativistic covariance and positive-action necessity are outside this result. The chiral finite-cutoff sign applies to its auxiliary functional, and the physical correspondence of the limiting algebra remains open.",
+      "content_coverage": "Full note and changed argument read. The chiral appendix and source trace and Lu–Shao §3.2 are cited at passage level.",
+      "completed_work": "Compared oscillator and chiral reflection positivity and located the finite-spacing Weyl obstruction."
     },
     {
       "path": "notes/cut-measure-newton.md",
@@ -2969,13 +2975,13 @@
     {
       "path": "notes/mass-gap-obligations-lattice.md",
       "title": "Gauge spectral limits: finite lattices, coupling sets and the continuum target",
-      "summary": "One canonical lattice-to-continuum spectral treatment contains T1 finite compact-resolvent positivity, strong-coupling and Wilson/KS distinctions, finite-volume analytic coupling dependence, conditional limiting spectral thresholds and lost-weight counterexample. Integrates former position map and exact Wilson sufficient constants. All-coupling positivity/phase equivalences, large-field rarity, relative flow truncation and exhaustive route closures remain unproved; continuum construction and physical spectral transfer stay separate. Identical tensor correlators coexist with any gap from zero to the tensor rest energy.",
+      "summary": "Records the assessed Wilson construction with fixed-volume cutoff removal, a common volume subsequence and Wightman reconstruction in a selected vacuum. The independent OS check uses centered stress-trace correlations on diagonal-flat joint Schwartz tests. T1–T2 give finite-lattice and strong-coupling bounds, and T2′ remains an all-coupling full-link KS question. T3 needs matched physical-energy spectral measures on a dense family and surviving near-edge weight. Infinite-volume uniqueness and the continuum gap remain open. Identical tensor correlators coexist with any gap from zero to the tensor rest energy.",
       "thematic_area": "Yang–Mills/gauge",
       "strongest_result": "One canonical lattice-to-continuum spectral treatment contains T1 finite compact-resolvent positivity, strong-coupling and Wilson/KS distinctions, finite-volume analytic coupling dependence, conditional limiting spectral thresholds and lost-weight counterexample.",
       "status": "open",
-      "proof_status": "finite-lattice and conditional spectral proofs, November internal check of the tensor-pole counterexample, continuum gap open",
+      "proof_status": "finite-lattice and conditional spectral proofs, archived Lean-checked Wilson existence with limited human review, continuum gap open",
       "retrieval_priority": 3,
-      "current_relevance": "Retained for finite-lattice positivity, analytic coupling dependence and physical spectral-limit obligations. The conditional RG theorem names additional mixing/transport hypotheses; the mechanism comparison supplies source leads rather than those implications. A physical tensor pole gives an upper bound on the gap, while a lower bound must reach a dense set of states.",
+      "current_relevance": "Retains finite-lattice positivity, analytic coupling dependence, the Wilson/KS distinction and sufficient criteria for spectral transfer to a selected Wilson vacuum. The conditional RG theorem requires mixing and transport estimates. A physical tensor pole gives an upper bound on the gap, while a lower bound must reach a dense set of states.",
       "relations": [
         {
           "type": "uses",
@@ -3003,6 +3009,11 @@
           "type": "uses",
           "target": "notes/ground-state-measure-transfer.md",
           "reason": "Specializes the Wilson magnetic identities."
+        },
+        {
+          "type": "uses",
+          "target": "notes/three-continuum-limits.md",
+          "reason": "Applies weak spectral-measure limits and surviving weight to the ordered Wilson limits."
         }
       ],
       "surprising": false,
@@ -3046,13 +3057,22 @@
         "Pomeron",
         "Regge trajectory",
         "scalar spectator",
-        "tensor glueball"
+        "tensor glueball",
+        "jointExistence",
+        "fixed-volume UV",
+        "subsequential infinite volume",
+        "selected Wilson vacuum",
+        "diagonal-flat joint Schwartz tests",
+        "centered stress trace",
+        "Lean Comparator",
+        "trace anomaly",
+        "matched spectral measures"
       ],
       "role": "synthesis,result",
       "value": "synthesis,infrastructure",
-      "limitations": "Finite-lattice existence, strong-coupling positivity, all-coupling stability, continuum scaling and reconstruction are separate. The small-volume field asymptotic and positive SU3 matrix gap are conditional; Lambda_lat is inverse length and m is an energy. No monotone crossover is proved. The small-volume scaling statement names a centre sector; it is not automatically the full finite-box gap. The decoupled scalar tests inference from tensor data and is outside pure Yang–Mills.",
-      "content_coverage": "Changed statements, constants, quadratic-form proof and surrounding assumptions read in full; written derivations without numerical/symbolic scripts, independent peer review or novelty claim.",
-      "completed_work": "Tested the tensor Regge inference with identical tensor data in gapped and gapless theories."
+      "limitations": "Infinite-volume uniqueness and the pure SU(3) physical gap remain open. Wilson/KS operator, scale and limit-order matching and surviving weight in the selected vacuum require additional estimates. The small-volume field asymptotic is conditional in a named centre sector and requires a matrix gap and nonzero-mode control. A monotone crossover remains open. The decoupled scalar countermodel uses only tensor-sector data.",
+      "content_coverage": "Changed statements and surrounding proofs read in full. The external construction and verification are cited from the formal statements and assessment and verification-record passages.",
+      "completed_work": "Restated obligations for the assessed Wilson vacuum and tested the tensor-pole inference."
     },
     {
       "path": "notes/mass-gap-openings.md",

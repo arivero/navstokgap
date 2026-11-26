@@ -82,14 +82,34 @@ comparison and iteration open
 ([argument](../notes/su2-midplane-small-field.md)).
 [Generated-action matching](../notes/four-dimensional-composition.md), the
 [small-volume bridge](../notes/weak-coupling-feshbach-reduction.md),
-continuum reconstruction and [spectral weight across all physical
-sectors](../notes/mass-gap-obligations-lattice.md#what-a-tensor-pole-determines)
+and [physical spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum)
 retain separate obligations. The [valley correction](../notes/torus-valley-potential.md#4-saturation-and-central-holonomies)
-removes the unsupported global perturbation inference. The committee's
-[10 November assessment of the October pure-gauge submission](https://github.com/yang-mills-group/YM)
-accepts a Wightman scaling limit and leaves infinite-volume uniqueness
-and the physical mass gap open. On 24 November the group still lists the assessments
-of the 4 and 15 November submissions as work in progress.
+removes the unsupported global perturbation inference.
+
+The 25 November pure-gauge assessment covers one four-dimensional
+Wilson history per compact matrix group with simple Lie algebra. It
+has full fixed-volume cutoff removal, one common subsequence per
+strictly increasing allowed volume sequence, and a Wightman vacuum
+sector. The frozen Existence and Matching targets passed Comparator
+with Lean's default kernel. The group-approved October assessment's
+checks transfer to a November witness, with
+independent OS axioms and growth for centered stress-trace correlations
+on diagonal-flat joint Schwartz tests. Independent human review remains
+limited. Matching is at each fixed finite order to the submitted
+reference. Identification with conventional Landau-gauge
+$\overline{\mathrm{MS}}$, infinite-volume uniqueness and the
+physical pure $SU(3)$ gap remain open.
+[Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#t4-existence).
+
+The 25 November matter assessments cover massive $SU(3)$ QCD with six
+Wilson Dirac flavours, full determinants and six fitted scheme masses,
+and chiral $SU(5)$ with three generations in
+$\mathbf{10}\oplus\overline{\mathbf5}$. Conventional current and mass
+normalization remain open for QCD. For the chiral construction, the
+physical meaning of the averaged running coupling and the interaction
+test remain open. The two-kernel checks used Lean and Nanoda for QCD,
+and Lean and con-ron for chiral $SU(5)$.
+[Massive-QCD assessment](https://github.com/yang-mills-group/QCD/blob/main/docs/assessment-1.pdf) · [Chiral assessment](https://github.com/yang-mills-group/chiral/blob/main/docs/assessment-1.pdf).
 
 The finite bosonic singlet bounds extend through eleven matrices, with a
 two-matrix lower bound above $0.39E_*$ at supplied $\hbar$.
