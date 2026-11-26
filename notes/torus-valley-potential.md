@@ -13,6 +13,12 @@ uniform positive $g^{2/3}\hbar c/L$ lower bound for that benchmark's
 full Weyl-even spectrum. It does not identify the benchmark with the
 compressed field-theory Hamiltonian or prove its physical gap.
 
+In the [twisted-boundary comparison](#twisted-boundary-comparison), the
+double well has two levels of one Hamiltonian. Temporal-twist projection
+on the RTN box isolates the ground energies of two electric-flux sectors.
+A local centre-neutral probe of the gauge vacuum has exactly zero
+overlap with the charged sector accessed by RTN.
+
 For a constant abelian $SU(2)$ background on $T^3_L$, the one-loop
 zero-point energy defined by discarding the formal $m=0$ Fourier term in the
 Poisson-summed expression (distinct from the physical $k=0$ oscillator) is
@@ -310,6 +316,296 @@ tunnelling. The Koller–van Baal calculation cited there has not been read
 here. The bound above is a written derivation for the declared scalar
 benchmark, not a verification of that field-theory calculation.
 
+## Twisted-boundary comparison
+
+Keep the well geometry and the gauge box size fixed for the finite-system
+comparison. Use physical Euclidean time $t_E$ in both systems, so a step
+of duration $\tau$ has transfer operator proportional to
+$e^{-\tau H/\hbar}$. On the isotropic RTN lattice, $L=N_s a$ and
+$\tau=a/c$ for spacing $a$. Thus the negative log of a transfer-eigenvalue
+ratio is a dimensionless energy difference in units $\hbar/\tau=\hbar c/a$.
+
+| | Double well | RTN twisted $SU(2)$ box |
+| --- | --- | --- |
+| Operator and boundary | Schrödinger Hamiltonian of a fixed confining potential on the line, with square-integrable bound states reduced to two localized states | Wilson transfer Hamiltonian on a spatial torus of side $L$, with magnetic twist $\mathbf m=(1,1,1)$ and vacuum angle zero. RTN sampled periodic time ($\mathbf k=\mathbf 0$). |
+| States compared | Lower and upper eigenstates of the same two-state Hamiltonian, with opposite parity at symmetry | Lowest states at electric flux $\mathbf 0$ and $\mathbf w=(1,1,1)$ in $\mathbb Z_2^3$ |
+| Probe | Well imbalance, a parity-odd probe at symmetry | Spatial Polyakov loop winding once in each direction, including the blocked $\Phi_2$ used in the correlator |
+| Readout and units | One-step eigenvalue ratio or imbalance autocorrelation gives a decay rate $\Delta_{\rm w}/\hbar$ | The sector trace ratio uses temporal-twist Fourier projection. The winding-loop ratio and corrected sign-flip count estimate $\Delta_{\rm flux}/\hbar$ under the hypotheses below. |
+| Limit order | Isolate the two-level contribution at long Euclidean time at fixed potential and supplied $\hbar$. The barrier-family test varies the potential afterwards. | Take long Euclidean time at fixed $a,L$, then $a\to0$ at fixed physical $L$, then $L\to\infty$. |
+| Primary passages | [Rivero, Eqs. (22)–(25)](https://a.rivero.nom.es/research/0209072.pdf) | [RTN, §§1–4](https://arxiv.org/abs/hep-lat/9302007) and [de Forcrand–von Smekal, Eqs. (3)–(6)](https://arxiv.org/html/hep-lat/0107018v2) |
+
+### Well eigenvalues and transition weight
+
+Use orthonormal localized states $|L\rangle,|R\rangle$ and choose their
+relative phase so the tunnelling matrix element is $-J$ with $J\ge0$.
+With bias $\delta=E_R-E_L$ and mean $\bar E=(E_L+E_R)/2$, the reduction is
+$$
+ H_{\rm w}=\begin{pmatrix}E_L&-J\\-J&E_R\end{pmatrix},\qquad
+ \det(H_{\rm w}-E I)=(\bar E-E)^2-\delta^2/4-J^2.
+$$
+Hence $E_\pm=\bar E\pm D/2$ with
+$D=\Delta_{\rm w}=\sqrt{\delta^2+4J^2}$. When $D>0$, take
+$\vartheta\in[0,\pi/2]$ with $\cos(2\vartheta)=\delta/D$ and
+$\sin(2\vartheta)=2J/D$. The normalized eigenvectors are
+$$
+ |\psi_-\rangle=\cos\vartheta|L\rangle+\sin\vartheta|R\rangle,\qquad
+ |\psi_+\rangle=-\sin\vartheta|L\rangle+\cos\vartheta|R\rangle .
+$$
+Their off-diagonal matrix element of $H_{\rm w}$ is
+$(\delta/2)\sin(2\vartheta)-J\cos(2\vartheta)=0$. The diagonal entry on
+$|\psi_-\rangle$ is $\bar E-(\delta/2)\cos(2\vartheta)-J\sin(2\vartheta)
+=\bar E-D/2$, fixing the level order. At symmetry with $J>0$ the states
+are $(|L\rangle+|R\rangle)/\sqrt2$ and $(|R\rangle-|L\rangle)/\sqrt2$,
+with splitting $2J$. For arbitrary bias $D\ge|\delta|$, with equality
+when $J=0$.
+
+The imbalance $Q=|R\rangle\langle R|-|L\rangle\langle L|$ has transition
+element $\langle\psi_+|Q|\psi_-\rangle=2J/D$. After subtracting its ground
+expectation, $Q_0|\psi_-\rangle=(2J/D)|\psi_+\rangle$. Thus its connected
+ground autocorrelation and the transfer-eigenvalue ratio are
+$$
+ C_Q(t_E)=(2J/D)^2e^{-t_E D/\hbar},\qquad
+ \lambda_+/\lambda_-=e^{-\tau D/\hbar}.
+$$
+For fully decoupled biased wells $Q$ is diagonal, and the exchange
+$|R\rangle\langle L|+|L\rangle\langle R|$ has unit transition magnitude
+in the two-state model. At $J=\delta=0$ the energies are degenerate.
+
+For wells of equal classical depth with harmonic angular frequencies
+$\omega_L,\omega_R$, the leading bias is
+$\delta\simeq\hbar(\omega_R-\omega_L)/2$. In the dilute-instanton
+approximation $J\simeq\hbar|K|e^{-S_{\rm inst}/\hbar}$, where $S_{\rm inst}$
+has units of action and the one-instanton prefactor $K$ has units of
+inverse time. Each factor of $\hbar$ in the energy entries converts a
+frequency in the source's convention to energy. The two-state formula
+is exact for the matrix. Its use for the first two Schrödinger levels
+requires their isolation from higher well excitations and control of the
+semiclassical reduction. [Rivero, Eqs. (22)–(25)](https://a.rivero.nom.es/research/0209072.pdf)
+(reading: passage).
+
+### Electric-flux projection and RTN estimators
+
+Use spatial twist tensor $n_{ij}=\varepsilon_{ijk}m_k$ modulo two.
+At $\mathbf m=(1,1,1)$, composing the transition functions in the two
+orders around any pair of spatial cycles differs by the central sign
+$-1$. Keep centre transformations around the three cycles as
+symmetries on the Gauss-invariant space. At vacuum angle zero they act
+as a representation $U(\mathbf k)$ of $\mathbb Z_2^3$ commuting with
+the transfer operator $\mathcal T$. Inserting $U(\mathbf k)$ in the
+trace glues the last time slice to the first after this centre
+transformation. It gives temporal twist $n_{0i}=k_i$ and
+$$
+ Z(\mathbf k,\mathbf m)=\operatorname{Tr}\!\left[U(\mathbf k)\mathcal T^{N_t}\right],
+ \qquad T_E=N_t\tau.
+$$
+Use the same normalization for all temporal twists. On a vector in the
+electric-flux sector $\mathbf e'$, the operator
+$P_{\mathbf e}=2^{-3}\sum_{\mathbf k}(-1)^{\mathbf e\cdot\mathbf k}U(\mathbf k)$
+acts by the scalar
+$$
+ 2^{-3}\sum_{\mathbf k}(-1)^{(\mathbf e+\mathbf e')\cdot\mathbf k}
+   =\prod_{i=1}^3\frac{1+(-1)^{e_i+e'_i}}{2}
+   =\mathbf 1_{\{\mathbf e=\mathbf e'\}}.
+$$
+Tracing the projector against the transfer evolution gives
+$$
+ Z_{\mathbf e}=2^{-3}\sum_{\mathbf k}(-1)^{\mathbf e\cdot\mathbf k}Z(\mathbf k,\mathbf m),
+ \qquad
+ \frac{Z_{\mathbf w}}{Z_{\mathbf 0}}=
+ \frac{\sum_{\mathbf k}(-1)^{\mathbf w\cdot\mathbf k} Z(\mathbf k,\mathbf m)}
+      {\sum_{\mathbf k} Z(\mathbf k,\mathbf m)}.
+$$
+This is the temporal-twist Fourier transform at fixed magnetic twist
+after summing the integer winding sectors at vacuum angle zero.
+[De Forcrand–von Smekal, Eqs. (3)–(6)](https://arxiv.org/html/hep-lat/0107018v2)
+(reading: passage).
+
+At finite regulator take energies from $\mathcal T$ on its positive
+spectral subspace, with a common additive convention. Let
+$E_0(\mathbf e)$ and $d_{\mathbf e}$ be the lowest energy and its
+multiplicity in a nonempty sector. Then
+$Z_{\mathbf e}=e^{-T_E E_0(\mathbf e)/\hbar}(d_{\mathbf e}+o(1))$
+as $T_E\to\infty$. Factoring the lowest exponential gives this expansion
+because every higher level contributes a decaying exponential and
+the finite-lattice transfer trace is summable. Taking the logarithm of
+the ratio gives
+$$
+ -\lim_{T_E\to\infty}\frac{\hbar}{T_E}\log\frac{Z_{\mathbf w}}{Z_{\mathbf 0}}
+ = E_0(\mathbf w)-E_0(\mathbf 0)=\Delta_{\rm flux}(a,L).
+$$
+The bounded log-multiplicity term vanishes after division by $T_E$.
+The projection is an alternative to the estimators in RTN, whose data
+use $\mathbf k=\mathbf 0$ throughout.
+
+The spatial loop with winding $\mathbf w=(1,1,1)$ includes the spatial
+transition functions in its holonomy. A centre transformation gives a
+sign for each winding through its sheet, so
+$U(\mathbf k)\Phi U(\mathbf k)^{-1}=(-1)^{\mathbf w\cdot\mathbf k}\Phi$.
+For a neutral vacuum $\Omega_0$, $\Phi\Omega_0$ therefore belongs to
+$\mathbf w$. The finite-lattice Wilson transfer kernel at zero temporal
+twist has strictly positive weights. The magnetic twist can be
+represented by signs on spatial plaquettes, and integrating over
+temporal links preserves strict positivity. The unique positive ground
+vector is invariant under the positivity-preserving centre
+transformations, so it is neutral and $\Delta_{\rm flux}(a,L)>0$ in
+the nonempty charged sector. The time-slice autocorrelation of the
+spatially blocked probe at finite periodic time is
+$$
+ G(n)=\frac{\operatorname{Tr}(\mathcal T^{N_t-n}\Phi_2
+                    \mathcal T^n\Phi_2)}{Z(\mathbf 0,\mathbf m)}.
+$$
+Taking $N_t\to\infty$ at fixed separation $n$ projects the outer transfer
+factor onto $\Omega_0$. Inserting eigenstates $|\mathbf w,j\rangle$ of
+the charged sector gives the vacuum correlator
+$$
+ G_\infty(n)=\sum_j|\langle\mathbf w,j|\Phi_2|\Omega_0\rangle|^2
+    e^{-n\tau (E_j(\mathbf w)-E_0(\mathbf 0))/\hbar}.
+$$
+When the correlator has positive weight, the ratio
+$G_\infty(n+1)/G_\infty(n)$ is a positive weighted mean of the one-step
+exponentials. Thus
+$-(\hbar/\tau)\log[G_\infty(n+1)/G_\infty(n)]\ge\Delta_{\rm flux}(a,L)$.
+Factoring out the lowest exponential with positive weight gives equality
+in the long-separation limit if the spectral projection of
+$\Phi_2\Omega_0$ onto the charged ground space is nonzero. If it vanishes,
+the limit detects the lowest energy with weight in that same sector.
+
+RTN estimated $p=\langle N_I\rangle/N_t$ from flips of the sign of a
+spatially averaged winding loop along the Euclidean time slices. Its
+normalized trace is $\pm1$ in the two classical minima. In the dilute
+interpretation, fractional instantons and anti-instantons of charge
+magnitude $1/2$ switch the sign. RTN used spatial blocking and short
+cooling to reduce spurious ultraviolet flips and estimated the instanton
+count by fluctuation subtraction or by separation cuts. Their independent
+correlator estimate used
+$G(n+1)/G(n)$ with $\Phi_2$. This time counts transfer steps along
+a configuration, with a separate Monte Carlo sampling time.
+[RTN preprint, §§1–4 and Eqs. (2), (3), (8), (10)](https://arxiv.org/src/hep-lat/9302007)
+(reading: passages of the arXiv TeX source).
+
+For the dilute lattice flip model let $p_0$ be the probability of a
+flip on each independent link, $0<p_0<1/2$. The sign product over $n$
+links is the product of the link signs, each with mean $q=1-2p_0$.
+Periodicity conditions the full product of $N_t$ signs to be $+1$.
+Multiplying by its indicator, one half of one plus the full product,
+gives the conditional correlation
+$(q^n+q^{N_t-n})/(1+q^{N_t})$. A specified link flips with conditional
+probability $p_0(1-q^{N_t-1})/(1+q^{N_t})$, since after it flips the
+remaining links must have negative product. In the long-time limit
+$p$ tends to $p_0$ in this model and the sign correlation becomes $q^n$.
+The corresponding energy estimate and its dilute limit are
+$$
+ \Delta_{\rm flip}=-\frac{\hbar}{\tau}\log(1-2p),\qquad
+ 0\le \Delta_{\rm flip}-2\hbar r
+ \le\frac{2\hbar\tau r^2}{1-2p},\qquad r=p/\tau.
+$$
+The bound follows by summing the terms from order two in
+$-\log(1-2p)$, using $1/k\le1/2$ for $k\ge2$. For independent continuous
+Poisson events of rate $r$,
+$\mathbb E[(-1)^{N(t_E)}]=e^{-rt_E}\sum_{k\ge0}(-rt_E)^k/k!=e^{-2rt_E}$.
+This yields RTN's semiclassical $2\hbar\langle\Delta N_I\rangle/\Delta t_E$.
+Equation (8) identifies $1-2p$ with the fitted correlator ratio. The
+identification uses dilute flips and dominance of the charged ground
+contribution, with sufficiently small finite-time effects. The Fourier
+projection requires only the transfer representation and centre
+symmetry above. RTN's dimensionless plot uses
+$\Delta_{\rm flip}L/(\hbar c)=-N_s\log(1-2p)$.
+
+### Ordered limits and the neutral vacuum
+
+1. At fixed $a,L$, first take long Euclidean time as above to isolate
+   $\Delta_{\rm flux}(a,L)$. The fit to a charged correlator additionally
+   needs its charged overlap. The trace projection needs nonempty sectors.
+2. At fixed physical $L$, compare along a matched continuum trajectory
+   $a\to0$, $N_s a=L$, keeping the twist, physical coupling scale and
+   time normalization fixed by the matching prescription. The missing
+   cutoff estimate is convergence of the two ground energies after a
+   common subtraction, or convergence of their physical difference.
+   RTN's comparison across finite lattices tests scaling in its
+   small-volume regime. It gives no uniform error for this limit.
+3. Only after cutoff removal ask for the $L\to\infty$ behaviour. The
+   winding loop extends across the box at each $L$. If the winding flux
+   has the string-tension asymptotic expected in RTN Eq. (1), then
+   $\Delta_{\rm flux}(L)/L\to\sqrt3\,\sigma$, where $\sigma>0$ has units
+   of energy per length. The charged energy then grows with $L$.
+   Controlling this asymptotic is a charged-sector problem. The
+   infinite-volume local-vacuum question requires spectral matching of
+   fixed-support neutral probes. [RTN preprint, §§1 and 4](https://arxiv.org/src/hep-lat/9302007)
+   (reading: passages).
+
+For a local centre-neutral observable $A$, $U(\mathbf k)A U(\mathbf k)^{-1}=A$
+for every $\mathbf k$. Since $U(\mathbf k)\Omega_0=\Omega_0$, the vector
+$A\Omega_0$ is invariant and $P_{\mathbf e} A\Omega_0=0$ for every
+$\mathbf e\ne\mathbf 0$. In particular a centered, renormalized action
+density smeared over a fixed physical region is a candidate neutral
+source. A positive lower bound on its weight in a compact energy
+window, carried through matched weak spectral-measure limits at fixed
+$L$ and then at large $L$, would establish an overlap in the local vacuum
+sector. [Neutral-source overlap criterion](mass-gap-obligations-lattice.md#a-neutral-source-in-the-continuum-limit).
+
+### A finite splitting, a common lower bound and an action floor
+
+**One Hamiltonian.** $D>0$ for a well with $(\delta,J)\ne(0,0)$.
+RTN estimates $\Delta_{\rm flux}$ at small fixed boxes. Both statements
+concern specified spectral differences at a supplied $\hbar$. In the
+full finite-box gauge space admitting all centre characters, a lowest
+charged eigenvector is orthogonal to the vacuum, so the full finite-box
+gap is at most $\Delta_{\rm flux}$. This variational bound uses a trial
+vector outside the neutral local vacuum sector.
+
+**A common physical lower bound.** In a matched continuum vacuum
+representation with $H\ge0$ in energy units and
+$\ker H=\mathbb C\Omega$, a full gap $\Delta\ge E_->0$ is equivalent to
+$$
+ \|\mathbf 1_{(0,E_-)}(H)v\|^2=0\quad(v\in\mathcal D),\qquad
+ \overline{\operatorname{span}\mathcal D}=\Omega^\perp .
+$$
+Indeed, the bounded spectral projection then vanishes on the closed
+span, and the vacuum is the entire zero-energy subspace. Conversely,
+the spectral theorem for a gap $\Delta\ge E_-$ gives this identity
+on the whole vacuum complement. A sufficient regulator estimate is
+support in $[E_-,\infty)$ for the matched centered measures of a dense
+family, with the same physical $E_-$ for all sufficiently large volumes
+and then all sufficiently small cutoffs at each volume. Weak convergence
+in that order preserves the support bound. Both the common estimate and
+the matching remain open for the target continuum gauge theory.
+[Spectral transfer to a selected Wilson vacuum](mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+
+For an exact check on uniformity at fixed $\hbar>0$, put a symmetric
+barrier $B\mathbf 1_{[-d,d]}$ between two wells of width $w>0$ with
+Dirichlet walls at $\pm(d+w)$, where $d>0$. The Schrödinger kinetic
+coefficient is $\alpha=\hbar^2/(2m)$ for particle mass $m>0$.
+The first Dirichlet sine mode on each well, extended by zero, gives a
+pair spanning a form subspace with Rayleigh quotient
+$E_D=\alpha\pi^2/w^2$. Min–max gives $E_0(B)\le E_1(B)\le E_D$.
+At each finite $B\ge0$ the bounded real potential on the finite interval
+gives a discrete spectrum with simple eigenvalues by the separated
+Dirichlet conditions. Thus $\Delta_B=E_1(B)-E_0(B)>0$.
+
+The normalized ground functions $u_B$ satisfy
+$\alpha\|u'_B\|^2\le E_D$ and
+$\int_{-d}^{d}|u_B|^2\le E_D/B$ for $B>0$. Take a sequence $B\to\infty$
+attaining the lower limit of $E_0(B)$. On a subsequence the functions
+converge weakly in $H^1_0$ and strongly in $L^2$. Their limit $u$ has norm
+one, vanishes on the barrier and has Dirichlet traces on the two well
+intervals. Weak lower semicontinuity and the first Dirichlet eigenvalue
+on each well give $\liminf_{B\to\infty}E_0(B)\ge\alpha\|u'\|^2\ge E_D$.
+Consequently $0<\Delta_B\le E_D-E_0(B)\to0$. The argument uses fixed
+geometry and fixed action even as the barrier becomes impenetrable.
+
+**A floor on admissible action.** Such a floor is an infimum over
+preparations, $\inf_{p\in\mathcal P}s(p)>0$, for a specified admissible
+class $\mathcal P$ and action parameter $s(p)$. Already at fixed finite
+$B$ the Dirichlet example yields a positive splitting for every supplied
+$s>0$ replacing $\hbar$. Also
+$\Delta_B(s)\le\pi^2 s^2/(2mw^2)$. If these trials are admissible for all
+$s>0$, the action infimum is zero. For this specific family a lower
+bound $\Delta_B(s)\ge E_-$ imposed on *every* admissible trial would
+give $s\ge w\sqrt{2mE_-}/\pi$. A common spectral bound along a regulator
+sequence at one supplied $\hbar$ supplies no such premise across
+preparations. A physical action floor needs an independent admissibility
+condition excluding sequences with $s\to0$.
+
 ## 5. Consequence for STATE
 
 The explicit one-loop input is a periodic bounded $U$ with central
@@ -321,4 +617,7 @@ $SU(3)$ matrix control, cutoff removal and physical spectral transport
 remain separate. The centre-odd variational bound additionally shows why
 the global benchmark gap differs from a local matrix spacing; H3 must
 specify its centre sector. The abelian comparison alone proves no
-nonabelian continuum gap.
+nonabelian continuum gap. The twisted-box comparison identifies the
+neutral overlap and common support estimates required for physical
+spectral transfer. The admissible action floor remains a question about
+preparation dynamics.
