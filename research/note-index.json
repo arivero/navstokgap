@@ -3574,13 +3574,13 @@
     {
       "path": "notes/newton-neighbouring-motions.md",
       "title": "Newton's force comparison and the renormalization of a trajectory",
-      "summary": "Two ellipses converging to one moving circle realize the known uniform-phase oscillator mean exactly. For one common change of isotropic linear stiffness, the sharp worst excess-energy error is (b-1)e and tends to zero at the circle. The nonlinear Kepler bound takes a maximum over the whole radial orbit. Full transfer maps compose under refinement, while two kick–drift steps leave the one-stiffness family.",
+      "summary": "The sharp common-drive excess error is (b-1)e for isotropic Hooke ellipses and vanishes at the circle. Sharp-J radial Jacobi transfer distinguishes decimation from source doubling. Exact Gaussian elimination at a supplied action preserves the normalized trace, and rescaling one launch variation leaves the conjugate-point data with arbitrarily small Wronskian.",
       "thematic_area": "Newton/action",
       "strongest_result": "At fixed J the two prescribed launches realize the known oscillator mean-energy bound for every common linear isotropic drive. The least worst error (b-1)e is attained smoothly. The nonlinear Kepler argument is a phase-volume bound on the whole radial orbit.",
       "status": "result",
-      "proof_status": "written classical comparison and blocking proofs, internally checked",
+      "proof_status": "original comparison and blocking internally checked, written Jacobi and determinant proofs",
       "retrieval_priority": 3,
-      "current_relevance": "Tests the extra physical demand on a pair of nascent motions and states when a discretization gives an exact or asymptotic scale law.",
+      "current_relevance": "The Wronskian rescaling and normalized elimination test what a trajectory refinement can select at sharp J.",
       "relations": [
         {
           "type": "continues",
@@ -3601,6 +3601,11 @@
           "type": "continues",
           "target": "notes/refinement-composition-and-limit.md",
           "reason": "Identifies the fixed transfer of a convergent scheme and tests closure on time grids, momentum grids and one bare stiffness."
+        },
+        {
+          "type": "uses",
+          "target": "notes/balaban-newton-time-blocking.md",
+          "reason": "Compares the exact-cell radial Jacobi determinant with the trapezoidal Newton determinant."
         }
       ],
       "surprising": false,
@@ -3618,13 +3623,18 @@
         "point insertion",
         "physical momentum grid",
         "transfer fixed point",
-        "one-coupling closure"
+        "one-coupling closure",
+        "radial Jacobi field",
+        "fixed-orbit decimation",
+        "Gaussian midpoint elimination",
+        "Wronskian rescaling",
+        "Kepler Dirichlet index"
       ],
       "role": "result,live",
       "value": "known-core,two-phase-witness",
-      "limitations": "The sharp two-launch theorem uses an isotropic harmonic drive and freely chosen finite duration. The Kepler bound is over all phases. A general transfer fixed point assumes local uniform convergence on refinements. Exact reduction can require more state variables or couplings. The mechanical mismatch vanishes at the circle and supplies no universal phase action.",
+      "limitations": "The sharp two-launch theorem uses an isotropic harmonic drive and freely chosen duration. The Kepler bound is over all phases. A general transfer fixed point assumes local uniform convergence. The midpoint integral uses a supplied action and heat-kernel normalization. The Kepler index comparison is for smooth arcs without wall contacts. Mechanical action selection needs a restriction on launch variations or their measure.",
       "content_coverage": "The November referees checked the two-ellipse construction, joint polygon error, sharp common linear drive, Kepler sublevel bound, decimation and momentum-grid time. Robnik–Romanovski’s mean inequality and Allahverdyan–Nieuwenhuizen’s volume argument were checked in the cited papers.",
-      "completed_work": "Identified the two prescribed witnesses and the scope of the nonlinear Kepler comparison."
+      "completed_work": "Computed exact radial Jacobi blocking and tested Wronskian normalization."
     },
     {
       "path": "notes/newton-nonlinear-time-cell.md",
@@ -4855,13 +4865,13 @@
     {
       "path": "notes/thermal-action-central-force.md",
       "title": "A thermal action scale from Newton's central-force limit",
-      "summary": "At sharp positive angular momentum the quarter-period work identity forces the Newtonian oscillator energy marginal. Its entropy loss is k_B log 2. For every fixed regular canonical trial a=J/k>0 the loss tends to zero on cooling. Within this comparison Nernst is equivalent to a>0. A common two-temperature response separated from the classical value bounds a. In a fixed Kepler annulus two short strength changes force the Boltzmann radial marginal and its conditional mean square speed.",
+      "summary": "Work rigidity forces the sharp-J classical oscillator and confined Kepler marginals. A shared finite-temperature work response bounds canonical a. A Gibbs exchange cycle admits unequal positive actions, while reciprocal force derivations equate them. The Maxwell trace rate closes with volume, leaving an SU(3) long-wavelength form estimate and spectral transfer open.",
       "thematic_area": "Newton/action",
       "strongest_result": "The oscillator energy law follows even for a singular stationary ensemble. For the confined Kepler source, two different tilts force the conditional radial kinetic moment and hence the radius marginal. A quantitative action floor also requires the same finite-temperature work data across trials.",
       "status": "result",
-      "proof_status": "written conditional proofs, original oscillator and confined-Kepler equations internally checked",
+      "proof_status": "original oscillator and confined-Kepler equations internally checked, written exchange and trace proofs",
       "retrieval_priority": 3,
-      "current_relevance": "Newtonian refinement leaves the rotating-sector thermal premise open. Each trial J/k satisfies Nernst separately, even as k increases without bound.",
+      "current_relevance": "The sharp-J heat premise and a shared response across bodies require physical justification. The photon ratio tests the limiting order of a thermal gap diagnostic.",
       "relations": [
         {
           "type": "uses",
@@ -4882,6 +4892,21 @@
           "type": "uses",
           "target": "notes/dirichlet-wall-impulse.md",
           "reason": "Elastic and Dirichlet boundary conditions specify the two annular models."
+        },
+        {
+          "type": "uses",
+          "target": "notes/newton-neighbouring-motions.md",
+          "reason": "Exact Jacobi blocking yields the normalized Gaussian trace of the sharp-J harmonic ladder."
+        },
+        {
+          "type": "uses",
+          "target": "notes/rotation-composition-universality.md",
+          "reason": "A reciprocal mixed force on the constituent product algebra equates the actions."
+        },
+        {
+          "type": "uses",
+          "target": "notes/mass-gap-obligations-lattice.md",
+          "reason": "Fixes the physical Hamiltonian, energy units and volume-before-cutoff order for the SU(3) trace comparison."
         }
       ],
       "surprising": false,
@@ -4898,13 +4923,18 @@
         "two-temperature free energy difference",
         "Dirichlet annulus bound",
         "zero angular momentum countermodel",
-        "fixed ruler and clock"
+        "fixed ruler and clock",
+        "Liouville entropy bit",
+        "two-body exchange cycle",
+        "Salcedo unequal positive actions",
+        "Maxwell purity ratio",
+        "non-Abelian long-wavelength form"
       ],
       "role": "result,live",
       "value": "known-core,classical-converse",
-      "limitations": "Sharp positive angular momentum, thermal equilibrium within the sector, full mechanical source work, and the Nernst entropy-difference premise are essential. The inverse-square calculation uses two fixed walls. The thermodynamic crossover also uses harmonic virial scaling and classical thermal correspondence. A zero-angular-momentum classical mixture and independent bodies with different action scales delimit the conclusions.",
-      "content_coverage": "Both November referees checked the oscillator and Kepler calculations through (11), including the zero-angular-momentum exception and finite-temperature examples. The entropy derivative is now explicit. The prior work and source passages are identified in the note.",
-      "completed_work": "Separated the fixed-sector Nernst equivalence from the two source-work converses."
+      "limitations": "The converses require sharp positive J, stationarity and the full-work identity. Kepler uses fixed walls and finite mean kinetic energy. Action exclusion adds Nernst and a quantitative floor needs shared finite-temperature work data. The exchange countermodel controls energy and clock jointly and does not prescribe a reciprocal position force. The J=0 mixture has gapless positive energies. The non-Abelian estimate and transfer to a continuum physical spectrum remain open.",
+      "content_coverage": "Both November referees checked the oscillator and Kepler calculations through (11), including the zero-angular-momentum exception and finite-temperature examples. The mixing preprints were read in full for the extension. Historical claims have dated passages and reading labels.",
+      "completed_work": "Computed the entropy comparison, unequal-action cycle and Maxwell trace control."
     },
     {
       "title": "Topology, size stabilization and action normalization",

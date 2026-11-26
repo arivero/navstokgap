@@ -104,7 +104,11 @@ orbits coalesce. For a convergent one-step discretization the classical
 evolution is a fixed point of blocking on the space of transfer maps. We
 give the scale law for time decimation and insertion of one point, an
 exact blocking rule on a physical momentum grid, and a convergent scheme
-whose single bare coupling fails to close after one block.</p>
+whose single bare coupling fails to close after one block. The
+sharp-<span class="math inline">\(J\)</span> radial Jacobi field also
+gives an exact Gaussian elimination. Its endpoint factor is the same
+determinant data that enter the oscillator’s thermal trace with a
+supplied action.</p>
 <h2 id="what-the-revision-asks-of-two-motions">What the revision asks of
 two motions</h2>
 <p>Book I, Lemma X of the London <em>Principia</em> (1687) specifies a
@@ -165,9 +169,9 @@ approach the same timed circle of radius <span
 class="math inline">\(\sqrt{J/(m\omega)}\)</span>. Both have energy
 <span class="math inline">\(E\)</span>, circular minimum <span
 class="math inline">\(E_c=\omega J\)</span>, and radial action <span
-class="math inline">\(I_r=(2\pi)^{-1}\oint p_r\,dr\)</span>. The
-classical action formula at fixed <span class="math inline">\(J\)</span>
-gives</p>
+class="math inline">\(I_r=(2\pi)^{-1}\oint
+p_r\,dr\)</span>. The classical action formula at fixed <span
+class="math inline">\(J\)</span> gives</p>
 <p><span class="math display">\[
 e=E-E_c=\tfrac12m\omega^2d^2,\qquad
 I_r=\frac{e}{2\omega}=\frac{m\omega
@@ -443,10 +447,11 @@ transfer itself.</p>
 <p><strong>Inserting one point and changing the reference
 interval.</strong> Suppose <span class="math inline">\(0&lt;\omega
 h&lt;\pi\)</span>. Given the two endpoints, the unique intermediate
-position at time <span class="math inline">\(a h\)</span>, <span
-class="math inline">\(0&lt;a&lt;1\)</span>, is</p>
+position at time <span class="math inline">\(\alpha h\)</span>, <span
+class="math inline">\(0&lt;\alpha&lt;1\)</span>, is</p>
 <p><span class="math display">\[
-q(ah)=\frac{\sin((1-a)\omega h)\,q(0)+\sin(a\omega h)\,q(h)}
+q(\alpha h)=\frac{\sin((1-\alpha)\omega h)\,q(0)+\sin(\alpha\omega
+h)\,q(h)}
                  {\sin(\omega
 h)}.                                  \tag{8}
 \]</span></p>
@@ -463,9 +468,9 @@ c)\sqrt{1-c^2}.                         \tag{9}
 \]</span></p>
 <p>The invariant is <span
 class="math inline">\(\arccos(c(h))/h=\omega\)</span>. Inserting one
-point uses <span class="math inline">\(\Sigma_a(c)\)</span> and <span
-class="math inline">\(\Sigma_{1-a}(c)\)</span> for the two new
-coefficients. One has <span
+point uses <span class="math inline">\(\Sigma_\alpha(c)\)</span> and
+<span class="math inline">\(\Sigma_{1-\alpha}(c)\)</span> for the two
+new coefficients. One has <span
 class="math inline">\(\Sigma_s\Sigma_v=\Sigma_{sv}\)</span> wherever the
 initial, intermediate and final angles lie in <span
 class="math inline">\((0,\pi)\)</span>. On that branch <span
@@ -481,6 +486,220 @@ href="https://arxiv.org/pdf/1101.4775">Bahr, Dittrich and Steinhaus,
 §3</a> (harmonic refinement passage) and <a
 href="https://arxiv.org/pdf/quant-ph/9803035">Rivero, 1998, equations
 (5)–(10)</a> (passages on scale control and insertion).</p>
+<h2 id="the-radial-jacobi-field-and-one-exact-elimination">The radial
+Jacobi field and one exact elimination</h2>
+<p>At sharp <span class="math inline">\(J&gt;0\)</span> the reduced
+potential is <span
+class="math inline">\(U_omega(r)=J^2/(2mr^2)+m\omega^2r^2/2\)</span>. At
+the circle <span class="math inline">\(R^2=J/(m\omega)\)</span>, its
+first derivative vanishes and <span
+class="math inline">\(U_omega&#39;&#39;(R)=3J^2/(mR^4)+m\omega^2=4m\omega^2\)</span>.
+Thus a radial variation <span class="math inline">\(\xi\)</span> at
+fixed <span class="math inline">\(J\)</span> obeys <span
+class="math inline">\(\ddot\xi=-\nu^2\xi\)</span>, where <span
+class="math inline">\(\nu=2\omega\)</span>. For example, set <span
+class="math inline">\(A=Re^s\)</span>, <span
+class="math inline">\(B=Re^{-s}\)</span> in the ellipses above. Then
+<span class="math inline">\(r_s^2(t)=R^2(\cosh 2s+\sinh 2s\cos(2\omega
+t))\)</span> and <span class="math inline">\(\partial_s
+r_s|_{s=0}=R\cos(\nu t)\)</span>. Varying the initial radial velocity at
+the circle gives the unit-velocity solution <span
+class="math inline">\(Y_\nu^R(t)=\sin(\nu t)/\nu\)</span>. Write <span
+class="math inline">\(C_\nu^R=(Y_\nu^R)&#39;=\cos(\nu t)\)</span>. The
+fixed-clock transfer of <span
+class="math inline">\((\xi,m\dot\xi)\)</span> is</p>
+<p><span class="math display">\[
+M_\nu^R(t)=\begin{pmatrix}
+C_\nu^R(t)&amp;Y_\nu^R(t)/m\\
+-m\nu^2Y_\nu^R(t)&amp;C_\nu^R(t)
+\end{pmatrix}.
+\]</span></p>
+<p>The transfer squared gives <span
+class="math inline">\(C_\nu^R(2h)=2C_\nu^R(h)^2-1\)</span> and <span
+class="math inline">\(Y_\nu^R(2h)=2C_\nu^R(h)Y_\nu^R(h)\)</span>. The
+sampled field obeys (7) with radial frequency <span
+class="math inline">\(\nu\)</span>. Decimation at fixed <span
+class="math inline">\(\omega\)</span> retains this field at its even
+samples and preserves the original <span
+class="math inline">\(I_r\)</span>. Doubling the source frequency at the
+same mesh gives <span
+class="math inline">\(C_{2\nu}^R(h)=C_\nu^R(2h)\)</span> but <span
+class="math inline">\(Y_{2\nu}^R(h)=Y_\nu^R(2h)/2\)</span>. It changes
+the physical transfer, including the response to the same initial
+momentum. When the <em>source comparison</em> holds <span
+class="math inline">\(J,e\)</span> fixed, the radial action halves as in
+(1). The identity for <span class="math inline">\(C\)</span> alone
+specifies neither a source drive nor a measure on initial states.</p>
+<p><strong>Endpoint determinant.</strong> For one exact quadratic cell
+use either the real-time field <span
+class="math inline">\(Y=Y_\nu^R\)</span> or the Euclidean field <span
+class="math inline">\(Y=Y_\nu^E=\sinh(\nu t)/\nu\)</span>, <span
+class="math inline">\(C=Y&#39;\)</span>. The Euclidean equation is <span
+class="math inline">\(\xi&#39;&#39;=\nu^2\xi\)</span>. For endpoints
+<span class="math inline">\(x,y\)</span> the solution is <span
+class="math inline">\([xY(h-t)+yY(t)]/Y(h)\)</span>. The quadratic
+on-shell action is the boundary term <span
+class="math inline">\(m[\xi\xi&#39;]_0^h/2\)</span>, giving</p>
+<p><span class="math display">\[
+S_h(x,y)=\frac{m}{2Y(h)}\{C(h)(x^2+y^2)-2xy\}.
+\]</span></p>
+<p>The mixed endpoint derivative is <span
+class="math inline">\(-m/Y(h)\)</span>. The mixed generating function
+derivative is the determinant data used by Van Vleck in his
+semiclassical correspondence calculation. <a
+href="https://chaosbook.org/library/VanVleck28.pdf">Van Vleck, 1928,
+equation (8)</a> (passage). In the real-time comparison, physical source
+doubling at fixed <span class="math inline">\(h\)</span> doubles its
+magnitude relative to decimation at fixed source, when <span
+class="math inline">\(0&lt;2\nu h&lt;\pi\)</span>. For <span
+class="math inline">\(N\)</span> exact cells of length <span
+class="math inline">\(h\)</span>, the interior Dirichlet Hessian is
+<span class="math inline">\(m/Y(h)\)</span> times the tridiagonal matrix
+with diagonal <span class="math inline">\(2C(h)\)</span> and adjacent
+entries <span class="math inline">\(-1\)</span>. Its dimensionless
+leading minors satisfy <span class="math inline">\(D_0=1\)</span>, <span
+class="math inline">\(D_1=2C(h)\)</span> and <span
+class="math inline">\(D_j=2C(h)D_{j-1}-D_{j-2}\)</span> by expansion
+along the last row. Addition of angles gives <span
+class="math inline">\(D_j=Y((j+1)h)/Y(h)\)</span>. Dividing the full
+determinant by the free Dirichlet determinant yields, at <span
+class="math inline">\(T=Nh\)</span>,</p>
+<p><span class="math display">\[
+\left(\frac{h}{Y(h)}\right)^N\frac{Y(T)}{T}
+\ \longrightarrow\ \frac{Y(T)}{T} .
+\]</span></p>
+<p>Indeed <span class="math inline">\(Y(h)/h=1+O(h^2)\)</span> for fixed
+<span class="math inline">\(\nu\)</span>. This uses exact cells. The
+trapezoidal Newton action uses a different finite-step angle and gives
+the same real-time limit in its noncaustic window. <a
+href="balaban-newton-time-blocking.html#written-controls-galileo-and-the-oscillator">Polygon
+determinant, equations (16)–(18)</a> and <a
+href="https://doi.org/10.1063/1.1703636">Gel’fand and Yaglom, 1960</a>
+(functional determinant antecedent, bibliographic record).</p>
+<p><strong>Midpoint elimination at a supplied action.</strong> In
+Euclidean time put <span
+class="math inline">\(A_h=2mC(h)/Y(h)=2m\nu\coth(\nu h)\)</span>.
+Completing the square in the midpoint <span
+class="math inline">\(z\)</span> gives</p>
+<p><span class="math display">\[
+S_h(x,z)+S_h(z,y)=S_{2h}(x,y)
+     +\frac{A_h}{2}\left(z-\frac{x+y}{2C(h)}\right)^2.
+\]</span></p>
+<p>Here the stationary value follows by using <span
+class="math inline">\(Y(2h)=2Y(h)C(h)\)</span> and <span
+class="math inline">\(C(2h)=2C(h)^2-1\)</span>. For a supplied action
+<span class="math inline">\(a&gt;0\)</span>, temperature in energy units
+<span class="math inline">\(\theta\)</span>, and a fixed reference
+length <span class="math inline">\(\ell_0\)</span>, integration with
+<span class="math inline">\(dz/\ell_0\)</span> gives the midpoint factor
+<span class="math inline">\(\sqrt{2\pi a/A_h}/\ell_0\)</span> and the
+associated increment <span class="math inline">\(-\theta\log(\sqrt{2\pi
+a/A_h}/\ell_0)\)</span> after subtracting the stationary action.
+Subtract the free midpoint increment, which uses <span
+class="math inline">\(A_h^{\rm free}=2m/h\)</span>. The dimensionless
+reference cancels and the remaining increment is</p>
+<p><span class="math display">\[
+\frac{\theta}{2}\log\big((\nu h)\coth(\nu h)\big).
+\]</span></p>
+<p>For <span class="math inline">\(\nu h\ll1\)</span>, division of the
+power series gives <span class="math inline">\((\nu h)\coth(\nu
+h)=1+(\nu h)^2/3+O((\nu h)^4)\)</span>. In dyadic elimination at a fixed
+total Euclidean length, the local factor departs from this short-cell
+regime when the block width first becomes of order <span
+class="math inline">\(1/\nu\)</span>, if the interval contains such a
+block. This local factor uses the stated Gaussian measure. The
+deterministic endpoint problem assigns a single midpoint and supplies no
+entropy bit.</p>
+<p>For the thermal trace the <span
+class="math inline">\(L^2(dx)\)</span> heat kernel has prefactor <span
+class="math inline">\(N_h=\sqrt{m/(2\pi aY(h))}\)</span>. The
+normalization is fixed by the free short-time kernel. In fact <span
+class="math inline">\(K_h=N_he^{-S_h/a}\)</span> satisfies <span
+class="math inline">\(\partial_h K_h=(a/(2m))\partial_y^2 K_h-(m\nu^2
+y^2/(2a))K_h\)</span>, using <span
+class="math inline">\(Y&#39;=C\)</span>, <span
+class="math inline">\(C&#39;=\nu^2Y\)</span>, and <span
+class="math inline">\(C^2-\nu^2Y^2=1\)</span>. The Gaussian integral
+shows <span class="math inline">\(N_h^2\sqrt{2\pi
+a/A_h}=N_{2h}\)</span>. Consequently one elimination leaves the fully
+normalized kernel and its trace at fixed total length unchanged. At
+length <span class="math inline">\(\ell=a/\theta\)</span> the diagonal
+action is <span class="math inline">\(m(C(\ell)-1)x^2/Y(\ell)\)</span>.
+Its Gaussian integral gives the trace <span
+class="math inline">\([2(C(\ell)-1)]^{-1/2}\)</span>, or <span
+class="math inline">\([2\sinh(\nu\ell/2)]^{-1}\)</span>. Equivalently
+the Euclidean transfer has determinant one and trace <span
+class="math inline">\(2C(\ell)\)</span>, so <span
+class="math inline">\(\det(M_\nu^E(\ell)-1)=-4\sinh^2(\nu\ell/2)\)</span>.
+This is the trace of a one-dimensional harmonic operator of spacing
+<span class="math inline">\(a\nu\)</span>. Adding the circular energy
+gives the exact sharp-<span class="math inline">\(J\)</span> ladder
+trace in the <a
+href="thermal-action-central-force.html#entropy-of-the-three-oscillator-comparisons">thermal
+comparison</a>. The harmonic trace representation uses equality of
+spectra. Its Gaussian coordinate is an auxiliary coordinate for this
+trace.</p>
+<h3 id="what-the-jacobi-data-can-normalize">What the Jacobi data can
+normalize</h3>
+<p>For two length-valued variations, <span
+class="math inline">\(mW=m(\xi_1\dot\xi_2-\dot\xi_1\xi_2)\)</span> is
+their symplectic pairing with units of action. Its derivative is <span
+class="math inline">\(m(\xi_1\ddot\xi_2-\ddot\xi_1\xi_2)=0\)</span>.
+Reparameterizing one initial family by <span
+class="math inline">\(s\mapsto\lambda s\)</span>, <span
+class="math inline">\(\lambda&gt;0\)</span>, realizes <span
+class="math inline">\(\lambda\xi_1\)</span> in the same fixed-<span
+class="math inline">\(J\)</span> dynamics and multiplies <span
+class="math inline">\(mW\)</span> by <span
+class="math inline">\(\lambda\)</span>. It preserves all zeros of the
+field and the endpoint singularities. Even a nonzero pairing of two
+independent germs therefore has infimum zero over their admitted
+normalizations. Setting a unit initial slope for the determinant uses
+chosen launch data. A mechanical lower bound would require an
+independently justified restriction on the two launch variations or
+their measure that excludes this rescaling.</p>
+<p>This conclusion also survives a conjugate-point count. For a smooth
+Kepler arc inside the annulus, without wall contacts, write <span
+class="math inline">\(b=\sup_t |U_\mu&#39;&#39;(r(t))|/m\)</span>. In
+the Dirichlet second variation <span
+class="math inline">\(m\int(\dot\xi^2-(U_\mu&#39;&#39;/m)\xi^2)\,dt\)</span>,
+variations zero at both ends of a cell of width <span
+class="math inline">\(h\)</span> have quadratic form bounded below by
+<span class="math inline">\(m(1-bh^2/\pi^2)\int\dot\xi^2\,dt\)</span> by
+the Dirichlet Poincaré inequality. Choose every cell with <span
+class="math inline">\(bh^2&lt;\pi^2\)</span>. A Jacobi solution with
+given endpoint values then exists uniquely on each cell: otherwise the
+unit-slope solution vanishes at both endpoints and contradicts the
+positive form by integration by parts. Decompose a full variation into
+these interpolated Jacobi fields and a remainder zero at every vertex.
+The mixed term vanishes by the field equation and the zero endpoint
+values of the remainder. The remainder form is positive, so the full
+Dirichlet index and nullity equal those of the finite quadratic form on
+the retained vertices for every such refinement. On the circle the first
+positive zero is <span class="math inline">\(\pi/\nu_\mu\)</span>. For a
+Kepler arc with wall contacts this argument would need the reflected
+second-variation boundary form and separate control near grazing. The
+index obtained on smooth arcs is invariant under the field
+rescaling.</p>
+<p>For an inward acceleration of magnitude <span
+class="math inline">\(f(r)\)</span>, the circular relation is <span
+class="math inline">\(f(R)=R\Omega^2\)</span>, where <span
+class="math inline">\(\Omega=J/(mR^2)\)</span>. The effective potential
+has curvature <span
+class="math inline">\(m(3\Omega^2+f&#39;(R))\)</span>. If <span
+class="math inline">\(f(r)\propto r^{n-3}\)</span> with <span
+class="math inline">\(n&gt;0\)</span>, this gives <span
+class="math inline">\(\nu^2=n\Omega^2\)</span>. In the near-circular
+limit, upper to lower apsis takes time <span
+class="math inline">\(\pi/\nu\)</span> and accumulates angle <span
+class="math inline">\(\pi\Omega/\nu\)</span>. This is the modern radial
+form of Newton’s apsidal ratio. In particular, <span
+class="math inline">\(\nu=2\Omega\)</span> for a linear force and <span
+class="math inline">\(\nu=\Omega\)</span> for inverse square. <a
+href="https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par353">Proposition
+XLV, Cambridge 1713, Example 2</a> (passage) and <a
+href="https://github.com/arivero/navstokgap/blob/main/docs/Newton_Principia_Motte1846.md">edition
+companion</a>.</p>
 <h2
 id="how-generally-does-a-discretization-define-a-renormalization-flow">How
 generally does a discretization define a renormalization flow?</h2>
@@ -625,14 +844,9 @@ to zero. In the thermal comparison the work identity fixes the classical
 entropy loss. At sharp <span class="math inline">\(J&gt;0\)</span>,
 Nernst holds for each fixed positive canonical trial and fails for the
 Newtonian law. Its physical justification must come from outside these
-two families. Planck’s December 1900 paper introduced the energy element
-<span class="math inline">\(h_P\nu\)</span>, with <span
-class="math inline">\(\nu\)</span> in cycles per unit time, when
-counting distributions of energy among resonators in equilibrium. <a
-href="https://arivero.github.io/navstokgap/notes/thermal-action-central-force.html#what-a-quarter-period-change-forces-on-every-newtonian-law">Thermal
-central-force proof</a> and <a
-href="https://www.ub.edu/hcub/hfq/sites/default/files/planck_1900_deduccio%281%29.pdf">Planck,
-1900, pp. 82–83 in translation</a> (passage on energy elements).</p>
+two families. <a
+href="thermal-action-central-force.html#what-a-quarter-period-change-forces-on-every-newtonian-law">Thermal
+central-force proof</a>.</p>
 <p>The mechanical inputs are <span
 class="math inline">\(m,J,\omega,d\)</span>, the timed source profile
 and its duration. The inverse-square comparison adds <span
@@ -642,15 +856,17 @@ class="math inline">\(h\)</span> in seconds. The momentum grid also
 fixes the component energy <span class="math inline">\(E_x\)</span>,
 hence the momentum amplitude <span class="math inline">\(P_*\)</span>,
 and uses cell widths in momentum units. The cut fraction <span
-class="math inline">\(a\)</span> and the scale factors <span
+class="math inline">\(\alpha\)</span> and the scale factors <span
 class="math inline">\(b,\lambda\)</span> and <span
 class="math inline">\(s\)</span> in (9) are dimensionless. The physical
 reduced phase constant <span class="math inline">\(\hbar\)</span>, with
-<span class="math inline">\(h_P=2\pi\hbar\)</span>, never enters. Even
-at fixed dimensionful reference <span class="math inline">\(J\)</span>
-the entire construction admits classical dynamics with zero phase scale.
-An exclusion from the trajectory limit would require another principle
-about which comparisons the mechanics must realize.</p>
+<span class="math inline">\(h_P=2\pi\hbar\)</span>, enters the Gaussian
+comparison only if the supplied <span class="math inline">\(a\)</span>
+is identified with it. The fixed-orbit Jacobi calculation and its
+refinement-stable index admit zero phase scale. Excluding it from the
+trajectory limit would require a physical restriction on the
+normalization of admitted neighbouring trajectories or their
+measure.</p>
 
 </main>
 <footer class="site"><div class="wrap">

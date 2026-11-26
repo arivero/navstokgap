@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-11-24. New research is mathematical physics. The
+Updated 2026-11-26. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -56,16 +56,22 @@ excitation $e$ on increasing the frequency by $b>1$. For a common change
 of the isotropic linear force's strength the sharp worst error is
 $(b-1)e$. It vanishes at the circle.
 [Neighbouring motions and trajectory renormalization](../notes/newton-neighbouring-motions.md).
-What additional mechanical requirement excludes zero phase scale, and
-can interactions fix a common $\hbar$ across bodies?
-[Action scales](../notes/action-unit-dimensional-selection.md) and
-[quantum lift](../notes/lipschitz-certificate-quantum-lift.md).
+The [Jacobi comparison](../notes/newton-neighbouring-motions.md#what-the-jacobi-data-can-normalize)
+leaves a launch-normalization premise open. In the
+[two-body test](../notes/thermal-action-central-force.md#two-interacting-oscillators-and-a-common-action),
+equilibrium and cyclic work allow unequal actions with the specified
+exchange. A reciprocal force derivation equates the constants. A shared
+positive physical $\hbar$ remains open.
 
 ## Four-dimensional Yang–Mills
 
 The goal is continuum pure $SU(3)$ on $\mathbb R^4$ with a finite positive
 physical spectral gap. The [pion](../notes/three-continuum-limits.md) is
 a symmetry benchmark.
+
+The [thermal trace test](../notes/thermal-action-central-force.md#the-four-dimensional-trace-test)
+passes for gapless Maxwell. A uniform non-Abelian long-wavelength
+estimate and transfer to the physical continuum vacuum are open.
 
 For gauge theory, retained-barrier weak-strip (112)/(116) and quadratic
 source test (177) leave nonlinear (113), physical recoupling, $SU(3)$

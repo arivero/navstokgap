@@ -30,8 +30,9 @@ then invokes the uniqueness of the tangent orbit under the same force.
 In the following lines Newton thanks Cotes for corrections to two
 theorems in *De Quadratura*. The letter documents Newton's own request
 for the change during preparation of the second edition. [Edleston,
-Letter III, printed pp. 4–5](https://www.mercaba.es/britania/cartas_I_de_newton.pdf#page=131)
-(letter passage) and [Cambridge correspondence, letter 766](https://doi.org/10.1017/9781108642453.007)
+Letter III, printed pp. 4–5](Edleston1850_NewtonCotes_LetterIII.pdf)
+(facsimile), [Letter III transcription](Edleston1850_NewtonCotes_LetterIII.md#printed-page-5)
+(full letter) and [Cambridge correspondence, letter 766](https://doi.org/10.1017/9781108642453.007)
 (catalog entry).
 
 - **London, 1687.** Corollary 1 states the inverse-square conic
@@ -39,8 +40,10 @@ Letter III, printed pp. 4–5](https://www.mercaba.es/britania/cartas_I_de_newto
   end of Corollary 2 Newton excepts straight descent to the centre.
   [Book I, XIII.1–2, paragraphs 109–110](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00077#par109).
 - **Cambridge, 1713.** The curvature and tangency argument now follows
-  the earlier conclusion. The final sentence names the centripetal
-  force. The launch speed was specified earlier in the corollary.
+  the earlier conclusion. Compared with Edleston's letter text, the
+  print changes both instances of *et* to ampersands, changes case
+  and punctuation, and adds *centripeta* after *eadem vi*. The
+  launch speed was specified earlier in the corollary.
   Corollary 2 retains the rectilinear exception. [Book I, XIII.1–2,
   paragraphs 140–141](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par140).
 - **London, 1726.** Newton expressly couples the speed with the force
@@ -49,9 +52,11 @@ Letter III, printed pp. 4–5](https://www.mercaba.es/britania/cartas_I_de_newto
   wording. [Book I, XIII.1–2, paragraphs 130–131](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00087#par130)
   and [held English text, p. 120](Newton_Principia_Motte1846.html#Page_120).
 
-Checked these diplomatic passages, the held English paragraph and the
-text of Edleston's 1850 letter edition on 18 November 2026. In Book I,
-Section XII, Newton separately treats the attraction of spherical shells
+The diplomatic passages and the held English paragraph were checked
+on 18 November 2026. The Latin comparison was checked against the
+archived print of Edleston on 26 November 2026. Any inference about
+the cause of delays in printing requires separate correspondence and
+chronology. In Book I, Section XII, Newton separately treats the attraction of spherical shells
 and the interior and exterior of balls. These results determine the
 radial force of a given nonnegative spherical source. [1713, Propositions
 LXX–LXXIV](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par469)
@@ -66,3 +71,25 @@ stationary ensemble is a modern construction. [Cambridge, 1713,
 Proposition XXXI, paragraph 286](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par286)
 and [Motte–Chittenden, 1846, printed p. 156](Newton_Principia_Motte1846.html#i_156)
 (proposition statements).
+
+## Near-circular apsides in Proposition XLV
+
+The Cambridge 1713 edition, Book I, Proposition XLV, Problem XXXI,
+Example 2, writes inward force proportional to $A^{n-3}$ for
+distance $A$. The angle from upper to lower apsis in the limit
+of a circle is $180^\circ/\sqrt n$ in the oscillatory case $n>0$.
+Newton gives $n=4$ and $90^\circ$ for a linear force, and $n=2$
+and $127^\circ16'45''$ for a force inverse in the distance. The
+inverse-square exponent gives $n=1$ and $180^\circ$.
+The diplomatic text supplies the formulas missing from the held
+English HTML extraction. [Cambridge, 1713, printed pp. 127–128,
+Example 2](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par353)
+and [Motte–Chittenden, 1846, printed p. 178](Newton_Principia_Motte1846.html#Page_178)
+(passages).
+
+In modern radial variational notation the circular angular frequency
+is $\Omega$ and the radial frequency $\nu$ satisfies
+$\nu/\Omega=\sqrt n$. This is the ratio of the two frequencies
+deduced from the angle accumulated in half a radial period. It is
+the historical antecedent for the frequency comparison used in
+the [thermal note](../notes/thermal-action-central-force.md#entropy-of-the-three-oscillator-comparisons).
