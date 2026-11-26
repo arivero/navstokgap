@@ -286,8 +286,9 @@ class="math display">\[\int\Big[\frac{\hbar^2}{2m}|\partial_y\psi|^2+\frac{g^2}{
 symmetrically with <span class="math inline">\(x\leftrightarrow
 y\)</span>. Writing <span
 class="math inline">\(2q_H(\psi)=\int\frac{\hbar^2}{2m}|\nabla\psi|^2+\{\text{the
-$y$-slice}\} +\{\text{the $x$-slice}\}\)</span> and using the two slice
-bounds gives <span class="math inline">\(2q_H\ge q_K\)</span> on <span
+$y$-slice}\}
++\{\text{the $x$-slice}\}\)</span> and using the two slice bounds gives
+<span class="math inline">\(2q_H\ge q_K\)</span> on <span
 class="math inline">\(C_0^\infty\)</span>, which is Simon’s display (5)
 with the constants restored. The inequality extends to the form domain
 of <span class="math inline">\(H\)</span> by density and shows <span
@@ -308,11 +309,11 @@ class="math inline">\(L^2\)</span>; thus <span
 class="math inline">\((K+1)^{-1/2}\)</span> and <span
 class="math inline">\((K+1)^{-1}\)</span> are compact (this is the case
 needed of Reed–Simon IV, Theorem XIII.67). Here <span
-class="math inline">\(W=\frac{\hbar g}{2\sqrt m}(|x|+|y|) \ge\frac{\hbar
-g}{2\sqrt m}\sqrt{x^2+y^2}\)</span>. Since <span
-class="math inline">\(\mu_n(H)\ge\tfrac12\mu_n(K) \to\infty\)</span>,
-<span class="math inline">\(H\)</span> has compact resolvent as well
-(Reed–Simon IV, Theorem XIII.16).</p>
+class="math inline">\(W=\frac{\hbar g}{2\sqrt m}(|x|+|y|)
+\ge\frac{\hbar g}{2\sqrt m}\sqrt{x^2+y^2}\)</span>. Since <span
+class="math inline">\(\mu_n(H)\ge\tfrac12\mu_n(K)
+\to\infty\)</span>, <span class="math inline">\(H\)</span> has compact
+resolvent as well (Reed–Simon IV, Theorem XIII.16).</p>
 <p><strong>Simplicity.</strong> The Feynman–Kac formula <span
 class="math inline">\((e^{-tH/\hbar}\psi)(x)=\mathbb
 E^x[\exp(-\hbar^{-1}\int_0^tV(b_s)ds)\psi(b_t)]\)</span> with <span
@@ -366,17 +367,24 @@ R^{3D}}-g^2\sum_{i&lt;j}\operatorname{tr}[X_i,X_j]^2 ;\]</span> other
 trace or sum conventions multiply <span
 class="math inline">\(g^2\)</span> by a fixed number and every energy by
 its cube root.</p>
-<p><strong>Theorem 6.</strong> For <span
-class="math inline">\(D\ge2\)</span>:</p>
+<p>Write <span class="math inline">\(T_j=-\frac{\hbar^2}{2m}\Delta_{\vec
+x_j}\)</span> and <span class="math inline">\(V_{ij}=\frac{g^2}{2}|\vec
+x_i\times\vec x_j|^2=V_{ji}\)</span>. Take the Friedrichs Hamiltonian
+<span class="math inline">\(H=\sum_j T_j+\sum_{i&lt;j}V_{ij}\)</span>
+from the form on <span class="math inline">\(C_0^\infty(\mathbb
+R^{3D})\)</span>.</p>
+<p><strong>Theorem 6.</strong> Let <span
+class="math inline">\(D\ge2\)</span> be an integer and let <span
+class="math inline">\(m,g,\hbar&gt;0\)</span>.</p>
 <ol type="1">
 <li>For every ordered pair <span class="math inline">\(i\neq j\)</span>,
 as forms, <span class="math inline">\(-\frac{\hbar^2}{2m}\Delta_{\vec
-x_j}+\frac{g^2}{2}|\vec x_i\times\vec x_j|^2 \ \ge\ \frac{\hbar g}{\sqrt
-m}|\vec x_i|\)</span>.</li>
-<li>As forms on <span class="math inline">\(L^2(\mathbb
-R^{3D})\)</span>, <span class="math display">\[H\ \ge\
-\tfrac12\Big[-\frac{\hbar^2}{2m}\Delta_{\mathbb R^{3D}}
-+\frac{\hbar g}{\sqrt m}\sum_{i=1}^D|\vec x_i|\Big].\]</span></li>
+x_j}+\frac{g^2}{2}|\vec x_i\times\vec x_j|^2
+\ \ge\ \frac{\hbar g}{\sqrt m}|\vec x_i|\)</span>.</li>
+<li>As closed forms on <span class="math inline">\(L^2(\mathbb
+R^{3D})\)</span>, <span class="math display">\[H\ \ge\ \tfrac12\sum_j
+T_j
++\frac{\hbar g\sqrt{D-1}}{2\sqrt m}\sum_i|\vec x_i|.\]</span></li>
 <li><span class="math inline">\(H\)</span> has compact resolvent and a
 simple strictly positive ground state; its gap is <span
 class="math inline">\(\Delta=\delta_1^{(D)}\,\hbar^{4/3}g^{2/3}m^{-2/3}&gt;0\)</span>,
@@ -398,52 +406,186 @@ class="math inline">\(V\equiv0\)</span>, and <span
 class="math inline">\(H=-\hbar^2\Delta_{\mathbb R^3}/2m\)</span> has
 spectrum <span class="math inline">\([0,\infty)\)</span>.</li>
 </ol>
-<p><em>Proof.</em> (1) For fixed <span class="math inline">\(\vec
-x_i\neq0\)</span> choose an orthonormal frame of <span
-class="math inline">\(\mathbb R^3_{\vec x_j}\)</span> with third axis
-along <span class="math inline">\(\vec x_i\)</span>. Then <span
+<p><em>Proof.</em> On <span class="math inline">\(C_0^\infty(\mathbb
+R^{3D})\)</span>, for <span class="math inline">\(0&lt;t&lt;1\)</span>
+the forms satisfy <span class="math display">\[
+H=t\sum_jT_j+
+   \sum_{i\ne j}\left(\frac{1-t}{D-1}T_j+\frac12V_{ij}\right).
+\]</span> Each <span class="math inline">\(T_j\)</span> occurs for <span
+class="math inline">\(D-1\)</span> choices of <span
+class="math inline">\(i\)</span> and has total weight <span
+class="math inline">\(t+(D-1)(1-t)/(D-1)=1\)</span>. Each unordered pair
+occurs in both orders, so its potential has weight <span
+class="math inline">\(2\cdot\tfrac12=1\)</span>. At <span
+class="math inline">\(t=\tfrac12\)</span> the identity reads <span
+class="math display">\[
+H=\tfrac12\sum_jT_j+
+   \tfrac12\sum_{i\ne j}\left(\frac{T_j}{D-1}+V_{ij}\right).
+\]</span></p>
+<p>For an ordered pair and positive weights <span
+class="math inline">\(a,b\)</span>, freeze all variables except <span
+class="math inline">\(\vec x_j\)</span>. If <span
+class="math inline">\(\vec x_i\ne0\)</span>, take the third axis of the
+rotated coordinates <span class="math inline">\(u\)</span> along <span
+class="math inline">\(\vec x_i\)</span>. This gives <span
 class="math inline">\(|\vec x_i\times\vec x_j|^2=|\vec
-x_i|^2(u_1^2+u_2^2)\)</span>; drop the kinetic term in <span
-class="math inline">\(u_3\)</span> and apply the oscillator bound in
-<span class="math inline">\(u_1\)</span> and in <span
-class="math inline">\(u_2\)</span> with <span
-class="math inline">\(\nu=g^2|\vec x_i|^2/2\)</span>, each giving <span
-class="math inline">\(\hbar g|\vec x_i|/(2\sqrt m)\)</span>; the
-complement <span class="math inline">\(\vec x_i=0\)</span> is a null
-set. Integrate over the remaining variables. (2) Sum the pair
-inequalities over all <span class="math inline">\(D(D-1)\)</span>
-ordered pairs with weight <span
-class="math inline">\(w=1/(2(D-1))\)</span>: each kinetic term <span
-class="math inline">\(T_j\)</span> appears with total weight <span
-class="math inline">\(w(D-1)=\tfrac12\)</span> and each unordered pair
-potential with weight <span
-class="math inline">\(2w=1/(D-1)\le1\)</span>. Then <span
-class="math inline">\(H=\sum_{i\ne
-j}w(T_j+V_{ij})+\tfrac12\sum_jT_j+(1-\tfrac1{D-1})\sum_{i&lt;j}V_{ij}\)</span>,
-where both remainders are nonnegative forms; dropping the potential
-remainder and using (1) gives (2). (3) The bracket in (2) has <span
-class="math inline">\(W=\frac{\hbar g}{\sqrt m}\sum_i|\vec
-x_i|\ge\frac{\hbar g}{\sqrt m}|x|_{\mathbb R^{3D}}\)</span>, so the
-compact-resolvent, simplicity and scaling steps of Theorem 5 apply
-verbatim with <span class="math inline">\(n=3D\)</span>, <span
-class="math inline">\(k=4\)</span>. (4) <span
-class="math inline">\(U(R)\)</span> is unitary, preserves <span
-class="math inline">\(C_0^\infty\)</span>, commutes with each <span
-class="math inline">\(\Delta_{\vec x_i}\)</span> and preserves <span
-class="math inline">\(|\vec x_i\times\vec x_j|\)</span>; the Haar
-average <span class="math inline">\(\int U(R)\,dR\)</span> is the
-orthogonal projection onto the invariant subspace and commutes with
-<span class="math inline">\((H+1)^{-1}\)</span>, so the restriction is
-self-adjoint with compact resolvent. The strictly positive simple ground
-state <span class="math inline">\(\psi_0\)</span> satisfies <span
-class="math inline">\(U(R)\psi_0=c(R)\psi_0\)</span> with <span
-class="math inline">\(c(R)&gt;0\)</span> and <span
-class="math inline">\(|c(R)|=1\)</span>, hence is invariant, so <span
-class="math inline">\(E_0^{\rm inv}=E_0\)</span> and <span
-class="math inline">\(E_1^{\rm inv}\ge E_1\)</span>. (5) <span
-class="math inline">\(\vec x_i\times\vec x_j=0\)</span> for all pairs
-iff all nonzero vectors are parallel. <span
-class="math inline">\(\square\)</span></p>
+x_i|^2(u_1^2+u_2^2)\)</span>. With effective mass <span
+class="math inline">\(M=m/a\)</span> and frequency <span
+class="math inline">\(\omega=g|\vec x_i|\sqrt{ab/m}\)</span>, the slice
+form for <span class="math inline">\(aT_j+bV_{ij}\)</span> acting on a
+slice <span class="math inline">\(\phi\)</span> is <span
+class="math display">\[
+\frac{\hbar^2}{2M}\|\partial_{u_3}\phi\|^2
++\sum_{\alpha=1}^{2}\int_{\mathbb R^3}
+\left(\frac{\hbar^2}{2M}|\partial_{u_\alpha}\phi|^2+
+       \frac{M\omega^2}{2}u_\alpha^2|\phi|^2\right)\,du.
+\]</span> Here <span class="math inline">\(M\omega^2=bg^2|\vec
+x_i|^2\)</span>. The one-dimensional square identity in Theorem 5 gives
+a lower bound in each transverse direction of <span
+class="math display">\[
+\sqrt{\frac{\hbar^2}{2M}\cdot\frac{M\omega^2}{2}}=\frac{\hbar\omega}{2}
+\]</span> times <span class="math inline">\(\|\phi\|^2\)</span> after
+integrating over the other coordinates. The two directions contribute at
+least <span class="math inline">\(\hbar\omega\|\phi\|^2\)</span>, and
+the longitudinal kinetic term remains nonnegative. When <span
+class="math inline">\(\vec x_i=0\)</span> the potential vanishes and the
+kinetic form is nonnegative in any frame, which gives the same bound
+with <span class="math inline">\(\omega=0\)</span>. Integrating the
+slice inequality over the frozen variables gives <span
+class="math display">\[
+aT_j+bV_{ij}\ \ge\ \hbar g|\vec x_i|\sqrt{ab/m}.
+\]</span> Taking <span class="math inline">\(a=b=1\)</span> gives (1).
+For the half-share identity the bracket has <span
+class="math inline">\(a=1/(D-1)\)</span> and <span
+class="math inline">\(b=1\)</span>, so <span
+class="math inline">\(M=m(D-1)\)</span> and <span
+class="math inline">\(\omega=g|\vec x_i|/\sqrt{m(D-1)}\)</span>. After
+the factor <span class="math inline">\(\tfrac12\)</span> outside the
+bracket, its lower energy contributes for <span
+class="math inline">\(D-1\)</span> choices of <span
+class="math inline">\(j\)</span> at each fixed <span
+class="math inline">\(i\)</span>. This gives the coefficient in (2). For
+<span class="math inline">\(D=2\)</span> the coefficient is the original
+<span class="math inline">\(\hbar g/(2\sqrt m)\)</span>. For <span
+class="math inline">\(D=3\)</span> it is <span
+class="math inline">\(\sqrt2\,\hbar g/(2\sqrt m)\)</span>, which is
+<span class="math inline">\(\sqrt2\)</span> times the original
+coefficient.</p>
+<p>In the general identity <span
+class="math inline">\(a=(1-t)/(D-1)\)</span> and <span
+class="math inline">\(b=\tfrac12\)</span>. The <span
+class="math inline">\(D-1\)</span> choices of <span
+class="math inline">\(j\)</span> per <span
+class="math inline">\(i\)</span> give the comparison operator <span
+class="math display">\[
+K_t=t\sum_jT_j+B_t\sum_i|\vec x_i|,
+\qquad B_t=\hbar g\sqrt{\frac{(D-1)(1-t)}{2m}}.
+\]</span> The derivative and multiplication forms on the core are
+closable, as are their nonnegative sums. Use their Friedrichs closures.
+If <span class="math inline">\(\psi_n\)</span> converges to <span
+class="math inline">\(\psi\)</span> in the form norm of <span
+class="math inline">\(H\)</span>, then <span
+class="math inline">\(q_{K_t}(\psi_n-\psi_k)\le
+q_H(\psi_n-\psi_k)\)</span> makes the same sequence Cauchy in the form
+norm of <span class="math inline">\(K_t\)</span>. Its <span
+class="math inline">\(L^2\)</span> limit is <span
+class="math inline">\(\psi\)</span>, so <span
+class="math inline">\(Q(H)\subset Q(K_t)\)</span> and <span
+class="math inline">\(q_H(\psi)\ge q_{K_t}(\psi)\)</span> by taking
+limits. The pair bound extends by the same argument using the closure of
+<span class="math inline">\(aT_j+bV_{ij}\)</span> and the nonnegative
+multiplication form on its right.</p>
+<p>Put <span class="math inline">\(A_t=t\hbar^2/(2m)\)</span> and use
+the common dilation <span class="math inline">\(\vec x_i=\ell_t\vec
+y_i\)</span> with <span class="math inline">\(\ell_t^3=A_t/B_t\)</span>.
+The kinetic coefficient becomes <span
+class="math inline">\(A_t/\ell_t^2\)</span> and the linear coefficient
+becomes <span class="math inline">\(B_t\ell_t\)</span>. Both equal <span
+class="math inline">\((A_tB_t^2)^{1/3}\)</span>, so the dilated <span
+class="math inline">\(K_t\)</span> is <span class="math display">\[
+s_D(t) E_*\sum_i(-\Delta_{\vec y_i}+|\vec y_i|),
+\qquad
+s_D(t)^3=\frac{A_t B_t^2}{E_*^3}=\frac{t(1-t)(D-1)}4.
+\]</span> The identity <span
+class="math inline">\(t(1-t)=\tfrac14-(t-\tfrac12)^2\)</span> gives the
+unique maximum at <span class="math inline">\(t=\tfrac12\)</span>, with
+<span class="math inline">\(s_D(\tfrac12)^3=(D-1)/16\)</span>. This
+optimizes the common energy multiplier within the retained-share
+allocation above. <a
+href="https://github.com/arivero/navstokgap/issues/6#issuecomment-7143240391">Kinetic-share
+calculation, full-read</a></p>
+<p>For <span class="math inline">\(x=(\vec x_1,\ldots,\vec
+x_D)\)</span>, the potential of <span class="math inline">\(K_t\)</span>
+dominates <span class="math inline">\(B_t|x|\)</span>. Since <span
+class="math inline">\(A_t,B_t&gt;0\)</span>, the unit form ball of <span
+class="math inline">\(K_t\)</span> is bounded in <span
+class="math inline">\(H^1(\mathbb R^{3D})\)</span> and has squared <span
+class="math inline">\(L^2\)</span> mass at most <span
+class="math inline">\((B_tR)^{-1}\)</span> outside <span
+class="math inline">\(|x|\le R\)</span>. Rellich compactness on balls
+and this tail estimate make its form embedding compact. The comparison
+at <span class="math inline">\(t=\tfrac12\)</span> implies the same
+compact embedding for the form of <span
+class="math inline">\(H\)</span>. Thus <span
+class="math inline">\((H+1)^{-1/2}\)</span> and <span
+class="math inline">\((H+1)^{-1}\)</span> are compact, as are the
+corresponding operators for <span class="math inline">\(K_t\)</span>.
+The Feynman–Kac weight is strictly positive along every continuous path
+over a finite time because <span
+class="math inline">\(\sum_{i&lt;j}V_{ij}\)</span> is continuous and
+finite. The Brownian endpoint density is strictly positive on <span
+class="math inline">\(\mathbb R^{3D}\)</span>. Thus <span
+class="math inline">\(e^{-uH/\hbar}\)</span> for <span
+class="math inline">\(u&gt;0\)</span> improves positivity, and the
+ground-state theorem used in Theorem 5 gives a simple strictly positive
+ground state. Discreteness gives <span
+class="math inline">\(0&lt;E_1-E_0&lt;\infty\)</span>.</p>
+<p>For the original quartic Hamiltonian, <span
+class="math inline">\(\ell^6=\hbar^2/(mg^2)\)</span> gives <span
+class="math inline">\(\hbar^2/(m\ell^2)=g^2\ell^4=E_*=\hbar^{4/3}g^{2/3}m^{-2/3}\)</span>.
+In these coordinates <span class="math inline">\(H\)</span> is <span
+class="math inline">\(E_*\)</span> times <span
+class="math inline">\(\tfrac12(-\Delta+\sum_{i&lt;j}|\vec y_i\times\vec
+y_j|^2)\)</span>. The energy difference therefore has the scaling in (3)
+at fixed <span class="math inline">\(m,g\)</span> or fixed <span
+class="math inline">\(m,\hbar\)</span>, respectively. At <span
+class="math inline">\(g=0\)</span> the operator is the free Laplacian
+with the kinetic prefactor above. The torus substitution in Proposition
+7 changes both mechanical parameters with <span
+class="math inline">\(\hbar\)</span>.</p>
+<p>Diagonal <span class="math inline">\(SO(3)\)</span> rotations are
+unitary, preserve the smooth core, and leave the kinetic energies and
+cross-product norms invariant. They preserve the closed forms of <span
+class="math inline">\(H\)</span> and <span
+class="math inline">\(K_t\)</span>, and their normalized Haar average
+<span class="math inline">\(P\)</span> projects onto the invariant
+subspace and commutes with the resolvents. The restrictions are
+self-adjoint with compact resolvent. <span
+class="math inline">\(P\)</span> sends smooth compactly supported
+functions to smooth functions supported in the ball containing the
+rotated supports. Since <span class="math inline">\(P\)</span> contracts
+the form norms, averaging a core approximation to an invariant vector
+gives an invariant core approximation. The closed-form inequality and
+the common dilation thus apply in the invariant sector. The simple
+positive ground state <span class="math inline">\(\psi_0\)</span>
+satisfies <span class="math inline">\(U(R)\psi_0=c(R)\psi_0\)</span>
+with <span class="math inline">\(c(R)&gt;0\)</span> by positivity and
+<span class="math inline">\(|c(R)|=1\)</span> by unitarity. Hence <span
+class="math inline">\(E_0^{\rm inv}=E_0\)</span>. The invariant subspace
+contains all square-integrable functions of <span
+class="math inline">\(|x|\)</span> and is infinite dimensional. Min–max
+gives <span class="math inline">\(E_1^{\rm inv}\ge E_1\)</span>, proving
+(4).</p>
+<p>All pair potentials vanish exactly when the nonzero vectors are
+collinear. They then lie along one Cartan direction. With only one
+matrix the pair sum is empty and its kinetic operator has spectrum <span
+class="math inline">\([0,\infty)\)</span> by Fourier transform, giving
+(5). <span class="math inline">\(\square\)</span></p>
+<p>Min–max applied to (2) gives lower bounds on the individual energies.
+A quantitative lower bound on the excitation energy needs an upper bound
+on the true ground energy to subtract from a lower bound on the excited
+energy. Theorem 6a supplies those two estimates for the stated matrix
+counts.</p>
 <p><strong>The abelian and the two-dimensional cases.</strong> Along the
 commuting configurations the matrices commute and the potential is flat;
 writing <span class="math inline">\(\vec x_i=\lambda_i\hat
@@ -635,16 +777,14 @@ class="math inline">\(U_4=3^{1/3}\,898/203&lt;6.382\)</span>. In each
 case the <span class="math inline">\(j\ge2\)</span> bound above exceeds
 the claimed radial floor. <a href="https://dlmf.nist.gov/9.9#T1">Airy
 zeros, tabulated values</a></p>
-<p>For <span class="math inline">\(D=2,3\)</span>, keep the separated
-comparator: write <span class="math inline">\(H=\frac12\sum
-T_i+\frac12\sum_{i\ne j}(T_j/(D-1)+V_{ij})\)</span> in the original
-three-component rows. The two transverse oscillators give by dilation
-<span class="math inline">\(H\ge
-[(D-1)/16]^{1/3}E_*\sum_i(-\Delta_i+|x_i|)\)</span> in rescaled
-coordinates. The first all-radial excitation is <span
-class="math inline">\((D-1)a_1+a_2\)</span> in these one-vector units. A
-singlet containing angular excitation has at least two nonzero
-individual angular momenta. The foregoing radial bound at <span
+<p>For <span class="math inline">\(D=2,3\)</span>, use the separated
+comparator <span class="math inline">\(K_{1/2}\)</span> of Theorem 6(2)
+on the invariant subspace. Its one-vector energy unit is <span
+class="math inline">\(s_D(\tfrac12)E_*=[(D-1)/16]^{1/3}E_*\)</span>. The
+first all-radial excitation is <span
+class="math inline">\((D-1)a_1+a_2\)</span> in these units. A singlet
+containing angular excitation has at least two nonzero individual
+angular momenta. The foregoing radial bound at <span
 class="math inline">\(p=3,j=1,k=0\)</span> gives each at least <span
 class="math inline">\(b=(3/4)9^{2/3}\)</span>, with <span
 class="math inline">\(2b&gt;a_1+a_2\)</span>. Thus the all-radial
@@ -898,15 +1038,26 @@ Both truncation gaps decay as <span class="math inline">\(1/L\)</span>
 at fixed coupling.</p>
 <p><em>Proof.</em> With <span class="math inline">\(F^a_{0i}=c^{-1}\dot
 a^a_i\)</span> and <span class="math inline">\(F^a_{ij}=(\vec
-a_i\times\vec a_j)^a\)</span> the Lagrangian is <span
+a_i\times\vec
+a_j)^a\)</span> the Lagrangian is <span
 class="math inline">\(\frac{\hbar L^3}{2g^2c}\sum|\dot{\vec a}_i|^2
--\frac{\hbar cL^3}{4g^2}\sum_{i,j}|\vec a_i\times\vec a_j|^2\)</span>;
-the Legendre transform and <span
-class="math inline">\(\tfrac14\sum_{i,j}=\tfrac12\sum_{i&lt;j}\)</span>
-give <span class="math inline">\(H_0\)</span>, and the exponent
-bookkeeping is <span
-class="math inline">\(\hbar^{4/3+1/3-2/3}c^{1/3+2/3}L^{1-2}g^{-2/3+4/3}\)</span>.
-<span class="math inline">\(\square\)</span></p>
+-\frac{\hbar cL^3}{4g^2}\sum_{i,j}|\vec a_i\times\vec a_j|^2\)</span>.
+The momenta are <span class="math inline">\(\vec p_i=m\dot{\vec
+a}_i\)</span>, so the Legendre transform of the kinetic term gives <span
+class="math inline">\(\sum_i|\vec p_i|^2/(2m)\)</span>. The ordered sum
+of cross-product squares is twice the unordered sum, giving the quartic
+coefficient <span class="math inline">\(g_B^2/2\)</span> in <span
+class="math inline">\(H_0\)</span>. Substitution of these mechanical
+parameters into the fixed-parameter energy unit gives <span
+class="math display">\[
+\hbar^{4/3}
+\left(\frac{\hbar cL^3}{g^2}\right)^{1/3}
+\left(\frac{\hbar L^3}{g^2c}\right)^{-2/3}
+=\frac{\hbar c}{L}g^{2/3}.
+\]</span> The torus formula has one power of <span
+class="math inline">\(\hbar\)</span> at fixed <span
+class="math inline">\(g,c,L\)</span>. <span
+class="math inline">\(\square\)</span></p>
 <p>Lüscher’s small-volume expansion (Nucl. Phys. B219 (1983) 233;
 abstract) states that the torus spectrum is discrete and expands in
 powers of <span class="math inline">\(g^{2/3}\)</span> with <span
@@ -1031,7 +1182,7 @@ fails.</li>
 <col style="width: 25%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th><span class="math inline">\(d\)</span></th>
 <th>classical constants (with <span class="math inline">\(c\)</span> for
 Yang–Mills)</th>
@@ -1042,7 +1193,7 @@ adjoined</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>2</td>
 <td><span class="math inline">\(1/g_{\rm cl}^2\sim(1,4,-1)\)</span></td>
 <td><span class="math inline">\((1/g_{\rm
@@ -1050,7 +1201,7 @@ cl}^2)^{1/3}c^{-2/3}\Delta^{2/3}\)</span></td>
 <td><span class="math inline">\(\hbar^{3/2}g_{\rm cl}\,c=\hbar
 c\,\lambda_2^{1/2}\)</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td>3</td>
 <td><span class="math inline">\(1/g_{\rm cl}^2\sim(1,3,-1)\)</span></td>
 <td><span class="math inline">\((1/g_{\rm
@@ -1058,7 +1209,7 @@ cl}^2)^{1/2}c^{-1/2}\Delta^{1/2}\)</span></td>
 <td><span class="math inline">\(\hbar^2g_{\rm cl}^2\,c=\hbar
 c\,\lambda_3\)</span></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>4</td>
 <td><span class="math inline">\(1/g_{\rm cl}^2\sim(1,2,-1)\)</span>, an
 action</td>
@@ -1068,7 +1219,7 @@ class="math inline">\(0\)</span></td>
 <td>none: <span class="math inline">\(\hbar g_{\rm cl}^2=g^2\)</span> is
 a pure number</td>
 </tr>
-<tr class="even">
+<tr>
 <td>mechanics, <span class="math inline">\(k=-2\)</span></td>
 <td><span class="math inline">\(m\)</span>, <span
 class="math inline">\(\lambda\sim(1,4,-2)\)</span></td>

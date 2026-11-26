@@ -242,7 +242,12 @@ The Yang--Mills quantum-mechanical Hamiltonian is
 other trace or sum conventions multiply \(g^2\) by a fixed number and
 every energy by its cube root.
 
-\textbf{Theorem 6.} For \(D\ge2\):
+Write \(T_j=-\frac{\hbar^2}{2m}\Delta_{\vec x_j}\) and
+\(V_{ij}=\frac{g^2}{2}|\vec x_i\times\vec x_j|^2=V_{ji}\). Take the
+Friedrichs Hamiltonian \(H=\sum_j T_j+\sum_{i<j}V_{ij}\) from the form
+on \(C_0^\infty(\mathbb R^{3D})\).
+
+\textbf{Theorem 6.} Let \(D\ge2\) be an integer and let \(m,g,\hbar>0\).
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -252,9 +257,9 @@ every energy by its cube root.
   \(-\frac{\hbar^2}{2m}\Delta_{\vec x_j}+\frac{g^2}{2}|\vec x_i\times\vec x_j|^2
   \ \ge\ \frac{\hbar g}{\sqrt m}|\vec x_i|\).
 \item
-  As forms on \(L^2(\mathbb R^{3D})\),
-  \[H\ \ge\ \tfrac12\Big[-\frac{\hbar^2}{2m}\Delta_{\mathbb R^{3D}}
-  +\frac{\hbar g}{\sqrt m}\sum_{i=1}^D|\vec x_i|\Big].\]
+  As closed forms on \(L^2(\mathbb R^{3D})\),
+  \[H\ \ge\ \tfrac12\sum_j T_j
+  +\frac{\hbar g\sqrt{D-1}}{2\sqrt m}\sum_i|\vec x_i|.\]
 \item
   \(H\) has compact resolvent and a simple strictly positive ground
   state; its gap is
@@ -273,32 +278,126 @@ every energy by its cube root.
   \(H=-\hbar^2\Delta_{\mathbb R^3}/2m\) has spectrum \([0,\infty)\).
 \end{enumerate}
 
-\emph{Proof.} (1) For fixed \(\vec x_i\neq0\) choose an orthonormal
-frame of \(\mathbb R^3_{\vec x_j}\) with third axis along \(\vec x_i\).
-Then \(|\vec x_i\times\vec x_j|^2=|\vec x_i|^2(u_1^2+u_2^2)\); drop the
-kinetic term in \(u_3\) and apply the oscillator bound in \(u_1\) and in
-\(u_2\) with \(\nu=g^2|\vec x_i|^2/2\), each giving
-\(\hbar g|\vec x_i|/(2\sqrt m)\); the complement \(\vec x_i=0\) is a
-null set. Integrate over the remaining variables. (2) Sum the pair
-inequalities over all \(D(D-1)\) ordered pairs with weight
-\(w=1/(2(D-1))\): each kinetic term \(T_j\) appears with total weight
-\(w(D-1)=\tfrac12\) and each unordered pair potential with weight
-\(2w=1/(D-1)\le1\). Then
-\(H=\sum_{i\ne j}w(T_j+V_{ij})+\tfrac12\sum_jT_j+(1-\tfrac1{D-1})\sum_{i<j}V_{ij}\),
-where both remainders are nonnegative forms; dropping the potential
-remainder and using (1) gives (2). (3) The bracket in (2) has
-\(W=\frac{\hbar g}{\sqrt m}\sum_i|\vec x_i|\ge\frac{\hbar g}{\sqrt m}|x|_{\mathbb R^{3D}}\),
-so the compact-resolvent, simplicity and scaling steps of Theorem 5
-apply verbatim with \(n=3D\), \(k=4\). (4) \(U(R)\) is unitary,
-preserves \(C_0^\infty\), commutes with each \(\Delta_{\vec x_i}\) and
-preserves \(|\vec x_i\times\vec x_j|\); the Haar average
-\(\int U(R)\,dR\) is the orthogonal projection onto the invariant
-subspace and commutes with \((H+1)^{-1}\), so the restriction is
-self-adjoint with compact resolvent. The strictly positive simple ground
-state \(\psi_0\) satisfies \(U(R)\psi_0=c(R)\psi_0\) with \(c(R)>0\) and
-\(|c(R)|=1\), hence is invariant, so \(E_0^{\rm inv}=E_0\) and
-\(E_1^{\rm inv}\ge E_1\). (5) \(\vec x_i\times\vec x_j=0\) for all pairs
-iff all nonzero vectors are parallel. \(\square\)
+\emph{Proof.} On \(C_0^\infty(\mathbb R^{3D})\), for \(0<t<1\) the forms
+satisfy \[
+H=t\sum_jT_j+
+   \sum_{i\ne j}\left(\frac{1-t}{D-1}T_j+\frac12V_{ij}\right).
+\] Each \(T_j\) occurs for \(D-1\) choices of \(i\) and has total weight
+\(t+(D-1)(1-t)/(D-1)=1\). Each unordered pair occurs in both orders, so
+its potential has weight \(2\cdot\tfrac12=1\). At \(t=\tfrac12\) the
+identity reads \[
+H=\tfrac12\sum_jT_j+
+   \tfrac12\sum_{i\ne j}\left(\frac{T_j}{D-1}+V_{ij}\right).
+\]
+
+For an ordered pair and positive weights \(a,b\), freeze all variables
+except \(\vec x_j\). If \(\vec x_i\ne0\), take the third axis of the
+rotated coordinates \(u\) along \(\vec x_i\). This gives
+\(|\vec x_i\times\vec x_j|^2=|\vec x_i|^2(u_1^2+u_2^2)\). With effective
+mass \(M=m/a\) and frequency \(\omega=g|\vec x_i|\sqrt{ab/m}\), the
+slice form for \(aT_j+bV_{ij}\) acting on a slice \(\phi\) is \[
+\frac{\hbar^2}{2M}\|\partial_{u_3}\phi\|^2
++\sum_{\alpha=1}^{2}\int_{\mathbb R^3}
+ \left(\frac{\hbar^2}{2M}|\partial_{u_\alpha}\phi|^2+
+       \frac{M\omega^2}{2}u_\alpha^2|\phi|^2\right)\,du.
+\] Here \(M\omega^2=bg^2|\vec x_i|^2\). The one-dimensional square
+identity in Theorem 5 gives a lower bound in each transverse direction
+of \[
+\sqrt{\frac{\hbar^2}{2M}\cdot\frac{M\omega^2}{2}}=\frac{\hbar\omega}{2}
+\] times \(\|\phi\|^2\) after integrating over the other coordinates.
+The two directions contribute at least \(\hbar\omega\|\phi\|^2\), and
+the longitudinal kinetic term remains nonnegative. When \(\vec x_i=0\)
+the potential vanishes and the kinetic form is nonnegative in any frame,
+which gives the same bound with \(\omega=0\). Integrating the slice
+inequality over the frozen variables gives \[
+aT_j+bV_{ij}\ \ge\ \hbar g|\vec x_i|\sqrt{ab/m}.
+\] Taking \(a=b=1\) gives (1). For the half-share identity the bracket
+has \(a=1/(D-1)\) and \(b=1\), so \(M=m(D-1)\) and
+\(\omega=g|\vec x_i|/\sqrt{m(D-1)}\). After the factor \(\tfrac12\)
+outside the bracket, its lower energy contributes for \(D-1\) choices of
+\(j\) at each fixed \(i\). This gives the coefficient in (2). For
+\(D=2\) the coefficient is the original \(\hbar g/(2\sqrt m)\). For
+\(D=3\) it is \(\sqrt2\,\hbar g/(2\sqrt m)\), which is \(\sqrt2\) times
+the original coefficient.
+
+In the general identity \(a=(1-t)/(D-1)\) and \(b=\tfrac12\). The
+\(D-1\) choices of \(j\) per \(i\) give the comparison operator \[
+K_t=t\sum_jT_j+B_t\sum_i|\vec x_i|,
+\qquad B_t=\hbar g\sqrt{\frac{(D-1)(1-t)}{2m}}.
+\] The derivative and multiplication forms on the core are closable, as
+are their nonnegative sums. Use their Friedrichs closures. If \(\psi_n\)
+converges to \(\psi\) in the form norm of \(H\), then
+\(q_{K_t}(\psi_n-\psi_k)\le q_H(\psi_n-\psi_k)\) makes the same sequence
+Cauchy in the form norm of \(K_t\). Its \(L^2\) limit is \(\psi\), so
+\(Q(H)\subset Q(K_t)\) and \(q_H(\psi)\ge q_{K_t}(\psi)\) by taking
+limits. The pair bound extends by the same argument using the closure of
+\(aT_j+bV_{ij}\) and the nonnegative multiplication form on its right.
+
+Put \(A_t=t\hbar^2/(2m)\) and use the common dilation
+\(\vec x_i=\ell_t\vec y_i\) with \(\ell_t^3=A_t/B_t\). The kinetic
+coefficient becomes \(A_t/\ell_t^2\) and the linear coefficient becomes
+\(B_t\ell_t\). Both equal \((A_tB_t^2)^{1/3}\), so the dilated \(K_t\)
+is \[
+s_D(t) E_*\sum_i(-\Delta_{\vec y_i}+|\vec y_i|),
+\qquad
+s_D(t)^3=\frac{A_t B_t^2}{E_*^3}=\frac{t(1-t)(D-1)}4.
+\] The identity \(t(1-t)=\tfrac14-(t-\tfrac12)^2\) gives the unique
+maximum at \(t=\tfrac12\), with \(s_D(\tfrac12)^3=(D-1)/16\). This
+optimizes the common energy multiplier within the retained-share
+allocation above.
+\href{https://github.com/arivero/navstokgap/issues/6\#issuecomment-7143240391}{Kinetic-share
+calculation, full-read}
+
+For \(x=(\vec x_1,\ldots,\vec x_D)\), the potential of \(K_t\) dominates
+\(B_t|x|\). Since \(A_t,B_t>0\), the unit form ball of \(K_t\) is
+bounded in \(H^1(\mathbb R^{3D})\) and has squared \(L^2\) mass at most
+\((B_tR)^{-1}\) outside \(|x|\le R\). Rellich compactness on balls and
+this tail estimate make its form embedding compact. The comparison at
+\(t=\tfrac12\) implies the same compact embedding for the form of \(H\).
+Thus \((H+1)^{-1/2}\) and \((H+1)^{-1}\) are compact, as are the
+corresponding operators for \(K_t\). The Feynman--Kac weight is strictly
+positive along every continuous path over a finite time because
+\(\sum_{i<j}V_{ij}\) is continuous and finite. The Brownian endpoint
+density is strictly positive on \(\mathbb R^{3D}\). Thus
+\(e^{-uH/\hbar}\) for \(u>0\) improves positivity, and the ground-state
+theorem used in Theorem 5 gives a simple strictly positive ground state.
+Discreteness gives \(0<E_1-E_0<\infty\).
+
+For the original quartic Hamiltonian, \(\ell^6=\hbar^2/(mg^2)\) gives
+\(\hbar^2/(m\ell^2)=g^2\ell^4=E_*=\hbar^{4/3}g^{2/3}m^{-2/3}\). In these
+coordinates \(H\) is \(E_*\) times
+\(\tfrac12(-\Delta+\sum_{i<j}|\vec y_i\times\vec y_j|^2)\). The energy
+difference therefore has the scaling in (3) at fixed \(m,g\) or fixed
+\(m,\hbar\), respectively. At \(g=0\) the operator is the free Laplacian
+with the kinetic prefactor above. The torus substitution in Proposition
+7 changes both mechanical parameters with \(\hbar\).
+
+Diagonal \(SO(3)\) rotations are unitary, preserve the smooth core, and
+leave the kinetic energies and cross-product norms invariant. They
+preserve the closed forms of \(H\) and \(K_t\), and their normalized
+Haar average \(P\) projects onto the invariant subspace and commutes
+with the resolvents. The restrictions are self-adjoint with compact
+resolvent. \(P\) sends smooth compactly supported functions to smooth
+functions supported in the ball containing the rotated supports. Since
+\(P\) contracts the form norms, averaging a core approximation to an
+invariant vector gives an invariant core approximation. The closed-form
+inequality and the common dilation thus apply in the invariant sector.
+The simple positive ground state \(\psi_0\) satisfies
+\(U(R)\psi_0=c(R)\psi_0\) with \(c(R)>0\) by positivity and \(|c(R)|=1\)
+by unitarity. Hence \(E_0^{\rm inv}=E_0\). The invariant subspace
+contains all square-integrable functions of \(|x|\) and is infinite
+dimensional. Min--max gives \(E_1^{\rm inv}\ge E_1\), proving (4).
+
+All pair potentials vanish exactly when the nonzero vectors are
+collinear. They then lie along one Cartan direction. With only one
+matrix the pair sum is empty and its kinetic operator has spectrum
+\([0,\infty)\) by Fourier transform, giving (5). \(\square\)
+
+Min--max applied to (2) gives lower bounds on the individual energies. A
+quantitative lower bound on the excitation energy needs an upper bound
+on the true ground energy to subtract from a lower bound on the excited
+energy. Theorem 6a supplies those two estimates for the stated matrix
+counts.
 
 \textbf{The abelian and the two-dimensional cases.} Along the commuting
 configurations the matrices commute and the potential is flat; writing
@@ -434,20 +533,19 @@ bounds exceed \(7.135\), \(C_4>0.92\), and
 exceeds the claimed radial floor.
 \href{https://dlmf.nist.gov/9.9\#T1}{Airy zeros, tabulated values}
 
-For \(D=2,3\), keep the separated comparator: write
-\(H=\frac12\sum T_i+\frac12\sum_{i\ne j}(T_j/(D-1)+V_{ij})\) in the
-original three-component rows. The two transverse oscillators give by
-dilation \(H\ge [(D-1)/16]^{1/3}E_*\sum_i(-\Delta_i+|x_i|)\) in rescaled
-coordinates. The first all-radial excitation is \((D-1)a_1+a_2\) in
-these one-vector units. A singlet containing angular excitation has at
-least two nonzero individual angular momenta. The foregoing radial bound
-at \(p=3,j=1,k=0\) gives each at least \(b=(3/4)9^{2/3}\), with
-\(2b>a_1+a_2\). Thus the all-radial comparator excitation gives the
-lower endpoint. Subtract the \textbf{lower Ritz eigenvalue as an upper
-bound on the true ground energy}. In units \((D-1)^{1/3}E_*\) these
-upper bounds are \((64-\sqrt{1450})/12\) for \(D=2\) and
-\(27/8+(62-\sqrt{4087})/24\) for \(D=3\). Using \(2.338<a_1<2.339\) and
-\(4.087<a_2<4.088\) gives the bounds quoted in the theorem. \(\square\)
+For \(D=2,3\), use the separated comparator \(K_{1/2}\) of Theorem 6(2)
+on the invariant subspace. Its one-vector energy unit is
+\(s_D(\tfrac12)E_*=[(D-1)/16]^{1/3}E_*\). The first all-radial
+excitation is \((D-1)a_1+a_2\) in these units. A singlet containing
+angular excitation has at least two nonzero individual angular momenta.
+The foregoing radial bound at \(p=3,j=1,k=0\) gives each at least
+\(b=(3/4)9^{2/3}\), with \(2b>a_1+a_2\). Thus the all-radial comparator
+excitation gives the lower endpoint. Subtract the \textbf{lower Ritz
+eigenvalue as an upper bound on the true ground energy}. In units
+\((D-1)^{1/3}E_*\) these upper bounds are \((64-\sqrt{1450})/12\) for
+\(D=2\) and \(27/8+(62-\sqrt{4087})/24\) for \(D=3\). Using
+\(2.338<a_1<2.339\) and \(4.087<a_2<4.088\) gives the bounds quoted in
+the theorem. \(\square\)
 
 These are written bounds for the finite bosonic matrix Hamiltonian,
 including its nine-matrix case. The supersymmetric completion changes
@@ -628,10 +726,18 @@ Both truncation gaps decay as \(1/L\) at fixed coupling.
 \(F^a_{ij}=(\vec a_i\times\vec
 a_j)^a\) the Lagrangian is
 \(\frac{\hbar L^3}{2g^2c}\sum|\dot{\vec a}_i|^2
--\frac{\hbar cL^3}{4g^2}\sum_{i,j}|\vec a_i\times\vec a_j|^2\); the
-Legendre transform and \(\tfrac14\sum_{i,j}=\tfrac12\sum_{i<j}\) give
-\(H_0\), and the exponent bookkeeping is
-\(\hbar^{4/3+1/3-2/3}c^{1/3+2/3}L^{1-2}g^{-2/3+4/3}\). \(\square\)
+-\frac{\hbar cL^3}{4g^2}\sum_{i,j}|\vec a_i\times\vec a_j|^2\). The
+momenta are \(\vec p_i=m\dot{\vec a}_i\), so the Legendre transform of
+the kinetic term gives \(\sum_i|\vec p_i|^2/(2m)\). The ordered sum of
+cross-product squares is twice the unordered sum, giving the quartic
+coefficient \(g_B^2/2\) in \(H_0\). Substitution of these mechanical
+parameters into the fixed-parameter energy unit gives \[
+\hbar^{4/3}
+\left(\frac{\hbar cL^3}{g^2}\right)^{1/3}
+\left(\frac{\hbar L^3}{g^2c}\right)^{-2/3}
+=\frac{\hbar c}{L}g^{2/3}.
+\] The torus formula has one power of \(\hbar\) at fixed \(g,c,L\).
+\(\square\)
 
 Lüscher's small-volume expansion (Nucl. Phys. B219 (1983) 233; abstract)
 states that the torus spectrum is discrete and expands in powers of
