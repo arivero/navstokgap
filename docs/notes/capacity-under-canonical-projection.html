@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Symplectic capacity under canonical projection</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Symplectic capacity under canonical projection</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/capacity-under-canonical-projection.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/capacity-under-canonical-projection.pdf">PDF</a></p><p>Deleting one canonical pair from a coupled oscillator’s energy
+ellipsoid strictly increases its Gromov width. The Gibbs marginal on the
+same pair has full planar support. Its ellipse at a prescribed
+probability has an area set by the temperature and that probability. A
+supplied linear symplectic ball gives a width bound that survives every
+finite sequence of compatible linear canonical projections. A single
+oscillator admits arbitrarily close energies above any supplied capacity
+threshold.</p>
+<p>Rivero’s 2003 referee report asks what happens to symplectic
+capacities when a Kadanoff transformation eliminates degrees of freedom.
+Here the reduction is a specified finite-dimensional map on phase-space
+sets. <a href="https://a.rivero.nom.es/research/referral.txt">Rivero,
+closing paragraphs, passage</a> · <a
+href="https://github.com/arivero/navstokgap/issues/11#issuecomment-7143244514">Issue
+#11, worked oscillator</a>.</p>
+<h2 id="coupled-oscillators-and-the-projected-energy-set">Coupled
+oscillators and the projected energy set</h2>
+<p>Use the symplectic form <span class="math inline">\(\sum_{i=1}^2
+dq_i\wedge dp_i\)</span> and the Hamiltonian</p>
+<p><span class="math display">\[
+H=\frac{p_1^2+p_2^2}{2m}
++\frac{m}{2}\big[\omega_0^2(q_1^2+q_2^2)+2cq_1q_2\big],
+\qquad m,\omega_0&gt;0,\quad 0&lt;|c|&lt;\omega_0^2 .
+\]</span></p>
+<p>For <span class="math inline">\(E&gt;0\)</span> let <span
+class="math inline">\(\mathcal E_E=\{H&lt;E\}\)</span>. The retained
+observable is the original pair <span
+class="math inline">\(\Pi(q_1,p_1,q_2,p_2)=(q_1,p_1)\)</span>. To define
+round balls in canonical units, one can use <span
+class="math inline">\((x,y)=(a q,p/a)\)</span> in each pair with <span
+class="math inline">\(a&gt;0\)</span> of units <span
+class="math inline">\(\sqrt{[p]/[q]}\)</span>. Both <span
+class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> have units of square root of action,
+and <span class="math inline">\(dx\wedge dy=dq\wedge dp\)</span>.
+Projection drops whole pairs and commutes with such pairwise changes of
+coordinates.</p>
+<p>Write <span class="math inline">\(c_{\mathrm G}(U)\)</span> for the
+supremum of <span class="math inline">\(\pi R^2\)</span> over symplectic
+embeddings of the open ball <span
+class="math inline">\(B^{2n}(R)\)</span> into the open domain <span
+class="math inline">\(U\)</span> of dimension <span
+class="math inline">\(2n\)</span>. This width is invariant under
+symplectic isomorphisms and monotone under inclusion. If a domain
+contains a ball of radius <span class="math inline">\(R\)</span> and
+lies in the radius-<span class="math inline">\(R\)</span> cylinder over
+a canonical pair, its width is <span class="math inline">\(\pi
+R^2\)</span>. The ball gives the lower bound, and Gromov’s non-squeezing
+theorem excludes embeddings of larger balls into that cylinder. <a
+href="https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/945.pdf#page=4">Gromov,
+Corollary to §0.3.A, passage</a>.</p>
+<p>Set <span class="math inline">\(q_\pm=(q_1\pm q_2)/\sqrt{2}\)</span>
+and <span class="math inline">\(p_\pm=(p_1\pm p_2)/\sqrt{2}\)</span>. In
+<span class="math inline">\(dq_+\wedge dp_++dq_-\wedge dp_-\)</span> the
+cross terms cancel and each diagonal term recovers its original
+coefficient. Also <span
+class="math inline">\(p_1^2+p_2^2=p_+^2+p_-^2\)</span>, <span
+class="math inline">\(q_1^2+q_2^2=q_+^2+q_-^2\)</span>, and <span
+class="math inline">\(2q_1q_2=q_+^2-q_-^2\)</span>. Thus with <span
+class="math inline">\(\omega_\pm=\sqrt{\omega_0^2\pm
+c}&gt;0\)</span>,</p>
+<p><span class="math display">\[
+H=\sum_{\alpha\in\{+,-\}}
+\left(\frac{p_\alpha^2}{2m}+\frac{m\omega_\alpha^2q_\alpha^2}{2}\right)
+=\frac12\sum_{\alpha\in\{+,-\}}\omega_\alpha(x_\alpha^2+y_\alpha^2),
+\qquad (x_\alpha,y_\alpha)
+=\left(\sqrt{m\omega_\alpha}\,q_\alpha,\frac{p_\alpha}{\sqrt{m\omega_\alpha}}\right).
+\]</span></p>
+<p>Let <span
+class="math inline">\(\omega_{\max}=\max(\omega_+,\omega_-)\)</span> and
+<span class="math inline">\(R_E^2=2E/\omega_{\max}\)</span>. The
+radius-<span class="math inline">\(R_E\)</span> ball lies in the scaled
+normal ellipsoid since <span class="math inline">\(H\le
+\omega_{\max}\sum_\alpha(x_\alpha^2+y_\alpha^2)/2\)</span>. The
+ellipsoid lies in the radius-<span class="math inline">\(R_E\)</span>
+cylinder over the fastest pair, since that pair’s energy is a
+nonnegative summand of <span class="math inline">\(H\)</span>. The
+canonical changes and the two inclusions give</p>
+<p><span class="math display">\[
+c_{\mathrm G}(\mathcal E_E)=\pi R_E^2=\frac{2\pi E}{\omega_{\max}} .
+\]</span></p>
+<p>To project onto the original pair, complete the square in the
+eliminated variables:</p>
+<p><span class="math display">\[
+\begin{aligned}
+H&amp;=H_{\mathrm{eff}}(q_1,p_1)+\frac{p_2^2}{2m}
+  +\frac{m\omega_0^2}{2}\left(q_2+\frac{c}{\omega_0^2}q_1\right)^2,\\
+H_{\mathrm{eff}}(q_1,p_1)&amp;=\frac{p_1^2}{2m}+\frac{m\omega_{\mathrm{eff}}^2q_1^2}{2},
+\qquad \omega_{\mathrm{eff}}^2=\omega_0^2-\frac{c^2}{\omega_0^2}.
+\end{aligned}
+\]</span></p>
+<p>The two squares attain zero at <span
+class="math inline">\(p_2=0\)</span>, <span
+class="math inline">\(q_2=-cq_1/\omega_0^2\)</span>. Hence <span
+class="math inline">\(\Pi\mathcal E_E=\{H_{\mathrm{eff}}&lt;E\}\)</span>
+exactly. Scaling the retained pair by <span
+class="math inline">\(a=\sqrt{m\omega_{\mathrm{eff}}}\)</span> sends
+this ellipse to a disk of squared radius <span
+class="math inline">\(2E/\omega_{\mathrm{eff}}\)</span>. Its canonical
+area equals its Gromov width, by the disk embedding and planar area
+preservation. The stability assumption gives <span
+class="math inline">\(0&lt;\omega_{\mathrm{eff}}^2&lt;\omega_0^2&lt;\omega_{\max}^2=\omega_0^2+|c|\)</span>.
+Consequently</p>
+<p><span class="math display">\[
+c_{\mathrm G}(\Pi\mathcal E_E)
+=\frac{2\pi E}{\omega_{\mathrm{eff}}}
+&gt;\frac{2\pi E}{\omega_{\max}}=c_{\mathrm G}(\mathcal E_E).
+\]</span></p>
+<p>At <span class="math inline">\(c=0\)</span> the same formulas give
+equality. For the coupled example <span
+class="math inline">\(\omega_0=5\nu\)</span> and <span
+class="math inline">\(|c|=24\nu^2\)</span> with <span
+class="math inline">\(\nu&gt;0\)</span>, the fast and effective
+frequencies are <span class="math inline">\(7\nu\)</span> and <span
+class="math inline">\(7\nu/5\)</span>. Projection multiplies the width
+by <span class="math inline">\(5\)</span>.</p>
+<h2 id="unequal-disks">Unequal disks</h2>
+<p>In canonical coordinates let <span
+class="math inline">\(D(s)=B^2(s)\)</span> and <span
+class="math inline">\(U=D(R)\times D(r)\)</span> with <span
+class="math inline">\(0&lt;r&lt;R\)</span>. The narrow pair is the
+second one. The inclusions <span class="math inline">\(B^4(r)\subset
+U\subset\mathbb R^2\times D(r)\)</span> give <span
+class="math inline">\(c_{\mathrm G}(U)=\pi r^2\)</span> by the same ball
+and cylinder bounds. Keeping the first pair gives exactly <span
+class="math inline">\(D(R)\)</span>, of width <span
+class="math inline">\(\pi R^2\)</span>. Keeping the second pair gives
+exactly <span class="math inline">\(D(r)\)</span>, of width <span
+class="math inline">\(\pi r^2\)</span>. In particular, at <span
+class="math inline">\(R=2r\)</span> discarding the narrow pair increases
+the width by a factor of <span class="math inline">\(4\)</span>.</p>
+<h2 id="gibbs-marginal-and-a-fixed-probability-ellipse">Gibbs marginal
+and a fixed probability ellipse</h2>
+<p>Let <span class="math inline">\(T&gt;0\)</span> and <span
+class="math inline">\(\theta=k_BT\)</span> in energy units. The
+normalized Gibbs law has density <span
+class="math inline">\(Z^{-1}e^{-H/\theta}\)</span> relative to <span
+class="math inline">\(dq_1\,dp_1\,dq_2\,dp_2\)</span>, with <span
+class="math inline">\(Z\)</span> the integral of <span
+class="math inline">\(e^{-H/\theta}\)</span>. Integrate both eliminated
+variables at fixed <span class="math inline">\((q_1,p_1)\)</span>. The
+translation <span class="math inline">\(q_2\mapsto
+q_2+cq_1/\omega_0^2\)</span> has unit Jacobian. The two Gaussian
+integrals therefore give</p>
+<p><span class="math display">\[
+\int_{\mathbb R^2} e^{-H/\theta}\,dq_2\,dp_2
+=e^{-H_{\mathrm{eff}}/\theta}
+   \sqrt{\frac{2\pi\theta}{m\omega_0^2}}\sqrt{2\pi m\theta}
+=\frac{2\pi\theta}{\omega_0}e^{-H_{\mathrm{eff}}/\theta}.
+\]</span></p>
+<p>The integral of <span
+class="math inline">\(e^{-H_{\mathrm{eff}}/\theta}\)</span> in the
+retained canonical plane follows from <span
+class="math inline">\(H_{\mathrm{eff}}=\omega_{\mathrm{eff}}(x^2+y^2)/2\)</span>
+in the scaled coordinates. The two Gaussian integrals each give <span
+class="math inline">\(\sqrt{2\pi\theta/\omega_{\mathrm{eff}}}\)</span>.
+Thus the marginal density is</p>
+<p><span class="math display">\[
+\rho_1(q_1,p_1)=\frac{\omega_{\mathrm{eff}}}{2\pi\theta}e^{-H_{\mathrm{eff}}/\theta}.
+\]</span></p>
+<p>Its support is <span class="math inline">\(\mathbb R^2\)</span>,
+which has infinite Gromov width. For a finite width, fix the retained
+probability <span class="math inline">\(0&lt;f&lt;1\)</span> and take
+the centered sublevel ellipse <span
+class="math inline">\(F_f=\{H_{\mathrm{eff}}&lt;E_f\}\)</span>. With
+<span class="math inline">\(s\)</span> the polar radius in <span
+class="math inline">\((x,y)\)</span>, its probability is</p>
+<p><span class="math display">\[
+\frac{\omega_{\mathrm{eff}}}{\theta}
+\int_0^{\sqrt{2E_f/\omega_{\mathrm{eff}}}}
+s\exp\left(-\frac{\omega_{\mathrm{eff}}s^2}{2\theta}\right)\,ds
+=1-e^{-E_f/\theta}.
+\]</span></p>
+<p>The probability increases strictly from zero to one as the threshold
+runs from zero to infinity. The unique energy sublevel at probability
+<span class="math inline">\(f\)</span> and its capacity are</p>
+<p><span class="math display">\[
+E_f=-\theta\log(1-f),\qquad
+c_{\mathrm G}(F_f)=\frac{-2\pi k_BT\log(1-f)}{\omega_{\mathrm{eff}}}.
+\]</span></p>
+<p>The set projection at a fixed <span class="math inline">\(E\)</span>
+agrees with this ellipse when <span class="math inline">\(f\)</span> is
+chosen as <span class="math inline">\(1-e^{-E/\theta}\)</span>. When
+<span class="math inline">\(f\)</span> and <span
+class="math inline">\(T\)</span> are fixed, the Gibbs law determines the
+energy.</p>
+<h2 id="iterating-the-contained-ball">Iterating the contained ball</h2>
+<p>Let <span class="math inline">\(U_0\subset\mathbb R^{2n_0}\)</span>
+be open and contain <span
+class="math inline">\(b_0+L_0B^{2n_0}(R)\)</span>, where <span
+class="math inline">\(R&gt;0\)</span> is supplied and <span
+class="math inline">\(L_0\)</span> is linear symplectic. At step <span
+class="math inline">\(j\)</span> choose a linear symplectic <span
+class="math inline">\(S_j\)</span> on the current space and a coordinate
+projection <span class="math inline">\(P_j\)</span> onto <span
+class="math inline">\(n_j\)</span> whole canonical pairs, <span
+class="math inline">\(1\le n_j\le n_{j-1}\)</span>. Use the restricted
+symplectic form and the Euclidean metric in the scaled canonical
+coordinates. The set rule is <span class="math inline">\(U_j=P_j S_j
+U_{j-1}\)</span>. The projection inclusion used below is Theorem 3(i) of
+Dias, de Gosson and Prata, also Theorem 3 in de Gosson’s v3 preprint. <a
+href="https://www.numdam.org/item/10.5802/crmath.542.pdf#page=6">Dias,
+de Gosson and Prata, Theorem 3(i), passage</a> · <a
+href="https://arxiv.org/pdf/2002.06641v3#page=7">de Gosson, Theorem 3,
+equations (10)–(11), passage</a>.</p>
+<p>Suppose <span class="math inline">\(U_{j-1}\)</span> contains the
+ball with current center <span class="math inline">\(b_{j-1}\)</span>
+and linear symplectic matrix <span
+class="math inline">\(L_{j-1}\)</span>. Set <span
+class="math inline">\(M=S_jL_{j-1}\)</span>, <span
+class="math inline">\(A=P_jM\)</span>, <span
+class="math inline">\(C=AA^{\mathsf T}\)</span>, and <span
+class="math inline">\(b_j=P_jS_jb_{j-1}\)</span>. The projection of the
+contained ball is the ellipse or ellipsoid <span
+class="math inline">\(b_j+\{u:u^{\mathsf T}C^{-1}u&lt;R^2\}\)</span>.
+Indeed <span class="math inline">\(A\)</span> has full row rank, and
+<span class="math inline">\(A^{\mathsf T}C^{-1}u\)</span> is a preimage
+of <span class="math inline">\(u\)</span> orthogonal to <span
+class="math inline">\(\ker A\)</span>. All preimages differ from it by
+vectors in <span class="math inline">\(\ker A\)</span>. Its squared norm
+is <span class="math inline">\(u^{\mathsf T}C^{-1}u\)</span>, so a
+preimage of norm less than <span class="math inline">\(R\)</span> exists
+exactly on the stated ellipsoid.</p>
+<p>For an explicit next witness let <span
+class="math inline">\(J_n\)</span> be the block diagonal matrix of the
+standard form on <span class="math inline">\(n\)</span> pairs, with pair
+block <span
+class="math inline">\(\left(\begin{smallmatrix}0&amp;1\\-1&amp;0\end{smallmatrix}\right)\)</span>.
+The Hermitian matrix <span class="math inline">\(I+iJ_n\)</span> has
+eigenvalues zero and two. Using <span
+class="math inline">\(MJ_{n_{j-1}}M^{\mathsf T}=J_{n_{j-1}}\)</span> and
+<span class="math inline">\(P_j J_{n_{j-1}}P_j^{\mathsf
+T}=J_{n_j}\)</span> gives</p>
+<p><span class="math display">\[
+C+iJ_{n_j}
+= A(I+iJ_{n_{j-1}})A^{\mathsf T}\succeq0 .
+\]</span></p>
+<p>By Williamson diagonalization write <span class="math inline">\(C=L_j
+D L_j^{\mathsf T}\)</span> with <span class="math inline">\(L_j\)</span>
+symplectic and <span
+class="math inline">\(D=\operatorname{diag}(d_1,d_1,\ldots,d_{n_j},d_{n_j})\)</span>
+positive. Symplectic congruence by <span
+class="math inline">\(L_j^{-1}\)</span> gives <span
+class="math inline">\(D+iJ_{n_j}\succeq0\)</span>. Its pair blocks have
+eigenvalues <span class="math inline">\(d_i\pm1\)</span>, so <span
+class="math inline">\(d_i\ge1\)</span>. For <span
+class="math inline">\(\|v\|&lt;R\)</span> one then has <span
+class="math inline">\((L_jv)^{\mathsf T}C^{-1}(L_jv)=v^{\mathsf
+T}D^{-1}v\le\|v\|^2&lt;R^2\)</span>. This proves that <span
+class="math inline">\(b_j+L_jB^{2n_j}(R)\)</span> lies in <span
+class="math inline">\(U_j\)</span> and supplies the witness for the next
+step.</p>
+<p>Induction gives <span class="math inline">\(c_{\mathrm G}(U_j)\ge \pi
+R^2\)</span> at every retained stage. Each <span
+class="math inline">\(S_j\)</span> preserves the current symplectic
+form. At each projection the target form is its restriction to the
+retained pairs. The common radius <span class="math inline">\(R\)</span>
+is in square-root action units and <span class="math inline">\(\pi
+R^2\)</span> is in the same action units at every stage, independent of
+dimension. The propagated quantity is the bound certified by the
+contained linear symplectic ball. A Gromov-width estimate from an
+arbitrary symplectic embedding alone supplies no such linear witness for
+this argument.</p>
+<h2 id="an-area-threshold-permits-arbitrarily-close-energies">An area
+threshold permits arbitrarily close energies</h2>
+<p>For one oscillator with <span
+class="math inline">\(m,\omega&gt;0\)</span>, let <span
+class="math inline">\(H_\omega=p^2/(2m)+m\omega^2q^2/2\)</span>. The
+sublevel at energy <span class="math inline">\(E&gt;0\)</span> has
+semiaxes <span class="math inline">\(\sqrt{2E/(m\omega^2)}\)</span> and
+<span class="math inline">\(\sqrt{2mE}\)</span>. Their product times
+<span class="math inline">\(\pi\)</span> is the area <span
+class="math inline">\(A(E)=2\pi E/\omega\)</span>, for either the open
+or closed sublevel. The Hamiltonian motion runs clockwise in the <span
+class="math inline">\((q,p)\)</span> plane. Since <span
+class="math inline">\(d(p\,dq)=-dq\wedge dp\)</span>, Stokes’ theorem
+gives the same area for the oriented orbit action <span
+class="math inline">\(\oint p\,dq\)</span>.</p>
+<p>Fix any supplied <span class="math inline">\(c_*&gt;0\)</span> and
+require <span class="math inline">\(A(E)\ge c_*\)</span>. This is
+exactly <span class="math inline">\(E\ge E_*=\omega c_*/(2\pi)\)</span>.
+For any <span class="math inline">\(\delta&gt;0\)</span>, choose <span
+class="math inline">\(E_1=E_*+\delta\)</span> and <span
+class="math inline">\(E_2=E_*+2\delta\)</span>. Both pass even a strict
+capacity threshold, and <span
+class="math inline">\(E_2-E_1=\delta\)</span>. The classical oscillator
+attains each on the orbit starting at <span
+class="math inline">\(q=0\)</span>, <span
+class="math inline">\(p=\sqrt{2mE_i}\)</span>. The threshold restricts
+the lowest allowed energy in this comparison while leaving a continuum
+of allowed energies.</p>
+<p>A spacing follows if the dynamics also select discrete actions. For
+example, the Schrödinger harmonic oscillator on <span
+class="math inline">\(L^2(\mathbb R,dq)\)</span> uses the quadratic
+Hamiltonian with <span class="math inline">\(\hat
+p=-i\hbar\partial_q\)</span> and <span class="math inline">\([\hat
+q,\hat p]=i\hbar I\)</span>, where <span
+class="math inline">\(\hbar&gt;0\)</span>. Its action rule is <span
+class="math inline">\(A(E_n)=(n+\tfrac12)h_P\)</span> with <span
+class="math inline">\(h_P=2\pi\hbar\)</span> and <span
+class="math inline">\(n=0,1,\ldots\)</span>. Inverting the area formula
+gives <span class="math inline">\(E_n=\hbar\omega(n+\tfrac12)\)</span>
+and <span class="math inline">\(E_{n+1}-E_n=\hbar\omega\)</span>. The
+quantum premise supplies both the allowed action values and the physical
+normalization <span class="math inline">\(\hbar\)</span>. The classical
+area test takes <span class="math inline">\(c_*\)</span> as input. <a
+href="low-dimensional-mass-gap.html#conditional-orbit-area-bounds-and-state-counting">Related
+classical and quantized transverse oscillator comparison</a>.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The finite-dimensional projection rule applies to stable quadratic
+energy sublevels and the iteration applies to any domain with the
+specified linear ball inclusion. The Gibbs rule uses positive
+temperature and a fixed probability in <span
+class="math inline">\((0,1)\)</span>. Width equality fails for the
+coupled oscillator and the unequal disks. The physically selected action
+scale remains open.</p>
+<p>An interacting field-theory blocking with this bound also remains
+open. It would need specified fine and coarse canonical phase spaces, an
+admitted domain and a retained observable. It would have to realize the
+stated symplectic change and whole-pair projection on the actual
+domains, or prove the same retained-ball inclusion for its own map. A
+continuum bound would further need a positive radius uniform in physical
+action units and a proof that the inclusion or its capacity bound
+survives the cutoff limit.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

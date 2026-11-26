@@ -71,6 +71,11 @@ gives fixed-mesh momentum-window recovery and an equal-action obstruction
 to coherent quartic blocking. Joint real-time refinement still needs
 mesh-uniform determinant and branch control.
 
+A contained linear symplectic ball supplies a capacity bound that
+survives finite compatible canonical projections. An interacting field
+blocking with the same inclusion remains open.
+[Finite-dimensional decimation](../notes/capacity-under-canonical-projection.md).
+
 ## Four-dimensional Yang–Mills
 
 The goal is continuum pure $SU(3)$ on $\mathbb R^4$ with a finite positive
