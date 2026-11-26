@@ -125,10 +125,13 @@ The finite bosonic singlet bounds extend through eleven matrices, with a
 two-matrix lower bound above $0.39E_*$ at supplied $\hbar$.
 [Finite-matrix proof](../notes/low-dimensional-mass-gap.md#explicit-excitation-bounds-on-the-colour-singlet-space)
 
-A one-energy Schur comparison gives a sharp half-spacing guarantee under
-a relative bound on the non-scalar self-energy. Matching these estimates to
-a physical continuum sector remains open.
-[Schur comparison](../notes/weak-coupling-feshbach-reduction.md#a-one-energy-bound-with-an-arbitrary-common-shift)
+The [dyadic shell theorem](../notes/weak-coupling-feshbach-reduction.md#uniform-lower-bound-for-summable-costs)
+gives the sharp class-wide threshold $p>1/2$ for a small-coupling floor
+on a fixed vacuum complement. The
+[one-energy Schur comparison](../notes/weak-coupling-feshbach-reduction.md#a-one-energy-bound-with-an-arbitrary-common-shift)
+gives a sharp half-spacing guarantee under a relative bound on the
+non-scalar self-energy. A gauge-compatible shell projection, uniform
+physical margins and spectral transfer remain open.
 
 Use [dependencies](dependencies.md) for reading order and
 [obstructions](obstructions.md) before reviving a failed route.

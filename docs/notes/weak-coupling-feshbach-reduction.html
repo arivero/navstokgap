@@ -80,7 +80,18 @@ src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 </nav></div></header>
 <main class="wrap">
 <h1>The weak-coupling gap in a small box reduces to three inequalities
-through the Schur complement</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/weak-coupling-feshbach-reduction.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/weak-coupling-feshbach-reduction.pdf">PDF</a></p><p><strong>Conditional scope.</strong> H1–H3 are not proved, even at
+through the Schur complement</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/weak-coupling-feshbach-reduction.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/weak-coupling-feshbach-reduction.pdf">PDF</a></p><p><strong>Sharp nested-shell threshold.</strong> On a fixed vacuum
+complement, dyadic shells with high energy at least <span
+class="math inline">\(d2^j\)</span> and coupling norm at most <span
+class="math inline">\(\eta\,2^{j/2}(1+j)^{-p}\)</span> give a positive
+cutoff-uniform floor for <span class="math inline">\(p&gt;1/2\)</span>
+under the smallness condition in Section 1a. For every <span
+class="math inline">\(p\le1/2\)</span> and every <span
+class="math inline">\(\eta&gt;0\)</span>, a nested scalar-shell family
+has positive finite-cutoff Hamiltonians with lowest energies tending to
+zero. Transfer to a gauge Hamiltonian requires bounds on its physical
+shell couplings.</p>
+<p><strong>Conditional scope.</strong> H1–H3 are not proved, even at
 fixed lattice cutoff; formal power counting does not establish them. A
 lower bound <span
 class="math inline">\(\Delta\ge\delta_1^{(3)}g^{2/3}(1-Cg^{2/3})\,\hbar
@@ -192,6 +203,247 @@ the choice of <span class="math inline">\(P\)</span> and the estimation
 of <span class="math inline">\(a_1-a_0\)</span>, <span
 class="math inline">\(\mu\)</span> and <span
 class="math inline">\(\eta\)</span>.</p>
+<h2 id="a.-sharp-summability-for-dyadic-shells">1a. Sharp summability
+for dyadic shells</h2>
+<p>Work on the vacuum complement with energy measured from a fixed
+vacuum at zero. Take <span class="math inline">\(m_0&gt;0\)</span>,
+<span class="math inline">\(d&gt;m_0\)</span>, <span
+class="math inline">\(\eta\ge0\)</span> in a common energy unit and
+<span class="math inline">\(p\in\mathbb R\)</span> dimensionless. Let
+<span class="math inline">\(H_0\ge m_0 I\)</span> on <span
+class="math inline">\(\mathcal K_0\)</span>. The <span
+class="math inline">\(j\)</span>th step adds a shell <span
+class="math inline">\(\mathcal V_j\)</span> to <span
+class="math inline">\(\mathcal K_j\)</span> and defines on <span
+class="math inline">\(\mathcal K_{j+1}=\mathcal K_j\oplus\mathcal
+V_j\)</span> <span class="math display">\[
+H_{j+1}=\begin{pmatrix}H_j&amp;B_j^*\\B_j&amp;D_j\end{pmatrix},
+\qquad D_j\ge d\,2^j I,\qquad
+\|B_j\|\le\eta\,2^{j/2}(1+j)^{-p},\qquad j\ge0 .
+\]</span> The diagonal blocks are self-adjoint, and <span
+class="math inline">\(B_j:\mathcal K_j\to\mathcal V_j\)</span> is
+bounded. Thus the block sum is self-adjoint on the diagonal operator
+domain and its form acts on the sum of the two diagonal form
+domains.</p>
+<h3 id="uniform-lower-bound-for-summable-costs">Uniform lower bound for
+summable costs</h3>
+<p>Suppose <span class="math inline">\(p&gt;1/2\)</span> and <span
+class="math display">\[
+\eta^2\sum_{j\ge0}(1+j)^{-2p}&lt;m_0(d-m_0).
+\]</span> Then every family satisfying the block assumptions obeys, at
+every cutoff <span class="math inline">\(N\)</span>, <span
+class="math display">\[
+H_N\ge m_* I,\qquad
+m_* = m_0-\frac{\eta^2}{d-m_0}\sum_{j\ge0}(1+j)^{-2p}&gt;0 .
+\]</span></p>
+<p>To prove this, set <span
+class="math inline">\(c_j=\eta^2(1+j)^{-2p}/(d-m_0)\)</span> and <span
+class="math inline">\(g_j=m_0-\sum_{k&lt;j}c_k\)</span>, so <span
+class="math inline">\(g_0=m_0\)</span> and <span
+class="math inline">\(g_j-g_{j+1}=c_j\)</span>. Given <span
+class="math inline">\(H_j\ge g_jI\)</span>, take the Schur complement at
+<span class="math inline">\(g_{j+1}\)</span>. With <span
+class="math inline">\(M_j=D_j-g_{j+1}I\)</span> one has <span
+class="math display">\[
+M_j\ge(d\,2^j-m_0)I\ge 2^j(d-m_0)I&gt;0,\qquad
+0\le B_j^*M_j^{-1}B_j
+\le \frac{\eta^2\,2^j(1+j)^{-2p}}{2^j(d-m_0)} I=c_jI .
+\]</span> The low block satisfies <span
+class="math inline">\(H_j-g_{j+1}I\ge c_j I\)</span>. Write <span
+class="math inline">\(q_j[x]\)</span> for the form of <span
+class="math inline">\(H_j\)</span>. For form-domain vectors <span
+class="math inline">\(x\in\mathcal K_j\)</span>, <span
+class="math inline">\(y\in\mathcal V_j\)</span>, the form of the shifted
+matrix is <span class="math display">\[
+q_j[x]-g_{j+1}\|x\|^2-\|M_j^{-1/2}B_jx\|^2
++\big\|M_j^{1/2}y+M_j^{-1/2}B_jx\big\|^2 .
+\]</span> The part depending only on <span
+class="math inline">\(x\)</span> is bounded below by zero, as is the
+square. This proves <span class="math inline">\(H_{j+1}\ge
+g_{j+1}I\)</span> and completes the induction. The series converges for
+<span class="math inline">\(2p&gt;1\)</span>, and its strict smallness
+condition gives <span class="math inline">\(g_N\ge m_*\)</span>.</p>
+<h3 id="sharpness-at-and-below-the-harmonic-boundary">Sharpness at and
+below the harmonic boundary</h3>
+<p>For each <span class="math inline">\(m_0&gt;0\)</span>, <span
+class="math inline">\(d&gt;m_0\)</span>, <span
+class="math inline">\(p\le1/2\)</span> and <span
+class="math inline">\(\eta&gt;0\)</span>, there is a family with <span
+class="math inline">\(H_N&gt;0\)</span> for every finite <span
+class="math inline">\(N\)</span> and <span
+class="math inline">\(\lim_{N\to\infty}\inf\sigma(H_N)=0\)</span>. Use
+<span class="math inline">\(H_0=[m_0]\)</span> on the span of <span
+class="math inline">\(e_0\)</span> and one new scalar level <span
+class="math inline">\(D_j=d\,2^j\)</span> per step. Set <span
+class="math display">\[
+R_0=m_0,\qquad
+u_j=\min\!\left\{\frac{\eta^2}{d}(1+j)^{-2p},\frac{R_j}{2}\right\},
+\qquad R_{j+1}=R_j-u_j,\qquad b_j=\sqrt{D_j u_j}.
+\]</span> Couple the new level only to <span
+class="math inline">\(e_0\)</span>, with <span
+class="math inline">\(B_jx=b_j\langle e_0,x\rangle\)</span>. The earlier
+blocks are unchanged at every step. Since <span
+class="math inline">\(R_{j+1}\ge R_j/2\)</span>, all <span
+class="math inline">\(R_j&gt;0\)</span>, and <span
+class="math display">\[
+\|B_j\|^2=D_j u_j\le \eta^2\,2^j(1+j)^{-2p}.
+\]</span> Writing a vector after <span class="math inline">\(N\)</span>
+shells as <span class="math inline">\((x,z_0,\ldots,z_{N-1})\)</span>,
+its energy form is <span class="math display">\[
+\begin{aligned}
+m_0|x|^2+2\operatorname{Re}\sum_{j&lt;N}\bar z_j b_j x
+          +\sum_{j&lt;N}D_j|z_j|^2
+&amp;=\left(m_0-\sum_{j&lt;N}u_j\right)|x|^2
+   +\sum_{j&lt;N}D_j\left|z_j+(b_j/D_j)x\right|^2 \\
+&amp;=R_N|x|^2+\sum_{j&lt;N}D_j\left|z_j+(b_j/D_j)x\right|^2 .
+\end{aligned}
+\]</span> This is strictly positive for every nonzero vector. The trial
+vector <span
+class="math inline">\(y_N=(1,(-\sqrt{u_j/D_j})_{j&lt;N})\)</span> makes
+each completed square vanish, so <span class="math inline">\(\langle
+y_N,H_Ny_N\rangle=R_N\)</span>, and <span class="math display">\[
+1\le\|y_N\|^2=1+\sum_{j&lt;N}\frac{u_j}{D_j}
+\le 1+\frac{m_0-R_N}{d}\le 1+\frac{m_0}{d}.
+\]</span></p>
+<p>The positive decreasing sequence <span
+class="math inline">\(R_N\)</span> has a limit <span
+class="math inline">\(R_\infty\ge0\)</span>. For <span
+class="math inline">\(p\le1/2\)</span>, <span
+class="math inline">\((1+j)^{-2p}\ge (1+j)^{-1}\)</span>. If <span
+class="math inline">\(R_\infty&gt;0\)</span>, <span
+class="math display">\[
+u_j\ge \min\!\left\{\frac{\eta^2}{d(1+j)},\frac{R_\infty}{2}\right\}
+=\frac{\eta^2}{d(1+j)}
+\quad\text{when }1+j\ge\frac{2\eta^2}{d R_\infty}.
+\]</span> The tail sum of this lower bound diverges. Each block <span
+class="math inline">\(2^n\le 1+j&lt;2^{n+1}\)</span> contributes at
+least <span class="math inline">\(\eta^2/(2d)\)</span>. But <span
+class="math inline">\(\sum_{j&lt;N}u_j=m_0-R_N\le m_0\)</span>. Hence
+<span class="math inline">\(R_\infty=0\)</span> and <span
+class="math inline">\(0&lt;\inf\sigma(H_N)\le R_N/\|y_N\|^2\le
+R_N\)</span> tends to zero. The example rules out a uniform guarantee
+over this class for any positive <span
+class="math inline">\(\eta\)</span> at and below <span
+class="math inline">\(p=1/2\)</span>. For <span
+class="math inline">\(\eta=0\)</span> the blocks decouple and keep the
+bound <span class="math inline">\(m_0\)</span> at every <span
+class="math inline">\(p\)</span>. <a
+href="https://github.com/arivero/navstokgap/issues/13#issuecomment-7143246589">Issue
+#13 derivation (full comment)</a>.</p>
+<h3 id="gauge-shell-test-and-transfer-hypotheses">Gauge-shell test and
+transfer hypotheses</h3>
+<p>For energies <span class="math inline">\(\ell&lt;h\)</span> and a
+coupling <span class="math inline">\(v\)</span> in energy units, let
+<span
+class="math inline">\(T(t)=\left(\begin{smallmatrix}\ell&amp;t\overline
+v\\tv&amp;h\end{smallmatrix}\right)\)</span> with real dimensionless
+<span class="math inline">\(t\)</span>. Conjugation by <span
+class="math inline">\(\operatorname{diag}(1,-1)\)</span> sends <span
+class="math inline">\(T(t)\)</span> to <span
+class="math inline">\(T(-t)\)</span>. The characteristic equation is
+<span class="math inline">\((\ell-E)(h-E)-t^2|v|^2=0\)</span>. The lower
+root <span class="math inline">\(E_-(t)\)</span> satisfies <span
+class="math display">\[
+\ell-E_-(t)
+=\frac{\sqrt{(h-\ell)^2+4t^2|v|^2}-(h-\ell)}{2}
+=\frac{t^2|v|^2}{h-\ell}\,
+  \frac{2}{1+\sqrt{1+4t^2|v|^2/(h-\ell)^2}} .
+\]</span> Thus the spectrum is even in <span
+class="math inline">\(t\)</span>, and the leading loss for <span
+class="math inline">\(|t v|/(h-\ell)\to0\)</span> is <span
+class="math inline">\(t^2|v|^2/(h-\ell)\)</span>.</p>
+<p>On a dyadic ultraviolet trajectory with dimensionless running
+coupling <span class="math inline">\(\gamma_j=g(2^j\kappa_0)\)</span>
+and <span class="math inline">\(\gamma_j^2\asymp(1+j)^{-1}\)</span>,
+take the test values <span class="math inline">\(t=\gamma_j\)</span>,
+<span class="math inline">\(\ell=m_0\)</span>, <span
+class="math inline">\(h=d\,2^j\)</span> and <span
+class="math inline">\(v=b\,2^{j/2}\)</span> with a fixed energy <span
+class="math inline">\(b&gt;0\)</span>. Then <span
+class="math inline">\(|t v|/(h-\ell)\to0\)</span> and the loss divided
+by <span class="math inline">\(\gamma_j^2\)</span> tends to <span
+class="math inline">\(b^2/d\)</span>. Evenness therefore allows a
+harmonic loss at this shell scaling. The running assumption here is the
+dyadic form of the weak-coupling trajectory in <a
+href="mass-gap-obligations-lattice.html#t3-the-scaling-limit-as-one-asymptotic-statement">T3
+(written derivation)</a>.</p>
+<p>For a transfer target, fix a periodic spatial box of side <span
+class="math inline">\(L\)</span> and a gauge-compatible regulator, with
+all Hamiltonians in physical energy units. For pure <span
+class="math inline">\(SU(3)\)</span> one can ask for the spacing within
+the Gauss-law invariant sector of trivial <span
+class="math inline">\(\mathbb Z_3^3\)</span> electric centre character,
+with strictly periodic local gauge transformations. Retained and omitted
+projections must respect the Gauss-law and centre actions and preserve
+the relevant form domains. The spacing here concerns the two lowest
+energies in that sector. A statement about the full spectrum also needs
+the thresholds in the other sectors accessible to the physical
+observables.</p>
+<p>One sufficient estimate for the absolute, fixed-vacuum route would be
+a regulator-uniform bound for the actual shell blocks at the induction
+energies <span class="math inline">\(E\le m_0(L)\)</span>, <span
+class="math display">\[
+\|(D_j-E)^{-1/2}B_j\|^2\le K(L)(1+j)^{-1-\sigma},
+\qquad \sigma&gt;0 ,
+\]</span> where <span class="math inline">\(K(L)\)</span> has units of
+energy and the sum of the costs is below the retained floor <span
+class="math inline">\(m_0(L)\)</span>. For example, if <span
+class="math inline">\(D_j\ge d(L)2^j I\)</span> with <span
+class="math inline">\(d(L)&gt;m_0(L)\)</span>, <span
+class="math inline">\(\|B_j\|\le
+b(L)2^{j/2}|\gamma_j|(1+j)^{-\sigma/2}\)</span>, and <span
+class="math inline">\(\gamma_j^2\le C_g(L)/(1+j)\)</span>, the same
+denominator estimate as above gives <span
+class="math inline">\(K(L)=b(L)^2C_g(L)/(d(L)-m_0(L))\)</span>. The
+additional shell decay turns the harmonic cost into a summable one.</p>
+<p>For a moving vacuum, adding a common scalar to the full Hamiltonian
+shifts both eigenvalues equally. A common but energy-dependent term in
+the Schur complement requires the comparison at the two eigenvalues. For
+<span class="math inline">\(A=PHP\)</span>, <span
+class="math inline">\(D=QHQ\)</span>, <span
+class="math inline">\(B=PHQ\)</span> and <span
+class="math inline">\(Q=1-P\)</span>, a sufficient target is <span
+class="math inline">\(a_1&lt;\mu\le\inf\sigma D\)</span> and the
+following bound for all <span class="math inline">\(E\)</span> in a
+known interval <span
+class="math inline">\(I\subset(-\infty,\mu)\)</span> containing <span
+class="math inline">\(E_1\)</span>. <span class="math display">\[
+s(E)I\le S(E)=B(D-E)^{-1}B^*
+\le s(E)I+\epsilon(A-a_0 I)+\eta_{\rm rel} I,\qquad
+(1-\epsilon)(a_1-a_0)&gt;\eta_{\rm rel},
+\]</span> with <span class="math inline">\(s(E),\eta_{\rm
+rel}\ge0\)</span> and <span
+class="math inline">\(0\le\epsilon&lt;1\)</span>. This is the <a
+href="#a-one-energy-bound-with-an-arbitrary-common-shift">one-energy
+bound</a>. A gauge-compatible matching that absorbs the common response
+and proves summable residual form errors on the same retained space
+could give this estimate for the full omitted resolvent even when the
+absolute shell losses diverge.</p>
+<p>The actual projection, separated omitted spectrum and residual form
+bound have yet to be established for a nonzero gauge shell in this
+reduction. In the existing <span class="math inline">\(SU(2)\)</span>
+abelian-valley calculation the charged branch with Fourier label <span
+class="math inline">\(k=(2\pi/L)e_i\)</span> has quadratic energy <span
+class="math inline">\(\hbar c|k-a|\)</span>, which tends to zero as the
+background <span class="math inline">\(a\)</span> tends to <span
+class="math inline">\(k\)</span>. This defeats the inference of a global
+positive band threshold from the fixed nonzero Fourier labels of the
+free vacuum. A positive threshold on the physical omitted block requires
+a projector and estimates valid through such backgrounds. <a
+href="torus-valley-potential.html#frequencies-in-a-constant-abelian-background">Charged
+frequencies and central holonomies (proof passages)</a>.</p>
+<p>At fixed <span class="math inline">\(L\)</span> the gap margin must
+be uniform in the ultraviolet regulator. For cutoff removal followed by
+the infinite-volume limit, the margin must also have a positive
+large-<span class="math inline">\(L\)</span> liminf in physical energy
+units and transfer to the selected vacuum spectrum. The free band
+threshold <span class="math inline">\(2\pi\hbar c/L\)</span> shrinks
+with <span class="math inline">\(L\)</span>. Bounds only at fixed <span
+class="math inline">\(L\)</span>, or bounds with a margin proportional
+to <span class="math inline">\(\hbar c/L\)</span>, leave this volume
+step open. <a
+href="mass-gap-obligations-lattice.html#spectral-transfer-to-a-selected-wilson-vacuum">Physical
+spectral transfer</a>.</p>
 <h2 id="the-cutoff-torus-hamiltonian-and-the-projection">2. The cutoff
 torus Hamiltonian and the projection</h2>
 <p>On <span class="math inline">\(T^3_L\)</span> in temporal gauge, with
@@ -285,7 +537,7 @@ class="math inline">\(|\hat A&#39;|=O(1)\)</span>:</p>
 <col style="width: 33%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th>term</th>
 <th>order in units of <span class="math inline">\(\hbar
 c/L\)</span></th>
@@ -293,44 +545,44 @@ c/L\)</span></th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><span class="math inline">\(H_0\)</span></td>
 <td><span class="math inline">\(g^{2/3}\)</span></td>
 <td>the gap to be transferred</td>
 </tr>
-<tr class="even">
+<tr>
 <td><span class="math inline">\(H_\perp\)</span> excitations</td>
 <td><span class="math inline">\(\ge2\pi\)</span></td>
 <td>the energy <span class="math inline">\(\mu\)</span> of leaving <span
 class="math inline">\(\operatorname{ran}P\)</span></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><span class="math inline">\(W_2\)</span>, linear in <span
 class="math inline">\(a\)</span></td>
 <td><span class="math inline">\(g^{2/3}\)</span></td>
 <td>enters <span class="math inline">\(U(a)\)</span> and <span
 class="math inline">\(B\)</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td><span class="math inline">\(W_2\)</span>, quadratic in <span
 class="math inline">\(a\)</span></td>
 <td><span class="math inline">\(g^{4/3}\)</span></td>
 <td>enters <span class="math inline">\(U(a)\)</span></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><span class="math inline">\(W_3\)</span>, term with <span
 class="math inline">\(\partial\tilde A\)</span></td>
 <td><span class="math inline">\(g\)</span></td>
 <td>enters <span class="math inline">\(B\)</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td><span class="math inline">\(W_3\)</span>, terms with <span
 class="math inline">\(a\)</span></td>
 <td><span class="math inline">\(g^{5/3}\)</span>, <span
 class="math inline">\(g^{7/3}\)</span></td>
 <td>enters <span class="math inline">\(B\)</span></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><span class="math inline">\(W_4\)</span></td>
 <td><span class="math inline">\(g^2\)</span></td>
 <td>enters <span class="math inline">\(A\)</span> and <span
@@ -340,15 +592,16 @@ class="math inline">\(D\)</span></td>
 </table>
 <p>With these sizes the three inequalities that Lemma 1 needs are:</p>
 <p><strong>(H1)</strong> <span class="math inline">\(D=\bar PH\bar P\ge
-E_\perp+ (2\pi\hbar c/L)(1-C_1g^{2/3})\)</span> on <span
+E_\perp+
+(2\pi\hbar c/L)(1-C_1g^{2/3})\)</span> on <span
 class="math inline">\(\operatorname{ran}\bar P\)</span>. This is a
 global nonzero-mode excitation hypothesis, not a conclusion from
 inspecting typical <span class="math inline">\(|a|\sim
 g^{2/3}/L\)</span>.</p>
 <p><strong>(H2)</strong> <span class="math inline">\(\eta=\sup_{E\le
-a_1}\|(D-E)^{-1/2}\bar PWP\|^2 \le C_2g^{4/3}\hbar c/L\)</span> for the
-specified projection. Squaring the linear-in-<span
-class="math inline">\(a\)</span> <span
+a_1}\|(D-E)^{-1/2}\bar PWP\|^2
+\le C_2g^{4/3}\hbar c/L\)</span> for the specified projection. Squaring
+the linear-in-<span class="math inline">\(a\)</span> <span
 class="math inline">\(W_2\)</span> amplitude and dividing by a
 nonzero-mode frequency suggests this order per mode; the mode sum is the
 ultraviolet problem below. This uniform inequality is unproved.</p>
@@ -732,10 +985,12 @@ class="math inline">\(W_3\)</span> shift requires separate
 gauge-compatible renormalization; its formal expected order does not
 establish a bound.</p>
 <h2 id="consequence-for-state">5. Consequence for STATE</h2>
-<p>The one-energy bound controls the non-scalar relative form at the
-second physical eigenvalue and retains at least half the remaining
-compressed spacing. H1–H3, domains, cutoff-uniform constants and
-physical reconstruction remain open. The <a
+<p>The absolute dyadic shell threshold is sharp on a fixed vacuum
+complement. The one-energy bound controls the non-scalar relative form
+at the second physical eigenvalue and retains at least half the
+remaining compressed spacing. The gauge-compatible shell projection,
+H1–H3, cutoff- and volume-uniform physical margins and spectral transfer
+remain open. The <a
 href="torus-valley-potential.html#a-centre-odd-variational-countertest">periodic
 holonomy countertest</a> has centre-odd Weyl-even states with an
 exponentially small upper gap, so a local <span
