@@ -111,6 +111,11 @@ $\overline{\mathrm{MS}}$, infinite-volume uniqueness and the
 physical pure $SU(3)$ gap remain open.
 [Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#t4-existence).
 
+In the selected Wilson vacuum, can matched centered gauge observables
+give a common positive physical-energy support bound on a dense family
+and surviving weight near the edge? The neutral action-density overlap
+is open. [Spectral criteria and contact example](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
 and chiral $SU(5)$ with three generations in

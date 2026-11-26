@@ -650,11 +650,19 @@ physical time, the vacuum subtraction and the insertions. In particular
 the Wilson correlations on a periodic Euclidean torus and their limiting
 phase average in §6 must be related to transfer-vacuum measures and to
 the selected sector.</p>
+<p>The Wightman construction in §6 supplies the limiting Hilbert space,
+vacuum and time generator. In an Osterwalder–Schrader approach these
+would come from reconstruction, with the positive-time observables
+represented as vectors in the reconstructed space. Density of the
+particular matched centered vectors in the selected vacuum complement is
+needed in either approach.</p>
 <p><strong>Lower bound.</strong> Suppose one energy <span
-class="math inline">\(E_-&gt;0\)</span> bounds the support of every
-<span class="math inline">\(\nu_{j,k,A}\)</span> from below for all
-sufficiently large <span class="math inline">\(j\)</span> and then all
-sufficiently large <span class="math inline">\(k\)</span> at that <span
+class="math inline">\(E_-&gt;0\)</span>, independent of the observable
+and regulators, gives <span
+class="math inline">\(\nu_{j,k,A}([0,E_-))=0\)</span> for every matched
+<span class="math inline">\(A\)</span> for all sufficiently large <span
+class="math inline">\(j\)</span> and then all sufficiently large <span
+class="math inline">\(k\)</span> at that <span
 class="math inline">\(j\)</span>. Each nonnegative continuous test
 supported in <span class="math inline">\([0,E_-)\)</span> has zero
 integral against these measures. Taking the two limits gives zero
@@ -791,6 +799,338 @@ bound <span class="math inline">\(\Delta_\omega\le\sup I\)</span>. The
 matching and surviving weight for this candidate remain open. The common
 support exclusion in the spectral transfer criterion above tests the
 entire vacuum complement.</p>
+<h4 id="a-contact-pole-in-two-spatial-dimensions">A contact pole in two
+spatial dimensions</h4>
+<p>This one-particle model tests the observable matching required for
+spectral transfer. Matching the bound-state energy gives a continuum
+Hamiltonian whose pole has positive residue for any fixed source <span
+class="math inline">\(\phi_b\)</span> defined below. The residue for the
+unit flat cutoff source tends to zero at the same pole. <a
+href="https://www.physics.smu.edu/scalise/P6335fa21/notes/Jackiw.pdf">Jackiw,
+MIT-CTP-1937, §III.A, Eqs. (3.28)–(3.35)</a> (reading: passage) uses the
+binding energy as the matching datum for the attractive point
+interaction.</p>
+<p>Let <span class="math inline">\(m,s,\kappa,K&gt;0\)</span>, with mass
+<span class="math inline">\(m\)</span>, supplied action <span
+class="math inline">\(s\)</span>, and wave numbers <span
+class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(K\)</span>. Set <span
+class="math inline">\(\alpha=s^2/(2m)\)</span> and work on <span
+class="math inline">\(\mathcal H_2=L^2(\mathbb
+R^2,d^2k/(2\pi)^2)\)</span>. The free operator <span
+class="math inline">\(H_0\)</span> multiplies by <span
+class="math inline">\(\alpha|k|^2\)</span> on the domain <span
+class="math inline">\(|k|^2 f\in\mathcal H_2\)</span>. The sharp cutoff
+acts on the interaction form factor <span
+class="math inline">\(\chi_K=\mathbf 1_{\{|k|&lt;K\}}\)</span>. The
+Hamiltonian <span
+class="math inline">\(H_K=H_0-g_K|\chi_K\rangle\langle\chi_K|\)</span>
+is self-adjoint on that same domain by bounded perturbation.</p>
+<p>For <span class="math inline">\(z\notin[0,\infty)\)</span> write
+<span class="math inline">\(R_0(z)=(H_0-z)^{-1}\)</span>, <span
+class="math inline">\(\eta_{K,z}=R_0(z)\chi_K\)</span> and <span
+class="math inline">\(I_K(z)=\langle\chi_K,\eta_{K,z}\rangle\)</span>.
+To solve <span class="math inline">\((H_K-z)u=f\)</span>, write <span
+class="math inline">\(u=R_0(z)f+g_K\eta_{K,z}\langle\chi_K,u\rangle\)</span>.
+Taking its inner product with <span
+class="math inline">\(\chi_K\)</span> gives <span
+class="math inline">\((1-g_K
+I_K(z))\langle\chi_K,u\rangle=\langle\chi_K,R_0(z)f\rangle\)</span>.
+Substitution gives the rank-one resolvent wherever the denominator is
+nonzero.</p>
+<p><span class="math display">\[
+(H_K-z)^{-1}
+=R_0(z)+
+\frac{|\eta_{K,z}\rangle\langle\eta_{K,\bar z}|}{g_K^{-1}-I_K(z)} .
+\]</span></p>
+<p>For <span class="math inline">\(q&gt;0\)</span> radial integration in
+the given measure yields</p>
+<p><span class="math display">\[
+\begin{aligned}
+I_K(-\alpha q^2)
+&amp;=\frac{1}{2\pi\alpha}\int_0^K\frac{k\,dk}{k^2+q^2}
+=\frac{1}{4\pi\alpha}\log(1+K^2/q^2),\\
+E_B&amp;=-\alpha\kappa^2,\qquad
+g_K^{-1}=I_K(E_B)=\frac{m}{2\pi s^2}\log(1+K^2/\kappa^2).
+\end{aligned}
+\]</span></p>
+<p>At the prescribed energy <span class="math inline">\(E_B\)</span>,
+<span class="math inline">\((H_K-E_B)\eta_{K,E_B}
+=\chi_K(1-g_K I_K(E_B))=0\)</span>. For real <span
+class="math inline">\(z&lt;0\)</span>, <span
+class="math inline">\(I_K&#39;(z)=\|\eta_{K,z}\|^2&gt;0\)</span>, so
+there is just one negative pole. The resolvent term singular there is
+<span class="math inline">\(P_K/(E_B-z)\)</span> with <span
+class="math inline">\(P_K\)</span> the projection onto <span
+class="math inline">\(\eta_{K,E_B}/\|\eta_{K,E_B}\|\)</span>.</p>
+<p>At fixed <span class="math inline">\(q&gt;0\)</span> with <span
+class="math inline">\(q\ne\kappa\)</span>, the subtraction in the
+denominator has the finite limit</p>
+<p><span class="math display">\[
+g_K^{-1}-I_K(-\alpha q^2)\ \longrightarrow\
+\frac{1}{4\pi\alpha}\log(q^2/\kappa^2).
+\]</span></p>
+<p>Indeed the ratio <span
+class="math inline">\((K^2+\kappa^2)/(K^2+q^2)\)</span> inside the
+logarithmic difference tends to one. The vector <span
+class="math inline">\(\eta_{K,-\alpha q^2}\)</span> converges in <span
+class="math inline">\(\mathcal H_2\)</span> to <span
+class="math inline">\(1/[\alpha(|k|^2+q^2)]\)</span>, whose squared
+radial tail is integrable. The resolvents therefore converge in operator
+norm at these energies. Fix <span class="math inline">\(z_0=-\alpha
+q_0^2\)</span> with <span class="math inline">\(q_0&gt;\kappa\)</span>.
+At <span class="math inline">\(z_0\)</span> the limit <span
+class="math inline">\(R\)</span> dominates the positive injective <span
+class="math inline">\(R_0(z_0)\)</span> and is itself positive and
+injective. Its range is dense, so <span
+class="math inline">\(H_\kappa=R^{-1}+z_0\)</span> on that range is
+self-adjoint by spectral calculus. The resolvent identity identifies the
+limits at the other negative energies with the resolvent of <span
+class="math inline">\(H_\kappa\)</span>. Thus <span
+class="math inline">\(E_B\)</span> is the only possible negative
+spectral point.</p>
+<p><strong>Normalized bound state and flat source.</strong> Define <span
+class="math inline">\(u_{\kappa,K}(k)=\chi_K(k)/(|k|^2+\kappa^2)\)</span>.
+The radial integrals for its norm and its overlap with the form factor
+are</p>
+<p><span class="math display">\[
+\begin{aligned}
+\|u_{\kappa,K}\|^2
+&amp;=\frac{1}{2\pi}\int_0^K\frac{k\,dk}{(k^2+\kappa^2)^2}
+=\frac{1}{4\pi}\left(\frac{1}{\kappa^2}
+                    -\frac{1}{K^2+\kappa^2}\right),\\
+\langle\chi_K,u_{\kappa,K}\rangle
+&amp;=\frac{1}{2\pi}\int_0^K\frac{k\,dk}{k^2+\kappa^2}
+=\frac{1}{4\pi}\log(1+K^2/\kappa^2),\\
+\|\chi_K\|^2&amp;=\frac{1}{2\pi}\int_0^K k\,dk=\frac{K^2}{4\pi}.
+\end{aligned}
+\]</span></p>
+<p>Consequently <span
+class="math inline">\(\phi_\kappa(k)=\sqrt{4\pi}\,\kappa/(|k|^2+\kappa^2)\)</span>
+is a unit vector. The normalized cutoff eigenfunction is <span
+class="math inline">\(\phi_{\kappa,K}=u_{\kappa,K}/\|u_{\kappa,K}\|
+=\chi_K\phi_\kappa/\|\chi_K\phi_\kappa\|\)</span>, with <span
+class="math inline">\(\|\chi_K\phi_\kappa\|^2=K^2/(K^2+\kappa^2)\)</span>.
+The tail of the restriction has squared norm <span
+class="math inline">\(\kappa^2/(K^2+\kappa^2)\)</span>, so <span
+class="math inline">\(\phi_{\kappa,K}\to\phi_\kappa\)</span> strongly.
+Passing to the limit in <span
+class="math inline">\((H_K-z_0)^{-1}\phi_{\kappa,K}=(E_B-z_0)^{-1}\phi_{\kappa,K}\)</span>
+gives <span
+class="math inline">\(R\phi_\kappa=(E_B-z_0)^{-1}\phi_\kappa\)</span>,
+so <span class="math inline">\(E_B\)</span> is an isolated eigenvalue of
+<span class="math inline">\(H_\kappa\)</span>. Norm-resolvent
+convergence identifies its spectral projection with the norm limit of
+<span class="math inline">\(P_K\)</span>, namely <span
+class="math inline">\(|\phi_\kappa\rangle\langle\phi_\kappa|\)</span>.</p>
+<p>For <span class="math inline">\(O_K=\sqrt{4\pi}\,\chi_K/K\)</span>,
+use the three integrals above to obtain the coefficient of <span
+class="math inline">\((E_B-z)^{-1}\)</span> in <span
+class="math inline">\(\langle O_K,(H_K-z)^{-1} O_K\rangle\)</span>.</p>
+<p><span class="math display">\[
+\begin{aligned}
+w_K&amp;=|\langle O_K,\phi_{\kappa,K}\rangle|^2
+     =\frac{|\langle\chi_K,u_{\kappa,K}\rangle|^2}
+                  {\|\chi_K\|^2\,\|u_{\kappa,K}\|^2}\\
+    &amp;=\frac{\kappa^2(K^2+\kappa^2)}{K^4}\log^2(1+K^2/\kappa^2)
+      \ \sim\ 4(\kappa/K)^2\log^2(K/\kappa)\ \longrightarrow\ 0 .
+\end{aligned}
+\]</span></p>
+<p>Here <span
+class="math inline">\(\log(1+K^2/\kappa^2)=2\log(K/\kappa)+\log(1+\kappa^2/K^2)\)</span>.
+For any <span class="math inline">\(f\in\mathcal H_2\)</span> and <span
+class="math inline">\(K&gt;B&gt;0\)</span>, splitting the inner product
+at <span class="math inline">\(|k|=B\)</span> gives</p>
+<p><span class="math display">\[
+|\langle f,O_K\rangle|
+\le \frac{B}{K}\|\mathbf1_{\{|k|&lt;B\}}f\|
+      +\|\mathbf1_{\{|k|\ge B\}}f\|.
+\]</span></p>
+<p>The factor <span class="math inline">\(B/K\)</span> is the norm of
+<span class="math inline">\(O_K\)</span> on the inner disk. Taking <span
+class="math inline">\(K\to\infty\)</span> first and then <span
+class="math inline">\(B\to\infty\)</span> proves weak convergence to
+zero even though <span class="math inline">\(\|O_K\|=1\)</span>.</p>
+<p><strong>Fixed smooth source.</strong> Choose <span
+class="math inline">\(b&gt;0\)</span> independently of <span
+class="math inline">\(K\)</span> and use <span
+class="math inline">\(\phi_b(k)=\sqrt{4\pi}\,b/(|k|^2+b^2)\)</span> at
+every cutoff. The same norm integral at <span
+class="math inline">\(K=\infty\)</span> gives <span
+class="math inline">\(\|\phi_b\|=1\)</span>. Strong convergence of the
+cutoff eigenfunction gives the limiting overlap. With <span
+class="math inline">\(x=k^2\)</span> and <span
+class="math inline">\(b\ne\kappa\)</span> it is</p>
+<p><span class="math display">\[
+\begin{aligned}
+\langle\phi_b,\phi_\kappa\rangle
+&amp;=2b\kappa\int_0^\infty
+    \frac{k\,dk}{(k^2+b^2)(k^2+\kappa^2)}\\
+&amp;=\frac{b\kappa}{b^2-\kappa^2}
+   \left[\log\frac{x+\kappa^2}{x+b^2}\right]_{0}^{\infty}
+=\frac{b\kappa\log(b^2/\kappa^2)}{b^2-\kappa^2}.
+\end{aligned}
+\]</span></p>
+<p>At <span class="math inline">\(b=\kappa\)</span> the integral is
+<span class="math inline">\(\kappa^2\int_0^\infty
+(x+\kappa^2)^{-2}\,dx=1\)</span>, also the limit from <span
+class="math inline">\(\log y/(y-1)\to1\)</span> as <span
+class="math inline">\(y=b^2/\kappa^2\to1\)</span>. The squared overlap
+is positive for all <span class="math inline">\(b&gt;0\)</span> and is
+one at <span class="math inline">\(b=\kappa\)</span>. The continuum
+observable <span
+class="math inline">\(\langle\phi_b,(H_\kappa-z)^{-1}\phi_b\rangle\)</span>
+detects the retained pole with that squared overlap as its pole weight.
+The flat source supplies no nonzero weak limit with which to make the
+same measurement.</p>
+<h4 id="the-two-orders-of-a-decay-rate-limit">The two orders of a
+decay-rate limit</h4>
+<p>For an energy <span class="math inline">\(M&gt;0\)</span>,
+inverse-energy time <span class="math inline">\(t&gt;0\)</span> and
+<span class="math inline">\(0&lt;\epsilon&lt;1\)</span>, take the
+positive two-atom measure <span
+class="math inline">\((1-\epsilon)\mathrm d_M+\epsilon\mathrm
+d_{\epsilon M}\)</span>, with Laplace transform <span
+class="math inline">\(C_\epsilon(t)=(1-\epsilon)e^{-Mt}+\epsilon
+e^{-\epsilon Mt}\)</span>. Factoring the slow exponential gives</p>
+<p><span class="math display">\[
+r_\epsilon(t)=-\frac{\log C_\epsilon(t)}{t}
+=\epsilon M-\frac{1}{t}\log\!\left(\epsilon+
+      (1-\epsilon)e^{-(1-\epsilon)Mt}\right).
+\]</span></p>
+<p>The bracket is between <span class="math inline">\(\epsilon\)</span>
+and <span class="math inline">\(1\)</span>. Thus <span
+class="math inline">\(\epsilon M\le r_\epsilon(t)\le\epsilon
+M+t^{-1}\log(1/\epsilon)\)</span>, and the large-time rate at fixed
+cutoff is <span class="math inline">\(\epsilon M\)</span>. At fixed
+<span class="math inline">\(t&gt;0\)</span>, <span
+class="math inline">\(C_\epsilon(t)\to e^{-Mt}\)</span> by continuity,
+so the cutoff-first rate is <span class="math inline">\(M\)</span>. In
+particular,</p>
+<p><span class="math display">\[
+\lim_{\epsilon\downarrow0}\lim_{t\to\infty}r_\epsilon(t)=0,
+\qquad
+\lim_{t\to\infty}\lim_{\epsilon\downarrow0}r_\epsilon(t)=M .
+\]</span></p>
+<p>The atom at <span class="math inline">\(\epsilon M\)</span> has
+vanishing weight and eventually lies below any fixed <span
+class="math inline">\(E_-&gt;0\)</span>. This family lacks the common
+support bound of the spectral transfer criterion. The contact
+calculation exhibits vanishing weight with a fixed pole energy. The time
+calculation exhibits it with an energy tending to zero.</p>
+<h4 id="what-one-dimensional-scattering-fixes">What one-dimensional
+scattering fixes</h4>
+<p>Boya and Rivero work on the line, with a spatial cutoff length <span
+class="math inline">\(a\)</span> and free Schrödinger dynamics outside
+<span class="math inline">\((-a,a)\)</span>. The zero-range operators
+are self-adjoint realizations of <span
+class="math inline">\(H_1=-(s_1^2/2m_1)\,d^2/dx^2\)</span> off the
+origin on <span class="math inline">\(L^2(\mathbb R,dx)\)</span>. The
+mass <span class="math inline">\(m_1\)</span> and action <span
+class="math inline">\(s_1\)</span> are supplied. Use their convention
+<span
+class="math inline">\(S(k)=\left(\begin{smallmatrix}T_r&amp;R_l\\R_r&amp;T_l\end{smallmatrix}\right)\)</span>,
+so the second column gives the outgoing amplitudes for incidence from
+the left. The dimensionless variable is <span
+class="math inline">\(\tilde k=ak\)</span> and <span
+class="math inline">\(S(k)=\tilde S(ak)\)</span>. With <span
+class="math inline">\(a\mapsto ae^\tau\)</span>, equality at each
+physical <span class="math inline">\(k\)</span> gives</p>
+<p><span class="math display">\[
+\tilde S^{\,\tau}(\tilde k)=\tilde S(e^{-\tau}\tilde k).
+\]</span></p>
+<p>At a fixed point this equality for every rescaling makes <span
+class="math inline">\(S\)</span> constant in the wave number. For
+constant unitary <span class="math inline">\(S\)</span>, the paper’s
+condition <span class="math inline">\(S^\dagger=QSQ\)</span> with <span
+class="math inline">\(Q=\left(\begin{smallmatrix}0&amp;1\\1&amp;0\end{smallmatrix}\right)\)</span>
+makes <span class="math inline">\(QS\)</span> Hermitian and unitary.
+Eigenvalues both <span class="math inline">\(+1\)</span> or both <span
+class="math inline">\(-1\)</span> give the isolated points <span
+class="math inline">\(S=\pm Q\)</span>. In the time-reversal-invariant
+sector <span class="math inline">\(S\)</span> is real. For the remaining
+eigenvalue pair <span class="math inline">\((+1,-1)\)</span>, <span
+class="math inline">\(QS\)</span> is real symmetric with trace zero and
+has the form <span
+class="math inline">\(\left(\begin{smallmatrix}u&amp;v\\v&amp;-u\end{smallmatrix}\right)\)</span>,
+<span class="math inline">\(u^2+v^2=1\)</span>. With <span
+class="math inline">\(u=\sin\varphi\)</span>, <span
+class="math inline">\(v=\cos\varphi\)</span>, left multiplication by
+<span class="math inline">\(Q\)</span> gives the fixed-point circle</p>
+<p><span class="math display">\[
+S_\varphi=\begin{pmatrix}\cos\varphi&amp;-\sin\varphi\\
+                          \sin\varphi&amp;\cos\varphi\end{pmatrix}.
+\]</span></p>
+<p>Allowing a complex off-diagonal entry of <span
+class="math inline">\(QS\)</span> gives the two-sphere of trace-zero
+Hermitian unitaries in the general case. <a
+href="https://arxiv.org/pdf/hep-th/9411081">Boya and Rivero,
+arXiv:hep-th/9411081v1, §§2–3, Eqs. (1), (9), (12)–(16)</a> (reading:
+passage).</p>
+<p>For a realization of <span class="math inline">\(S_\varphi\)</span>,
+take square-integrable functions of Sobolev class <span
+class="math inline">\(H^2\)</span> on each half-line. For real <span
+class="math inline">\(\lambda\ne0\)</span> impose <span
+class="math inline">\(\psi(0+)=\lambda\psi(0-)\)</span> and <span
+class="math inline">\(\psi&#39;(0+)=\lambda^{-1}\psi&#39;(0-)\)</span>.
+The two conditions preserve the boundary Wronskian and give a maximal
+subspace on which the boundary form vanishes, so they define a
+self-adjoint domain. Left incidence with <span
+class="math inline">\(\psi=e^{ikx}+R_l e^{-ikx}\)</span> on the left and
+<span class="math inline">\(T_l e^{ikx}\)</span> on the right gives
+<span
+class="math inline">\(T_l=\lambda(1+R_l)=\lambda^{-1}(1-R_l)\)</span>.
+Solving and interchanging the half-lines gives</p>
+<p><span class="math display">\[
+T_l=T_r=\frac{2\lambda}{1+\lambda^2},\qquad
+R_l=-R_r=\frac{1-\lambda^2}{1+\lambda^2}.
+\]</span></p>
+<p>This covers the circle when the transmission is nonzero. Its two
+fully reflecting points use a Dirichlet half-line and a Neumann
+half-line, with reflection amplitudes <span
+class="math inline">\(-1\)</span> and <span
+class="math inline">\(+1\)</span>, respectively. Both halves Neumann
+give <span class="math inline">\(+Q\)</span> and both Dirichlet give
+<span class="math inline">\(-Q\)</span>. The quadratic form is <span
+class="math inline">\((s_1^2/2m_1)\int|\psi&#39;|^2 dx\)</span> on the
+operator domain, since integration by parts cancels the two origin terms
+for matching by <span
+class="math inline">\(\lambda,\lambda^{-1}\)</span> and they vanish
+individually for Dirichlet or Neumann data. These fixed points have no
+negative binding energy.</p>
+<p>One reference datum is the full matrix <span
+class="math inline">\(S(k_0)\)</span> of complex amplitudes at a
+prescribed physical wave number <span
+class="math inline">\(k_0&gt;0\)</span>. A value on the circle fixes its
+angle modulo <span class="math inline">\(2\pi\)</span> within the
+fixed-point family by <span
+class="math inline">\((T_l,-R_l)=(\cos\varphi,\sin\varphi)\)</span>. The
+matrices <span class="math inline">\(\pm Q\)</span> select the isolated
+points. Time reversal alone leaves the circle angle free. Matching only
+<span class="math inline">\(|T_l(k_0)|^2\)</span> generally leaves
+several choices. Away from fixed points a matrix at one wave number
+supplies a reference condition on <span
+class="math inline">\(S(k)\)</span>, leaving its other wave numbers
+undetermined by that condition alone.</p>
+<p>The surviving scattering source can be a fixed incoming left packet
+<span class="math inline">\(f(k)(0,1)^{\mathsf T}\)</span> with <span
+class="math inline">\(f\)</span> smooth and supported near <span
+class="math inline">\(k_0\)</span> on <span
+class="math inline">\(k&gt;0\)</span>, and <span
+class="math inline">\(\int_0^\infty |f(k)|^2\,dk=1\)</span>. The
+outgoing packet has components <span
+class="math inline">\((R_l(k)f(k),T_l(k)f(k))^{\mathsf T}\)</span> and
+unit norm by unitarity. The fixed-point comparison follows these
+amplitudes in one spatial dimension. In two spatial dimensions, the
+dimensionless coupling <span
+class="math inline">\(g_K/(4\pi\alpha)\)</span> is <span
+class="math inline">\(1/\log(1+K^2/\kappa^2)\)</span> and runs
+logarithmically at fixed <span class="math inline">\(\kappa\)</span>.
+The binding wave number fixes the subtracted contact Hamiltonian at the
+independently supplied <span class="math inline">\(s\)</span>. The fixed
+unit source <span class="math inline">\(\phi_b\)</span> then detects its
+pole. The matched scattering matrix and the matched binding wave number
+each leave their respective phase-action input free.</p>
 <h3 id="c.-what-a-second-order-point-could-mean">4c. What a second-order
 point could mean</h3>
 <p><strong>Correction (2026-10-02).</strong> A divergent correlation
@@ -1385,9 +1725,12 @@ comparison</a> retains what the examined correlation and
 finite-certification tools would actually require.</p>
 <h2 id="consequence-for-state">8. Consequence for STATE</h2>
 <p>The assessed Wilson hierarchy makes the four-dimensional comparison a
-question about one history, volume subsequence and vacuum. Matching the
-transfer operator, physical scale and centered spectral measures of a
-dense family, and controlling weight at the edge, remain open. The <a
+question about one history, volume subsequence and vacuum. The contact
+and decay-rate calculations leave the physical <span
+class="math inline">\(SU(3)\)</span> gap open. Matching the transfer
+operator, physical scale and centered spectral measures on a dense
+family remains necessary, together with a common physical-energy support
+bound and surviving weight near the edge in the selected vacuum. The <a
 href="strong-coupling-uniform-gap.html">strong-coupling KS theorem</a>
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional
