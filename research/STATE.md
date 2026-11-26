@@ -91,7 +91,14 @@ accepts a Wightman scaling limit and leaves infinite-volume uniqueness
 and the physical mass gap open. On 24 November the group still lists the assessments
 of the 4 and 15 November submissions as work in progress.
 
-The [finite bosonic singlet bounds](../notes/low-dimensional-mass-gap.md#explicit-excitation-bounds-on-the-colour-singlet-space) extend through eleven matrices. A [one-energy Schur comparison](../notes/weak-coupling-feshbach-reduction.md#a-one-energy-bound-with-an-arbitrary-common-shift) gives a sharp half-spacing guarantee under a relative bound on the non-scalar self-energy. Matching either to a physical continuum sector remains open.
+The finite bosonic singlet bounds extend through eleven matrices, with a
+two-matrix lower bound above $0.39E_*$ at supplied $\hbar$.
+[Finite-matrix proof](../notes/low-dimensional-mass-gap.md#explicit-excitation-bounds-on-the-colour-singlet-space)
+
+A one-energy Schur comparison gives a sharp half-spacing guarantee under
+a relative bound on the non-scalar self-energy. Matching these estimates to
+a physical continuum sector remains open.
+[Schur comparison](../notes/weak-coupling-feshbach-reduction.md#a-one-energy-bound-with-an-arbitrary-common-shift)
 
 Use [dependencies](dependencies.md) for reading order and
 [obstructions](obstructions.md) before reviving a failed route.

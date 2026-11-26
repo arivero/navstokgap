@@ -23,9 +23,10 @@ ground state. Their excitation gap is a positive finite number times
 \({E_*} =\hbar^{4/3}g^{2/3}m^{-2/3}\). The proof uses transverse
 oscillator bounds, compactness and positivity improvement. The
 gauge-invariant sector inherits a positive gap. Theorem 6a gives
-explicit excitation bounds for two through eleven matrices, including a
-bound above \(0.013E_*\) at nine. These are quantum-mechanical spectral
-theorems, not construction of a continuum Yang--Mills theory.
+explicit excitation bounds for two through eleven matrices, including
+bounds above \(0.39E_*\) for two, \(0.23E_*\) for three and \(0.013E_*\)
+for nine. The theorem concerns a finite bosonic quantum Hamiltonian with
+supplied action.
 
 A supplied \textbf{classical} transverse orbit-area floor gives a
 different result: it bounds energy sublevel sets and makes their
@@ -378,11 +379,15 @@ preserve the closed forms of \(H\) and \(K_t\), and their normalized
 Haar average \(P\) projects onto the invariant subspace and commutes
 with the resolvents. The restrictions are self-adjoint with compact
 resolvent. \(P\) sends smooth compactly supported functions to smooth
-functions supported in the ball containing the rotated supports. Since
-\(P\) contracts the form norms, averaging a core approximation to an
-invariant vector gives an invariant core approximation. The closed-form
-inequality and the common dilation thus apply in the invariant sector.
-The simple positive ground state \(\psi_0\) satisfies
+functions supported in the ball containing the rotated supports. For
+either form the norm is \(\|\psi\|_q=(\|\psi\|^2+q[\psi])^{1/2}\). The
+triangle inequality under the normalized Haar integral and rotation
+invariance give \(\|P\psi\|_q\le\int\|U(R)\psi\|_q\,dR=\|\psi\|_q\). If
+\(\psi_n\to\psi\) in this norm with \(P\psi=\psi\), then
+\(\|P\psi_n-\psi\|_q\le\|\psi_n-\psi\|_q\to0\). Thus the averaged smooth
+compactly supported functions form a core for the restriction. The
+closed-form inequality and the common dilation apply in the invariant
+sector. The simple positive ground state \(\psi_0\) satisfies
 \(U(R)\psi_0=c(R)\psi_0\) with \(c(R)>0\) by positivity and \(|c(R)|=1\)
 by unitarity. Hence \(E_0^{\rm inv}=E_0\). The invariant subspace
 contains all square-integrable functions of \(|x|\) and is infinite
@@ -419,19 +424,151 @@ mechanism.
 \subsubsection{Explicit excitation bounds on the colour-singlet
 space}\label{explicit-excitation-bounds-on-the-colour-singlet-space}
 
-\textbf{Theorem 6a.} In the normalization of Theorem 6, let
-\(\Delta_{\rm inv}\) be the first excitation energy above the simple
-ground state of the Friedrichs Hamiltonian restricted to diagonal
-\(SO(3)\) invariants. There is an explicit positive lower bound in units
-\(E_*=\hbar^{4/3}g^{2/3}m^{-2/3}\) for every integer \(2\le D\le11\). In
-particular the bounds for \(D=2,3,4,9,10,11\) exceed
-\(0.38,0.23,0.18,0.013,0.031,0.003\) respectively. The remaining
-integers are covered by the formula below. The constant \(\hbar\) is
-supplied.
+\textbf{Theorem 6a.} Take the finite bosonic \(SU(2)\) Friedrichs
+Hamiltonian of Theorem 6, with integer \(D\ge2\) and supplied
+\(m,g,\hbar>0\) in its trace and unordered-pair conventions. On the full
+diagonal \(SO(3)\) invariant space \(\mathcal H_{\rm inv}\), write the
+lowest two eigenvalues counted with multiplicity as \(E_0^{\rm inv}\)
+and \(E_1^{\rm inv}\). The ground state is simple, so the first
+excitation has energy \(\Delta_{\rm inv}=E_1^{\rm inv}-E_0^{\rm inv}\).
+With \(E_*=\hbar^{4/3}g^{2/3}m^{-2/3}\) and \(a_1,a_2\) the first two
+positive magnitudes of the negative zeros of \(\operatorname{Ai}\), one
+has \[
+\begin{aligned}
+D=2:\qquad \Delta_{\rm inv}/E_* &\ge 16^{-1/3}(a_1+a_2)-\frac94>\frac14,\\
+D=3:\qquad \Delta_{\rm inv}/E_* &\ge \frac{2a_1+a_2}{2}
+                       -\frac{27}{8}2^{1/3}>\frac18.
+\end{aligned}
+\] Two-vector trials strengthen the bounds for two and three matrices to
+\(0.39 E_*\) and \(0.23 E_*\), respectively, with strict inequalities.
+There is an explicit positive lower bound for every integer
+\(4\le D\le11\), with bounds above \(0.18,0.013,0.031,0.003\) in units
+\(E_*\) for \(D=4,9,10,11\).
 
-\textbf{Confinement after averaging over colour.} Write the \(D\) rows
-\(x_i\in\mathbb R^3\) as a matrix with three columns
-\(z_a\in\mathbb R^D\), and \(\rho^2=\sum|x_i|^2\). Both
+\paragraph{The separated comparator on the full singlet
+space}\label{the-separated-comparator-on-the-full-singlet-space}
+
+Use the closed-form comparison \(H\ge K_{1/2}\) from Theorem 6, which
+counts both orders of each pair. The Haar-averaged core in that proof
+gives the comparison on \(\mathcal H_{\rm inv}\). The common dilation
+\(x_i=\ell y_i\) commutes with diagonal rotations. For
+\(A=\hbar^2/(4m)\) and \(B=\hbar g\sqrt{D-1}/(2\sqrt m)\), take
+\(\ell^3=A/B\). The coefficients of \(-\Delta_{y_i}\) and \(|y_i|\) both
+become \((AB^2)^{1/3}\), so \[
+K_{1/2}\ \simeq\ s_D E_*\sum_{i=1}^D k_i,\qquad
+k=-\Delta_{\mathbb R^3}+|y|,\qquad
+s_D=\left(\frac{D-1}{16}\right)^{1/3}.
+\] Here \(k_i\) acts on the \(i\)-th factor, and \(s_3=1/2\).
+
+In angular momentum \(l\), write a one-vector state as
+\(u(r)Y_{l,m_l}(\omega)/r\) with \(\|Y_{l,m_l}\|_{L^2(S^2)}=1\). Its
+squared norm is \(\int |u|^2\,dr\). On a test function supported away
+from the origin, integration by parts gives
+\(\int |u'-u/r|^2\,dr=\int |u'|^2\,dr\), while the spherical Laplacian
+contributes \(l(l+1)/r^2\). The radial operator on \(L^2(0,\infty)\) is
+\[
+k_l=-\frac{d^2}{dr^2}+\frac{l(l+1)}{r^2}+r.
+\] The form core of \(k\) can be cut off in a ball of radius \(\delta\)
+about the origin. For a smooth test vector the change in the squared
+form norm tends to zero, since the cutoff gradient is of order
+\(\delta^{-1}\) in a region of volume of order \(\delta^3\). Projection
+onto a spherical harmonic preserves the form domain and gives a radial
+form core \(C_c^\infty(0,\infty)\). The radial operators therefore use
+their Friedrichs conditions. For \(l=0\) the form domain is
+\(H_0^1(0,\infty)\cap L^2((0,\infty),r\,dr)\), giving \(u(0)=0\). At
+energy \(a\) the decaying solution of \(-u''+ru=au\) is proportional to
+\(\operatorname{Ai}(r-a)\), so the Dirichlet eigenvalues are the \(a_n\)
+in increasing order.
+
+For \(l\ge1\), \(k_l\ge k_1\) as forms. Use
+\(f(r)=r^2e^{-(\sqrt2/3)r^{3/2}}>0\) on \(r>0\). Its logarithmic
+derivatives are \[
+(\log f)'=\frac2r-\frac{\sqrt2}{2}\sqrt r,\qquad
+(\log f)''=-\frac{2}{r^2}-\frac{\sqrt2}{4\sqrt r}.
+\] Using \(f''/f=(\log f)''+((\log f)')^2\) gives
+\(k_1 f/f=r/2+9\sqrt2/(4\sqrt r)\). For \(u=fv\) in the radial core,
+expanding \(|u'|^2\) and integrating the cross term \(ff'(|v|^2)'\) by
+parts gives \[
+q_1[u]-\int_0^\infty \frac{k_1 f}{f}|u|^2\,dr
+ =\int_0^\infty f^2|v'|^2\,dr\ge0 .
+\] The minimum of the ratio is attained at \(r^{3/2}=9\sqrt2/4\) and
+equals \(b=(3/4)9^{2/3}\). Closure gives \(\inf\sigma(k_l)\ge b\) for
+all \(l\ge1\).
+
+The tensor-product angular sectors are invariant under the diagonal
+\(SO(3)\). In the sector with every \(l_i=0\) the first excitation is
+\((D-1)a_1+a_2\), obtained by exciting one radial factor. A sector with
+exactly one nonzero angular momentum contains no singlet because it is a
+nontrivial irreducible representation tensored with trivial ones, with
+radial multiplicities. A sector with \(j\ge2\) nonzero angular momenta
+has energy at least \(Da_1+j(b-a_1)\). The coarse enclosures used here
+and below are \[
+2.338<a_1<2.339,\qquad 4.087<a_2<4.088 .
+\] They follow by taking magnitudes and rounding out the validated
+enclosures in the second table of Neher's §3.
+\href{https://www.ariel.ac.il/sites/cezar/ariel/PHYSICS_mec_quant_appl_2009_2010_sem_B/QM_APPL_LECTURE_no_06_linear_potenial_Airy_zeros_neher_1999_airy_ZAMM79.pdf}{Neher,
+ZAMM \textbf{79} (S3), S813--S814 (1999), full-read}
+
+Since \(4.3^3=79.507<81\), one has \(2b>(3/2)4.3=6.45\), while
+\(a_1+a_2<6.427\). In particular \(b>a_1\) and the lower bound for every
+\(j\ge2\) is at least \((D-2)a_1+2b\), strictly above the first
+all-radial excitation. The all-radial product at \(Da_1\) is the
+comparator ground state, and a first all-radial excitation is itself
+invariant. Consequently \[
+E_1(K_{1/2}|_{\mathcal H_{\rm inv}})
+ =s_D[(D-1)a_1+a_2]E_* .
+\] The two closed forms have compact resolvent and
+\(Q(H|_{\mathcal H_{\rm inv}})\subseteq Q(K_{1/2}|_{\mathcal H_{\rm inv}})\).
+The infimum over two-dimensional subspaces of the former domain of the
+maximum Rayleigh quotient is therefore at least the corresponding
+infimum for \(K_{1/2}\). This gives \(E_1^{\rm inv}\) a lower bound by
+the displayed eigenvalue.
+
+\paragraph{The Gaussian ground-energy bound and the rational
+certificates}\label{the-gaussian-ground-energy-bound-and-the-rational-certificates}
+
+The normalized singlet Gaussian \[
+\psi_\alpha(x)=\left(\frac{\alpha}{\pi}\right)^{3D/4}
+  \exp\left[-\frac{\alpha}{2}\sum_i|x_i|^2\right],\qquad \alpha>0 ,
+\] belongs to the form domain, as is seen by smooth cutoffs and Gaussian
+decay of all polynomial moments. Under \(|\psi_\alpha|^2\) the
+components are independent centred Gaussians with variance
+\(1/(2\alpha)\). Since
+\(\nabla_{x_i}\psi_\alpha=-\alpha x_i\psi_\alpha\), the kinetic
+expectation is \(3D\hbar^2\alpha/(4m)\). For \(i\ne j\), \[
+\begin{aligned}
+\langle |x_i|^2|x_j|^2\rangle &=\frac{9}{4\alpha^2},\\
+\langle (x_i\cdot x_j)^2\rangle
+ &=\sum_{a,b=1}^3\frac{\delta_{ab}\delta_{ab}}{4\alpha^2}
+   =\frac{3}{4\alpha^2}.
+\end{aligned}
+\] Their difference is the expectation of \(|x_i\times x_j|^2\). There
+are \(D(D-1)/2\) unordered pairs, giving \[
+\langle H\rangle_\alpha
+ =\frac{3D\hbar^2}{4m}\alpha+\frac{3g^2D(D-1)}{8\alpha^2}.
+\] For positive \(a,b\) the function \(a\alpha+b/\alpha^2\) attains its
+minimum at \(\alpha^3=2b/a\), where the second term equals half the
+first. Here the optimum is \(\alpha^3=mg^2(D-1)/\hbar^2\).
+Rayleigh--Ritz for the true singlet ground level gives \[
+E_0^{\rm inv}/E_*\le G_D,\qquad
+G_D=\frac{9D}{8}(D-1)^{1/3}.
+\]
+
+Subtract this upper bound from the independent excited-level lower bound
+to obtain \[
+\frac{\Delta_{\rm inv}}{E_*}\ge
+ s_D[(D-1)a_1+a_2]-G_D .
+\] For \(D=2\), \(16(0.39)^3=0.949104<1\), so the right-hand side
+exceeds \[0.39(2.338+4.087)-\frac94=0.25575>\frac14.\] For \(D=3\),
+\((1.26)^3=2.000376>2\), so it exceeds
+\[\frac{2(2.338)+4.087}{2}-\frac{27}{8}(1.26)=0.129>\frac18.\] These
+certificates use the single Gaussian trial.
+
+\paragraph{Confinement after averaging over
+colour}\label{confinement-after-averaging-over-colour}
+
+Write the \(D\) rows \(x_i\in\mathbb R^3\) as a matrix with three
+columns \(z_a\in\mathbb R^D\), and \(\rho^2=\sum|x_i|^2\). Both
 \(\sum_{i<j}|x_i\times x_j|^2\) and \(\sum_{a<b}|z_a\wedge z_b|^2\) sum
 the squares of the same minors. With column kinetic terms \(T_a\) and
 pair terms \(V_{ab}\), retain half the kinetic energy and write the rest
@@ -475,39 +612,182 @@ or \(j\ge2\) contributes the first invariant excitation, and \[
  E_1^{\rm inv}/E_*\ge L_D=3[3\pi(D-1)(6D+5)/256]^{2/3}.
 \]
 
-\textbf{Independent upper bound on the ground energy.} Take
-\(\alpha^3=mg^2(D-1)/\hbar^2\), \(y=\sqrt\alpha\,x\),
-\(\psi=\pi^{-3D/4}e^{-|y|^2/2}\), and \(U=\sum_{i<j}|y_i\times y_j|^2\).
-Define \(W=U-(D-1)|y|^2+3D(D-1)/4\). In units \((D-1)^{1/3}E_*\) the
-Hamiltonian is \(\mathcal N+9D/8+W/[2(D-1)]\) with
-\(\mathcal N=(-\Delta_y+|y|^2-3D)/2\). The Gaussian Wick polynomial
-\(W\) has mean zero and \(\mathcal N(W\psi)=4W\psi\). Its moments are \[
- \langle W^2\rangle=9D(D-1)/8,\qquad
- \langle W^3\rangle=3D(D-1)(D+11)/8 .
-\] For a check, write \(U=T_{abcd}y_ay_by_cy_d\) with symmetric \(T\)
-acting on pairs of indices. Symmetrizing the difference of squared trace
-and trace of the square of the Gram matrix, divided by two, gives
-coefficient \(1/6\) for each identical pairing of matrix and colour
-indices and \(-1/12\) for each different pairing. The scalar/scalar,
-scalar/traceless, traceless/scalar, traceless/traceless and
-alternating/alternating eigenvalues are
-\((D-1)/3,-(D-1)/6,-1/3,1/6,1/2\). Their multiplicities are
-\(1,5,v,5v,3b\) with \(v=D(D+1)/2-1\), \(b=D(D-1)/2\). Wick contraction
-gives \(24\,2^{-4}\operatorname{tr}T^2\) and
-\(1728\,2^{-6}\operatorname{tr}T^3\) respectively.
+\paragraph{Two-vector upper bounds on the ground
+energy}\label{two-vector-upper-bounds-on-the-ground-energy}
 
-In the orthonormal singlet basis \(\psi,W\psi/\|W\psi\|\), subtract
-\(9D/8\) from the dimensionless matrix. Its two diagonal entries are
-\(0,k_D=4+(D+11)/[6(D-1)]\), and its positive off-diagonal entry
-satisfies \(\beta_D^2=9D/[32(D-1)]\). The trial \((1,-\beta_D/5)\)
-already gives \[
+Use the optimizing \(\alpha\) above and \(y=\sqrt\alpha\,x\). Let
+\(p=3D\), \(d=D-1\), \(S=|y|^2\), \(U=\sum_{i<j}|y_i\times y_j|^2\), and
+\(\psi=\pi^{-p/4}e^{-S/2}\). Angular brackets denote expectation in
+\(|\psi|^2dy\). Define \[
+ W=U-dS+pd/4,\qquad
+ \mathcal N=\frac{-\Delta_y+S-p}{2},\qquad F_D=d^{1/3}E_* .
+\] The dilation gives \(H/F_D=-\Delta_y/2+U/(2d)\), which equals
+\(\mathcal N+9D/8+W/(2d)\). The Laplacian of each pair term of \(U\) is
+\(4(|y_i|^2+|y_j|^2)\), since differentiating in \(y_i\) gives
+\(6|y_j|^2\) from \(|y_i|^2|y_j|^2\) and \(2|y_j|^2\) from
+\((y_i\cdot y_j)^2\). Thus \(\Delta_y U=4dS\) and \(\Delta_y^2 U=8pd\).
+In the Gaussian with coordinate variance \(1/2\), the generating
+function \(e^{t\cdot y-|t|^2/4}\) is obtained by applying
+\(e^{-\Delta_y/4}\) to \(e^{t\cdot y}\). Comparing degree-four
+coefficients gives the Wick polynomial
+\(e^{-\Delta_y/4}U=U-\Delta_y U/4+\Delta_y^2 U/32=W\). In particular
+\(\langle W\rangle=0\). The product rule gives
+\(\mathcal N(P\psi)=(y\cdot\nabla P-\Delta_y P/2)\psi\) for polynomials
+\(P\). Using \(y\cdot\nabla U=4U\) and \(y\cdot\nabla S=2S\) gives
+\(\mathcal N(W\psi)=4W\psi\).
+
+For the two Wick moments, write \(U=T_{ABCD}y_Ay_By_Cy_D\) with each
+capital index a row-colour pair and \(T\) totally symmetric. There are
+three pairings of the four slots, \((12)(34)\), \((13)(24)\) and
+\((14)(23)\). Let \(D_\eta\) and \(C_\eta\) be the products of row and
+colour Kronecker deltas for pairing \(\eta\). Contraction with four
+copies of \(y\) gives \(S^2\) for \(D_\eta C_\eta\) and
+\(\operatorname{tr}[(Y^TY)^2]\) for \(D_\eta C_\xi\) with
+\(\eta\ne\xi\), where \(Y\) is the matrix with rows \(y_i\). Since the
+sum of squared minors is \((S^2-\operatorname{tr}[(Y^TY)^2])/2\), the
+symmetric tensor is \[
+T=\frac14\sum_\eta D_\eta C_\eta
+ -\frac1{12}\left(\sum_\eta D_\eta\right)\left(\sum_\eta C_\eta\right).
+\] As an operator between the first and last pairs of slots, the three
+pairings in each of the row and colour spaces act on matrices by trace
+reinsertion \(J:M\mapsto(\operatorname{tr}M)I\), the identity, and
+transposition \(M\mapsto M^T\), respectively. In a space of dimension
+\(n\) the corresponding eigenvalue triples are \((n,1,1)\) on scalars,
+\((0,1,1)\) on symmetric traceless matrices and \((0,1,-1)\) on
+alternating matrices. Insert these triples for \(n=D\) and \(n=3\) in
+the formula for \(T\). The scalar/scalar, scalar/traceless,
+traceless/scalar, traceless/traceless and alternating/alternating
+eigenvalues are \(d/3,-d/6,-1/3,1/6,1/2\). The multiplicities are
+\(1,5,v,5v,3b_D\), with \(v=D(D+1)/2-1\) and \(b_D=D(D-1)/2\). The two
+types with one alternating factor have eigenvalue zero. Hence \[
+\operatorname{tr}T^2=\frac{d^2+v+3b_D}{4}=\frac{3Dd}{4},\qquad
+\operatorname{tr}T^3=\frac{d^3-v+27b_D}{72}=\frac{Dd(D+11)}{72}.
+\] Wick ordering excludes within-factor pairs. For two copies of \(W\),
+all \(4!\) contractions join the two sets of slots. For three copies,
+two links join each pair of sets, so there are \(\binom42^3(2!)^3=1728\)
+contractions. Each link has covariance \(1/2\). The two patterns give
+\(\operatorname{tr}T^2\) and \(\operatorname{tr}T^3\). Thus \[
+\langle W^2\rangle=24\,2^{-4}\operatorname{tr}T^2=\frac{9Dd}{8},
+\qquad
+\langle W^3\rangle=1728\,2^{-6}\operatorname{tr}T^3
+                 =\frac{3Dd(D+11)}8 .
+\]
+
+For any real invariant polynomial \(P\) with \(\langle P\rangle=0\),
+\(M_P=\langle P^2\rangle>0\) and \(\mathcal N(P\psi)=4P\psi\), use the
+orthonormal singlet vectors \(\psi\) and \(P\psi/\sqrt{M_P}\). Their
+compression of \(H/F_D-9D/8\) is \[
+\begin{pmatrix}0&\beta_P\\ \beta_P&k_P\end{pmatrix},\qquad
+\beta_P=\frac{\langle WP\rangle}{2d\sqrt{M_P}},\quad
+k_P=4+\frac{\langle WP^2\rangle}{2dM_P}.
+\] The characteristic polynomial is \(t^2-k_Pt-\beta_P^2\). Its smaller
+root gives the variational bound \[
+\frac{E_0^{\rm inv}}{F_D}
+ \le\frac{9D}{8}+\frac{k_P-\sqrt{k_P^2+4\beta_P^2}}2 .
+\]
+
+For \(P=W\) the moments give \(\beta_W^2=9D/(32d)\) and
+\(k_W=4+(D+11)/(6d)\). The unnormalized vector \((1,-\beta_W/5)\) has
+shifted quotient \((k_W-10)\beta_W^2/(25+\beta_W^2)\). Substitution
+gives the rational correction used for \(D\ge4\). \[
  E_0^{\rm inv}/E_*\le U_D=G_D\!\left[1-\frac{4(35D-47)}{3(D-1)(809D-800)}\right],
  \qquad G_D=\frac{9D}{8}(D-1)^{1/3}.
 \]
 
-\textbf{Range and checks.} For \(4\le D\le9\),
-\((L_D/G_D)^3=\pi^2(36+24/D-35/D^2-25/D^3)/384\) decreases while
-\(U_D/G_D\) increases, by differentiation. At \(D=9\),
+\paragraph{The trial from the spherical average of the
+potential}\label{the-trial-from-the-spherical-average-of-the-potential}
+
+Since \(\Delta_y S^2=4(p+2)S\), the polynomial \(Q=U-\lambda S^2\) with
+\(\lambda=d/(p+2)\) is harmonic and homogeneous of degree four. Its mean
+over each centred sphere is zero by the mean-value property. Thus in the
+original coordinates the spherical average of the potential is
+\(\overline V(r)=g^2 d\,r^4/[2(p+2)]\) with \(r^2=\sum_i|x_i|^2\). Write
+\(P_V=V-\overline V\). Both \(\psi_\alpha\) and \(P_V\psi_\alpha\) are
+singlets, and \(P_V\psi_\alpha\) is orthogonal to every radial function.
+The kinetic image of \(\psi_\alpha\) and \(\overline V\psi_\alpha\) are
+radial, so
+\(\langle P_V\psi_\alpha,H\psi_\alpha\rangle=\|P_V\psi_\alpha\|^2>0\).
+The inequality is strict because on a commuting configuration of
+positive radius \(V=0\) and \(\overline V>0\), and both functions are
+continuous. With \(\eta=P_V\psi_\alpha\) the Rayleigh quotient of
+\(\psi_\alpha-t\eta\) is \[
+\frac{\langle\psi_\alpha,H\psi_\alpha\rangle
+      -2t\|\eta\|^2+t^2\langle\eta,H\eta\rangle}{1+t^2\|\eta\|^2}.
+\] Its derivative at \(t=0\) is \(-2\|\eta\|^2\), so small positive
+\(t\) improves the upper bound.
+\href{https://github.com/arivero/navstokgap/issues/9\#issuecomment-7143242402}{Spherical-average
+trial, full-read}
+
+In \(y\) coordinates \(P_V=(g^2/(2\alpha^2))Q\) and
+\(\mathcal N(Q\psi)=4Q\psi\) by homogeneity and harmonicity. To evaluate
+the remaining diagonal entry, decompose \[
+ W=Q+\lambda R(S),\qquad
+ R(S)=S^2-2(a+1)S+a(a+1),\qquad a=p/2 .
+\] The radial variable \(S\) has density
+\(w(S)=S^{a-1}e^{-S}/\Gamma(a)\) and is independent of the angle. Its
+moments are \(\mu_j=\langle S^j\rangle=a(a+1)\cdots(a+j-1)\).
+Differentiating gives \(Rw=(S^2w)''\), so for a polynomial \(B\)
+integration by parts twice gives
+\(\langle RB(S)\rangle=\langle S^2 B''(S)\rangle\). The boundary terms
+vanish at zero because \(a>0\) and at infinity by Gaussian decay. In
+particular \(\langle R^2\rangle=2\mu_2\). With \(B=R^2\) we have
+\(B''=8(S-a-1)^2+4R\). The moment identity gives
+\(\langle S^2 R\rangle=2\mu_2\). Under the density \(S^2w/\mu_2\) the
+mean and variance are both \(a+2\), so
+\(\langle S^2(S-a-1)^2\rangle=(a+3)\mu_2\). It follows that
+\(\langle R^3\rangle=8\mu_2(a+4)\).
+
+The sphere mean of \(Q\) gives \(\langle QR^j\rangle=0\) for each \(j\).
+By homogeneity \(Q^2\) has radial factor \(S^4\), hence
+\(\langle Q^2 R\rangle=M_Q\,\langle S^4R\rangle/\mu_4=12M_Q\). Expanding
+the second and third moments of \(W=Q+\lambda R\) now gives \[
+\begin{aligned}
+ M_Q&=\langle WQ\rangle=\langle W^2\rangle-2\lambda^2\mu_2
+           =\frac{15Dd(D+2)}{8(3D+2)},\\
+ \langle WQ^2\rangle
+     &=\langle W^3\rangle-24\lambda M_Q-8\lambda^3\mu_2(a+4).
+\end{aligned}
+\] This determines \(\beta_Q^2=M_Q/(4d^2)\) and
+\(k_Q=4+\langle WQ^2\rangle/(2dM_Q)\). In physical units the diagonal
+element \(\langle P_V\psi_\alpha,H P_V\psi_\alpha\rangle\) is
+\((g^2/(2\alpha^2))^2 M_Q F_D(9D/8+k_Q)\). Substituting \(D=2\) and
+\(D=3\) gives \((\beta_Q^2,k_Q)=(15/32,19/4)\) and \((225/704,87/22)\),
+respectively.
+
+The two trial matrices give the following exact upper bounds on
+\(E_0^{\rm inv}/F_D\) after inserting their entries into the smaller
+root formula.
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+\(D\) & Gaussian and \(W\psi\) & Gaussian and \(Q\psi\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(2\) & \((64-\sqrt{1450})/12\) & \((37-\sqrt{391})/8\) \\
+\(3\) & \(27/8+(62-\sqrt{4087})/24\) & \(27/8+(174-\sqrt{32751})/88\) \\
+\end{longtable}
+
+For \(D=2\), \(16(0.396)^3<1\) and \((19.77)^2<391\). The separated
+comparator and the \(Q\) trial bound the gap in units of \(E_*\) below
+by \[0.396(6.425)-(37-19.77)/8=0.39055>0.39.\] For \(D=3\), the excited
+energy exceeds \(4.3815 E_*\). Using \((180.97)^2<32751\) and
+\(2^{1/3}<1.26\) with the \(Q\) trial gives
+\[4.3815-1.26\left(\frac{27}8+\frac{174-180.97}{88}\right)>0.228.\] The
+\(W\) trial uses \((63.929)^2<4087\) and gives the stronger bound \[
+4.3815-1.26\left(\frac{27}8+\frac{62-63.929}{24}\right)
+ =0.2302725>0.23 .
+\] Pavel obtains a sharper numerical ground energy for the three-matrix
+model with a larger trial space.
+\href{https://arxiv.org/pdf/hep-th/0701283\#page=4}{Pavel, equations
+(47)--(50), passage}
+
+\paragraph{Bounds from four through eleven
+matrices}\label{bounds-from-four-through-eleven-matrices}
+
+For \(4\le D\le9\), \((L_D/G_D)^3=\pi^2(36+24/D-35/D^2-25/D^3)/384\)
+decreases while \(U_D/G_D\) increases, by differentiation. At \(D=9\),
 \(L_9=3(177\pi/32)^{2/3}>20.124\) and
 \(U_9=(81/4)(1-1072/155544)<20.111\). This proves positivity over the
 whole interval.
@@ -530,32 +810,25 @@ use \(A=99/4\), \(r_0=101/25\) and tangent points \(8/3,6\). Their
 slopes are \(-1649/1024,37/48\) and intercepts \(2673/256,33/16\). Both
 bounds exceed \(7.135\), \(C_4>0.92\), and
 \(U_4=3^{1/3}\,898/203<6.382\). In each case the \(j\ge2\) bound above
-exceeds the claimed radial floor.
-\href{https://dlmf.nist.gov/9.9\#T1}{Airy zeros, tabulated values}
+exceeds the claimed radial floor. Multiplying the radial floors by the
+corresponding lower bounds on \(C_D\) gives
+\(E_1^{\rm inv}/E_*>6.564,23.299,26.517\) for \(D=4,10,11\),
+respectively. Subtracting the corresponding ground-energy upper bounds
+gives the stated gap bounds. \(\square\)
 
-For \(D=2,3\), use the separated comparator \(K_{1/2}\) of Theorem 6(2)
-on the invariant subspace. Its one-vector energy unit is
-\(s_D(\tfrac12)E_*=[(D-1)/16]^{1/3}E_*\). The first all-radial
-excitation is \((D-1)a_1+a_2\) in these units. A singlet containing
-angular excitation has at least two nonzero individual angular momenta.
-The foregoing radial bound at \(p=3,j=1,k=0\) gives each at least
-\(b=(3/4)9^{2/3}\), with \(2b>a_1+a_2\). Thus the all-radial comparator
-excitation gives the lower endpoint. Subtract the \textbf{lower Ritz
-eigenvalue as an upper bound on the true ground energy}. In units
-\((D-1)^{1/3}E_*\) these upper bounds are \((64-\sqrt{1450})/12\) for
-\(D=2\) and \(27/8+(62-\sqrt{4087})/24\) for \(D=3\). Using
-\(2.338<a_1<2.339\) and \(4.087<a_2<4.088\) gives the bounds quoted in
-the theorem. \(\square\)
-
-These are written bounds for the finite bosonic matrix Hamiltonian,
-including its nine-matrix case. The supersymmetric completion changes
-the transverse zero-point energy. To transfer a spacing to a torus one
-must identify the retained physical sector and bound its coupling to the
-omitted modes.
-\href{https://github.com/arivero/navstokgap/issues/9\#issuecomment-7192117296}{Calculation
-and exact scope} ·
-\href{https://arxiv.org/pdf/hep-th/0701283\#page=4}{Pavel, three-matrix
-variational comparison, equations (47)--(50)}
+These bounds use the supplied quantum action. At fixed \(m,g\) the gaps
+scale as \(\hbar^{4/3}\), or as \(\epsilon^{4/3}\) at fixed \(S_0\) with
+\(\epsilon=\hbar/S_0\) and \(h_P=2\pi\hbar\). The supersymmetric
+completion changes the transverse zero-point energy. Proposition 7 gives
+\(E_*=g_4^{2/3}\hbar c/L\) for the constant-mode substitution. The
+periodic holonomy operator has its own domain and centre sectors.
+Spectral transfer to a field Hamiltonian needs a sector identification,
+nonconstant-mode and Schur estimates, and control of the continuum and
+volume limits.
+\href{torus-valley-potential.md\#a-centre-odd-variational-countertest}{Periodic
+holonomy countertest} ·
+\href{https://github.com/arivero/navstokgap/issues/9\#issuecomment-7192117296}{Higher-\(D\)
+calculation, full-read}
 
 \subsubsection{3.3 Conditional orbit-area bounds and state
 counting}\label{conditional-orbit-area-bounds-and-state-counting}
