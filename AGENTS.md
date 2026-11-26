@@ -100,6 +100,27 @@ for a result another note will cite by ID, with the proof location and an
 honest literature label in the same row; no review or librarian ritual is
 required. Use `references/library.bib` for anything you cite by key.
 
+**What counts as progress (user, 2026-11-26).** The long-term goals
+advance in three ways, in this order of value. (1) A named missing
+estimate is proved for the actual object of the goal: for the gauge goal,
+the regulated family with its limits in the stated order. (2) An
+obligation is reduced to a strictly smaller one, with the reduction
+proved. (3) A candidate route is eliminated by a test it could have
+passed, and the next route is named. Clarifications, comparisons,
+finite-dimensional or abstract-class theorems and statements that an
+estimate is missing are support. Record them with the same care, and say
+in the note's consequence section that the goal stands where it was.
+STATE names the missing estimates; treat each as a target, and start a
+research step by naming the one it attacks. A class-wide negative result
+names its escapes, and the next step on that route attempts the most
+promising escape on the actual object. A model problem is a scout: say so
+in the lead, state what transfers, and keep the computation on the actual
+object as the open step. Prefer one sustained attack on a decisive
+estimate, with checkpoints that have value on their own, to several notes
+around it. When a ticket closes, classify its exit as reached, narrowed
+or blocked. After three exits in a row on one goal without a reached
+one, review in STATE which single estimate would decide the route.
+
 # Cost rules
 
 **No Python or other scripts for numerical or symbolic verification** (user
