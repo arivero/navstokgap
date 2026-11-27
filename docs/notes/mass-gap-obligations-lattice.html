@@ -1126,6 +1126,107 @@ is a <em>quadratic-form</em> bound on the remaining signed reference
 integrals and the singleton covariance, or a direct contraction on the
 bounded-cylinder family with that common <span
 class="math inline">\(q\)</span>.</p>
+<h4 id="a-rate-test-on-the-bounded-coarse-trace-cylinders">A rate test
+on the bounded coarse trace cylinders</h4>
+<p>For the real reflection-even stress trace there is another way to
+pass the preceding comparison. It allows an arbitrary prefactor for each
+approximation level <span class="math inline">\(k\)</span>. Fix the
+<span class="math inline">\(h\)</span>-grid of Lemma 33.1 and write
+<span class="math inline">\(u=2a_{\rm ref}\)</span> so that <span
+class="math inline">\(u/2\)</span> is also a grid translation. Place the
+reflection seam halfway between two adjacent grid sites. Since <span
+class="math inline">\(h/a_N\)</span> is odd it is also a fine link seam.
+Put the trace on a grid site at distance <span
+class="math inline">\(d=(j_0+1/2)h\)</span> from this seam, with <span
+class="math inline">\(2d&gt;b_F\)</span> and room for its support. Let
+<span class="math inline">\(b_{k,n}^{N,j}\)</span> be the pair of real
+cutoff approximants at separation <span
+class="math inline">\(2d+nu\)</span>, on the cutoff <span
+class="math inline">\(N\)</span> and physical period row <span
+class="math inline">\(j\)</span>. For each fixed delay use boxes large
+enough to avoid wraparound. The approximant is the conditional
+expectation of the level-<span class="math inline">\(k\)</span> cylinder
+given the fine field. For large fixed <span
+class="math inline">\(k\)</span> the two sampling neighbourhoods are
+disjoint, uniformly in the finer cutoff. The product of the two
+conditional expectations then integrates to the <strong>ordinary pair of
+level-<span class="math inline">\(k\)</span> cylinders in the coarse
+marginal</strong>. This uses the independence of disjoint sampling
+choices given the fine links, including the shared tags within each
+neighbourhood. It does not assume independence under the marginal. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, Lemma 33.1 and its pullback, pp. 336–340</a> (reading:
+construction of the bounded real cutoff cylinders).</p>
+<p><strong>Proposition.</strong> Suppose one <span
+class="math inline">\(q&lt;1\)</span>, <span
+class="math inline">\(q&gt;0\)</span>, works for every sufficiently
+large fixed <span class="math inline">\(k\)</span> in the coarse
+marginal estimate <span class="math display">\[
+\limsup_j\limsup_N
+|b_{k,n}^{N,j}-b_{k,n+1}^{N,j}|\le A_k q^n
+\quad(n\ge n_k),
+\]</span> with <span class="math inline">\(A_k,n_k\)</span> finite. Then
+the positive-energy spectral measure of the padded unselected trace
+vector is supported in <span class="math inline">\(E\ge-(\hbar c/u)\log
+q\)</span>. The constants <span class="math inline">\(A_k,n_k\)</span>
+can grow with <span class="math inline">\(k\)</span>.</p>
+<p><em>Proof.</em> For each fixed <span class="math inline">\(k\)</span>
+extract simultaneous accumulation values <span
+class="math inline">\(b_n\)</span> at all these grid times, first at
+each period and then on a subsequence of the given period rows. Fixed
+finite lists suffice at the first limit for boxes in which they fit.
+Diagonal extraction at the second limit uses <span
+class="math inline">\(|b_n|\le C_k^2\)</span>. Every finite Hankel
+matrix <span class="math inline">\((b_{i+j})\)</span> is positive by
+link reflection of the bounded fine representatives on an aligned seam.
+Equally <span class="math inline">\((b_{i+j+1})\)</span> is positive by
+padding both reflected halves with the grid shift <span
+class="math inline">\(u/2\)</span>. Reflection in this seam preserves
+the grid. The distance <span class="math inline">\(d\)</span> and the
+growing period keep the supports internal. These positivity statements
+can be taken before any limit at each fixed matrix size.</p>
+<p>They give a finite positive measure on <span
+class="math inline">\(0\le x\le1\)</span> with moments <span
+class="math inline">\(b_n\)</span>. For a direct argument put <span
+class="math inline">\(\langle x^i,x^j\rangle=b_{i+j}\)</span> on
+polynomials. Multiplication by <span class="math inline">\(x\)</span> is
+symmetric and positive. It preserves nulls by Cauchy–Schwarz against
+<span class="math inline">\(x^2p\)</span>. Repeatedly apply <span
+class="math inline">\(\|x^j p\|^2\le\|p\|\|x^{2j}p\|\)</span> and the
+uniform bound <span class="math inline">\(\|x^j p\|\le
+C_k\sum_i|p_i|\)</span> to obtain <span
+class="math inline">\(\|xp\|\le\|p\|\)</span>. The bounded spectral
+theorem applied to the vector <span class="math inline">\(1\)</span>
+gives the measure <span class="math inline">\(\mu_k\)</span>. Thus <span
+class="math inline">\(b_n-b_{n+1}=\int x^n(1-x)\,d\mu_k\)</span>.
+Positive weight of <span class="math inline">\((1-x)d\mu_k\)</span> on
+any interval with lower endpoint strictly above <span
+class="math inline">\(q\)</span> would eventually exceed <span
+class="math inline">\(A_kq^n\)</span>. It follows that <span
+class="math inline">\(b_{n+1}-b_{n+2}\le q(b_n-b_{n+1})\)</span> at
+<strong>every</strong> <span class="math inline">\(n\)</span>, with no
+<span class="math inline">\(A_k\)</span> or <span
+class="math inline">\(n_k\)</span> in this finite-time inequality.</p>
+<p>For fixed <span class="math inline">\(n\)</span> apply (33.1) and
+send <span class="math inline">\(k\to\infty\)</span>. The four terms
+converge up to error <span class="math inline">\(O(C_F\eta_k)\)</span>
+to their original separated trace readings on the selected volume
+refinement. The same finite inequality therefore holds at every delay
+for its filtered moments. Iteration and the positive spectral
+representation remove all support in <span
+class="math inline">\(q&lt;x&lt;1\)</span>, with <span
+class="math inline">\(x=e^{-uE/(\hbar c)}\)</span>. The atom at <span
+class="math inline">\(x=1\)</span> is removed by the filter. <span
+class="math inline">\(\square\)</span></p>
+<p>The reduction replaces uniform control of the size of all marked
+prefactors by a common <em>rate</em> for bounded coarse cylinder pairs.
+The available conditional covariance bound gives at most <span
+class="math inline">\(2C_k^2\)</span> for the absolute time difference
+at fixed <span class="math inline">\(k\)</span>. Its <span
+class="math inline">\(n\)</span>th-root bound tends to one. Exponential
+mixing for these actual marginals with a strictly smaller rate remains
+open. This test addresses the trace channel. A common bound on a dense
+span of words is still required for a physical Yang–Mills gap.</p>
 <h4 id="a-neutral-source-in-the-continuum-limit">A neutral source in the
 continuum limit</h4>
 <p>Fix a smooth, compactly supported spacetime test function <span
@@ -2100,6 +2201,10 @@ transmutation.</p>
 the signed integrated sum. Lemma 33.1 gives an absolute bound for
 bounded trace cylinders. A relative contraction common to the dense
 span, hence the positive physical gap, remains open.</p>
+<p>For the stress trace, an exponential rate common to the actual
+bounded coarse cylinder pairs is sufficient even when each level has its
+own prefactor and onset time. The dynamical rate and full-sector gap
+remain open.</p>
 
 </main>
 <footer class="site"><div class="wrap">

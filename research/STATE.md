@@ -136,10 +136,10 @@ Can the reference-law covariance and mixed conditional correction
 give a strict relative contraction at $s=a_{\rm ref}$ for the
 unselected Wilson words? Integration cancels the inverse local exceptional denominator. The
 bounded-cylinder estimate costs the squared coefficient one-norm.
-The next test is a relative form bound on the remaining reference integrals. Identifying the full
+A common exponential rate for the bounded coarse trace cylinders would transfer to the trace channel even with unbounded level-dependent prefactors. This infrared rate on the actual marginal and extension to a dense word span remain open. Identifying the full
 edge also needs surviving weight, for example from a neutral
 action-density probe.
-[Integrated exceptional term](../notes/mass-gap-obligations-lattice.md#integrating-the-exceptional-term-before-the-time-subtraction) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+[Coarse trace rate test](../notes/mass-gap-obligations-lattice.md#a-rate-test-on-the-bounded-coarse-trace-cylinders) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
