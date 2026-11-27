@@ -890,6 +890,89 @@ open. <a
 href="https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md">Normalization
 of the response in the Wilson current comparison</a> (reading: finite
 contact identity and continuum matching question).</p>
+<h3 id="two-refining-bodies-with-one-reciprocal-spring">Two refining
+bodies with one reciprocal spring</h3>
+<p>Give body <span class="math inline">\(i=1,2\)</span> its own positive
+cell actions <span class="math inline">\(a_{is}\)</span>, mass <span
+class="math inline">\(m_i\)</span> and trap frequency <span
+class="math inline">\(\omega_i&gt;0\)</span>. Use the common refinement
+of the two time partitions, with fractions <span
+class="math inline">\(p_s\)</span> in each repeated period. Hold the
+clock, the two traps and the mechanical spring stiffness <span
+class="math inline">\(\kappa&gt;0\)</span> fixed. On a cell take the sum
+of the two generators above and add <span
+class="math inline">\(\kappa(X_1-X_2)^2/(2c_s)\)</span>, with the single
+prescribed coefficient <span
+class="math inline">\(c_s=(a_{1s}+a_{2s})/2\)</span>. This symmetric
+trial chooses no third absolute action. Both forces come from the same
+vertex. Fix the coordinate and wave-number junctions as above. The
+comparison uses the Wilson coarse-end calibration of §17.2 and the
+separate normalization test of the current audit: the source strength is
+prescribed before the two responses are read. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">Wilson
+calibration, p. 200</a> and <a
+href="https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md">contact
+normalization</a> (reading: specified passages).</p>
+<p>Write <span class="math inline">\(A_i=\sum p_s a_{is}\)</span>, <span
+class="math inline">\(B_i=\sum p_s/a_{is}\)</span> and <span
+class="math inline">\(C=\sum p_s/c_s\)</span>. At fixed row data the
+coarse displacement matrix in <span class="math inline">\(\ddot X=-D
+X\)</span> is <span class="math display">\[
+D=\begin{pmatrix}d_1&amp;-g_1\\-g_2&amp;d_2\end{pmatrix},\qquad
+g_i=\frac{\kappa A_i C}{m_i},\qquad
+d_i=\omega_i^2 A_iB_i+g_i .
+\]</span> Indeed <span class="math inline">\(\dot X_i=A_i
+K_i/m_i\)</span> under the mean generator, and <span
+class="math inline">\(\dot K_i=-m_i\omega_i^2 B_iX_i-\kappa
+C(X_i-X_j)\)</span> for <span class="math inline">\(j\ne i\)</span>. The
+squared normal frequencies are <span class="math display">\[
+\Omega_\pm^2=\tfrac12\left(d_1+d_2
+\ \pm\sqrt{(d_1-d_2)^2+4g_1g_2}\right).
+\]</span> Displacing body 2 with both at rest gives acceleration <span
+class="math inline">\(g_1 X_2\)</span> on body 1 at <span
+class="math inline">\(X_1=0\)</span>. Reversing their roles reads <span
+class="math inline">\(g_2\)</span> independently. The matrix also
+applies rowwise, up to a vanishing error in the finite-time transfer,
+under joint refinement with bounded <span
+class="math inline">\(A_iB_i\)</span> and period tending to zero. In the
+coordinates <span class="math inline">\((X_i,A_i
+K_i/(m_i\omega_i))\)</span> the integrated generator norm on one period
+is <span class="math inline">\(O(\delta)\)</span> uniformly: the trap
+terms use <span class="math inline">\(A_iB_i\)</span> and the spring
+terms use <span class="math inline">\(A_i C\le2 A_iB_i\)</span>. The
+ordered-product estimate in the preceding proof then applies to the
+four-dimensional matrix. Response matching can be imposed by convergence
+of both displacement columns on a time interval: on any convergent
+subsequence of the bounded <span class="math inline">\(D\)</span> the
+second derivative of the limiting cosine matrix at zero recovers <span
+class="math inline">\(-D\)</span>.</p>
+<p><strong>Common action.</strong> Newtonian calibration requires <span
+class="math inline">\(m_i g_i/\kappa\to1\)</span> in both directions.
+Their ratio is <span class="math inline">\(A_1/A_2\)</span>. Relative
+errors bounded by <span class="math inline">\(0\le\eta&lt;1\)</span> put
+that ratio between <span
+class="math inline">\((1-\eta)/(1+\eta)\)</span> and its reciprocal.
+Matching the diagonal entries as well requires <span
+class="math inline">\(A_iB_i\to1\)</span>. Consequently each body’s
+actions concentrate around its mean by the preceding proposition, and
+the two means agree to relative error tending to zero. With the spring
+switched off but the rows retained, one nonzero limiting ordered
+quarter-period reading on body 1 then calibrates both limiting actions
+to <span class="math inline">\(m_1\omega_1 J_*\)</span>. Scaling both
+rows by the same <span class="math inline">\(c&gt;0\)</span> preserves
+<span class="math inline">\(D\)</span> and scales this reading by <span
+class="math inline">\(c\)</span>. A physical positive lower bound on
+that response remains an independent obligation.</p>
+<p>There is an exact control on what the spring alone can resolve.
+Choose two equal-duration cells with actions <span
+class="math inline">\(a(1+e),a(1-e)\)</span> on body 1 and the reverse
+on body 2, with <span class="math inline">\(0&lt;e&lt;1\)</span>. Then
+<span class="math inline">\(c_s=A_1=A_2=a\)</span>. Both cross gains
+take their Newton values, while <span class="math inline">\(A_i
+B_i=1/(1-e^2)\)</span> on each body. The known trap term detects the
+surviving dispersion. With <span class="math inline">\(\kappa=0\)</span>
+there is no cross calibration at all, so separate homogeneous bodies may
+keep different actions.</p>
 <h2
 id="how-generally-does-a-discretization-define-a-renormalization-flow">How
 generally does a discretization define a renormalization flow?</h2>
@@ -1064,6 +1147,10 @@ quarter-period ordered coordinate pair fixes its limit whenever the
 normalized reading converges. Deriving a positive lower bound for that
 reading, and extending the conclusion to other admitted dynamics, remain
 open.</p>
+<p>In the two-body trial the reciprocal spring synchronizes the two row
+means, so one positive quarter-period reading would suffice for both
+bodies. The common scale can still tend to zero at fixed calibrated
+forces.</p>
 
 </main>
 <footer class="site"><div class="wrap">

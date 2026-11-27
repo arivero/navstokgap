@@ -689,6 +689,72 @@ agreement across systems remains open.
 of the response in the Wilson current comparison} (reading: finite
 contact identity and continuum matching question).
 
+\subsubsection{Two refining bodies with one reciprocal
+spring}\label{two-refining-bodies-with-one-reciprocal-spring}
+
+Give body \(i=1,2\) its own positive cell actions \(a_{is}\), mass
+\(m_i\) and trap frequency \(\omega_i>0\). Use the common refinement of
+the two time partitions, with fractions \(p_s\) in each repeated period.
+Hold the clock, the two traps and the mechanical spring stiffness
+\(\kappa>0\) fixed. On a cell take the sum of the two generators above
+and add \(\kappa(X_1-X_2)^2/(2c_s)\), with the single prescribed
+coefficient \(c_s=(a_{1s}+a_{2s})/2\). This symmetric trial chooses no
+third absolute action. Both forces come from the same vertex. Fix the
+coordinate and wave-number junctions as above. The comparison uses the
+Wilson coarse-end calibration of §17.2 and the separate normalization
+test of the current audit: the source strength is prescribed before the
+two responses are read.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf}{Wilson
+calibration, p.~200} and
+\href{https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md}{contact
+normalization} (reading: specified passages).
+
+Write \(A_i=\sum p_s a_{is}\), \(B_i=\sum p_s/a_{is}\) and
+\(C=\sum p_s/c_s\). At fixed row data the coarse displacement matrix in
+\(\ddot X=-D X\) is \[
+ D=\begin{pmatrix}d_1&-g_1\\-g_2&d_2\end{pmatrix},\qquad
+ g_i=\frac{\kappa A_i C}{m_i},\qquad
+ d_i=\omega_i^2 A_iB_i+g_i .
+\] Indeed \(\dot X_i=A_i K_i/m_i\) under the mean generator, and
+\(\dot K_i=-m_i\omega_i^2 B_iX_i-\kappa C(X_i-X_j)\) for \(j\ne i\). The
+squared normal frequencies are \[
+ \Omega_\pm^2=\tfrac12\left(d_1+d_2
+ \ \pm\sqrt{(d_1-d_2)^2+4g_1g_2}\right).
+\] Displacing body 2 with both at rest gives acceleration \(g_1 X_2\) on
+body 1 at \(X_1=0\). Reversing their roles reads \(g_2\) independently.
+The matrix also applies rowwise, up to a vanishing error in the
+finite-time transfer, under joint refinement with bounded \(A_iB_i\) and
+period tending to zero. In the coordinates
+\((X_i,A_i K_i/(m_i\omega_i))\) the integrated generator norm on one
+period is \(O(\delta)\) uniformly: the trap terms use \(A_iB_i\) and the
+spring terms use \(A_i C\le2 A_iB_i\). The ordered-product estimate in
+the preceding proof then applies to the four-dimensional matrix.
+Response matching can be imposed by convergence of both displacement
+columns on a time interval: on any convergent subsequence of the bounded
+\(D\) the second derivative of the limiting cosine matrix at zero
+recovers \(-D\).
+
+\textbf{Common action.} Newtonian calibration requires
+\(m_i g_i/\kappa\to1\) in both directions. Their ratio is \(A_1/A_2\).
+Relative errors bounded by \(0\le\eta<1\) put that ratio between
+\((1-\eta)/(1+\eta)\) and its reciprocal. Matching the diagonal entries
+as well requires \(A_iB_i\to1\). Consequently each body's actions
+concentrate around its mean by the preceding proposition, and the two
+means agree to relative error tending to zero. With the spring switched
+off but the rows retained, one nonzero limiting ordered quarter-period
+reading on body 1 then calibrates both limiting actions to
+\(m_1\omega_1 J_*\). Scaling both rows by the same \(c>0\) preserves
+\(D\) and scales this reading by \(c\). A physical positive lower bound
+on that response remains an independent obligation.
+
+There is an exact control on what the spring alone can resolve. Choose
+two equal-duration cells with actions \(a(1+e),a(1-e)\) on body 1 and
+the reverse on body 2, with \(0<e<1\). Then \(c_s=A_1=A_2=a\). Both
+cross gains take their Newton values, while \(A_i B_i=1/(1-e^2)\) on
+each body. The known trap term detects the surviving dispersion. With
+\(\kappa=0\) there is no cross calibration at all, so separate
+homogeneous bodies may keep different actions.
+
 \subsection{How generally does a discretization define a renormalization
 flow?}\label{how-generally-does-a-discretization-define-a-renormalization-flow}
 
@@ -841,4 +907,9 @@ under bounded \(A_nB_n\). The quarter-period ordered coordinate pair
 fixes its limit whenever the normalized reading converges. Deriving a
 positive lower bound for that reading, and extending the conclusion to
 other admitted dynamics, remain open.
+
+In the two-body trial the reciprocal spring synchronizes the two row
+means, so one positive quarter-period reading would suffice for both
+bodies. The common scale can still tend to zero at fixed calibrated
+forces.
 \end{document}

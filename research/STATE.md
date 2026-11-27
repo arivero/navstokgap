@@ -5,6 +5,13 @@ Updated 2026-11-27. New research is mathematical physics. The
 
 ## Newton's central-force trajectory limit
 
+The standing goals are a dynamically selected positive common action
+for the central-force limit and a finite positive physical gap for
+pure $SU(3)$ on the Wilson history below. On each research visit
+search the release first, publish a checked partial result, then
+rotate to the next project. A route-specific obstruction keeps its
+goal open.
+
 Does the central-force argument in the *Principia* require a physical
 principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
@@ -73,6 +80,13 @@ reciprocal action. A quarter-period ordered coordinate reading fixes
 the limiting action without a ground-state choice. A positive floor
 for that reading remains open.
 [Concentration under joint refinement](../notes/newton-neighbouring-motions.md#concentration-under-joint-refinement).
+
+With one reciprocal spring the two calibrated cross accelerations
+fix the ratio of the mean cell actions. Both trap responses also
+detect dispersion invisible to the spring. The outstanding action
+test is positivity of a single ordered reading. The next visit
+attacks the exceptional covariance in the Wilson gap test below.
+[Two-body transfer and exchange control](../notes/newton-neighbouring-motions.md#two-refining-bodies-with-one-reciprocal-spring).
 
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
 gives fixed-mesh momentum-window recovery and an equal-action obstruction
