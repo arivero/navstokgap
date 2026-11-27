@@ -1019,6 +1019,113 @@ leaves positive weight at arbitrarily small energies. This is a spectral
 countertest of the finite-matrix inference. Its soft component is
 consistent with (46.4)–(46.5). It makes no assertion about the actual
 stress-trace spectral edge.</p>
+<h4
+id="integrating-the-exceptional-term-before-the-time-subtraction">Integrating
+the exceptional term before the time subtraction</h4>
+<p>Keep the same periodic Wilson row and <span
+class="math inline">\(s=a_{\rm ref}\)</span>. In (22.7) write the full
+marked density as <span class="math inline">\(\exp L\,P\)</span>, where
+<span class="math inline">\(P\)</span> is the sum over admissible
+exceptional families, and put <span class="math inline">\(Z=\int
+e^{L_0}P_0\)</span>. Subscripts <span
+class="math inline">\(1,2,12\)</span> denote the source coefficients at
+zero marks. Integrate the mixed conditional logarithm against the actual
+reference probability <span
+class="math inline">\(d\mu_0=e^{L_0}P_0\,dV/Z\)</span>. The result for
+its exceptional part is <span class="math display">\[
+B_{\rm exc}(t)=Z^{-1}\int e^{L_0}
+     [P_{12}-P_1P_2/P_0]\,dV .
+\]</span> The covariance <span class="math inline">\(A(t)\)</span> of
+the two conditional means contains exactly the opposite integral of
+<span class="math inline">\(P_1P_2/P_0\)</span>, since each mean is
+<span class="math inline">\(L_i+P_i/P_0\)</span>. Consequently the full
+connected pair is <span class="math display">\[
+\begin{aligned}
+C_{\rm conn}(t)={}&amp;\operatorname{Cov}_{\mu_0}(L_1,L_2)
+            +\langle L_{12}\rangle_{\mu_0}-u_1u_2\\
+&amp;+ Z^{-1}\int e^{L_0}\big[
+P_{12}+(L_1-\langle L_1\rangle_{\mu_0})P_2
+       +(L_2-\langle L_2\rangle_{\mu_0})P_1\big]\,dV,\\
+u_i={}&amp;Z^{-1}\int e^{L_0}P_i\,dV .
+\end{aligned}
+\]</span> This exact cancellation removes the inverse <em>local</em>
+exceptional denominator from the signed sum before comparing <span
+class="math inline">\(t=0,s,2s\)</span>. The remaining <span
+class="math inline">\(Z\)</span> is the common finite partition
+normalization. Bounding each term in the conditional logarithm by its
+absolute value before integration loses this cancellation. The surviving
+covariance of the two regular singleton readings still samples the
+reference theory.</p>
+<p><strong>A bound on the actual row.</strong> Apply Lemma 33.1 to a
+real stress trace on an admitted <span
+class="math inline">\(h\)</span>-grid with <span
+class="math inline">\(s/h\)</span> integral. Its bounded cutoff
+representative <span class="math inline">\(G_k\)</span> has <span
+class="math inline">\(\|G_k\|_\infty\le C_k\)</span> uniformly on the
+admitted cutoff and period tails at each fixed approximation level <span
+class="math inline">\(k\)</span>. It is obtained by averaging a coarser
+cylinder <em>given the fine links</em>. When estimating <span
+class="math inline">\(B\)</span> above we condition these bounded random
+variables in the reverse direction, given the reference links.
+Conditional Cauchy–Schwarz on this positive joint law gives, on every
+measurable reference event <span class="math inline">\(\Gamma\)</span>,
+<span class="math display">\[
+\left|\int_\Gamma\operatorname{Cov}(G_k,J_k\mid V)\,d\mu_0\right|
+\le C_k^2\,\mu_0(\Gamma)
+\]</span> for the reflected and translated copies. This estimate needs
+no lower bound on <span class="math inline">\(P_0\)</span> beyond its
+positivity. The individual signed labels in <span
+class="math inline">\(P\)</span> do not constitute a probability event.
+Wherever (22.8) applies to these two marks with regular mixed bound
+<span class="math inline">\(U_{12}\)</span> from the preceding
+subsection, the integrated exceptional logarithm on <span
+class="math inline">\(\Gamma\)</span> has absolute bound <span
+class="math inline">\((C_k^2+U_{12})\mu_0(\Gamma)\)</span> by
+subtraction of <span class="math inline">\(L_{12}\)</span>. Extending
+the marked bound down to the reference level requires its separation and
+radius hypotheses there.</p>
+<p>For <span class="math inline">\(F=\sum_{j=0}^M
+c_j\tau_{js}G_k\)</span>, the absolute bound for the total conditional
+covariance in the contraction difference is <span
+class="math inline">\(2(1+q)C_k^2\|c\|_1^2\)</span>. For a
+Euclidean-unit coefficient vector the cost is at most <span
+class="math inline">\(2(1+q)(M+1)C_k^2\)</span>. This is uniform in
+physical volume and starting cutoff at fixed <span
+class="math inline">\(k\)</span>. Place the original trace at positive
+grid time <span class="math inline">\(d\)</span> with <span
+class="math inline">\(2d&gt;b_F\)</span> of (33.1) for the single trace,
+use its reflection-even scalar transformation, and take the torus large
+enough for the delays in question. Every entry comparing the pair of
+approximants with the original two trace insertions then costs at most
+<span class="math inline">\(C_F\eta_k\)</span> by (33.1). The
+corresponding error in the full contraction difference is at most <span
+class="math inline">\(2(1+q)C_F\eta_k\|c\|_1^2\)</span>. The
+approximation error vanishes after the ordered physical limits at each
+fixed polynomial. No bound on <span class="math inline">\(C_k\)</span>
+uniform in <span class="math inline">\(k\)</span> is asserted in the
+source. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, Eqs. (22.7)–(22.10) and Lemma 33.1, pp. 250–252 and
+336–340</a> (reading: passages and hypotheses for the two translated
+clusters).</p>
+<p>There is a quantitative loss if a common entrywise allowance is used
+as the sole certificate on growing spans. In the moment representation
+above take <span class="math inline">\(p(x)=(1-x)^M\)</span>. Its
+squared coefficient one-norm is <span
+class="math inline">\(4^M\)</span>, while <span
+class="math inline">\(0&lt;\int |p|^2\,d\sigma_F\le h_0\)</span> since
+the ground atom was removed. An entrywise allowance <span
+class="math inline">\(\eta\)</span> used by the triangle inequality
+therefore gives an error budget <span class="math inline">\(\eta
+4^M\)</span> against a Gram form of at most <span
+class="math inline">\(h_0\)</span>. Actual errors can cancel. One can
+refine <span class="math inline">\(k\)</span> for each fixed <span
+class="math inline">\(M\)</span>; the desired <span
+class="math inline">\(q\)</span> must still be common. The next estimate
+is a <em>quadratic-form</em> bound on the remaining signed reference
+integrals and the singleton covariance, or a direct contraction on the
+bounded-cylinder family with that common <span
+class="math inline">\(q\)</span>.</p>
 <h4 id="a-neutral-source-in-the-continuum-limit">A neutral source in the
 continuum limit</h4>
 <p>Fix a smooth, compactly supported spacetime test function <span
@@ -1989,6 +2096,10 @@ href="strong-coupling-uniform-gap.html">strong-coupling KS theorem</a>
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional
 transmutation.</p>
+<p>On the actual Wilson rows the reciprocal local denominator cancels in
+the signed integrated sum. Lemma 33.1 gives an absolute bound for
+bounded trace cylinders. A relative contraction common to the dense
+span, hence the positive physical gap, remains open.</p>
 
 </main>
 <footer class="site"><div class="wrap">

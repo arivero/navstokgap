@@ -84,8 +84,7 @@ for that reading remains open.
 With one reciprocal spring the two calibrated cross accelerations
 fix the ratio of the mean cell actions. Both trap responses also
 detect dispersion invisible to the spring. The outstanding action
-test is positivity of a single ordered reading. The next visit
-attacks the exceptional covariance in the Wilson gap test below.
+test is positivity of a single ordered reading. The Wilson gap calculation is recorded below.
 [Two-body transfer and exchange control](../notes/newton-neighbouring-motions.md#two-refining-bodies-with-one-reciprocal-spring).
 
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
@@ -135,11 +134,12 @@ physical pure $SU(3)$ gap remain open.
 
 Can the reference-law covariance and mixed conditional correction
 give a strict relative contraction at $s=a_{\rm ref}$ for the
-unselected Wilson words? The stress-trace test needs a common
-margin on all its positive-time translates. Identifying the full
+unselected Wilson words? Integration cancels the inverse local exceptional denominator. The
+bounded-cylinder estimate costs the squared coefficient one-norm.
+The next test is a relative form bound on the remaining reference integrals. Identifying the full
 edge also needs surviving weight, for example from a neutral
 action-density probe.
-[Reference-scale test](../notes/mass-gap-obligations-lattice.md#the-reference-scale-covariance-and-the-stress-trace-test) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+[Integrated exceptional term](../notes/mass-gap-obligations-lattice.md#integrating-the-exceptional-term-before-the-time-subtraction) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
