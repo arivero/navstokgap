@@ -595,6 +595,136 @@ reference units, has both bounds and its multiplication Hamiltonian
 has zero gap. The open estimate is a *relative* contraction with
 one $q<1$ on the actual Wilson words.
 
+#### The reference-scale covariance and the stress-trace test
+
+Fix $s=\ell=a_{\rm ref}$, the physical length of the reference block
+from §6, and use the unselected pure $SU(3)$ hierarchy. At finite
+cutoff and period, let $U$ be the fine links, $V$ the reference links,
+and $\mathcal B$ the composition of the normalized block kernels on
+this row. For a microscopic insertion $G$ write
+$$
+ Z_G(V)=\mathcal B(\rho_{\rm fine}G)(V),\qquad
+ Z_0(V)=\mathcal B\rho_{\rm fine}(V),\qquad
+ f_G(V)=Z_G(V)/Z_0(V).
+$$
+Here $\rho_{\rm fine}$ is the normalized fine Wilson density. The
+reference law $\mu_0(dV)=Z_0(V)dV$ has unit mass. The noisy block in
+§7.1 has a strictly positive Haar density at each finite row. Thus
+the ratios are the exact conditional readings for the joint law of
+$U,V$. For two insertions $G,J$, the exact decomposition is
+$$
+ \operatorname{Cov}_{\rm fine}(G,J)=
+ \underbrace{\operatorname{Cov}_{\mu_0}(f_G,f_J)}_{A(G,J)}
+ +\underbrace{\int
+ \left(\frac{Z_{GJ}}{Z_0}-\frac{Z_G Z_J}{Z_0^2}\right)
+ \,d\mu_0}_{B(G,J)}.
+$$
+Covariance here is bilinear, with conjugation already included in
+$G=\Theta F$. The identity follows by inserting and subtracting
+$\int f_G f_J\,d\mu_0$. The two-word density is
+$\mathcal B(\rho_{\rm fine}GJ)$. It follows by transferring the product before
+division, as in the complete source polynomial of §22.2.
+
+Set $J=\tau_t F$ and write $A(t),B(t)$ for these two terms. At finite
+cutoff use a common lattice time shift for the two occurrences of a
+translated field, with grid times tending to $s,2s$. Fine translation
+invariance cancels the product of the one-word expectations from
+each difference. Thus the expression in the fixed-time criterion,
+at $s=\ell$, is the real part of
+$$
+ \big[A(s)-A(2s)-q(A(0)-A(s))\big]
+ +\big[B(s)-B(2s)-q(B(0)-B(s))\big].
+$$
+The equality holds on each finite row. The stated cutoff and volume
+limits are available for the **sum**.
+
+The conditional term can be located directly in the release's
+representation. With two commuting square-zero marks $\lambda,\eta$
+the $[\lambda\eta]$ coefficient of the logarithm of the transferred
+density is $Z_{GJ}/Z_0-Z_G Z_J/Z_0^2$. In the form (22.7), write the
+marked density as an exponential, including its scalar and regular
+terms, times the sum over admissible exceptional families $P$. The
+regular marked exponent therefore contributes its mixed coefficient
+directly to $B$. For the terms carrying both marks, the
+support-weighted norm (22.8) bounds the sum of their absolute values
+at a retained level $m$ by
+$$
+ \frac{\mathcal M_m}{\rho_{m,G}\rho_{m,J}}\,
+ e^{-a d_{\min}},
+$$
+where $a$ is the support exponent at that level and $d_{\min}$
+is the smallest support-cover number of a term carrying both marks.
+Each value is taken with its good-set indicator.
+This also bounds the integral of the regular contribution against
+the probability law at that level. Theorem 22.4 propagates
+$\mathcal M_m$ under its output-anchor separation and radius
+hypotheses. For the reference block these hypotheses must still be
+checked. Moving a whole word farther into positive time can give
+more cross-separation without losing density of the word span,
+since $T(d)$ has dense range for each fixed $d>0$.
+
+The exceptional contribution to the conditional term includes
+$P_{12}/P_0-P_1P_2/P_0^2$, with subscripts denoting mark coefficients.
+The forced-label norm bounds weighted coefficients on their supports.
+Its bound in (22.8) alone gives no estimate on this quotient relative
+to the filtered Gram form. The regular logarithm comparison in §63
+uses its own short-distance regime. Even a bound on the entire
+conditional term leaves $A(t)$, the covariance of the two conditional
+readings under the reference law. Section 22.2 propagates singleton
+envelopes and mixed labels. Neither gives a contraction of that
+reference covariance in the reflection norm. The first uncontrolled
+comparison is the sum displayed above, with a common $q<1$ and
+vanishing upper error in the ordered limits. Separate bounds on $A$
+and $B$ would suffice if they paid a common relative margin. No
+positivity of the two conditional pieces separately is used.
+[November manuscript, §7.1, Theorem 22.4 and §63](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: passages at pp. 36–38, 250–253 and 527–528).
+
+**Stress-trace span.** Take one positive-time insertion $F$ of the
+stress trace with nonzero filtered vector. The selected-phase
+short-distance trace law in §6 makes its two-point function
+nonconstant, so that phase has a nonzero filtered trace vector.
+Continuity of the separated character readings, full support of the
+phase measure, and nonnegativity of $D_s(F,0)$ in each phase give a
+nonzero unselected reading for the same insertion. Subtracting any
+scalar from the trace leaves $D_s$ unchanged. Write $h_n=D_s(F,ns)$ and take the span
+of $F,\tau_s F,\ldots,\tau_{Ms}F$. By reflection and translation its
+two forms at times $0$ and $s$ are the Hankel matrices
+$$
+ (H_M)_{ij}=h_{i+j},\qquad (K_M)_{ij}=h_{i+j+1},
+ \qquad 0\le i,j\le M .
+$$
+In the ordered continuum limit both are positive semidefinite.
+If $\sigma_F$ is the spectral measure of the filtered vector for
+$x=T(s)=e^{-sH/(\hbar c)}$, the two quadratic forms on a coefficient
+vector of a polynomial $p$ are $\int |p(x)|^2\,d\sigma_F$ and
+$\int x|p(x)|^2\,d\sigma_F$. This gives $0\le K_M\le H_M$
+including on null vectors. The best upper bound for the quotient
+on the nonnull span increases with $M$ to
+$x_*=\sup\operatorname{supp}\sigma_F$: it is bounded by $x_*$ and
+is at least $h_{2M+1}/h_{2M}$ by $p(x)=x^M$. The successive moment
+ratios are increasing by Cauchy–Schwarz. Their limit is $x_*$,
+since every interval ending at $x_*$ has positive measure, so the
+moment roots tend to $x_*$. Thus the loss to check even in this
+single channel is an approach to one as the delay span grows.
+A trace-channel contraction would still need extension to a dense
+span of physical words.
+
+Strict inequalities for finitely many of these matrices can miss
+soft spectral weight. Fix $M$ and start with a positive energy
+measure with density supported in a compact interval above
+$-(\hbar c/s)\log q$. Then $qH_M-K_M$ is positive definite:
+a nonzero polynomial cannot vanish on an interval of positive
+density. In reference inverse-length units, add $\varepsilon
+\lambda\,d\lambda$ on $0<\lambda<1$ to the energy measure before
+filtering. The matrix difference changes continuously in
+$\varepsilon$, so for small enough $\varepsilon>0$ it is still
+positive definite. The enlarged span has limiting quotient one
+because the filter leaves positive weight at arbitrarily small
+energies. This is a spectral countertest of the finite-matrix
+inference. Its soft component is consistent with (46.4)–(46.5).
+It makes no assertion about the actual stress-trace spectral edge.
+
 #### A neutral source in the continuum limit
 
 Fix a smooth, compactly supported spacetime test function $f$ in
@@ -1298,9 +1428,13 @@ examined correlation and finite-certification tools would actually require.
 The assessed Wilson hierarchy makes the four-dimensional comparison
 a question about one history, volume subsequence and vacuum. A
 fixed-time inequality for reflected words on the unselected hierarchy
-would give a common positive physical-energy lower bound. It remains
-open for the Wilson family. The transfer-matching route to the exact
-edge still needs physical spectral matching and surviving weight in
+would give a common positive physical-energy lower bound. The exact
+blocking decomposition isolates the reference-law covariance and the
+mixed conditional correction. Both still need a relative estimate
+on the growing span. The stress-trace matrices characterize the
+single-channel edge in the limit of increasing delays. A finite
+positive margin alone leaves that edge open. The transfer-matching
+route to the exact edge still needs physical spectral matching and surviving weight in
 the selected vacuum. The contact and decay-rate calculations leave
 the physical $SU(3)$ gap open.
 The [strong-coupling KS theorem](strong-coupling-uniform-gap.md)

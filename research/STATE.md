@@ -111,13 +111,13 @@ $\overline{\mathrm{MS}}$, infinite-volume uniqueness and the
 physical pure $SU(3)$ gap remain open.
 [Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#t4-existence).
 
-Can the unselected Wilson correlations give one strict contraction at
-a fixed physical time on the span of reflected words? The difference
-of two time shifts cancels the full ground space and transfers such
-a bound to every character. The contraction remains open. Identifying
-the edge also needs surviving weight, for example from a neutral
+Can the reference-law covariance and mixed conditional correction
+give a strict relative contraction at $s=a_{\rm ref}$ for the
+unselected Wilson words? The stress-trace test needs a common
+margin on all its positive-time translates. Identifying the full
+edge also needs surviving weight, for example from a neutral
 action-density probe.
-[Fixed-time criterion](../notes/mass-gap-obligations-lattice.md#a-fixed-time-test-on-the-wilson-correlations) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+[Reference-scale test](../notes/mass-gap-obligations-lattice.md#the-reference-scale-covariance-and-the-stress-trace-test) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
