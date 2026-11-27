@@ -770,6 +770,102 @@ continuum limit along <span class="math inline">\(g\to0\)</span>.
 T2<span class="math inline">\(&#39;\)</span> asks for positivity even at
 couplings outside a weak-coupling trajectory. T3 additionally needs
 scaling and physical spectral matching.</p>
+<h4 id="a-fixed-time-test-on-the-wilson-correlations">A fixed-time test
+on the Wilson correlations</h4>
+<p>Fix the pure <span class="math inline">\(SU(3)\)</span> Wilson family
+and one volume refinement in §6. Use Euclidean time in length units, so
+the reflection semigroup is <span
+class="math inline">\(T(t)=\exp(-tH/(\hbar c))\)</span> with <span
+class="math inline">\(H\)</span> the physical energy generator. For a
+finite linear combination <span class="math inline">\(F\)</span> of
+separated positive-time words in the matched local fields, write <span
+class="math inline">\(\Theta\)</span> for the reflected adjoint and
+<span class="math inline">\(\tau_t\)</span> for translation forward by
+<span class="math inline">\(t\)</span>. Use the unselected Wilson limit
+<span class="math inline">\(S\)</span> to form, at fixed <span
+class="math inline">\(s&gt;0\)</span>, <span class="math display">\[
+D_s(F,t)=S((\Theta F)\tau_t F)-S((\Theta F)\tau_{t+s}F),\qquad t\ge0 .
+\]</span> Compactly supported smearing away from coincidences is also
+allowed. Every term can be evaluated with separated insertions. Let
+<span class="math inline">\(D_{s;j,k}\)</span> denote the same
+difference with the matched lattice insertions, cutoff <span
+class="math inline">\(k\)</span> at physical period <span
+class="math inline">\(L_j\)</span>. Each evaluation uses the same
+microscopic labels and the indicated physical positions, approximated on
+the lattice. Take <span class="math inline">\(k\to\infty\)</span> first,
+then <span class="math inline">\(j\to\infty\)</span> on the chosen
+refinement. The separated point limits (or the tested limits for
+smearing) give convergence to <span class="math inline">\(D_s\)</span>
+for each fixed <span class="math inline">\(F,t,s\)</span>. <a
+href="https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/FiniteVolume.lean">Fixed-period
+returns and the continuum interface</a> (reading: definitions and proof
+interface).</p>
+<p><strong>Proposition.</strong> For one <span
+class="math inline">\(s,\ell&gt;0\)</span> and <span
+class="math inline">\(0&lt;q&lt;1\)</span>, a sufficient estimate for a
+physical gap of at least <span class="math inline">\(-(\hbar c/\ell)\log
+q\)</span> in every selected character of this hierarchy is <span
+class="math display">\[
+\limsup_{j\to\infty}\limsup_{k\to\infty}
+\operatorname{Re}\big[D_{s;j,k}(F,\ell)-qD_{s;j,k}(F,0)\big]\le0
+\]</span> for all <span class="math inline">\(F\)</span> in a linear
+word span dense in the unselected reflection Hilbert space. The lengths
+<span class="math inline">\(s,\ell\)</span> and the factor <span
+class="math inline">\(q\)</span> are common to the span, including
+linear combinations involving different words. The lattice estimate can
+have additive errors that vanish in the stated order separately for each
+<span class="math inline">\(F\)</span>.</p>
+<p><em>Proof.</em> The reflection vector <span
+class="math inline">\(\psi_F\)</span> obeys <span
+class="math display">\[
+D_s(F,t)=\langle \xi_F,T(t)\xi_F\rangle,\qquad
+\xi_F=(1-T(s))^{1/2}\psi_F.
+\]</span> The filter annihilates the entire kernel of <span
+class="math inline">\(H\)</span>. Since it is bounded and self-adjoint,
+its range on the dense word span is dense in <span
+class="math inline">\((\ker H)^\perp\)</span>. The limiting inequality
+bounds the quadratic form of <span
+class="math inline">\(T(\ell)\)</span> by <span
+class="math inline">\(q\)</span> on that subspace. Spectral calculus
+then excludes positive energies below <span
+class="math inline">\(-(\hbar c/\ell)\log q\)</span>.</p>
+<p>To pass to every character, use the ground-space compression from
+§§42 and 44 of the November manuscript. Let <span
+class="math inline">\(X_F\)</span> map the ground space into the
+reflection Hilbert space by insertion of <span
+class="math inline">\(F\)</span>. For <span
+class="math inline">\(t\ge0\)</span>, the ground-algebra element for
+<span class="math inline">\((\Theta F)\tau_t F\)</span> is <span
+class="math inline">\(X_F^*T(t)X_F\)</span>. The preceding inequality is
+equivalently <span class="math display">\[
+0\le (q-T(\ell))(1-T(s)).
+\]</span> Compress it by <span class="math inline">\(X_F\)</span>. The
+result is a linear combination of four whole-word elements in the
+commutative ground algebra, hence its evaluation under any character is
+nonnegative. This gives the same inequality for every positive-time word
+in that character. The filter argument in the character Hilbert space
+gives the claimed gap. Theorem 46.1 identifies its ground space with the
+vacuum line and identifies its time generator with the relativistic one.
+<a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, §§42, 44 and 46</a> (reading: passages at pp. 377–383 and
+389–392). <span class="math inline">\(\square\)</span></p>
+<p>This test uses the four finite-separation moments already covered by
+the cutoff and volume limits. It bypasses matching lattice
+transfer-vacuum spectral measures and makes a ground-state subtraction
+at finite cutoff unnecessary. It gives a lower bound. Identification of
+the exact edge still calls for a surviving excited-state probe. The
+manuscript’s locality and cone argument gives <span
+class="math inline">\(O(u^2)\)</span> weight in <span
+class="math inline">\(0&lt;H/(\hbar c)\le u\)</span> for each compact
+real-time word, with its own constant, and a corresponding <span
+class="math inline">\(O(t^{-2})\)</span> heat bound uniform in the
+character. Those estimates allow weights down to zero. For example, the
+positive measure <span class="math inline">\(\lambda\,d\lambda\)</span>
+on <span class="math inline">\(0&lt;\lambda&lt;1\)</span>, in reference
+units, has both bounds and its multiplication Hamiltonian has zero gap.
+The open estimate is a <em>relative</em> contraction with one <span
+class="math inline">\(q&lt;1\)</span> on the actual Wilson words.</p>
 <h4 id="a-neutral-source-in-the-continuum-limit">A neutral source in the
 continuum limit</h4>
 <p>Fix a smooth, compactly supported spacetime test function <span
@@ -1725,12 +1821,13 @@ comparison</a> retains what the examined correlation and
 finite-certification tools would actually require.</p>
 <h2 id="consequence-for-state">8. Consequence for STATE</h2>
 <p>The assessed Wilson hierarchy makes the four-dimensional comparison a
-question about one history, volume subsequence and vacuum. The contact
-and decay-rate calculations leave the physical <span
-class="math inline">\(SU(3)\)</span> gap open. Matching the transfer
-operator, physical scale and centered spectral measures on a dense
-family remains necessary, together with a common physical-energy support
-bound and surviving weight near the edge in the selected vacuum. The <a
+question about one history, volume subsequence and vacuum. A fixed-time
+inequality for reflected words on the unselected hierarchy would give a
+common positive physical-energy lower bound. It remains open for the
+Wilson family. The transfer-matching route to the exact edge still needs
+physical spectral matching and surviving weight in the selected vacuum.
+The contact and decay-rate calculations leave the physical <span
+class="math inline">\(SU(3)\)</span> gap open. The <a
 href="strong-coupling-uniform-gap.html">strong-coupling KS theorem</a>
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional

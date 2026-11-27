@@ -515,6 +515,86 @@ themselves obstruct a continuum limit along $g\to0$. T2$'$ asks for
 positivity even at couplings outside a weak-coupling trajectory. T3
 additionally needs scaling and physical spectral matching.
 
+#### A fixed-time test on the Wilson correlations
+
+Fix the pure $SU(3)$ Wilson family and one volume refinement in §6.
+Use Euclidean time in length units, so the reflection semigroup is
+$T(t)=\exp(-tH/(\hbar c))$ with $H$ the physical energy generator.
+For a finite linear combination $F$ of separated positive-time words
+in the matched local fields, write $\Theta$ for the reflected adjoint
+and $\tau_t$ for translation forward by $t$. Use the unselected
+Wilson limit $S$ to form, at fixed $s>0$,
+$$
+D_s(F,t)=S((\Theta F)\tau_t F)-S((\Theta F)\tau_{t+s}F),\qquad t\ge0 .
+$$
+Compactly supported smearing away from coincidences is also allowed.
+Every term can be evaluated with separated insertions. Let
+$D_{s;j,k}$ denote the same difference with the matched lattice
+insertions, cutoff $k$ at physical period $L_j$. Each evaluation
+uses the same microscopic labels and the indicated physical positions,
+approximated on the lattice. Take $k\to\infty$ first, then $j\to\infty$
+on the chosen refinement. The separated point limits (or the tested
+limits for smearing) give convergence to $D_s$ for each fixed $F,t,s$.
+[Fixed-period returns and the continuum interface](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/FiniteVolume.lean)
+(reading: definitions and proof interface).
+
+**Proposition.** For one $s,\ell>0$ and $0<q<1$, a sufficient
+estimate for a physical gap of at least $-(\hbar c/\ell)\log q$ in
+every selected character of this hierarchy is
+$$
+\limsup_{j\to\infty}\limsup_{k\to\infty}
+\operatorname{Re}\big[D_{s;j,k}(F,\ell)-qD_{s;j,k}(F,0)\big]\le0
+$$
+for all $F$ in a linear word span dense in the unselected reflection
+Hilbert space. The lengths $s,\ell$ and the factor $q$ are common to
+the span, including linear combinations involving different words.
+The lattice estimate can have additive errors that vanish in the
+stated order separately for each $F$.
+
+*Proof.* The reflection vector $\psi_F$ obeys
+$$
+D_s(F,t)=\langle \xi_F,T(t)\xi_F\rangle,\qquad
+\xi_F=(1-T(s))^{1/2}\psi_F.
+$$
+The filter annihilates the entire kernel of $H$. Since it is bounded
+and self-adjoint, its range on the dense word span is dense in
+$(\ker H)^\perp$. The limiting inequality bounds the quadratic form
+of $T(\ell)$ by $q$ on that subspace. Spectral calculus then
+excludes positive energies below $-(\hbar c/\ell)\log q$.
+
+To pass to every character, use the ground-space compression from
+§§42 and 44 of the November manuscript. Let $X_F$ map the ground
+space into the reflection Hilbert space by insertion of $F$.
+For $t\ge0$, the ground-algebra element for
+$(\Theta F)\tau_t F$ is $X_F^*T(t)X_F$. The preceding inequality is
+equivalently
+$$
+0\le (q-T(\ell))(1-T(s)).
+$$
+Compress it by $X_F$. The result is a linear combination of four
+whole-word elements in the commutative ground algebra, hence its
+evaluation under any character is nonnegative. This gives the
+same inequality for every positive-time word in that character.
+The filter argument in the character Hilbert space gives the claimed
+gap. Theorem 46.1 identifies its ground space with the vacuum line
+and identifies its time generator with the relativistic one.
+[November manuscript, §§42, 44 and 46](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: passages at pp. 377–383 and 389–392). $\square$
+
+This test uses the four finite-separation moments already covered by
+the cutoff and volume limits. It bypasses matching lattice
+transfer-vacuum spectral measures and makes a ground-state subtraction
+at finite cutoff unnecessary. It gives a lower bound. Identification
+of the exact edge still calls for a surviving excited-state probe.
+The manuscript's locality and cone argument gives $O(u^2)$ weight
+in $0<H/(\hbar c)\le u$ for each compact real-time word, with its
+own constant, and a corresponding $O(t^{-2})$ heat bound uniform in
+the character. Those estimates allow weights down to zero. For example,
+the positive measure $\lambda\,d\lambda$ on $0<\lambda<1$, in
+reference units, has both bounds and its multiplication Hamiltonian
+has zero gap. The open estimate is a *relative* contraction with
+one $q<1$ on the actual Wilson words.
+
 #### A neutral source in the continuum limit
 
 Fix a smooth, compactly supported spacetime test function $f$ in
@@ -1216,12 +1296,13 @@ examined correlation and finite-certification tools would actually require.
 ## 8. Consequence for STATE
 
 The assessed Wilson hierarchy makes the four-dimensional comparison
-a question about one history, volume subsequence and vacuum. The
-contact and decay-rate calculations leave the physical $SU(3)$ gap
-open. Matching the transfer operator, physical scale and centered
-spectral measures on a dense family remains necessary, together with
-a common physical-energy support bound and surviving weight near the
-edge in the selected vacuum.
+a question about one history, volume subsequence and vacuum. A
+fixed-time inequality for reflected words on the unselected hierarchy
+would give a common positive physical-energy lower bound. It remains
+open for the Wilson family. The transfer-matching route to the exact
+edge still needs physical spectral matching and surviving weight in
+the selected vacuum. The contact and decay-rate calculations leave
+the physical $SU(3)$ gap open.
 The [strong-coupling KS theorem](strong-coupling-uniform-gap.md)
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional
