@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-11-26. New research is mathematical physics. The
+Updated 2026-11-27. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -65,6 +65,13 @@ graphs, [normalized path or resistance bounds](../notes/rotation-composition-uni
 give uniform matching under cumulative defect control. A positive floor
 also needs a uniform positive reference. A shared positive physical
 $\hbar$ remains open.
+
+In a periodic composition of harmonic wave cells with one clock and
+translation generator, the independently fixed central force requires
+all positive-occupation cell actions to agree. Two separated ground-state
+correlations recover the common action in length and mass units.
+The dynamics still need to enforce a positive fluctuation floor.
+[Frequency and action under refinement](../notes/newton-neighbouring-motions.md#testing-a-common-action-by-the-frequency-of-the-central-force).
 
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
 gives fixed-mesh momentum-window recovery and an equal-action obstruction

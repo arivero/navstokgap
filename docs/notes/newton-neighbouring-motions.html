@@ -701,6 +701,117 @@ XLV, Cambridge 1713, Example 2</a> (passage) and <a
 href="https://github.com/arivero/navstokgap/blob/main/docs/Newton_Principia_Motte1846.md">edition
 companion</a>.</p>
 <h2
+id="testing-a-common-action-by-the-frequency-of-the-central-force">Testing
+a common action by the frequency of the central force</h2>
+<p>Can a common action emerge by blocking time cells with different
+action coefficients? Fix the inertial mass <span
+class="math inline">\(m\)</span>, Newton’s isotropic acceleration <span
+class="math inline">\(-\omega^2 q\)</span> and the physical clock. Read
+the frequency from two neighbouring motions as in (2). Here is a test in
+a family of quadratic wave evolutions. It uses the distinction, made in
+the Wilson construction, between choosing parameters on fine cells and
+requiring the blocked theory to reproduce an independently normalized
+response at a fixed physical scale. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, §17.2, pp. 200–201</a> (reading: passage on the two boundary
+data).</p>
+<p>Use one Cartesian component <span class="math inline">\(X\)</span>
+and its translation wave number <span
+class="math inline">\(K=-i\partial_x\)</span>, with <span
+class="math inline">\([X,K]=i\)</span> on Schwartz functions. Every
+component has the same evolution. Match <span
+class="math inline">\(X,K\)</span> across the time junctions. On a cell
+with trial action <span class="math inline">\(a&gt;0\)</span> take the
+generator in inverse seconds to be <span class="math display">\[
+G_a=\frac{a}{2m}K^2+\frac{m\omega^2}{2a}X^2 .
+\]</span> These are the kinetic and potential terms in the same
+mechanical units at every cell. The ability to use one wave space and to
+match its translation generator is an input. Matching a separately
+rescaled momentum at each junction would specify different dynamics.</p>
+<p><strong>Proposition.</strong> Let a period of duration <span
+class="math inline">\(\delta\)</span> consist of a fixed finite list of
+positive action coefficients <span class="math inline">\(a_i\)</span>
+and time fractions <span class="math inline">\(p_i&gt;0\)</span>, <span
+class="math inline">\(\sum_i p_i=1\)</span>. Repeat the period and
+refine at fixed total time. Write <span class="math inline">\(A=\sum_i
+p_i a_i\)</span>, <span class="math inline">\(B=\sum_i p_i/a_i\)</span>.
+The limiting physical position obeys <span class="math inline">\(\ddot
+X=-\omega^2 AB X\)</span>, and its inertial momentum <span
+class="math inline">\(P=m\dot X\)</span> obeys <span
+class="math inline">\([X,P]=iA\)</span>. In this family exact agreement
+with the independently specified central force requires all occupied
+cell actions to coincide. More precisely, <span class="math display">\[
+\frac{\Omega^2}{\omega^2}-1
+=AB-1=\sum_{i&lt;j}p_i p_j\frac{(a_i-a_j)^2}{a_i a_j},
+\]</span> where <span class="math inline">\(\Omega\)</span> is the
+coarse oscillation frequency.</p>
+<p><em>Proof.</em> On each cell <span class="math inline">\(\dot
+X=a_iK/m\)</span> and <span class="math inline">\(\dot
+K=-m\omega^2X/a_i\)</span>. The matrix generator <span
+class="math inline">\(L_i\)</span> of this system has square <span
+class="math inline">\(-\omega^2 I\)</span>. Multiplying the exact
+transfers for one period gives <span
+class="math inline">\(I+\delta\sum_i p_i L_i+O(\delta^2)\)</span> at
+fixed coefficients. After <span class="math inline">\(t/\delta\)</span>
+periods the error from the exponential of the average is <span
+class="math inline">\(O_t(\delta)\)</span> on a bounded time interval.
+The average has off-diagonal entries <span
+class="math inline">\(A/m,-m\omega^2B\)</span>, proving the motion and
+the commutator. In the wave evolution the same limit has generator <span
+class="math inline">\(G=A K^2/(2m)+m\omega^2 B X^2/2\)</span>. For
+example, expand one period and <span class="math inline">\(e^{-i\delta
+G}\)</span> through first order on a Schwartz vector. The second-order
+remainders are bounded by finitely many Schwartz seminorms, uniformly on
+its effective oscillator orbit on a compact time interval. Telescoping
+the unitary products gives strong convergence on those vectors, then on
+<span class="math inline">\(L^2\)</span> by density. Expanding <span
+class="math inline">\(AB-(\sum_i p_i)^2\)</span> gives the displayed sum
+of squares. <span class="math inline">\(\square\)</span></p>
+<p>For two coefficients <span class="math inline">\(a,b\)</span> of
+fractions <span class="math inline">\(p,1-p\)</span> the effect is
+visible already at finite mesh. The half-trace of the exact block
+differs from <span class="math inline">\(\cos(\omega\delta)\)</span> by
+<span class="math display">\[
+-\frac{(a-b)^2}{2ab}\,
+\sin(\omega p\delta)\sin(\omega(1-p)\delta).
+\]</span> This follows by multiplying <span
+class="math inline">\(\cos(\omega h)I+
+\sin(\omega h)L_i/\omega\)</span> for the two durations. A
+squared-frequency excess of at most <span
+class="math inline">\(\eta\omega^2\)</span> therefore permits in the
+refined limit only <span class="math display">\[
+|\log(a/b)|\le
+2\operatorname{arsinh}\sqrt{\frac{\eta}{4p(1-p)}} .
+\]</span> A vanishing occupation can conceal a different coefficient. An
+independently adjustable bare spring also changes the test: choosing its
+frequency squared to be <span
+class="math inline">\(\omega^2/(AB)\)</span> compensates the excess.</p>
+<p><strong>An action in physical units.</strong> Choose the ground state
+of <span class="math inline">\(G\)</span>. For Euclidean time separation
+<span class="math inline">\(t&gt;0\)</span>, its centered coordinate
+correlation is <span class="math inline">\(C(t)=A e^{-\Omega
+t}/(2m\Omega)\)</span>. Indeed the Gaussian ground-state variance of
+<span class="math inline">\(G\)</span> is <span
+class="math inline">\(A/(2m\Omega)\)</span>, and <span
+class="math inline">\(X\)</span> applied to that state has excitation
+frequency <span class="math inline">\(\Omega\)</span>. The two separated
+readings consequently recover the same coefficient as the commutator,
+<span class="math display">\[
+A=\frac{2m\Omega\,e^{\Omega t}}{1-e^{-\Omega t}}\,
+       [C(t)-C(2t)] .
+\]</span> The two-point normalization is in the original physical length
+units. A dynamical lower bound on this difference at fixed <span
+class="math inline">\(m,\Omega,t\)</span> would give a positive floor
+for the action. Uniform rescaling <span class="math inline">\(a_i\mapsto
+c a_i\)</span> preserves the squared-frequency test at any <span
+class="math inline">\(c&gt;0\)</span> and scales the ground-state
+readings by <span class="math inline">\(c\)</span>. In particular the
+homogeneous family has the exact Newton frequency while its inferred
+action tends to zero. An emerging-<span
+class="math inline">\(\hbar\)</span> mechanism still needs an
+admissibility principle that keeps a nonzero normalized fluctuation at
+fixed force when the cell actions are free.</p>
+<h2
 id="how-generally-does-a-discretization-define-a-renormalization-flow">How
 generally does a discretization define a renormalization flow?</h2>
 <p><strong>The continuum evolution as a fixed point.</strong> Let <span
@@ -867,6 +978,12 @@ refinement-stable index admit zero phase scale. Excluding it from the
 trajectory limit would require a physical restriction on the
 normalization of admitted neighbouring trajectories or their
 measure.</p>
+<p>For the periodic wave-cell trials, independent Hooke-force matching
+now excludes persistent dispersion of the cell actions at positive time
+fractions. The remaining freedom is their common multiplier. The
+separated ground-state correlation reads that multiplier in physical
+units. Deriving a positive lower bound for the reading, and extending
+the conclusion to other admitted dynamics, remain open.</p>
 
 </main>
 <footer class="site"><div class="wrap">
