@@ -66,12 +66,13 @@ give uniform matching under cumulative defect control. A positive floor
 also needs a uniform positive reference. A shared positive physical
 $\hbar$ remains open.
 
-In a periodic composition of harmonic wave cells with one clock and
-translation generator, the independently fixed central force requires
-all positive-occupation cell actions to agree. Two separated ground-state
-correlations recover the common action in length and mass units.
-The dynamics still need to enforce a positive fluctuation floor.
-[Frequency and action under refinement](../notes/newton-neighbouring-motions.md#testing-a-common-action-by-the-frequency-of-the-central-force).
+In harmonic wave-cell trials with one clock and translation generator,
+Newton force matching forces the actions to concentrate around their
+row mean under bounded $A_nB_n$, the product of mean action and mean
+reciprocal action. A quarter-period ordered coordinate reading fixes
+the limiting action without a ground-state choice. A positive floor
+for that reading remains open.
+[Concentration under joint refinement](../notes/newton-neighbouring-motions.md#concentration-under-joint-refinement).
 
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
 gives fixed-mesh momentum-window recovery and an equal-action obstruction

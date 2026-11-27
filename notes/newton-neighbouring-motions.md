@@ -602,6 +602,69 @@ action tends to zero. An emerging-$\hbar$ mechanism still needs an
 admissibility principle that keeps a nonzero normalized fluctuation
 at fixed force when the cell actions are free.
 
+### Concentration under joint refinement
+
+Allow the list, ordering, actions and fractions all to change with
+the refinement index $n$. Repeat row $n$ with period
+$\delta_n\downarrow0$. Let $A_n,B_n$ be its two means as above and
+$d_n=A_n B_n$. Assume $\sup_n d_n<\infty$. This permits individual
+actions arbitrarily far from their row mean. On a fixed interval
+containing time zero require the position response to a nonzero
+initial displacement at zero mean wave number to converge to the
+Newton response $\cos(\omega t)$ times that displacement.
+
+**Proposition.** These hypotheses imply
+$$
+ d_n\longrightarrow1,\qquad
+ \sum_i p_{ni}\left|\frac{a_{ni}}{A_n}-1\right|
+       \le\sqrt{d_n-1}\longrightarrow0.
+$$
+Let $t_*=\pi/(2\omega)$ and define the ordered coordinate reading
+$J_n=i^{-1}\langle[X(0),X_n(t_*)]\rangle$ in the physical position
+units of the cell trial. If $J_n\to J_*>0$, then the cell actions
+converge in time-weighted mean absolute deviation to
+$a_*=m\omega J_*>0$. This uses no ground-state choice.
+
+*Proof.* In the two length coordinates $(X,A_nK/(m\omega))$, a cell
+with $r_i=a_{ni}/A_n$ has generator
+$L_i=\omega\left(\begin{smallmatrix}0&r_i\\-1/r_i&0\end{smallmatrix}\right)$.
+Over one period the integral of the matrix norm is bounded by
+$S_n=\omega\delta_n(1+d_n)$, since $\sum p_{ni}r_i=1$ and
+$\sum p_{ni}/r_i=d_n$. In the ordered exponential, the sum of the
+terms of order two and higher is bounded by $e^{S_n}-1-S_n$.
+The exponential of the mean has the same bound and the same linear
+term. Telescoping over full periods up to a fixed time $T$, with all
+products bounded by $\exp[\omega(T+\delta_n)(1+d_n)]$, gives an
+$O_T(\delta_n)$ error. A last partial period costs $O(\delta_n)$.
+The constants are uniform in the number and ordering of the cells.
+The mean generator has upper-right entry $\omega$ and lower-left
+entry $-\omega d_n$. Its displacement response is
+$\cos(\omega\sqrt{d_n}\,t)$. Every subsequential limit of the
+bounded $d_n$ must therefore give the prescribed cosine on the time
+interval. Equality of its second derivative at zero gives $d=1$.
+Finally $\sum p_{ni}(r_i-1)^2/r_i=d_n-1$, so Cauchy–Schwarz with
+$\sum p_{ni}r_i=1$ proves the concentration bound.
+
+The upper-right transfer entry at $t_*$ is
+$\sin(\omega\sqrt{d_n}\,t_*)/\sqrt{d_n}+O_{t_*}(\delta_n)\to1$.
+Its product with $A_n/(m\omega)$ is exactly $J_n$, because the
+commutator with $X(0)$ picks out the wave-number coefficient. This
+holds on the common Schwartz domain for every normalized trial
+state in that domain. Hence $A_n\to a_*$. Multiplying the
+concentration bound by $A_n$ and adding $|A_n-a_*|$ proves the
+last assertion. $\square$
+
+This calculation transfers the need for a second, independently
+normalized observable from the Wilson current comparison. Here the
+observable is an ordered real-time coordinate pair. The common
+wave representation supplies its meaning. The force comparison
+alone permits $J_n\to0$, including on homogeneous rows. A positive
+limit for that reading would select a nonzero commutator scale in
+this family. A derivation of its positivity from admissible physical
+states and its agreement across systems remains open.
+[Normalization of the response in the Wilson current comparison](https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md)
+(reading: finite contact identity and continuum matching question).
+
 ## How generally does a discretization define a renormalization flow?
 
 **The continuum evolution as a fixed point.** Let $A_{t,s}$ be any
@@ -744,8 +807,8 @@ would require a physical restriction on the normalization of admitted
 neighbouring trajectories or their measure.
 
 For the periodic wave-cell trials, independent Hooke-force matching
-now excludes persistent dispersion of the cell actions at positive
-time fractions. The remaining freedom is their common multiplier.
-The separated ground-state correlation reads that multiplier in
-physical units. Deriving a positive lower bound for the reading, and
-extending the conclusion to other admitted dynamics, remain open.
+forces concentration around the row mean even with changing cell
+lists under bounded $A_nB_n$. The quarter-period ordered coordinate
+pair fixes its limit whenever the normalized reading converges.
+Deriving a positive lower bound for that reading, and extending the
+conclusion to other admitted dynamics, remain open.

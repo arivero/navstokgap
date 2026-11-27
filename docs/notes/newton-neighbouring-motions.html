@@ -811,6 +811,85 @@ action tends to zero. An emerging-<span
 class="math inline">\(\hbar\)</span> mechanism still needs an
 admissibility principle that keeps a nonzero normalized fluctuation at
 fixed force when the cell actions are free.</p>
+<h3 id="concentration-under-joint-refinement">Concentration under joint
+refinement</h3>
+<p>Allow the list, ordering, actions and fractions all to change with
+the refinement index <span class="math inline">\(n\)</span>. Repeat row
+<span class="math inline">\(n\)</span> with period <span
+class="math inline">\(\delta_n\downarrow0\)</span>. Let <span
+class="math inline">\(A_n,B_n\)</span> be its two means as above and
+<span class="math inline">\(d_n=A_n B_n\)</span>. Assume <span
+class="math inline">\(\sup_n d_n&lt;\infty\)</span>. This permits
+individual actions arbitrarily far from their row mean. On a fixed
+interval containing time zero require the position response to a nonzero
+initial displacement at zero mean wave number to converge to the Newton
+response <span class="math inline">\(\cos(\omega t)\)</span> times that
+displacement.</p>
+<p><strong>Proposition.</strong> These hypotheses imply <span
+class="math display">\[
+d_n\longrightarrow1,\qquad
+\sum_i p_{ni}\left|\frac{a_{ni}}{A_n}-1\right|
+       \le\sqrt{d_n-1}\longrightarrow0.
+\]</span> Let <span class="math inline">\(t_*=\pi/(2\omega)\)</span> and
+define the ordered coordinate reading <span
+class="math inline">\(J_n=i^{-1}\langle[X(0),X_n(t_*)]\rangle\)</span>
+in the physical position units of the cell trial. If <span
+class="math inline">\(J_n\to J_*&gt;0\)</span>, then the cell actions
+converge in time-weighted mean absolute deviation to <span
+class="math inline">\(a_*=m\omega J_*&gt;0\)</span>. This uses no
+ground-state choice.</p>
+<p><em>Proof.</em> In the two length coordinates <span
+class="math inline">\((X,A_nK/(m\omega))\)</span>, a cell with <span
+class="math inline">\(r_i=a_{ni}/A_n\)</span> has generator <span
+class="math inline">\(L_i=\omega\left(\begin{smallmatrix}0&amp;r_i\\-1/r_i&amp;0\end{smallmatrix}\right)\)</span>.
+Over one period the integral of the matrix norm is bounded by <span
+class="math inline">\(S_n=\omega\delta_n(1+d_n)\)</span>, since <span
+class="math inline">\(\sum p_{ni}r_i=1\)</span> and <span
+class="math inline">\(\sum p_{ni}/r_i=d_n\)</span>. In the ordered
+exponential, the sum of the terms of order two and higher is bounded by
+<span class="math inline">\(e^{S_n}-1-S_n\)</span>. The exponential of
+the mean has the same bound and the same linear term. Telescoping over
+full periods up to a fixed time <span class="math inline">\(T\)</span>,
+with all products bounded by <span
+class="math inline">\(\exp[\omega(T+\delta_n)(1+d_n)]\)</span>, gives an
+<span class="math inline">\(O_T(\delta_n)\)</span> error. A last partial
+period costs <span class="math inline">\(O(\delta_n)\)</span>. The
+constants are uniform in the number and ordering of the cells. The mean
+generator has upper-right entry <span
+class="math inline">\(\omega\)</span> and lower-left entry <span
+class="math inline">\(-\omega d_n\)</span>. Its displacement response is
+<span class="math inline">\(\cos(\omega\sqrt{d_n}\,t)\)</span>. Every
+subsequential limit of the bounded <span
+class="math inline">\(d_n\)</span> must therefore give the prescribed
+cosine on the time interval. Equality of its second derivative at zero
+gives <span class="math inline">\(d=1\)</span>. Finally <span
+class="math inline">\(\sum p_{ni}(r_i-1)^2/r_i=d_n-1\)</span>, so
+Cauchy–Schwarz with <span class="math inline">\(\sum
+p_{ni}r_i=1\)</span> proves the concentration bound.</p>
+<p>The upper-right transfer entry at <span
+class="math inline">\(t_*\)</span> is <span
+class="math inline">\(\sin(\omega\sqrt{d_n}\,t_*)/\sqrt{d_n}+O_{t_*}(\delta_n)\to1\)</span>.
+Its product with <span class="math inline">\(A_n/(m\omega)\)</span> is
+exactly <span class="math inline">\(J_n\)</span>, because the commutator
+with <span class="math inline">\(X(0)\)</span> picks out the wave-number
+coefficient. This holds on the common Schwartz domain for every
+normalized trial state in that domain. Hence <span
+class="math inline">\(A_n\to a_*\)</span>. Multiplying the concentration
+bound by <span class="math inline">\(A_n\)</span> and adding <span
+class="math inline">\(|A_n-a_*|\)</span> proves the last assertion.
+<span class="math inline">\(\square\)</span></p>
+<p>This calculation transfers the need for a second, independently
+normalized observable from the Wilson current comparison. Here the
+observable is an ordered real-time coordinate pair. The common wave
+representation supplies its meaning. The force comparison alone permits
+<span class="math inline">\(J_n\to0\)</span>, including on homogeneous
+rows. A positive limit for that reading would select a nonzero
+commutator scale in this family. A derivation of its positivity from
+admissible physical states and its agreement across systems remains
+open. <a
+href="https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md">Normalization
+of the response in the Wilson current comparison</a> (reading: finite
+contact identity and continuum matching question).</p>
 <h2
 id="how-generally-does-a-discretization-define-a-renormalization-flow">How
 generally does a discretization define a renormalization flow?</h2>
@@ -979,11 +1058,12 @@ trajectory limit would require a physical restriction on the
 normalization of admitted neighbouring trajectories or their
 measure.</p>
 <p>For the periodic wave-cell trials, independent Hooke-force matching
-now excludes persistent dispersion of the cell actions at positive time
-fractions. The remaining freedom is their common multiplier. The
-separated ground-state correlation reads that multiplier in physical
-units. Deriving a positive lower bound for the reading, and extending
-the conclusion to other admitted dynamics, remain open.</p>
+forces concentration around the row mean even with changing cell lists
+under bounded <span class="math inline">\(A_nB_n\)</span>. The
+quarter-period ordered coordinate pair fixes its limit whenever the
+normalized reading converges. Deriving a positive lower bound for that
+reading, and extending the conclusion to other admitted dynamics, remain
+open.</p>
 
 </main>
 <footer class="site"><div class="wrap">
