@@ -87,6 +87,13 @@ detect dispersion invisible to the spring. The outstanding action
 test is positivity of a single ordered reading. The Wilson gap calculation is recorded below.
 [Two-body transfer and exchange control](../notes/newton-neighbouring-motions.md#two-refining-bodies-with-one-reciprocal-spring).
 
+In scalar free flight, a common translation combiner and a bound on the incident
+spread of squared wavenumber give a two-sided sector-action interval. Finite
+packets approach both endpoints. Three attractive Hooke intervals give the
+same test on a relative coordinate. Newtonian dynamics would need to require the
+coherent comparison and control that spread across refinements.
+[Finite packets and small-action aliases](../notes/galileo-two-path-interference.md#a-finite-translation-combiner-and-a-two-sided-action-bound).
+
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
 gives fixed-mesh momentum-window recovery and an equal-action obstruction
 to coherent quartic blocking. Joint real-time refinement still needs

@@ -40,6 +40,12 @@ The comparison uses controlled unitaries and product copies; Proposition 2
 is not used in the limiting Theorem 3. Its relative averaging prescription
 is part of the hypothesis. Model checks are internal, not independent review.
 
+A free-flight comparison with a common spatial translation combiner gives
+a two-sided bound on the reduced action in a scalar Galilean sector,
+using a controlled spread of incident wavenumbers. Normalizable packets
+approach both endpoints. Three finite intervals of an attractive Hooke
+force realize the comparison on the relative coordinate. [Finite translation combiner](#a-finite-translation-combiner-and-a-two-sided-action-bound).
+
 A second experiment records the electron's position after opening either
 slit or both. Three calibrated count distributions can give an action
 band. Moving a window of known width across the beam can determine a
@@ -473,6 +479,202 @@ is singular, while classical mechanics still supplies ordinary
 trajectories and, with state completeness, sharp pointer records as in
 Theorem C(c). A singular coordinate for that classical theory creates
 no inconsistency in the theory itself.
+
+## A finite translation combiner and a two-sided action bound
+
+A wave on the line can pass the same two-translation comparison before
+and after a boost. The comparison forces the boost–translation loop
+phase close to an odd multiple of $\pi$. In scalar quadratic free
+flight a bound on the incident spread of squared wavenumber also
+bounds the sector action from below. Both ends of the resulting
+interval are attained in the narrow-band limit. The question here is
+which coherent dynamics pass the comparison. The Newtonian force law
+alone admits the complete-history countermodel below.
+
+**The phase test.** Let $T_s,B_u,F_t$ be unitary translations, boosts
+and flight on one complex Hilbert space. Assume
+$B_uT_s=e^{i\eta us}T_sB_u$, $F_t^*T_sF_t\doteq T_s$ and
+$F_tB_u\doteq T_{ut}B_uF_t$, where $\doteq$ allows a scalar phase.
+The central coefficient $\eta$ can be zero. Here it denotes the loop
+coefficient, independently of the decision error in §2. Choose
+$d=ut\ne0$ and a unit vector $\psi$ with $\langle\psi,T_d\psi\rangle=0$.
+Set
+$$
+ a=(1-i)/2,\qquad b=(1+i)/2,\qquad C=aI+bT_d,\qquad
+ \xi_0=\psi,\quad \xi_1=B_u\psi .
+$$
+Both $C\xi_j$ have norm one since $T_d\xi_j$ is orthogonal to
+$\xi_j$. Use the same amplitudes and gain on both inputs. Define
+$\delta_j=\arccos|\langle F_t\xi_j,C\xi_j\rangle|$ and
+$S=\delta_0+\delta_1$. The phase-minimized norm errors are
+$e_j=2\sin(\delta_j/2)$.
+
+If $S<\pi/2$, then
+$$
+ \operatorname{dist}(\eta ud,2\pi\mathbb Z)\ge\pi-2S,\qquad
+ |\sin(\eta ud/2)|\ge\cos S.                                      \tag{15}
+$$
+Indeed, the shear law makes $F_tB_u\psi$ orthogonal to $B_uF_t\psi$,
+as their overlap in modulus is $|\langle\psi,T_d\psi\rangle|$.
+In the orthonormal pair $B_u\psi,B_uT_d\psi$, the two vectors
+$B_uC\psi,CB_u\psi$ have coefficients $(a,b)$ and
+$(a,b e^{-i\eta ud})$. Their overlap has modulus
+$|(1+e^{-i\eta ud})/2|$. The triangle inequality for the angle
+$\arccos|\langle v,w\rangle|$ on unit rays therefore gives
+$\pi/2\le S+\arccos|\cos(\eta ud/2)|$, proving (15).
+This uses the two-path overlap in the finite-translation bound of
+*Per-Slice Center-of-Mass Separation, Jump Bounds, Boost–Translation
+Phase Forcing, and Magnetic Ordering*, §§4–5 (supplied manuscript,
+passages). That bound allows arbitrary translations and gains.
+
+**The other endpoint.** In a nonzero sector let $m>0$ be the inertial
+mass and $A=m/|\eta|$ its reduced action magnitude. Suppose additionally
+$T_s=e^{-isK}$ and $F_t\doteq\exp[-itK^2/(2\eta)]$ in the rest frame.
+Write $V$ for an independently specified upper bound on the standard
+deviation of $K^2$ in $\psi$, with $0<V<\infty$. Only the *incident*
+preparation needs this bound. For $\delta_0<\pi/4$ and $S<\pi/2$,
+$$
+ \frac{2m(\pi/4-\delta_0)}{|t|V}
+ \ \le\ A\ \le\ \frac{m|ud|}{\pi-2S}.                              \tag{16}
+$$
+To prove the lower endpoint, the ray angle from $\psi$ to $C\psi$ is
+$\arccos|a|=\pi/4$. The angle traversed by free flight is at most
+$|t|\operatorname{sd}_\psi(K^2)/(2|\eta|)$: removing the mean
+frequency by a scalar phase gives a unit-vector curve with this length
+on the unit sphere, and projection to rays can only shorten distance.
+The triangle inequality through $F_t\psi$ proves the left inequality.
+Equation (15) implies $|\eta ud|\ge\pi-2S$ and gives the right one.
+For support of $K^2$ in an interval of width $W$, one may use $V=W/2$,
+by bounding the mean square deviation about its midpoint. Wavenumber
+is the generator of spatial translations. A bound on mechanical
+momentum would involve the unknown conversion $|p|=A|K|$.
+
+**A normalizable preparation on the line.** Fix a candidate $\eta_*>0$
+and a wavenumber $k>0$. Choose $u=k/\eta_*$, $d=\pi/k$, and
+$t=d/u$. Use the scalar Fourier representation with $B_u$ shifting
+wavenumber up by $\eta_*u$ and $F_t$ multiplying at $\kappa$ by
+$e^{-it\kappa^2/(2\eta_*)}$. For any unit smooth envelope $g$
+supported in $[-\sigma,\sigma]$, $0<\sigma<k/2$, take
+$$
+ \widehat\psi(\kappa)
+   =\big[g(\kappa+k)+g(\kappa)\big]/\sqrt2 .
+$$
+The supports are disjoint. Their translation expectations cancel
+exactly since $e^{ikd}=-1$. The incident and boosted packets together
+use centers $jk$ with $j=-1,0,1$. There, free flight gives
+$e^{-i\pi j^2/2}=a+b(-1)^j$, the value of either multiplier
+$C_\pm=aI+bT_{\pm d}$. At $jk+q$, $|q|\le\sigma$, the change in
+free phase has magnitude at most $|j|d\sigma+t\sigma^2/(2\eta_*)$.
+The change in either translation multiplier is at most $|b|d\sigma$.
+Thus with $x=d\sigma$,
+$$
+ \|(F_t-C_\pm)\xi_j\|\le E=(1+1/\sqrt2)x+x^2/(2\pi),
+ \qquad j=0,1.                                                     \tag{17}
+$$
+This bound follows by integration against the normalized spectral
+density. It uses no plane-wave states. For instance $x=1/100$ gives
+$E<0.018$, both angles below $0.019$ radians and
+$|\sin(\eta ud/2)|>0.999$ in every compatible projective sector.
+For a compatible scalar trial whose incident spectrum obeys
+$|K|\le k+\sigma$, insert $V=(k+\sigma)^2/2$ into (16). With the
+same finite tolerances it gives $0.96A_*<A<1.03A_*$, where
+$A_*=m\pi/(tk^2)=m|ud|/\pi$. As $x\downarrow0$, both bounds
+converge to $A_*$. Each positive width gives a finite-energy,
+normalizable state. The narrowing limit allows growing spatial extent.
+
+**A trace-preserving realization.** On the full line $\|C\|=\sqrt2$,
+since the phase of $T_d$ ranges over the unit circle. The two
+operators $M_\pm=C_\pm/\sqrt2$ instead satisfy
+$\sum M_\pm^*M_\pm=I$: the cross terms cancel because
+$\bar a b=i/2$. They define a trace-preserving two-port channel on
+every input. Equivalently a balanced path splitter and recombiner
+can give the two amplitudes $(aI\pm bT_d)/\sqrt2$ by phasing the
+arms. The unitary $iT_{-d}$ in its minus output turns that amplitude
+into $M_-$. Each port has probability $1/2$ on both resolved
+preparations, and its normalized output is $C_\pm\xi_j$. Both
+outputs obey (17), so the second port can be retained. Even forgetting
+the port gives a test: if the total output has probability $f_j$ in
+the target ray $F_t\xi_j$, then
+$\sin^2\delta_j\le2(1-f_j)$ for the plus port by summing the two
+nonnegative infidelities with weights $1/2$. This supplies angles for
+(15) and (16) directly from a trace-preserving comparison.
+
+On a circle of circumference $2\pi/k$, $T_d^2=I$, so $C$ itself is
+unitary. The free multiplier agrees with $C$ on *every* Fourier mode
+$jk$ at the specified time by the even–odd identity above. An equal
+superposition of modes $-k,0$ gives exact orthogonality and both
+angles zero. Only boosts with $\eta_*u\in k\mathbb Z$ preserve the
+periodic sector. The circle illustrates the fractional revival;
+(17) gives the finite example for continuous boosts on the line.
+The use of coherent shifted copies in periodic fractional revivals is
+established. [Berry and Klein, 1996](https://doi.org/10.1080/09500349608232876)
+(abstract, periodic optical propagation).
+
+**Three intervals of an attractive central force.** The same comparison
+can use the relative coordinate of a pair with reduced mass $m$ and
+potential $m\omega^2 x^2/2$. Switch between two positive spring
+strengths at prescribed times. No free flight or impulsive force is
+needed during this evolution. For a desired shear time $t>0$ put
+$\omega_0=1/t$, $r=(\sqrt5-1)/2$ and $\alpha=\pi-\arctan r$.
+In $(x,v/\omega_0)$ the flow at frequency $s\omega_0$ through
+angle $\theta$ is
+$$
+ R_s(\theta)=
+ \begin{pmatrix}\cos\theta&\sin\theta/s\\-s\sin\theta&\cos\theta\end{pmatrix}.
+$$
+Use frequency $\omega_0$ for duration $\alpha/\omega_0$, then
+$r\omega_0$ for $\pi/(2r\omega_0)$, then repeat the first interval.
+Writing $c=\cos\alpha$, $h=\sin\alpha=-rc$, the return map
+$R_1(\alpha)R_r(\pi/2)R_1(\alpha)$ has equal diagonal
+entries $-ch(r+r^{-1})=1$, lower left $h^2/r-rc^2=0$, and upper
+right $c^2/r-rh^2=1/r-r=1$. Thus it sends $(x,v)$ to $(x+tv,v)$.
+The total elapsed time is $(2\alpha+\pi/(2r))/\omega_0$.
+In (15)–(17), $t$ is the shear time.
+
+In the canonical scalar sector $v=K/\eta$ and the segment frequency
+generator is $K^2/(2\eta)+\eta\omega^2 X^2/2$. Its Heisenberg
+equations give these same linear maps on $X,v$. The three-interval
+propagator therefore agrees with $F_t$ up to phase: their quotient
+commutes with all position phases and translations, hence is scalar
+on the irreducible line representation. Equations (15)–(17) apply to
+the relative coordinate with the incident bound imposed before the
+first interval. Each finite smooth packet has finite oscillator energy.
+The narrow-band limit does not give a uniform bound on the spring
+energy of a spatially broad packet. The two-strength motion makes
+the phase comparison available within this central-force family; the
+ability to prepare and combine the spatial amplitudes is extra
+physical input.
+
+**What the countermodels retain.** Ordinary free Newtonian motion of
+initial position $Q$ and velocity $v$ acts on complete-history
+amplitudes by pullback. Boosts translate $v$, spatial translations
+translate $Q$, and flight shears $Q$ by $vt$. These actions satisfy
+the same shear and commute in the boost–translation loop. With
+$\eta=0$ the two combiner outputs in the proof of (15) coincide up
+to the boost, forcing $S\ge\pi/2$ even if a separate equal-arm
+reference has unit fringe visibility. Extra history coordinates,
+including a retained relative cusp branch, preserve this countertest
+when the combiner acts by the specified spatial translations. The
+three-interval Hooke flow gives exactly this free shear on classical
+relative position and velocity, so it too fails the resolved phase test.
+
+There is also a small-action escape within the scalar free family.
+Keep $u,d,t$ and the same two coefficients fixed. For $n\ge0$ use
+$\eta_n=(4n+1)\eta_*$ and incident centers $-k_n,0$ with
+$k_n=(4n+1)k$ and the same envelope. The boost again supplies centers
+$0,k_n$. Since $k_nd=(4n+1)\pi$ and
+$t k_n^2/(2\eta_n)=(4n+1)\pi/2$, both center phases and the resolved
+translation agree with the first trial. The linear part of the free
+phase error is still bounded by $d\sigma$ and its quadratic part
+decreases. Thus (17) holds uniformly while $m/\eta_n\to0$. Even
+the maximum mechanical kinetic energy stays bounded, since
+$(m/\eta_n)(k_n+\sigma)\le m(k+\sigma)/\eta_*$. At fixed
+envelope the incident position second moment is also independent of
+$n$, since differentiating the disjoint translated envelopes gives
+$\langle X^2\rangle=\|g'\|_2^2$. Thus the initial spring energy stays
+bounded in the three-interval example. The incident spread of $K^2$ grows without bound for these two equally weighted
+bands. The two-sided conclusion therefore needs the common spatial
+preparation bound or another physical premise excluding the aliases.
 
 ## Two slits and a position detector
 
@@ -942,4 +1144,9 @@ is an observed deviation from the classical sum larger than independently
 bounded shutter and detector effects. Opposite classical impulses reproduce
 the averaged electron and shutter positions jointly. The record that
 cancels internal force exactly also cancels a common quantum action.
-The necessity of such a common scale remains open.
+A shared translation combiner now has a finite normalizable witness on the
+line. The bounded spread of squared wavenumber gives a sharp limiting
+sector-action interval in scalar free flight and in a specified sequence of
+three attractive Hooke intervals. Deriving these coherent
+preparations and a uniform spread bound from Newton's central-force
+dynamics remains open, as does a common scale across species.
