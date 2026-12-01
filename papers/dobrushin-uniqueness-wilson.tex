@@ -21,8 +21,10 @@ signed sum of elementary spatial plaquettes in \(SU(2)\) or \(SU(3)\)
 retains conditional variance after another time slice is fixed. Section
 5 proves a lower bound uniform in volume and slice separation in the
 squared coefficient norm, and gives the sharp single-link constant for
-one \(SU(2)\) plaquette. A physical gap requires control relative to the
-full observable norm.
+one \(SU(2)\) plaquette. On the released periodic rows a matching upper
+bound gives uniform relative loss for every fixed number of plaquettes.
+For the entire span the upper bound reduces to the homogeneous
+susceptibility of one spatial orientation.
 
 The finite-volume criteria of
 \href{mass-gap-conditional-theorem.md\#what-a-finite-certificate-would-have-to-prove}{the
@@ -358,17 +360,140 @@ spatial plaquettes. Hence at most \(2\cdot13\cdot4=104\) plaquettes
 at least \(m_N\sum_p c_p^2\). Conditional Cauchy--Schwarz proves the
 variance bound.
 
-\subsubsection{The covariance comparison still
-needed}\label{the-covariance-comparison-still-needed}
+\subsubsection{A matched upper bound for a local
+plaquette}\label{a-matched-upper-bound-for-a-local-plaquette}
 
-For the plaquette span at fixed physical \(\ell\), a sufficient next
-estimate is an upper bound \(\operatorname{Var}(F)\le
-K(1+\beta)^{-2}\sum_p c_p^2\) with \(K\) uniform in volume and on the
-cutoff trajectory. Together the two estimates would give a common
-relative loss on that span. The elementary plaquettes alone do not span
-the physical word space, and their transfer images can have components
-outside their span. Extension to matched words also requires control of
-that larger space under physical-time propagation.
+Consider the actual periodic four-cubes of side \(L=R/a\) in lattice
+units, \(4\mid L\), and set \(V=L^4\), \(d=\dim SU(N)\) and
+\(u_p=1-w_p\). Write \(Z_L(b)=\int\exp(-b\sum_p u_p)\,dU\) with
+normalized product Haar measure. For \(b=\beta\ge1\) assume only
+\(H=\sup (\log\beta)/L<\infty\). This holds uniformly on the released
+rows since \(R\ge4\) and the bare Wilson coefficient is bounded above by
+a fixed multiple of \(1+\log(1/a)\). We use the coupling band and the
+reflection inequalities of the November pure-gauge manuscript.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf}{Coupling
+band, §§6 and 16, and Wilson reflection forms, §23.2} (reading:
+passages). Factorized partition bounds and multireflection for Wilson
+plaquette sources are established methods. Here the source couples to
+the real plaquette action on these finite periodic rows.
+\href{https://arxiv.org/pdf/2205.07376}{Faria da Veiga and O'Carroll,
+Theorems 1--4} (reading: theorem and proof passages).
+
+Take constants \(0<h\le1\le b_0\) depending only on the group such that
+for every \(\beta\ge1\), \[
+ \mu\{\|1-U\|_{\rm op}\le\beta^{-1/2}\}\ge h\beta^{-d/2},
+ \qquad \int e^{-(\beta/2)(1-\operatorname{Re}\operatorname{tr} U/N)}
+ \,dU\le b_0\beta^{-d/2}.
+\] The first follows from a Haar chart at the identity. For the second,
+the identity is the unique zero and the action there has positive
+quadratic part \(\operatorname{tr}(X^*X)/(2N)\) in exponential
+coordinates. The complement of a fixed chart costs exponentially in
+\(\beta\).
+
+Fix a maximal tree to the identity by successive vertex gauge changes.
+Haar invariance leaves \(4V-(V-1)=3V+1\) independent Haar integration
+variables before the action is imposed. Restrict each to the ball above.
+The plaquette products obey \(\|1-U_p\|_{\rm op}\le4/\sqrt\beta\), hence
+\(u_p=\|1-U_p\|_{\rm HS}^2/(2N)\le8/\beta\). The six plaquettes per site
+give \(Z_L(\beta)\ge e^{-48V}(h\beta^{-d/2})^{3V+1}\). For an upper
+bound on \(Z_L(\beta/2)\) keep only the temporal plaquettes between time
+slices \(t\) and \(t+1\) for \(0\le t<L-1\). Fix the temporal links.
+Integrate the spatial links successively from slice \(L-1\) down to
+slice 1. Each link at the currently last slice occurs in just one
+remaining plaquette and contributes the one-link integral above. Thus
+\(Z_L(\beta/2)\le (b_0\beta^{-d/2})^{3(L-1)L^3}\). In particular \[
+ V^{-1}\log[Z_L(\beta/2)/Z_L(\beta)]\le
+ 48+3\log b_0-4\log h+2dH=:J.
+\] The unmatched power of \(\beta\) in the ratio is \(d(3L^3+1)/2\).
+Keeping this boundary term is important when both limits vary.
+
+Tile by side-two cells with site seams. In the initial cell \([0,2]^4\)
+take the plaquette with both in-plane coordinates running from 0 to 1
+and the two other coordinates equal to 1. Reflections put one distinct
+plaquette center in each of the \(V/16\) cells. Some links lie in a cell
+face. For site seams the positive-half observable may include these
+transverse seam links: conditional on the links in both antipodal seams,
+the two half densities are reflected copies and the remaining seam
+weight is positive. Thus the usual repeated reflection Cauchy--Schwarz
+inequality, (23.10), applies to these closed-cell observables as well.
+Using \(e^{\beta u_p/2}\) in one cell and 1 elsewhere gives \[
+ \mathbb E e^{\beta u_p/2}
+ \le \left(\mathbb E e^{(\beta/2)\sum_{\rm copies}u_q}\right)^{16/V}
+ \le [Z_L(\beta/2)/Z_L(\beta)]^{16/V}\le e^{16J}.
+\] Since \(x^2\le2e^x\) for \(x\ge0\), each plaquette obeys
+\(\operatorname{Var}(w_p)\le8e^{16J}\beta^{-2}\). With \(K_0=32e^{16J}\)
+the upper bound is \(K_0/(1+\beta)^2\), also for \(0\le\beta<1\) by
+boundedness. For \(m\) nonzero coefficients, Cauchy--Schwarz gives
+\(\operatorname{Var}(F)\le mK_0(1+\beta)^{-2}\sum_p c_p^2\). Combined
+with the conditional lower bound, every sum with at most a fixed \(m\)
+retains a common positive fraction of its full variance after
+conditioning on the other slice. This holds at every admitted slice
+separation and keeps the physical units of either variance under any
+common multiplicative normalization of \(F\).
+
+\subsubsection{All spatial momenta reduce to one homogeneous
+susceptibility}\label{all-spatial-momenta-reduce-to-one-homogeneous-susceptibility}
+
+On a time slice let \(C\) be the covariance matrix in the coefficients
+of the three elementary spatial plaquette orientations, with each based
+at its lower lattice corner. For \(v=L^3\), define the
+single-orientation susceptibility \[
+ \chi_L(\beta)=v^{-1}\operatorname{Var}\!\left(\sum_x w_{12}(x)\right).
+\] On every such cubic Wilson torus, \[
+ \chi_L(\beta)\ \le\ \|C\|_{2\to2}\ \le\ 3\chi_L(\beta).
+\] Indeed translation diagonalizes \(C\) into positive semidefinite
+three-by-three matrices \(S(k)\). With the unitary Fourier transform,
+\(S_{\sigma\sigma}(k)\) is the variance of
+\(v^{-1/2}\sum_x e^{ik\cdot x}w_\sigma(x)\), using squared modulus for
+complex variables. Fix one orientation \(\sigma\), one axis \(j\) and
+the two transverse momenta. On each plane of base sites \(x_j=s\), form
+the transverse Fourier sum \(A_s\) of the \textbf{centered} plaquettes,
+with factor \(1/L\). For separation \(1\le r\le L/2\) the midpoint
+between the two plaquette centers along \(j\) is a site or a link seam.
+Reflection sends the whole plane sum at \(s\) to the conjugate plane sum
+at \(s+r\); reversing an in-plane orientation preserves the real trace.
+The supports fit in the two closed halves. At \(r=1\) an in-plane
+plaquette can touch the shared site seam, where the preceding
+conditioning argument applies. Link seams separate the two supports
+strictly. Reflection positivity therefore gives
+\(\mathbb E[\overline{A_s}A_{s+r}]\ge0\). At zero separation this is a
+squared norm and periodic reflection covers the other separations.
+Consequently replacing \(k_j\) by zero can only increase the diagonal
+structure factor, since its Fourier series in \(k_j\) has these
+nonnegative coefficients. Applying this comparison in all three
+directions gives \(S_{\sigma\sigma}(k)\le S_{\sigma\sigma}(0)=\chi_L\),
+where cubic symmetry gives the last equality. The largest eigenvalue is
+bounded by the trace. The normalized constant coefficient vector of
+orientation 12 attains the lower comparison.
+
+Thus the matched covariance estimate on \textbf{all} signed coefficients
+is equivalent, within a factor three, to bounding
+\((1+\beta)^2\chi_L(\beta)\) uniformly. For a finite-row source \(z\)
+coupled to \(\sum_x w_{12}(x)\) on this single time slice,
+\(\chi_L=v^{-1}\partial_z^2\log Z_L(\beta,z)|_{z=0}\). This source
+derivative keeps fixed the other slices and orientations in the action.
+A derivative with respect to the common bare coupling sums insertions
+over all six orientations and all times.
+
+One can also specify a large subspace already controlled without this
+susceptibility. Since \(\operatorname{tr} C\le3vK_0/(1+\beta)^2\), the
+spectral subspace of \(C\) up to \(K_0/[\delta(1+\beta)^2]\) has
+dimension at least \((1-\delta)3v\) for each fixed \(0<\delta<1\). On it
+the conditional lower estimate gives a uniform relative loss. The
+projection is defined by the actual equal-time covariance. It provides
+no lower bound for the overlap with a fixed physical word. For a sharp
+test of the remaining distinction consider abstract centered variables
+\((Y+Y_x)/(1+\beta)\) with independent unit-variance \(Y,Y_x\). They
+meet a matched local variance bound and retain independent variance even
+conditional on \(Y\), while their homogeneous susceptibility grows as
+\((1+v)/(1+\beta)^2\). This tests the inference from local bounds alone;
+the Wilson homogeneous response is a dynamical question.
+
+Even a uniform homogeneous bound would concern one observation on one
+slice. Elementary plaquettes need not span the physical word space or
+remain in their span under the transfer. Exponential contraction at
+fixed physical lag on the matched words and surviving excited weight
+remain distinct requirements.
 \href{mass-gap-obligations-lattice.md\#time-increments-conditioned-on-the-two-site-seams}{Two-seam
 time increments for matched words}.
 
@@ -384,6 +509,7 @@ physical continuum gap are separate.
 
 On the actual finite \(SU(3)\) Wilson rows the overlap estimate bounds
 the loss for the entire elementary-plaquette span in coefficient norm.
-The scale-uniform covariance comparison and transfer to the dense
-physical word space remain open.
+The local upper estimate is reached. The corresponding upper estimate
+for the full slice is narrowed to one normalized homogeneous variance.
+Transfer to the dense physical word space remains open.
 \end{document}

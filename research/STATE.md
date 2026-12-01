@@ -148,7 +148,13 @@ give every selected vacuum a positive lower bound. Identifying the edge
 still needs surviving excited-state weight.
 [Two-seam time increment](../notes/mass-gap-obligations-lattice.md#time-increments-conditioned-on-the-two-site-seams) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
-On one spatial slice, every signed sum of elementary $SU(3)$ or $SU(2)$ plaquettes retains conditional variance of order at least $(1+\beta_W)^{-2}$ times its squared coefficient norm. For one $SU(2)$ plaquette the sharper one-link constant is $r'(6\beta_W)$ with $r=I_2/I_1$. A cutoff-matched covariance upper bound and transfer to the larger word space remain open. [Plaquette variance bound](../notes/dobrushin-uniqueness-wilson.md#variance-retained-inside-a-wilson-slab).
+On the periodic Wilson history a local plaquette variance has matching
+upper and conditional lower bounds of order $(1+\beta_W)^{-2}$.
+For all signed spatial plaquette sums the upper bound reduces, within a
+factor three, to bounding $(1+\beta_W)^2 L^{-3}\operatorname{Var}(\sum_x w_{12}(x))$
+on one slice of side $L$ in lattice units. This homogeneous susceptibility
+and transfer into the matched physical words remain open.
+[Local bound and zero-momentum reduction](../notes/dobrushin-uniqueness-wilson.md#all-spatial-momenta-reduce-to-one-homogeneous-susceptibility).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
