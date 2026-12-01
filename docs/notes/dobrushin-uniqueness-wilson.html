@@ -81,7 +81,16 @@ src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 <main class="wrap">
 <h1>Dobrushin’s Wilson criterion: an explicit strong-coupling gap at
 <span class="math inline">\(g^2&gt;444\)</span> and an open block
-test</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/dobrushin-uniqueness-wilson.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/dobrushin-uniqueness-wilson.pdf">PDF</a></p><p>The finite-volume criteria of <a
+test</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/dobrushin-uniqueness-wilson.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/dobrushin-uniqueness-wilson.pdf">PDF</a></p><p>At every finite Wilson coupling, even outside the Dobrushin region, a
+signed sum of elementary spatial plaquettes in <span
+class="math inline">\(SU(2)\)</span> or <span
+class="math inline">\(SU(3)\)</span> retains conditional variance after
+another time slice is fixed. Section 5 proves a lower bound uniform in
+volume and slice separation in the squared coefficient norm, and gives
+the sharp single-link constant for one <span
+class="math inline">\(SU(2)\)</span> plaquette. A physical gap requires
+control relative to the full observable norm.</p>
+<p>The finite-volume criteria of <a
 href="mass-gap-conditional-theorem.html#what-a-finite-certificate-would-have-to-prove">the
 finite-certificate treatment</a> have a single-site ancestor,
 Dobrushin’s uniqueness condition (Theory Probab. Appl. 13 (1968) 197),
@@ -127,8 +136,9 @@ condition, the Dobrushin–Shlosman constructive criterion (in
 class="math inline">\(V\)</span> of links and is expected to hold deeper
 into the intermediate region as <span class="math inline">\(V\)</span>
 grows; it is the quantity a finite verification would compute, and
-Section 4 states it as a specification. All references at metadata
-level; constants explicit; nothing promoted.</p>
+Section 4 states it as a specification. The sources for this earlier
+criterion were consulted at metadata level. Section 5 identifies the
+specific Wilson and one-link passages it uses.</p>
 <p><strong>Correction, 2026-10-02 (comparison rates).</strong> The
 earlier table printed the leading logarithms as rigorous lower bounds.
 The exact exponential-activity rates are given in the corrected table in
@@ -236,21 +246,21 @@ c}{a}\log\frac{1}{18(e^{24/g^2}-1)}\qquad(SU(3)).\]</span></p>
 <col style="width: 33%" />
 </colgroup>
 <thead>
-<tr class="header">
+<tr>
 <th>route</th>
 <th>rigorous threshold (<span class="math inline">\(SU(3)\)</span>)</th>
 <th>gap bound</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>polymer expansion, all representations</td>
 <td><span class="math inline">\(g^2\ge1059\)</span> (sufficient integer
 bound)</td>
 <td><span class="math inline">\((\hbar
 c/a)\,4\log[1/(176(e^{6/g^2}-1))]\)</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td>Dobrushin single-site condition</td>
 <td><span class="math inline">\(g^2&gt;24/\log(19/18)\)</span>; <span
 class="math inline">\(g^2&gt;444\)</span> suffices</td>
@@ -293,7 +303,249 @@ class="math inline">\(30\)</span> are trial estimates, not certified
 necessary or sufficient sizes. Dobrushin–Shlosman’s finite-size results
 are source leads at metadata level here, not a checked theorem for this
 proposed gauge-block test.</p>
-<h2 id="consequence-for-state">5. Consequence for STATE</h2>
+<h2 id="variance-retained-inside-a-wilson-slab">5. Variance retained
+inside a Wilson slab</h2>
+<p>For an elementary spatial plaquette of four-dimensional <span
+class="math inline">\(SU(2)\)</span>, the sharp lower bound on its
+variance with one link left free is <span
+class="math inline">\(r&#39;(6\beta_W)\sim1/(24\beta_W^2)\)</span>. For
+both <span class="math inline">\(SU(2)\)</span> and <span
+class="math inline">\(SU(3)\)</span>, arbitrary signed sums of
+overlapping elementary plaquettes retain a variance of order at least
+<span class="math inline">\((1+\beta_W)^{-2}\)</span> times the squared
+coefficient norm, even after fixing another time slice. These are
+estimates on the original fine Wilson law at every finite coupling.</p>
+<p>Write <span
+class="math inline">\(w_p=\operatorname{Re}\operatorname{tr}(U_p)/N\)</span>,
+<span class="math inline">\(\beta=\beta_W\)</span>, and let <span
+class="math inline">\(A,B\)</span> be distinct time slices separated by
+<span class="math inline">\(\ell\ge a\)</span>. Require every spatial
+period to have at least four lattice units. Use the stationary Wilson
+measure in infinite time, or a periodic Wilson row with a time period of
+at least four lattice units and distinct slices. We use only the
+six-plaquette conditional law in §1. The public Wilson definition uses
+exactly this real trace and product Haar density. <a
+href="https://github.com/yang-mills-group/YM/blob/main/submissions/openai-20261028/submission/PublicWilson.lean">PublicWilson,
+definitions of plaquette, energy and law</a> (reading: definitions). In
+the stationary transfer setting, if <span
+class="math inline">\(f=f(A)\)</span> is centered and <span
+class="math inline">\(C_f(t)=\langle f,P_t f\rangle_\pi\)</span>,
+reversibility and slab gluing give <span class="math display">\[
+C_f(0)-C_f(2\ell)=\mathbb E\operatorname{Var}(f(A)\mid B).
+\]</span> The November 2026 manuscript <em>Vacuum-Immune Spectral Gap
+Criteria, Two-Slab Wilson Gluing, and Low-Energy Hadronic Exhaustion in
+Constructive Four-Dimensional Yang–Mills Theory</em>, §3.3, Proposition
+3.3 (reading: passage), compares the one-link conditional density to
+Haar to give <span class="math inline">\(e^{-12\beta}/4\)</span> for a
+single <span class="math inline">\(SU(2)\)</span> plaquette.</p>
+<h3 id="the-sharp-one-link-constant-for-su2">The sharp one-link constant
+for <span class="math inline">\(SU(2)\)</span></h3>
+<p>Write the free link as a unit quaternion <span
+class="math inline">\(x\)</span>. Each plaquette containing it has <span
+class="math inline">\(w_p=x\cdot v_p\)</span> with <span
+class="math inline">\(v_p\in S^3\)</span> fixed. The conditional density
+is proportional to <span class="math inline">\(\exp(h\cdot x)\)</span>
+with <span class="math inline">\(h=\beta\sum_{p\ni e}v_p\)</span> and
+<span class="math inline">\(t=|h|\le6\beta\)</span>. Its Haar partition
+function is <span class="math inline">\(Z(t)=2I_1(t)/t\)</span> with
+<span class="math inline">\(Z(0)=1\)</span>. Set <span
+class="math inline">\(r=(\log Z)&#39;=I_2/I_1\)</span>. This Bessel
+ratio is the usual exact one-link mean. <a
+href="https://arxiv.org/pdf/hep-lat/9303008#page=5">Link integral, Eq.
+(8), fundamental representation</a> (reading: passage). The Hessian of
+<span class="math inline">\(\log Z(|h|)\)</span> is the conditional
+covariance of <span class="math inline">\(x\)</span>. Its parallel and
+transverse eigenvalues are <span
+class="math inline">\(r&#39;(t)\)</span> and <span
+class="math inline">\(r(t)/t\)</span>, with common value <span
+class="math inline">\(1/4\)</span> at zero.</p>
+<p>For <span class="math inline">\(t&gt;0\)</span>, <span
+class="math inline">\(r&#39;(t)&gt;0\)</span> is the variance of the
+coordinate along <span class="math inline">\(h\)</span>. The Bessel
+equation gives <span
+class="math inline">\(Z&#39;&#39;+3Z&#39;/t=Z\)</span>, hence <span
+class="math inline">\(r&#39;=1-r^2-3r/t\)</span>. The power series at
+zero gives <span class="math inline">\(r=t/4-t^3/96+O(t^5)\)</span>, so
+<span class="math inline">\(r&#39;&#39;&lt;0\)</span> near zero. At a
+first positive zero of <span class="math inline">\(r&#39;&#39;\)</span>,
+differentiation of the Riccati equation twice gives <span
+class="math display">\[
+r&#39;&#39;&#39;=-2(r&#39;)^2+\frac{6}{t^2}\left(r&#39;-\frac{r}{t}\right)&lt;0
+.
+\]</span> Indeed <span class="math inline">\(r&#39;\)</span> was
+strictly decreasing up to that point, so its endpoint value lies below
+its average <span class="math inline">\(r/t\)</span>. A first zero
+reached by <span class="math inline">\(r&#39;&#39;\)</span> from below
+requires <span class="math inline">\(r&#39;&#39;&#39;\ge0\)</span>. This
+proves <span class="math inline">\(r&#39;&#39;&lt;0\)</span> throughout.
+Both covariance eigenvalues are therefore at least <span
+class="math inline">\(r&#39;(6\beta)\)</span>.</p>
+<p>The all-identity environment has <span
+class="math inline">\(t=6\beta\)</span> with <span
+class="math inline">\(v_p\)</span> along <span
+class="math inline">\(h\)</span>, and attains the stated one-link bound.
+At finite coupling every open neighbourhood of this local environment
+has positive Wilson measure, so the essential infimum is the same.
+Conditioning first outside the one link and then on <span
+class="math inline">\(B\)</span> gives <span
+class="math inline">\(\operatorname{Var}(w_p\mid B)\ge
+r&#39;(6\beta)\)</span> almost surely. Sharpness here concerns the more
+strongly conditioned variance. The longitudinal Haar coordinate <span
+class="math inline">\(X\)</span> has density proportional to <span
+class="math inline">\((1-X^2)^{1/2}\)</span> on <span
+class="math inline">\([-1,1]\)</span>. After tilting, <span
+class="math inline">\(s=t(1-X)\)</span> has density proportional to
+<span class="math inline">\(e^{-s}s^{1/2}(2-s/t)^{1/2}\)</span> on <span
+class="math inline">\([0,2t]\)</span>. Dominated convergence through the
+second moment yields the variance <span
+class="math inline">\(3/2\)</span> of the limiting gamma law. Thus <span
+class="math inline">\(t^2r&#39;(t)\to3/2\)</span>.</p>
+<p>There is an immediate additive case. Suppose each selected plaquette
+has a chosen link belonging to no other selected plaquette, and no
+Wilson plaquette contains two chosen links. Conditional on the remaining
+links the chosen variables are independent, and each summand depends on
+just its own chosen link. For any real coefficients <span
+class="math inline">\(c_p\)</span> this gives <span
+class="math inline">\(\operatorname{Var}(\sum_p c_p w_p\mid B)\ge
+r&#39;(6\beta)\sum_p c_p^2\)</span>. The argument below allows all
+overlaps.</p>
+<h3 id="signed-sums-on-su2-and-su3">Signed sums on <span
+class="math inline">\(SU(2)\)</span> and <span
+class="math inline">\(SU(3)\)</span></h3>
+<p>Let <span class="math inline">\(F=\sum_p c_p w_p(A)\)</span>,
+counting each geometric elementary spatial plaquette once. Opposite
+orientations have the same real trace, so combine their coefficients
+first. Define <span class="math display">\[
+D_\beta=1+2\sqrt{6\beta}+(1+6\sqrt3)\beta,
+\qquad (d_2,m_2)=(3,2),\quad(d_3,m_3)=(8,1/6).
+\]</span> Then, almost surely in <span class="math inline">\(B\)</span>,
+<span class="math display">\[
+\operatorname{Var}(F\mid B)\ \ge \frac{m_N^2}{104\,d_N^4
+D_\beta^2}\sum_p c_p^2 .
+\]</span> Here <span class="math inline">\(104\)</span> is a
+volume-independent overlap bound. The constants for this signed-sum
+estimate are conservative.</p>
+<p>For each <span class="math inline">\(p\)</span> choose two opposite
+links <span class="math inline">\(e,k\)</span>. Only <span
+class="math inline">\(p\)</span> contains both. Use fixed invariant
+derivatives <span class="math inline">\(X_i,Y_j\)</span> on these links.
+For <span class="math inline">\(SU(2)\)</span> use left multiplication
+by the three imaginary quaternion units. For <span
+class="math inline">\(SU(3)\)</span> use generators <span
+class="math inline">\(iH_j\)</span> for a Hilbert–Schmidt orthonormal
+basis of traceless Hermitian matrices. All generator operator norms are
+at most one. Put <span class="math inline">\(h_{ij}=X_iY_j w_p\)</span>.
+We first show <span class="math inline">\(\sum_{ij} h_{ij}^2\ge
+m_N\)</span> pointwise.</p>
+<p>For <span class="math inline">\(SU(2)\)</span> the plaquette is <span
+class="math inline">\(x\cdot Ry\)</span> for the two link quaternions
+and a fixed orthogonal <span class="math inline">\(R\)</span> determined
+by the remaining links. The mixed derivatives are the scalar products of
+orthonormal tangent frames at <span class="math inline">\(x\)</span> and
+<span class="math inline">\(Ry\)</span>. The squared Frobenius norm is
+the trace of the product of the two tangent projections, <span
+class="math inline">\(2+(x\cdot Ry)^2\)</span>.</p>
+<p>For <span class="math inline">\(SU(3)\)</span>, cyclicity and
+transport of the two generators around the plaquette identify the
+entries, up to independent orthogonal changes of the two tangent bases
+and an overall sign, with <span
+class="math inline">\(\operatorname{Re}\operatorname{tr}(U_p H_i
+H_j)/3\)</span>. Diagonalize <span class="math inline">\(U_p\)</span>
+with eigenvalues <span class="math inline">\(z_j=e^{i\theta_j}\)</span>,
+<span class="math inline">\(z_1z_2z_3=1\)</span>. For each <span
+class="math inline">\(j&lt;k\)</span>, take the two basis generators
+with Hermitian parts <span
+class="math inline">\((E_{jk}+E_{kj})/\sqrt2\)</span> and <span
+class="math inline">\(-i(E_{jk}-E_{kj})/\sqrt2\)</span>, where <span
+class="math inline">\(E_{jk}\)</span> are the matrix units. The four
+ordered pairs from these two generators contribute <span
+class="math inline">\(|z_j+\overline z_k|^2/18\)</span> to the sum of
+squares. Adding the three pairs gives <span
+class="math inline">\((3+\operatorname{Re}\operatorname{tr}
+U_p)/9\)</span>. Writing <span
+class="math inline">\(u=(\theta_1+\theta_2)/2\)</span> and <span
+class="math inline">\(v=(\theta_1-\theta_2)/2\)</span>, the real trace
+is <span class="math inline">\(2\cos u\cos v+2\cos^2u-1\ge-3/2\)</span>.
+This proves the claimed <span class="math inline">\(1/6\)</span> lower
+bound using the off-diagonal generators alone.</p>
+<p>Let <span class="math inline">\(S\)</span> denote the Wilson log
+density terms involving either <span class="math inline">\(e\)</span> or
+<span class="math inline">\(k\)</span>, each incident plaquette counted
+once. With the other links fixed, the pair has conditional density
+proportional to <span class="math inline">\(e^S\)</span> against Haar.
+Use the local random variable <span class="math display">\[
+H_p=e^{-S}\sum_{i,j}X_iY_j(e^S h_{ij}).
+\]</span> Haar integration by parts twice gives <span
+class="math inline">\(\mathbb E[H_p\mid\text{outside }e,k]=0\)</span>
+and, conditionally on <span class="math inline">\(B\)</span>, <span
+class="math display">\[
+\mathbb E[F H_p\mid B]
+=\mathbb E\!\left[\sum_{ij}h_{ij}X_iY_j F\mid B\right]
+=c_p\,\mathbb E\!\left[\sum_{ij}h_{ij}^2\mid B\right].
+\]</span> This identity isolates the coefficient including its sign,
+even when the other plaquettes use one of the chosen links.</p>
+<p>For any one of these derivatives <span
+class="math inline">\(X\)</span>, <span
+class="math inline">\(|X^2S|\le6\beta\)</span> since each of six
+plaquettes contributes at most <span
+class="math inline">\(\beta\)</span>. For <span
+class="math inline">\(Z_X=XS\)</span>, integration by parts with <span
+class="math inline">\(Z_X\)</span> and <span
+class="math inline">\(Z_X^3\)</span>, with that link free, bounds the
+conditional second and fourth moments by <span
+class="math inline">\(6\beta\)</span> and <span
+class="math inline">\(3(6\beta)^2\)</span>. Explicitly, <span
+class="math inline">\(\mathbb E Z_X^2=-\mathbb E X^2S\)</span> and <span
+class="math inline">\(\mathbb E Z_X^4=-3\mathbb E[Z_X^2 X^2S]\)</span>
+in this conditional law. Averaging preserves both bounds given <span
+class="math inline">\(B\)</span>. Each <span
+class="math inline">\(h_{ij},X_i h_{ij},Y_j h_{ij},X_iY_j
+h_{ij}\)</span> is bounded by one, by the generator norms and normalized
+trace. Only <span class="math inline">\(p\)</span> contributes to <span
+class="math inline">\(X_iY_j S\)</span>, so <span
+class="math inline">\(|X_iY_j S|\le\beta\)</span>. The product rule and
+conditional Cauchy–Schwarz now give <span class="math display">\[
+\big(\mathbb E[H_p^2\mid B]\big)^{1/2}\le d_N^2 D_\beta .
+\]</span> The term with <span class="math inline">\(Z_{X_i}
+Z_{Y_j}\)</span> costs at most <span
+class="math inline">\(6\sqrt3\,\beta\)</span> in conditional <span
+class="math inline">\(L^2\)</span> by the fourth moments.</p>
+<p>If no chosen link of <span class="math inline">\(q\)</span> equals or
+shares a Wilson plaquette with either chosen link of <span
+class="math inline">\(p\)</span>, then <span
+class="math inline">\(H_q\)</span> is measurable outside <span
+class="math inline">\(e,k\)</span>, and <span
+class="math inline">\(\mathbb E[H_pH_q\mid B]=0\)</span>. Each link of
+<span class="math inline">\(p\)</span> in its chosen pair has at most
+twelve other links on the same slice sharing a plaquette with it.
+Counting itself gives thirteen, and each such link lies in four spatial
+plaquettes. Hence at most <span
+class="math inline">\(2\cdot13\cdot4=104\)</span> plaquettes <span
+class="math inline">\(q\)</span>, including <span
+class="math inline">\(p\)</span>, can contribute in that row. Applying
+<span class="math inline">\(2|c_p c_q|\le c_p^2+c_q^2\)</span> on the
+symmetric overlap relation gives <span class="math display">\[
+\mathbb E\!\left[\left(\sum_p c_p H_p\right)^2\mid B\right]
+\le104\,d_N^4D_\beta^2\sum_p c_p^2 .
+\]</span> The conditional pairing of <span
+class="math inline">\(F-\mathbb E[F\mid B]\)</span> with this sum is at
+least <span class="math inline">\(m_N\sum_p c_p^2\)</span>. Conditional
+Cauchy–Schwarz proves the variance bound.</p>
+<h3 id="the-covariance-comparison-still-needed">The covariance
+comparison still needed</h3>
+<p>For the plaquette span at fixed physical <span
+class="math inline">\(\ell\)</span>, a sufficient next estimate is an
+upper bound <span class="math inline">\(\operatorname{Var}(F)\le
+K(1+\beta)^{-2}\sum_p c_p^2\)</span> with <span
+class="math inline">\(K\)</span> uniform in volume and on the cutoff
+trajectory. Together the two estimates would give a common relative loss
+on that span. The elementary plaquettes alone do not span the physical
+word space, and their transfer images can have components outside their
+span. Extension to matched words also requires control of that larger
+space under physical-time propagation. <a
+href="mass-gap-obligations-lattice.html#time-increments-conditioned-on-the-two-site-seams">Two-seam
+time increments for matched words</a>.</p>
+<h2 id="consequence-for-state">6. Consequence for STATE</h2>
 <p>The proved one-link criterion gives the displayed sufficient
 fixed-cutoff Wilson region and rate; its comparison with the polymer
 bound uses the exact rates in §3. A joint block certificate and
@@ -301,6 +553,11 @@ weak-side multiscale control remain open. No smallest certified
 crossover coupling, monotone coupling interval or reduction to two
 scalar numbers has been established. Kogut–Susskind stability and the
 physical continuum gap are separate.</p>
+<p>On the actual finite <span class="math inline">\(SU(3)\)</span>
+Wilson rows the overlap estimate bounds the loss for the entire
+elementary-plaquette span in coefficient norm. The scale-uniform
+covariance comparison and transfer to the dense physical word space
+remain open.</p>
 
 </main>
 <footer class="site"><div class="wrap">
