@@ -24,7 +24,9 @@ squared coefficient norm, and gives the sharp single-link constant for
 one \(SU(2)\) plaquette. On the released periodic rows a matching upper
 bound gives uniform relative loss for every fixed number of plaquettes.
 For the entire span the upper bound reduces to the homogeneous
-susceptibility of one spatial orientation.
+susceptibility of one spatial orientation. On the scheduled \(SU(3)\)
+history, the normalized sharp slice loses all bounded thermal
+energy-difference weight in the fixed-volume cutoff limit.
 
 The finite-volume criteria of
 \href{mass-gap-conditional-theorem.md\#what-a-finite-certificate-would-have-to-prove}{the
@@ -475,6 +477,17 @@ derivative keeps fixed the other slices and orientations in the action.
 A derivative with respect to the common bare coupling sums insertions
 over all six orientations and all times.
 
+There is an exact distinction between the isotropic response and a
+coupling average. Write \(U=\sum_x(1-w_{12}(x,0))\) and tilt the Wilson
+density by \(e^{-zU}\). Since
+\(-\partial_z\mathbb E_z U=\operatorname{Var}_z U\), translation
+invariance within the slice and the local moment bound give \[
+ \int_0^b L^{-3}\operatorname{Var}_z U\,dz
+ =L^{-3}(\mathbb E_0 U-\mathbb E_b U)
+ \le \mathbb E_0(1-w_p)\le C/(1+\beta),\qquad b>0.
+\] This controls an integral over surface couplings. A pointwise bound
+at the isotropic \(z=0\) still requires control there.
+
 One can also specify a large subspace already controlled without this
 susceptibility. Since \(\operatorname{tr} C\le3vK_0/(1+\beta)^2\), the
 spectral subspace of \(C\) up to \(K_0/[\delta(1+\beta)^2]\) has
@@ -497,6 +510,182 @@ remain distinct requirements.
 \href{mass-gap-obligations-lattice.md\#time-increments-conditioned-on-the-two-site-seams}{Two-seam
 time increments for matched words}.
 
+\subsubsection{Spectral weight of a sharp slice after cutoff
+removal}\label{spectral-weight-of-a-sharp-slice-after-cutoff-removal}
+
+Fix a periodic \(SU(3)\) Wilson history scheduled for the source
+estimates of §§21--23 of the November construction, including the
+strengthened norms, support exponents and pre-block delays for the
+finite stencil family below. Use its admitted periods, divisible
+tilings, blocking offsets and fitting placements throughout. Write
+\(a=a_N\), \(s_N=\log a_N^{-1}\) and \(L=R/a\), where \(R\) is the
+physical period in the reference units \(a_0=1\). At fixed \(R\) and
+fixed positive temporal separation, every centered linear combination of
+elementary spatial plaquettes loses its normalized correlation in the
+cutoff limit, uniformly over its coefficients. In particular its
+normalized finite-period thermal weight in any bounded range of energy
+differences vanishes. The statement includes the homogeneous plaquette
+sum.
+
+\textbf{The bare cylinder at fixed separation.} For every \(d_0>0\) and
+\(\epsilon>0\), any two elementary plaquettes whose anchors have
+periodic distance at least \(d_0\) in the maximum norm satisfy \[
+ |\operatorname{Cov}_{N,R}(w_p,w_q)|\le C_{d_0,\epsilon}\,a^{8-\epsilon}
+ \tag{1}
+\] on the fine tail, uniformly in admitted \(R\). We derive this
+estimate on the finite Wilson laws from the source estimates of the
+November manuscript. In particular the unscaled bare trace does not need
+to be one of its reference-normalized fields.
+
+Use the engineering horizon \(D=4\) and insert the literal stencil
+\(O_N=a^{-4}(w_p-1)\). In the source encoding of (21.9) its top
+coefficient is \(a^4O_N=w_p-1\). Its supremum on the full group and its
+fixed-order derivative norms on its four links are bounded. The smooth
+radial jet is the one defined by (21.1). Write \(F_0\) for the regular
+top coefficient on its literal stencil \(Y\), \(Y_s\) for the canonical
+stencil at the same origin and \(P=\operatorname{Jet}F_0\). On the good
+union the \textbf{whole} regular remainder is
+\(F_0-\operatorname{rep}(P)\). The projected Taylor estimate and
+representative bounds (21.2)--(21.3), with the fixed support
+enlargement, bound its weighted norm. Formula (21.21) gives three
+further terms. With \(G=1_{G_Y}\) and \(G_s=1_{G_{Y_s}}\) these are
+\(G(1-G_s)F_0\), \(-G_s(1-G)\operatorname{rep}(P)\) and
+\(-(1-G_s)[P]_0\) from extracting the global unit. The original
+bad-stencil complement \((1-G)F_0\) must also be retained. Each such
+attachment requires an actual old flag. Merge with the old forced
+components with exact coverage and their original disjointness
+constraints. The initial old hit costs at most \(w_N\) in the
+strengthened exponent, and the forced norm divides once by
+\(\kappa_N=\sqrt{w_N}\). The remaining fixed chart, derivative, support
+and cover factors are bounded by \(\exp(o(s_N))\) by the source
+schedule. Together with the jet coordinates this proves a complete top
+singleton budget \(B_N=\exp(o(s_N))\) uniformly in admitted \(R\) for
+the finite orientation orbit. The joint packing (22.14) \textbf{assumes}
+the singleton bound. Here its full-group and good-set cylinder bounds
+follow from the bounded fixed stencil derivatives, with the scheduled
+fixed source power and delays. Packing can now initialize the replicated
+arrays. Exact singleton units are kept separately.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf}{November
+construction, §§3.2 and 21.1, (21.9), (21.21), (22.5) and (22.14),
+pp.~15--17, 223--229, 239--240, 248 and 253--254} (reading: definitions
+and source-estimate passages).
+
+Every nonconstant color-invariant jet through weight four has weight
+four. A single curvature or covariant derivative of curvature has no
+invariant linear functional on \(\mathfrak{su}(3)\), while two curvature
+factors have total weight at least four. Thus the diagonal entries
+\(L_m^{D-n_\alpha}\) in (21.8) equal one on the nonunit quotient. The
+unit transfers exactly. For \(Y_m=|c_{m,\ne0}|+r_m\), the quotient and
+remainder inequalities (21.10) give, with the constants of (22.1), \[
+    Y_{m-1}\le (2C_{J_m}+3)Y_m.
+\] The logarithms of these successive factors are \(o(\log L_m)\) on the
+fine tail by (22.1) and \(J_m\to\infty\). Hence at the fixed reference
+\(m_4\) the nonunit coordinates \(v_\perp\) of this insertion are
+\(\exp(o(s_N))\). The full unit coordinate is allowed to be larger.
+Match all these coordinates, including the unit, with the canonical
+primary from Lemma 22.2. It equals a constant plus the finite linear
+combination of the fixed basis primaries with coefficients \(v_\perp\).
+The signed difference from \(O_N\) is a fixed-stencil discrepancy. Lemma
+22.3 uses the complete budget of the original insertion. At the initial
+scale (22.6) bounds the coordinate difference and the full discrepancy
+norm by \(4(1+K_{J_N})B_N\). In particular the comparator's initial
+coordinates are controlled by the original ones and this difference even
+if its terminal unit is large. The discrepancy envelope controls the
+unit difference as well as the nonunit part and the remainder. The
+fixed-stencil example following (23.15) supplies, for the actual signed
+cylinder, its cell-seminorm bound \(C_B B_N\exp[-\gamma s_N+o(s_N)]\),
+for any fixed \(0<\gamma<2/5\) and a fixed fitting reflection-cell side
+\(B\). Each basis primary has bounded seminorm there by Lemma 23.2.
+Subtracting the matched constant, the resulting \(O_N-b_{N,R}\) has cell
+seminorm \(\exp(o(s_N))\). Use one origin offset and one resulting
+subtraction for the whole translate family on that row, transforming the
+entire stencil and hierarchy only by the prescribed symmetries.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf}{November
+construction, (21.8)--(21.10), (22.1)--(22.6) and (23.12)--(23.15),
+pp.~227--229, 246--250 and 262--265} (reading: theorem and placement
+proofs).
+
+Choose a fixed admitted hierarchy side \(B<d_0/8\). Translate the tiling
+so both stencils lie in distinct cells with fixed interior margins. The
+whole-stencil bracketing in §23.2 keeps the calibration and coefficients
+unchanged at translated positions. In the proof each endpoint array
+contains all \((R/B)^4\) reflected copies. Its stop \(u\) is fixed, with
+\(B/a_u\) large enough for the \(M_u^2\) separation and the bracketing
+margin. The replication root reduces its exponential volume cost to the
+fixed number \((B/a_u)^4\) of stop sites per cell. All orientation and
+conjugation images on the finite list obey this bound. Applying (23.10)
+to the two cells, and separately to each one-point function, bounds
+their connected correlation by twice the product of the two seminorms.
+Multiplying back \(a^4\) on each leg proves (1).
+
+\textbf{The sharp-time spectral test.} Let
+\(F=\sum_p c_p(w_p-\omega w_p)\) on one slice, with real coefficients
+and \(F\ne0\). Let \(C_F(r)\) be its periodic two-time expectation at
+\(r\) lattice steps, \(C_F(0)=\omega F^2\). There are \(3L^3\)
+coefficient positions. For \(d_0\le ar\le R-d_0\), (1), Cauchy--Schwarz
+on the coefficient list and the signed-sum lower bound above give \[
+ 0\le {C_F(r)\over C_F(0)}
+  \le C_{d_0,\epsilon}(1+\beta)^2 R^3 a^{5-\epsilon}.
+ \tag{2}
+\] The coupling band gives \(\beta=O(1+s_N)\). At every fixed admitted
+\(R\), (2) tends to zero uniformly in \(F\) and in the indicated times.
+Taking the allowed volume subsequence after this limit preserves zero.
+The same estimate holds in a joint limit whenever its right side tends
+to zero. On two antipodal site seams with \(F\) a fixed physical
+distance inside one half, the conditional prediction from both seams has
+squared norm \(C_F(r)\) at the reflected separation. Thus its variance
+relative to the sharp-slice variance tends to zero.
+
+For the spectral interpretation let \(t_i>0\) be the nonzero eigenvalues
+of the physical Wilson transfer on this finite torus. For \(0<r<L\) the
+positive trace formula gives \[
+ C_F(r)={1\over Z}\sum_{i,j}t_i^{L-r} t_j^r |F_{ij}|^2,
+ \qquad Z=\sum_i t_i^L .
+\] Zero eigenvalues at the outgoing slot contribute only to \(C_F(0)\).
+For \(t_i t_j>0\) put \(D_{ij}=-(\hbar c/a)\log(t_j/t_i)\). Normalizing
+the weights \(t_i^L |F_{ij}|^2\) by \(Z C_F(0)\), their fraction with
+\(|D_{ij}|\le E\) is at most \(e^{arE/(\hbar c)} C_F(r)/C_F(0)\). Take
+\(ar\) tending to any fixed interior separation. The fraction tends to
+zero. This uses finite-period thermal energy differences; no
+identification of these with the spectrum in a selected infinite-volume
+vacuum is required.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf}{November
+construction, §23.3, pp.~265--267} (reading: Wilson kernel and positive
+trace).
+
+The same calculation tests the projection on matched words directly. Let
+\(A_N\) be a product of finitely many fixed-reference primaries at
+mutually separated positions a fixed physical distance from the slice.
+Compact smearing of these positions with fixed separation and bounded
+total absolute test weight is allowed. Choose one cell side below all
+the required separations. Bound the centered bare insertion as in (1)
+and the other filled cells by Lemma 23.2. The two terms in the
+covariance give \(|\operatorname{Cov}(w_p,A_N)|\le
+C_{A,\epsilon}a^{4-\epsilon}\) uniformly over \(p\) on the slice. If
+\(\mathcal P_N\) is the span of its centered elementary spatial traces
+in \(L^2(\omega_{N,R})\), then \[
+ \|\operatorname{proj}_{\mathcal P_N}(A_N-\omega A_N)\|_2
+ \le C_{A,\epsilon}(1+\beta)R^{3/2}a^{5/2-\epsilon}.
+\] Indeed test against every \(F/\sqrt{C_F(0)}\) and use
+\(\sum_p|c_p|\le (3L^3)^{1/2}(\sum_p|c_p|^2)^{1/2}\). The projection
+vanishes at each fixed \(R\). For the literal surface source \(z\sum_x
+w_{12}(x,0)\), the response of the same word at \(z=0\) is bounded by
+\(C_{A,\epsilon}R^3 a^{1-\epsilon}\), since each of its \(L^3\)
+covariances obeys the single-insertion estimate. This derivative is on
+the original isotropic row. Controlling a finite surface tilt would
+require estimates away from \(z=0\) as well.
+
+For example, smear translates of this same sharp-slice normalized \(F\)
+in time with \(a\sum_r h(ar)F(r)/\sqrt{C_F(0)}\) and a fixed bounded
+continuous \(h\) on the physical time circle. Its variance tends to
+zero. The part of the double time sum at periodic distance less than
+\(d_0\) is bounded by \(O_h(Rd_0+Ra)\) using \(|C_F(r)|\le C_F(0)\). The
+complement tends to zero by (2), after which \(d_0\downarrow0\).
+Smearing a separately field-strength-normalized operator or padding a
+vector in positive time and renormalizing its remaining norm defines a
+different test. Such tests can retain physical weight and remain
+available for the matched-word criterion.
+
 \subsection{6. Consequence for STATE}\label{consequence-for-state}
 
 The proved one-link criterion gives the displayed sufficient
@@ -511,5 +700,9 @@ On the actual finite \(SU(3)\) Wilson rows the overlap estimate bounds
 the loss for the entire elementary-plaquette span in coefficient norm.
 The local upper estimate is reached. The corresponding upper estimate
 for the full slice is narrowed to one normalized homogeneous variance.
-Transfer to the dense physical word space remains open.
+The sharp-slice route to physical spectral weight is blocked on the
+scheduled history by (2). The next estimate is a common contraction at
+fixed physical lag for time increments of nontrivially normalized,
+physically smeared matched words, together with surviving
+positive-energy weight for at least one such probe.
 \end{document}

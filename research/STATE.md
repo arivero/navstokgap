@@ -148,13 +148,16 @@ give every selected vacuum a positive lower bound. Identifying the edge
 still needs surviving excited-state weight.
 [Two-seam time increment](../notes/mass-gap-obligations-lattice.md#time-increments-conditioned-on-the-two-site-seams) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
-On the periodic Wilson history a local plaquette variance has matching
-upper and conditional lower bounds of order $(1+\beta_W)^{-2}$.
-For all signed spatial plaquette sums the upper bound reduces, within a
-factor three, to bounding $(1+\beta_W)^2 L^{-3}\operatorname{Var}(\sum_x w_{12}(x))$
-on one slice of side $L$ in lattice units. This homogeneous susceptibility
-and transfer into the matched physical words remain open.
-[Local bound and zero-momentum reduction](../notes/dobrushin-uniqueness-wilson.md#all-spatial-momenta-reduce-to-one-homogeneous-susceptibility).
+For signed elementary plaquette sums on a spatial slice, the equal-time
+covariance bound reduces to one open homogeneous susceptibility.
+On the admitted source-scheduled $SU(3)$ rows the variance-normalized
+correlation of every such sum at fixed positive separation vanishes
+as the cutoff is removed at fixed period. All bounded thermal
+energy-difference weight and the projection of separated physical
+words onto that span vanish. The physical test now requires a common
+contraction on nontrivially normalized smeared words and surviving
+positive-energy weight for at least one probe.
+[Sharp-slice spectral estimate](../notes/dobrushin-uniqueness-wilson.md#spectral-weight-of-a-sharp-slice-after-cutoff-removal).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
