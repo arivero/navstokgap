@@ -887,6 +887,171 @@ with a strictly smaller rate remains open. This test addresses
 the trace channel. A common bound on a dense span of words is
 still required for a physical Yang–Mills gap.
 
+#### Time increments conditioned on the two site seams
+
+On a finite periodic Wilson lattice the mean-square prediction of a
+word's time increment from two boundary slices admits an inverse-square
+depth bound. For the matched fields its constant is uniform in the
+cutoff, volume and approximation level on the admitted tails. A common
+exponential improvement along even a sparse sequence of depths for each
+individual grid monomial would give a physical gap for the full field
+hierarchy. The approximation level can change at every depth.
+
+**The finite-row estimate.** Put site seams at times $0,R/2$ of the
+fine torus with physical period $R$. Write $Y$ for the transverse links
+on both slices. Given $Y$, the fine Wilson measure in the two open halves
+is a product of two reflected probability laws. Indeed a plaquette is
+in a seam or meets the interior of just one half. At fixed $Y$ the two
+remaining Haar integrals and plaquette weights factor, and reflection
+interchanges them. The seam plaquette weights enter the marginal law of
+$Y$. Consequently for a bounded cylinder $P$ strictly inside the positive
+half, its reflected Gram norm squared is exactly
+$\|\mathbb E[P\mid Y]\|_2^2$, with the actual Wilson marginal on $Y$.
+This is the site-seam construction of the [November manuscript, §23.2,
+pp. 260–261](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: passage). The factorization uses the original fine plaquette
+law and also applies when $P$ is a bounded coarse reading pulled back
+into that half.
+
+Take $u=2a_{\rm ref}$, with $u/2$ an allowed grid shift. Let
+$v_i=\mathbb E[\tau_{iu}P\mid Y]$ and $b_l=\omega((\Theta P)\tau_{lu}P)$,
+where $\omega$ is the periodic fine Wilson expectation. Reflected
+factorization and translation give $\langle v_i,v_j\rangle=b_{i+j}$.
+The indices may be nonnegative half-integers whenever the translates
+fit. Thus $b_l$ is real at every index used below. Write
+$e_l=b_l-2b_{l+1}+b_{l+2}$. With both copies padded by $lu/2$,
+$e_l$ is the squared Gram norm of the first difference of $P$.
+Likewise $e_l-2e_{l+1}+e_{l+2}$ is the squared Gram norm of its
+second difference. In particular $e_l$ is convex on these integer
+indices. Fix $n\ge0$ and leave room for every translate through
+$(2n+1)u$ inside the positive half. Discrete convexity gives
+$$
+\begin{aligned}
+ (2n+1)^2\|v_n-v_{n+1}\|_2^2
+ &=(2n+1)^2e_{2n}\\
+ &\le\sum_{i,j=0}^{2n}e_{i+j}
+   =\|v_0-v_{2n+1}\|_2^2 .
+\end{aligned}
+$$
+Indeed the average of $i+j$ in this square is $2n$, and the sum
+telescopes in each index. Each endpoint vector has norm at most
+$\|P\|_\infty$. This gives the bound $2\|P\|_\infty/(2n+1)$ for
+the prediction norm on **each** such row, at any Wilson coupling.
+
+For matched words there is a stronger choice of constant. Fix a
+separated positive-time monomial $F$ of reference fields on one
+sufficiently fine $h$-grid, in a real field basis, allowing its
+reflection images. Pad its time coordinates by a fixed grid shift so
+that all reflected insertions occupy different centered $h$-cells
+from all forward insertions. Let $P_k$ be the product of the bounded
+fine pullbacks of the matching level-$k$ single insertions, as in
+Lemma 33.1. Use large $k$ so each support fits its cell. At fixed $h$,
+Lemma 23.2 bounds the original single-cell replication seminorm, and
+the proof of Lemma 33.1 (p. 340) bounds the seminorm of the difference
+by a number tending to zero. Equation (23.10) therefore bounds each
+reflected endpoint pair by a product of fixed cell constants. Thus
+$\|v_0\|_2,\|v_{2n+1}\|_2\le M_F$, with $M_F$ independent of $n,k,N,R$
+on these tails, where $N$ is the fine cutoff. The same proof applies to
+the literal cutoff monomial. It yields the finite-row estimate
+$$
+ \left\|\mathbb E[(\tau_{nu}-\tau_{(n+1)u})P_k\mid Y]\right\|_2
+ \le \frac{2M_F}{2n+1} .
+$$
+The cell estimate avoids the potentially divergent $\|P_k\|_\infty$
+as $k$ increases. Replacing the factors of a reflected pair one by
+one by their literal fields costs at most $C_F\eta_k$, with
+$\eta_k\to0$, uniformly in the allowed separations: each summand has
+one small difference seminorm and fixed bounds for all other factors
+in distinct cells. This is the final telescoping argument of Lemma
+33.1 applied to the reflected left labels and the forward right labels.
+[November manuscript, (23.10), Lemmas 23.2 and 33.1, pp. 261–262,
+336–340](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: statement, reflected copies and pullback estimates).
+
+**Sufficient dynamical estimate.** Fix $0<q<1$ in physical step $u$.
+For each such monomial it suffices to find unbounded integers $n_r$,
+levels $k_r$ and a finite $A_F$ such that
+$$
+\begin{aligned}
+ 4 C_F\eta_{k_r}&\le A_F q^{2n_r},\\
+ \limsup_j\limsup_N
+ \left\|\mathbb E_{N,R_j}
+  [(\tau_{n_ru}-\tau_{(n_r+1)u})P_{k_r}\mid Y]\right\|_2^2
+ &\le A_F q^{2n_r} .
+\end{aligned}
+$$
+The first line can be arranged from the known error at each prescribed
+depth. The second must hold for the same level. Each pair $(n_r,k_r)$
+is fixed before cutoff removal at physical period $R_j$ and the
+subsequent selected volume refinement. This requires neither a decay
+law at arbitrarily large depths for any fixed $k$ nor estimates at
+atypical fixed boundary links. The norm uses their equilibrium weight.
+
+To prove sufficiency, expand the square by site-seam factorization.
+The three reflected pair readings at shifts $(2n_r+i)u$, $i=0,1,2$,
+have coefficients $1,-2,1$. Replacement and the ordered limits give
+for the literal continuum word vector $\psi_F$, with
+$X=T(u)=\exp[-uH/(\hbar c)]$ in the unselected hierarchy,
+$$
+  \int_{[0,1]} x^{2n_r}(1-x)^2\,d\mu_F(x)
+   =\|X^{n_r}(1-X)\psi_F\|^2\le 2A_F q^{2n_r} .
+$$
+Here $\mu_F$ is the spectral measure of $X$ on the padded vector.
+Any positive mass in $(q,1)$ would give positive filtered mass above
+some $x_0>q$, contradicting the bound along $n_r\to\infty$.
+Padding multiplies the spectral measure by a strictly positive factor
+on $(q,1)$ and can therefore be removed separately for each word.
+The spectral projection vanishes on each monomial. Their linear span
+is dense: strict positive-time point words generate the reflection
+space, ties can be separated by continuity of the doubled Gram kernel,
+and positions can then be approximated on successively finer allowed
+grids. Complex labels are resolved in a real basis and its complex
+span. Hence $\mathbf1_{(q,1)}(X)=0$. Ground-algebra compression as in
+the fixed-time test transfers the lower bound
+$-(\hbar c/u)\log q$ to every selected character. [November manuscript,
+§§35, 44 and Theorem 46.1, pp. 347, 382–383 and 389–390](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: word-space construction, compression and density).
+
+The matched insertion matters. For the final block in §7.1, conditional
+on a predictor $Q$, one output link has density
+$p_b(VQ^{-1})=e^{-b s(VQ^{-1})}/Z_b$ with $b=\beta\kappa$.
+On a fixed set of $m$ distinct output links the conditional noise is
+a product, including after fixing all shared predictor tags. For
+$0\le s\le2$, its density lies between $e^{-2mb}$ and $e^{2mb}$
+relative to product Haar. The conditional expectation of any bounded
+Haar-centered function $f$ on those links therefore has magnitude at
+most $(e^{2mb}-1)\|f\|_\infty$, uniformly in the predictors. Further
+conditioning on the fine field and then the seam links preserves the
+bound by averaging. At $b=0$ the two-seam prediction of every such
+increment vanishes identically; the fine Wilson action can be left
+arbitrary. At a fixed depth even a small positive $b$ can thus
+suppress a bounded reading. Its use for a physical word must also pay
+the replacement error at that depth, in the same history and at the
+same level. A normalized conditional law of the noisy links alone
+provides no such estimate. [November manuscript, §7.1, pp. 37–38](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+(reading: product bond noise conditional on jointly sampled predictors).
+
+For a loop this loss can be computed exactly. Use the defining $SU(3)$
+Wilson cost $s(g)=1-f(g)$ with $f(g)=\operatorname{Re}\operatorname{tr}(g)/3$.
+Take a closed path traversing $m$ distinct unoriented bonds once each,
+and denote its normalized real trace by $W$. Write $a(b)=\int f(g)p_b(g)\,dg$.
+Conjugation invariance and irreducibility make $\int g p_b(g)\,dg$ a
+scalar matrix; inversion symmetry makes its scalar real and equal to
+$a(b)$. The same identity holds for the inverse link. Independence of
+the final bond noises at fixed predictors then gives
+$$
+ \mathbb E[W(V)\mid Q]=a(b)^m W(Q),\qquad
+ a(0)=0,\qquad a'(b)=\operatorname{Var}_{p_b}(f)>0 .
+$$
+The derivative follows by differentiating the finite Haar integral,
+and is positive since $f$ is nonconstant and the density is positive
+everywhere. Averaging over the shared tags and the interior leaves the
+same factor on the two-seam conditional time increment of this loop.
+At fixed $b>0$ and $m$ the factor changes its amplitude and preserves
+its exponential rate in the depth. As $b\downarrow0$ the multiplier
+vanishes. This calculation tests the noise on an actual blocked loop;
+it provides no matching of that loop with a renormalized field word.
+
 #### A neutral source in the continuum limit
 
 Fix a smooth, compactly supported spacetime test function $f$ in
@@ -1606,4 +1771,4 @@ transmutation.
 
 On the actual Wilson rows the reciprocal local denominator cancels in the signed integrated sum. Lemma 33.1 gives an absolute bound for bounded trace cylinders. A relative contraction common to the dense span, hence the positive physical gap, remains open.
 
-For the stress trace, an exponential rate common to the actual bounded coarse cylinder pairs is sufficient even when each level has its own prefactor and onset time. The dynamical rate and full-sector gap remain open.
+For each matched grid monomial, the equilibrium two-seam prediction of its time increment is $O_F(1/n)$ on the actual finite Wilson rows, uniformly on the admitted regulator tails. Improving this norm to a common exponential rate at sparse matched levels and depths would give the full physical lower bound. That infrared estimate remains open.

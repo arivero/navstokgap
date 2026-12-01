@@ -1227,6 +1227,211 @@ class="math inline">\(n\)</span>th-root bound tends to one. Exponential
 mixing for these actual marginals with a strictly smaller rate remains
 open. This test addresses the trace channel. A common bound on a dense
 span of words is still required for a physical Yang–Mills gap.</p>
+<h4 id="time-increments-conditioned-on-the-two-site-seams">Time
+increments conditioned on the two site seams</h4>
+<p>On a finite periodic Wilson lattice the mean-square prediction of a
+word’s time increment from two boundary slices admits an inverse-square
+depth bound. For the matched fields its constant is uniform in the
+cutoff, volume and approximation level on the admitted tails. A common
+exponential improvement along even a sparse sequence of depths for each
+individual grid monomial would give a physical gap for the full field
+hierarchy. The approximation level can change at every depth.</p>
+<p><strong>The finite-row estimate.</strong> Put site seams at times
+<span class="math inline">\(0,R/2\)</span> of the fine torus with
+physical period <span class="math inline">\(R\)</span>. Write <span
+class="math inline">\(Y\)</span> for the transverse links on both
+slices. Given <span class="math inline">\(Y\)</span>, the fine Wilson
+measure in the two open halves is a product of two reflected probability
+laws. Indeed a plaquette is in a seam or meets the interior of just one
+half. At fixed <span class="math inline">\(Y\)</span> the two remaining
+Haar integrals and plaquette weights factor, and reflection interchanges
+them. The seam plaquette weights enter the marginal law of <span
+class="math inline">\(Y\)</span>. Consequently for a bounded cylinder
+<span class="math inline">\(P\)</span> strictly inside the positive
+half, its reflected Gram norm squared is exactly <span
+class="math inline">\(\|\mathbb E[P\mid Y]\|_2^2\)</span>, with the
+actual Wilson marginal on <span class="math inline">\(Y\)</span>. This
+is the site-seam construction of the <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, §23.2, pp. 260–261</a> (reading: passage). The factorization
+uses the original fine plaquette law and also applies when <span
+class="math inline">\(P\)</span> is a bounded coarse reading pulled back
+into that half.</p>
+<p>Take <span class="math inline">\(u=2a_{\rm ref}\)</span>, with <span
+class="math inline">\(u/2\)</span> an allowed grid shift. Let <span
+class="math inline">\(v_i=\mathbb E[\tau_{iu}P\mid Y]\)</span> and <span
+class="math inline">\(b_l=\omega((\Theta P)\tau_{lu}P)\)</span>, where
+<span class="math inline">\(\omega\)</span> is the periodic fine Wilson
+expectation. Reflected factorization and translation give <span
+class="math inline">\(\langle v_i,v_j\rangle=b_{i+j}\)</span>. The
+indices may be nonnegative half-integers whenever the translates fit.
+Thus <span class="math inline">\(b_l\)</span> is real at every index
+used below. Write <span
+class="math inline">\(e_l=b_l-2b_{l+1}+b_{l+2}\)</span>. With both
+copies padded by <span class="math inline">\(lu/2\)</span>, <span
+class="math inline">\(e_l\)</span> is the squared Gram norm of the first
+difference of <span class="math inline">\(P\)</span>. Likewise <span
+class="math inline">\(e_l-2e_{l+1}+e_{l+2}\)</span> is the squared Gram
+norm of its second difference. In particular <span
+class="math inline">\(e_l\)</span> is convex on these integer indices.
+Fix <span class="math inline">\(n\ge0\)</span> and leave room for every
+translate through <span class="math inline">\((2n+1)u\)</span> inside
+the positive half. Discrete convexity gives <span
+class="math display">\[
+\begin{aligned}
+(2n+1)^2\|v_n-v_{n+1}\|_2^2
+&amp;=(2n+1)^2e_{2n}\\
+&amp;\le\sum_{i,j=0}^{2n}e_{i+j}
+   =\|v_0-v_{2n+1}\|_2^2 .
+\end{aligned}
+\]</span> Indeed the average of <span class="math inline">\(i+j\)</span>
+in this square is <span class="math inline">\(2n\)</span>, and the sum
+telescopes in each index. Each endpoint vector has norm at most <span
+class="math inline">\(\|P\|_\infty\)</span>. This gives the bound <span
+class="math inline">\(2\|P\|_\infty/(2n+1)\)</span> for the prediction
+norm on <strong>each</strong> such row, at any Wilson coupling.</p>
+<p>For matched words there is a stronger choice of constant. Fix a
+separated positive-time monomial <span class="math inline">\(F\)</span>
+of reference fields on one sufficiently fine <span
+class="math inline">\(h\)</span>-grid, in a real field basis, allowing
+its reflection images. Pad its time coordinates by a fixed grid shift so
+that all reflected insertions occupy different centered <span
+class="math inline">\(h\)</span>-cells from all forward insertions. Let
+<span class="math inline">\(P_k\)</span> be the product of the bounded
+fine pullbacks of the matching level-<span
+class="math inline">\(k\)</span> single insertions, as in Lemma 33.1.
+Use large <span class="math inline">\(k\)</span> so each support fits
+its cell. At fixed <span class="math inline">\(h\)</span>, Lemma 23.2
+bounds the original single-cell replication seminorm, and the proof of
+Lemma 33.1 (p. 340) bounds the seminorm of the difference by a number
+tending to zero. Equation (23.10) therefore bounds each reflected
+endpoint pair by a product of fixed cell constants. Thus <span
+class="math inline">\(\|v_0\|_2,\|v_{2n+1}\|_2\le M_F\)</span>, with
+<span class="math inline">\(M_F\)</span> independent of <span
+class="math inline">\(n,k,N,R\)</span> on these tails, where <span
+class="math inline">\(N\)</span> is the fine cutoff. The same proof
+applies to the literal cutoff monomial. It yields the finite-row
+estimate <span class="math display">\[
+\left\|\mathbb E[(\tau_{nu}-\tau_{(n+1)u})P_k\mid Y]\right\|_2
+\le \frac{2M_F}{2n+1} .
+\]</span> The cell estimate avoids the potentially divergent <span
+class="math inline">\(\|P_k\|_\infty\)</span> as <span
+class="math inline">\(k\)</span> increases. Replacing the factors of a
+reflected pair one by one by their literal fields costs at most <span
+class="math inline">\(C_F\eta_k\)</span>, with <span
+class="math inline">\(\eta_k\to0\)</span>, uniformly in the allowed
+separations: each summand has one small difference seminorm and fixed
+bounds for all other factors in distinct cells. This is the final
+telescoping argument of Lemma 33.1 applied to the reflected left labels
+and the forward right labels. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, (23.10), Lemmas 23.2 and 33.1, pp. 261–262, 336–340</a>
+(reading: statement, reflected copies and pullback estimates).</p>
+<p><strong>Sufficient dynamical estimate.</strong> Fix <span
+class="math inline">\(0&lt;q&lt;1\)</span> in physical step <span
+class="math inline">\(u\)</span>. For each such monomial it suffices to
+find unbounded integers <span class="math inline">\(n_r\)</span>, levels
+<span class="math inline">\(k_r\)</span> and a finite <span
+class="math inline">\(A_F\)</span> such that <span
+class="math display">\[
+\begin{aligned}
+4 C_F\eta_{k_r}&amp;\le A_F q^{2n_r},\\
+\limsup_j\limsup_N
+\left\|\mathbb E_{N,R_j}
+  [(\tau_{n_ru}-\tau_{(n_r+1)u})P_{k_r}\mid Y]\right\|_2^2
+&amp;\le A_F q^{2n_r} .
+\end{aligned}
+\]</span> The first line can be arranged from the known error at each
+prescribed depth. The second must hold for the same level. Each pair
+<span class="math inline">\((n_r,k_r)\)</span> is fixed before cutoff
+removal at physical period <span class="math inline">\(R_j\)</span> and
+the subsequent selected volume refinement. This requires neither a decay
+law at arbitrarily large depths for any fixed <span
+class="math inline">\(k\)</span> nor estimates at atypical fixed
+boundary links. The norm uses their equilibrium weight.</p>
+<p>To prove sufficiency, expand the square by site-seam factorization.
+The three reflected pair readings at shifts <span
+class="math inline">\((2n_r+i)u\)</span>, <span
+class="math inline">\(i=0,1,2\)</span>, have coefficients <span
+class="math inline">\(1,-2,1\)</span>. Replacement and the ordered
+limits give for the literal continuum word vector <span
+class="math inline">\(\psi_F\)</span>, with <span
+class="math inline">\(X=T(u)=\exp[-uH/(\hbar c)]\)</span> in the
+unselected hierarchy, <span class="math display">\[
+  \int_{[0,1]} x^{2n_r}(1-x)^2\,d\mu_F(x)
+   =\|X^{n_r}(1-X)\psi_F\|^2\le 2A_F q^{2n_r} .
+\]</span> Here <span class="math inline">\(\mu_F\)</span> is the
+spectral measure of <span class="math inline">\(X\)</span> on the padded
+vector. Any positive mass in <span class="math inline">\((q,1)\)</span>
+would give positive filtered mass above some <span
+class="math inline">\(x_0&gt;q\)</span>, contradicting the bound along
+<span class="math inline">\(n_r\to\infty\)</span>. Padding multiplies
+the spectral measure by a strictly positive factor on <span
+class="math inline">\((q,1)\)</span> and can therefore be removed
+separately for each word. The spectral projection vanishes on each
+monomial. Their linear span is dense: strict positive-time point words
+generate the reflection space, ties can be separated by continuity of
+the doubled Gram kernel, and positions can then be approximated on
+successively finer allowed grids. Complex labels are resolved in a real
+basis and its complex span. Hence <span
+class="math inline">\(\mathbf1_{(q,1)}(X)=0\)</span>. Ground-algebra
+compression as in the fixed-time test transfers the lower bound <span
+class="math inline">\(-(\hbar c/u)\log q\)</span> to every selected
+character. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, §§35, 44 and Theorem 46.1, pp. 347, 382–383 and 389–390</a>
+(reading: word-space construction, compression and density).</p>
+<p>The matched insertion matters. For the final block in §7.1,
+conditional on a predictor <span class="math inline">\(Q\)</span>, one
+output link has density <span class="math inline">\(p_b(VQ^{-1})=e^{-b
+s(VQ^{-1})}/Z_b\)</span> with <span
+class="math inline">\(b=\beta\kappa\)</span>. On a fixed set of <span
+class="math inline">\(m\)</span> distinct output links the conditional
+noise is a product, including after fixing all shared predictor tags.
+For <span class="math inline">\(0\le s\le2\)</span>, its density lies
+between <span class="math inline">\(e^{-2mb}\)</span> and <span
+class="math inline">\(e^{2mb}\)</span> relative to product Haar. The
+conditional expectation of any bounded Haar-centered function <span
+class="math inline">\(f\)</span> on those links therefore has magnitude
+at most <span class="math inline">\((e^{2mb}-1)\|f\|_\infty\)</span>,
+uniformly in the predictors. Further conditioning on the fine field and
+then the seam links preserves the bound by averaging. At <span
+class="math inline">\(b=0\)</span> the two-seam prediction of every such
+increment vanishes identically; the fine Wilson action can be left
+arbitrary. At a fixed depth even a small positive <span
+class="math inline">\(b\)</span> can thus suppress a bounded reading.
+Its use for a physical word must also pay the replacement error at that
+depth, in the same history and at the same level. A normalized
+conditional law of the noisy links alone provides no such estimate. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf">November
+manuscript, §7.1, pp. 37–38</a> (reading: product bond noise conditional
+on jointly sampled predictors).</p>
+<p>For a loop this loss can be computed exactly. Use the defining <span
+class="math inline">\(SU(3)\)</span> Wilson cost <span
+class="math inline">\(s(g)=1-f(g)\)</span> with <span
+class="math inline">\(f(g)=\operatorname{Re}\operatorname{tr}(g)/3\)</span>.
+Take a closed path traversing <span class="math inline">\(m\)</span>
+distinct unoriented bonds once each, and denote its normalized real
+trace by <span class="math inline">\(W\)</span>. Write <span
+class="math inline">\(a(b)=\int f(g)p_b(g)\,dg\)</span>. Conjugation
+invariance and irreducibility make <span class="math inline">\(\int g
+p_b(g)\,dg\)</span> a scalar matrix; inversion symmetry makes its scalar
+real and equal to <span class="math inline">\(a(b)\)</span>. The same
+identity holds for the inverse link. Independence of the final bond
+noises at fixed predictors then gives <span class="math display">\[
+\mathbb E[W(V)\mid Q]=a(b)^m W(Q),\qquad
+a(0)=0,\qquad a&#39;(b)=\operatorname{Var}_{p_b}(f)&gt;0 .
+\]</span> The derivative follows by differentiating the finite Haar
+integral, and is positive since <span class="math inline">\(f\)</span>
+is nonconstant and the density is positive everywhere. Averaging over
+the shared tags and the interior leaves the same factor on the two-seam
+conditional time increment of this loop. At fixed <span
+class="math inline">\(b&gt;0\)</span> and <span
+class="math inline">\(m\)</span> the factor changes its amplitude and
+preserves its exponential rate in the depth. As <span
+class="math inline">\(b\downarrow0\)</span> the multiplier vanishes.
+This calculation tests the noise on an actual blocked loop; it provides
+no matching of that loop with a renormalized field word.</p>
 <h4 id="a-neutral-source-in-the-continuum-limit">A neutral source in the
 continuum limit</h4>
 <p>Fix a smooth, compactly supported spacetime test function <span
@@ -2201,10 +2406,12 @@ transmutation.</p>
 the signed integrated sum. Lemma 33.1 gives an absolute bound for
 bounded trace cylinders. A relative contraction common to the dense
 span, hence the positive physical gap, remains open.</p>
-<p>For the stress trace, an exponential rate common to the actual
-bounded coarse cylinder pairs is sufficient even when each level has its
-own prefactor and onset time. The dynamical rate and full-sector gap
-remain open.</p>
+<p>For each matched grid monomial, the equilibrium two-seam prediction
+of its time increment is <span class="math inline">\(O_F(1/n)\)</span>
+on the actual finite Wilson rows, uniformly on the admitted regulator
+tails. Improving this norm to a common exponential rate at sparse
+matched levels and depths would give the full physical lower bound. That
+infrared estimate remains open.</p>
 
 </main>
 <footer class="site"><div class="wrap">

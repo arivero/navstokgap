@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-11-27. New research is mathematical physics. The
+Updated 2026-12-01. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -132,14 +132,14 @@ $\overline{\mathrm{MS}}$, infinite-volume uniqueness and the
 physical pure $SU(3)$ gap remain open.
 [Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#t4-existence).
 
-Can the reference-law covariance and mixed conditional correction
-give a strict relative contraction at $s=a_{\rm ref}$ for the
-unselected Wilson words? Integration cancels the inverse local exceptional denominator. The
-bounded-cylinder estimate costs the squared coefficient one-norm.
-A common exponential rate for the bounded coarse trace cylinders would transfer to the trace channel even with unbounded level-dependent prefactors. This infrared rate on the actual marginal and extension to a dense word span remain open. Identifying the full
-edge also needs surviving weight, for example from a neutral
-action-density probe.
-[Coarse trace rate test](../notes/mass-gap-obligations-lattice.md#a-rate-test-on-the-bounded-coarse-trace-cylinders) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
+On the actual finite Wilson rows, the equilibrium prediction from two site
+seams of a matched word's time increment at depth $nu$ has norm at most
+$2M_F/(2n+1)$, uniformly on the admitted tails. The open estimate is
+$O_F(q^n)$ for one common $q<1$ on individual grid monomials, even at
+sparse depths with the matching accuracy chosen for each depth. It would
+give every selected vacuum a positive lower bound. Identifying the edge
+still needs surviving excited-state weight.
+[Two-seam time increment](../notes/mass-gap-obligations-lattice.md#time-increments-conditioned-on-the-two-site-seams) · [Spectral transfer](../notes/mass-gap-obligations-lattice.md#spectral-transfer-to-a-selected-wilson-vacuum).
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
