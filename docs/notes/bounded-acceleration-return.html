@@ -87,7 +87,11 @@ class="math inline">\(2u/a\)</span>. Its minimum kinetic action is <span
 class="math inline">\(mu^3/(3a)\)</span>, independent of any additional
 waiting time. Meanwhile its sampled polygon action converges with a
 sharp quadratic mesh bound. The endpoint reversal cost and the
-refinement error therefore have different limits.</p>
+refinement error therefore have different limits. For a short orbit in
+one specified central force, freeing all interior polygon vertices
+preserves the leading full-action defect <span class="math inline">\((m
+h^2/24)\int|\ddot q|^2dt\)</span>. The rational-time counterexample
+admits a realization by a nonnegative spherical mass.</p>
 <h2 id="model-and-sharp-minimum-c043">1. Model and sharp minimum
 (C043)</h2>
 <p>Fix <span class="math inline">\(m,a,T&gt;0\)</span> and <span
@@ -224,8 +228,139 @@ class="math inline">\(m,T\)</span>). Maintaining a positive defect along
 shrinking meshes therefore requires loss of this uniform acceleration
 control. This is a necessary condition, not a construction of a positive
 remainder.</p>
-<h2 id="source-comparison-and-next-mechanical-step">4. Source comparison
-and next mechanical step</h2>
+<h2 id="one-central-force-and-the-action-of-a-stationary-polygon">One
+central force and the action of a stationary polygon</h2>
+<p>Dirac compared the short-time transformation function with the
+exponential of the action between successive endpoints. He composed the
+quantum functions by integrating over the intermediate coordinates. In
+the classical comparison those coordinates make the total action
+stationary. Here the spatial interpolation on each time interval is
+straight and the potential is integrated exactly along it. For endpoints
+<span class="math inline">\(x,y\)</span> and physical duration <span
+class="math inline">\(h\)</span>, the resulting edge action is <span
+class="math display">\[
+L_d(x,y;h)=\frac{m}{2h}|y-x|^2
+       -h\int_0^1 V((1-u)x+uy)\,du .
+\]</span> The calculation below concerns the stationary value of the sum
+over edges. <a
+href="https://www.informationphilosopher.com/solutions/scientists/dirac/Lagrangian_1933.pdf#page=5">Dirac
+(1933), pp. 68–69, equations (8)–(11)</a> (reading: passage); <a
+href="https://www.cds.caltech.edu/~marsden/bib/2001/09-MaWe2001/MaWe2001.pdf">Marsden
+and West, §§1.6 and 2.6, exact discrete Lagrangians and variational
+integrators</a> (reading: constructions).</p>
+<p>Let <span class="math inline">\(S[q]=\int_0^T(m|\dot
+q|^2/2-V(q))\,dt\)</span>, with fixed endpoints, <span
+class="math inline">\(m&gt;0\)</span> and globally <span
+class="math inline">\(K\)</span>-Lipschitz <span
+class="math inline">\(\nabla V\)</span>. Take <span
+class="math inline">\(KT^2&lt;m\pi^2\)</span>. Let <span
+class="math inline">\(q\)</span> solve <span
+class="math inline">\(m\ddot q=-\nabla V(q)\)</span> with the given
+endpoints. On <span class="math inline">\(N\)</span> equal steps of
+duration <span class="math inline">\(h=T/N\)</span>, let <span
+class="math inline">\(I_hq\)</span> interpolate its samples. Let <span
+class="math inline">\(p_h\)</span> be the polygon with the same two
+outer endpoints whose interior vertices stationarize the sum of the
+chord integrals. Both approximate paths obey <span
+class="math display">\[
+\lim_{h\downarrow0}\frac{S[I_hq]-S[q]}{h^2}
+=\lim_{h\downarrow0}\frac{S[p_h]-S[q]}{h^2}
+=\frac m{24}\int_0^T |\ddot q|^2\,dt .                         \tag{1}
+\]</span> In particular this coefficient is positive on an accelerated
+orbit. For fixed <span class="math inline">\(\hbar&gt;0\)</span> the
+additional phase angle is of order <span
+class="math inline">\(h^2/\hbar\)</span>. The time step, its phase error
+and the action unit have different physical dimensions or roles.</p>
+<p><strong>Proof.</strong> Write <span
+class="math inline">\(d=I_hq-q\)</span>. Stationarity on the
+fixed-endpoint path space cancels the terms linear in <span
+class="math inline">\(d\)</span>. The remaining kinetic term is <span
+class="math inline">\(m\|\dot d\|_2^2/2\)</span> and the potential
+remainder has magnitude at most <span
+class="math inline">\(K\|d\|_2^2/2\)</span>. Interpolation gives <span
+class="math inline">\(\|d\|_\infty\le h^2\|\ddot q\|_\infty/8\)</span>,
+by the zero-endpoint Green kernel on each cell. The polygon velocity is
+the mean velocity on that cell. Expanding <span
+class="math inline">\(\dot q(t_j+s)=\dot q(t_j)+s\ddot
+q(t_j)+O(h^2)\)</span> uniformly and subtracting the mean gives a cell
+kinetic term <span class="math inline">\(m h^3|\ddot
+q(t_j)|^2/24+O(h^4)\)</span>. Here <span class="math inline">\(\ddot
+q\)</span> is Lipschitz on the path since the force is Lipschitz and the
+speed is bounded on <span class="math inline">\([0,T]\)</span>. Sum the
+Riemann series. The potential remainder summed over the entire interval
+is <span class="math inline">\(O(h^4)\)</span>.</p>
+<p>Freeing the interior vertices preserves the leading term. On
+variations <span class="math inline">\(w\)</span> with zero endpoints,
+the action is strongly convex in the velocity norm with constant <span
+class="math inline">\(c=m-KT^2/\pi^2&gt;0\)</span>. This follows from
+the quadratic Taylor bound for <span class="math inline">\(V\)</span>
+and <span class="math inline">\(\|w\|_2\le(T/\pi)\|\dot w\|_2\)</span>.
+In particular the finite-dimensional polygon problem has a unique
+minimizer. For a piecewise affine <span
+class="math inline">\(w\)</span>, <span class="math inline">\(\int\dot
+d\cdot\dot w=0\)</span> cell by cell. Subtract <span
+class="math inline">\(S&#39;[q]w=0\)</span> from <span
+class="math inline">\(S&#39;[I_hq]w\)</span> to obtain <span
+class="math display">\[
+|S&#39;[I_hq]w|\le K(T/\pi)\|d\|_2\|\dot w\|_2 .
+\]</span> Completing the square in the strong convexity inequality gives
+<span class="math inline">\(0\le S[I_hq]-S[p_h]\le (K
+T\|d\|_2/\pi)^2/(2c)=O(h^4)\)</span>. This proves (1). For a constant
+force the path is parabolic, the interpolating polygon is stationary in
+its trial space, and the defect on a cell is exactly <span
+class="math inline">\(|F|^2h^3/(24m)\)</span>. The kinetic action by
+itself has the opposite ordering, as the cell variance in §3 shows.</p>
+<p><strong>A single spherical source for the rational-time
+orbit.</strong> In reference units consider the existing central-force
+trajectory for <span class="math inline">\(0\le t\le1/4\)</span>, <span
+class="math display">\[
+s=t^2,\quad x=(1+s)^{-1},\quad P(s)=1+2s/3+s^2/5,\qquad
+q(t)=\big(x,xtP(s)\big).
+\]</span> It satisfies <span class="math inline">\(\ddot
+q=(6x-8x^2)q\)</span>. Consequently <span
+class="math inline">\(k=8x^2-6x&gt;0\)</span> on this arc. The original
+extension used the first Cartesian coordinate to specify the scalar
+multiplier. The same orbit is produced by a radial strength depending
+only on <span class="math inline">\(r=|q|\)</span>. Indeed <span
+class="math inline">\(r^2=(1+sP^2)/(1+s)^2\)</span> implies <span
+class="math display">\[
+(1+s)^3\frac{d r^2}{ds}=(1-s)P^2+2s(1+s)PP&#39;-2.
+\]</span> On <span class="math inline">\(0\le s\le1/16\)</span>, <span
+class="math inline">\(P\le17/16\)</span> and <span
+class="math inline">\(P&#39;\le7/10\)</span>. The derivative is less
+than <span class="math inline">\(-1/2\)</span> using these bounds. Thus
+<span class="math inline">\(r\)</span> decreases from one, <span
+class="math inline">\(|dr/ds|\ge1/4\)</span>, and <span
+class="math inline">\(k\)</span> increases with <span
+class="math inline">\(r\)</span>, with <span class="math inline">\(0\le
+dk/dr\le40\)</span> since <span
+class="math inline">\(|dk/ds|=x^2(16x-6)\le10\)</span>. <a
+href="https://github.com/arivero/newtonlean/blob/30034a52c2829d50854e13325c1c91e3e8a25144/research/PROP_I_PATH_DEFECT.md#rational-times-and-the-image-of-a-slope-chart">NewtonLean,
+rational-time orbit and the separate slope obstruction</a> (reading:
+orbit, arithmetic argument and scope of the Lean certificate).</p>
+<p>Extend <span class="math inline">\(k\)</span> constantly inside the
+minimum radius and by <span class="math inline">\(k(r)=2/r^3\)</span>
+for <span class="math inline">\(r\ge1\)</span>. The acceleration <span
+class="math inline">\(-k(r)q\)</span> is continuous and globally
+42-Lipschitz, by the radial and tangential derivative bounds on the
+three regions. It comes from enclosed Newtonian mass <span
+class="math inline">\(M(r)=r^3k(r)/G\)</span>. This is continuous,
+nondecreasing, vanishes at zero and is constant in the exterior. It
+therefore defines a finite nonnegative spherical source, with no point
+mass or shell atom. Embedding the planar orbit in three dimensions gives
+a unique motion for its specified launch. Its rational-time positions
+are unchanged. For potential energy <span
+class="math inline">\(V(r)=m\int_0^r k(u)u\,du\)</span>, one may take
+<span class="math inline">\(K=42m\)</span>, and <span
+class="math inline">\(T=1/4\)</span> satisfies the short-window
+condition. Thus (1) holds for a stationary polygon in this <em>same</em>
+central field. The geometric sampling obstruction coexists with a
+vanishing dynamical action error and a strictly positive quadratic
+coefficient. The argument uses the Lagrangian integral along each edge.
+A different potential quadrature changes the discrete variational
+problem.</p>
+<h2 id="consequence-for-state-and-source-comparison">Consequence for
+STATE and source comparison</h2>
 <p><a
 href="https://liberzon.csl.illinois.edu/teaching/cvoc/node85.html">Liberzon’s
 double-integrator example</a> provides the bounded-acceleration control
@@ -244,6 +379,10 @@ detect.</p>
 <p>The written proofs establish the general minima and uniform
 convergence. Earlier integral and partition scripts remain historical
 artifacts, outside the active verification workflow.</p>
+<p>On a regular one-force arc the stationary polygon therefore has
+arbitrarily small positive action error. A dynamical positive common
+action scale still requires a premise beyond refinement of this
+trajectory.</p>
 
 </main>
 <footer class="site"><div class="wrap">
