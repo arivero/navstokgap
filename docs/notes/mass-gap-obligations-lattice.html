@@ -1019,6 +1019,103 @@ leaves positive weight at arbitrarily small energies. This is a spectral
 countertest of the finite-matrix inference. Its soft component is
 consistent with (46.4)–(46.5). It makes no assertion about the actual
 stress-trace spectral edge.</p>
+<h4 id="a-physical-time-average-of-the-centered-stress-trace">A physical
+time average of the centered stress trace</h4>
+<p>In the selected Wilson vacuum there is an explicit time-smeared probe
+whose unit vector puts more than 99 percent of its spectral weight in
+<span class="math inline">\([\hbar c/r,24\hbar c/r]\)</span> for every
+sufficiently small fixed physical length <span
+class="math inline">\(r\)</span>. Its reflected correlation at a further
+displacement <span class="math inline">\(r\)</span>, divided by its
+reflected norm squared, is below <span
+class="math inline">\(1/25\)</span> for sufficiently small <span
+class="math inline">\(r\)</span>. The window moves to high energy as the
+support shrinks. One can also compute the rate at which the same
+normalization suppresses every fixed low-energy band.</p>
+<p>Use the centered, Ward-normalized stress trace <span
+class="math inline">\(\tau\)</span> of the selected reconstruction in
+§6. The input is its separated two-point function at one spatial
+position, <span class="math display">\[
+C(s)\sim A s^{-8}[\log(1/s)]^{-2},\qquad A=3\dim\mathfrak g/\pi^4.
+\]</span> Lengths inside the logarithm are in the release’s reference
+units. Proposition 92.1 of the construction also gives the scaled
+four-momentum measure. Here we specialize its short-distance law to a
+finite time average and compute the probability measured by that
+specific vector. <a
+href="https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=750">November
+construction, Proposition 92.1, pp. 749–751</a> (reading: proposition
+and spectral conventions). <a
+href="https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/CorrelationHierarchy.lean#L146">Selected
+trace and formal short-distance law</a> (reading: definitions and
+statement).</p>
+<p>Write <span
+class="math inline">\(v_r=\int_{1/2}^1[\tau(ru,\mathbf0)]\,du\)</span>,
+where brackets give the positive-time reflection vector. Its squared
+norm is the double integral of <span
+class="math inline">\(C(r(u+v))\)</span>. The continuous, separated Gram
+kernel makes the integral a Hilbert-space limit of Riemann sums. In the
+Wilson construction fix <span class="math inline">\(r\)</span> first,
+use separated matched insertions, remove the cutoff at fixed period,
+take the admitted volume subsequence and use the selected character’s
+correlations. Equivalently one can take these limits on each finite
+Riemann sum before completing the time integral. The ordinary variance
+of a bare plaquette at a coincident point does not enter this norm.</p>
+<p>Put <span class="math inline">\(T(t)=\exp[-tH/(\hbar c)]\)</span> and
+<span class="math inline">\(U=rH/(\hbar c)\)</span>. For every fixed
+<span class="math inline">\(z\ge0\)</span>, let <span
+class="math inline">\(I(z)=\int_{1/2}^1\int_{1/2}^1(u+v+z)^{-8}\,du\,dv\)</span>.
+The trace asymptotic is uniform on the compact interval of ratios <span
+class="math inline">\(1+z\le s/r\le2+z\)</span>. Thus <span
+class="math display">\[
+\|v_r\|^2\sim A I(0)r^{-8}[\log(1/r)]^{-2},\qquad
+\frac{\langle v_r,T(zr)v_r\rangle}{\|v_r\|^2}
+       \longrightarrow \frac{I(z)}{I(0)} .
+\]</span> For <span class="math inline">\(z=1\)</span> the integrand
+ratio is at most <span class="math inline">\((2/3)^8&lt;1/25\)</span>.
+The Laplace transforms on the left are those of probability measures of
+<span class="math inline">\(U\)</span>. On the right, expand the inverse
+eighth power by the gamma integral. The limiting probability has density
+<span class="math display">\[
+\frac{x^7}{7! I(0)}
+\left(\int_{1/2}^1 e^{-ux}\,du\right)^2,\qquad x&gt;0.
+\]</span> It integrates to one. The continuity theorem for Laplace
+transforms gives weak convergence, hence convergence of the mass in
+<span class="math inline">\([1,24]\)</span>. To bound that mass, view
+the density as a mixture of gamma laws of shape eight with rates <span
+class="math inline">\(b=u+v\in[1,2]\)</span> and mixing weights
+proportional to <span class="math inline">\(b^{-8}du\,dv\)</span>. For
+each component the probability below one is at most <span
+class="math inline">\(2^8/8!\)</span> by integrating <span
+class="math inline">\(b^8x^7/7!\)</span>. Above 24, Markov’s inequality
+with <span class="math inline">\(e^{x/2}\)</span> bounds it by <span
+class="math inline">\(e^{-12}(b/(b-1/2))^8\le 2^8 e^{-12}\)</span>. The
+sum is below <span class="math inline">\(1/100\)</span>.</p>
+<p>The same calculation identifies what a small transfer reading costs
+at fixed physical energy. Let <span
+class="math inline">\(d\nu(k)\)</span> be the positive time-energy
+marginal of the centered trace at the spatial origin, in units <span
+class="math inline">\(k=E/(\hbar c)\)</span>, so <span
+class="math inline">\(C(s)=\int e^{-sk}\,d\nu(k)\)</span>. This measure
+is finite on every bounded interval. On any such interval <span
+class="math inline">\(J\)</span>, the spectral weight of <span
+class="math inline">\(v_r\)</span> before normalization tends to <span
+class="math inline">\(\nu(J)/4\)</span>, since the two time integrals
+give the multiplier <span
+class="math inline">\((\int_{1/2}^1e^{-ruk}\,du)^2\)</span>.
+Consequently <span class="math display">\[
+\lim_{r\downarrow0}
+\frac{\|\mathbf1_J(H/(\hbar c))v_r\|^2}
+      {\|v_r\|^2\,r^8[\log(1/r)]^2}
+       =\frac{\nu(J)}{4 A I(0)}.
+\]</span> Here <span class="math inline">\(r\)</span> tends to zero only
+after reconstruction. For a fixed <span class="math inline">\(r\)</span>
+in the range of the result, the moving-window statement gives finite
+positive-energy weight and the one-probe test at the physical lag <span
+class="math inline">\(r\)</span>. The release supplies no numerical
+onset radius in this argument. Determining <span
+class="math inline">\(\nu\)</span> near its lower edge and controlling
+the worst transfer quotient on a dense family are infrared
+questions.</p>
 <h4
 id="integrating-the-exceptional-term-before-the-time-subtraction">Integrating
 the exceptional term before the time subtraction</h4>
@@ -2395,9 +2492,12 @@ conditional correction. Both still need a relative estimate on the
 growing span. The stress-trace matrices characterize the single-channel
 edge in the limit of increasing delays. A finite positive margin alone
 leaves that edge open. The transfer-matching route to the exact edge
-still needs physical spectral matching and surviving weight in the
-selected vacuum. The contact and decay-rate calculations leave the
-physical <span class="math inline">\(SU(3)\)</span> gap open. The <a
+still needs weight near that edge. The time-averaged stress trace has
+positive weight in an explicit finite window of order <span
+class="math inline">\(\hbar c/r\)</span> for every sufficiently small
+fixed <span class="math inline">\(r\)</span>. The contact and decay-rate
+calculations leave the physical <span
+class="math inline">\(SU(3)\)</span> gap open. The <a
 href="strong-coupling-uniform-gap.html">strong-coupling KS theorem</a>
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional
