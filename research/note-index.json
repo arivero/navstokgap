@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "coverage": "91 maintained arguments; former notes, ideas and completed task/file names are canonical retrieval aliases. Short completed-work phrases and git history provide provenance. Proofs and source companions govern scientific scope.",
   "priority_basis": "User independent retrieval analysis, 2026-10-01; not novelty or proof quality.",
   "notes": [
@@ -1240,17 +1240,23 @@
     },
     {
       "path": "notes/bounded-acceleration-return.md",
-      "title": "A sharp mechanical cost for a finite-duration reversal",
-      "summary": "A return with endpoint velocities ±u and acceleration ceiling a exists iff T≥2u/a and has unique minimum kinetic action mu³/(3a). The sampled kinetic defect is bounded sharply by ma²T|π|²/24. For the full Lagrangian a stationary polygon under one spherical force has the same leading quadratic action defect as the interpolated orbit.",
+      "title": "Uniform polygon action under one spherical force and the sharp cost of a reversal",
+      "summary": "At bounded speed and energy under one fixed spherical source, the sampled action, the sum of one-step least actions and the action of a bounded-speed stationary polygon following the same orbit converge to the orbital action. Logarithmic circles and eccentric Kepler chords isolate the two physical bounds. The constrained reversal costs at least mu³/(3a).",
       "thematic_area": "Newton/action",
-      "strongest_result": "A return with endpoint velocities ±u and acceleration ceiling a exists iff T≥2u/a and has unique minimum kinetic action mu³/(3a). The sampled kinetic defect is bounded sharply by ma²T|π|²/24. For the full Lagrangian a stationary polygon under one spherical force has the same leading quadratic action defect as the interpolated orbit. Scope: The reversal problem uses external bounded control and its cost can vanish with endpoint speed. The stationary polygon uses a single conservative force on a short fixed-endpoint interval, with the potential integrated along each straight edge. The action unit remains an input.",
+      "strongest_result": "At fixed physical duration, mass, spherical source, speed ceiling and specific-energy lower bound, sampled actions and sums of one-step least actions converge uniformly to the orbital action. Global minimizers satisfy the same comparison, and bounded-speed stationary polygons that converge to the orbital branch in position converge in kinetic norm. The regular short-arc coefficient is m/24 times the integrated squared acceleration. For the externally controlled reversal the sharp kinetic minimum is mu³/(3a).",
       "status": "result",
       "proof_status": "proved-unrefereed",
       "retrieval_priority": 1,
-      "current_relevance": "Retained because a force/acceleration ceiling and sharp kinetic-action minimum differ from the velocity ceiling and prepared impulsive telegraph/elastic bridges.",
-      "relations": [],
+      "current_relevance": "The estimate decides whether unresolved concentration under one fixed Newtonian spherical source can preserve an orbital action difference using bounded physical speeds and energies.",
+      "relations": [
+        {
+          "type": "uses",
+          "target": "notes/balaban-ode-lesson.md",
+          "reason": "Uses the spherical source law and permits angular momentum to approach zero across the refining family."
+        }
+      ],
       "surprising": false,
-      "route_closure": false,
+      "route_closure": true,
       "keys": [
         "A07",
         "C043",
@@ -1261,13 +1267,18 @@
         "sharp 1/24",
         "polygon mesh",
         "stationary polygon",
-        "Dirac short-time action"
+        "Dirac short-time action",
+        "spherical mass",
+        "truncated virial",
+        "fixed energy",
+        "logarithmic potential",
+        "eccentric Kepler chords"
       ],
       "role": "result,calibration",
-      "value": "used-calibration",
-      "limitations": "The reversal problem uses external bounded control and its cost can vanish with endpoint speed. The stationary polygon uses a single conservative force on a short fixed-endpoint interval, with the potential integrated along each straight edge. The action unit remains an input.",
+      "value": "used-calibration,decisive-obstruction",
+      "limitations": "The sharp reversal uses external control. The uniform orbital theorem fixes a finite nonnegative spherical source, particle mass, time and potential zero. At an infinite-depth centre it uses a speed ceiling and a physical energy lower bound. Free-vertex stationary polygons require an identified branch or a common minimization problem. The quantum phase and universal action unit remain additional inputs.",
       "content_coverage": "full read including later corrections and appendices",
-      "completed_work": "Proved the reversal cost and the stationary-polygon action coefficient, and realized the rational-time orbit with a nonnegative spherical mass."
+      "completed_work": "Proved the fixed-source uniform full-action limit and isolated its energy, speed and branch hypotheses."
     },
     {
       "path": "notes/calibration-tolerance-recovery.md",

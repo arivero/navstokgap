@@ -49,7 +49,15 @@ For one continuous inward force at nonzero speed, placing each impulse
 before or after free flight gives opposite limiting departures from a
 circle. A nonnegative spherical mass instead gives unique nonradial
 motion under joint source and time refinement.
-The [stationary polygon under one spherical force](../notes/bounded-acceleration-return.md#one-central-force-and-the-action-of-a-stationary-polygon) on the rational-time test orbit has full-action defect asymptotic to $(m h^2/24)\int|\ddot q|^2dt$. This is the preferred one-force comparison for testing any proposed positive phase scale.
+For one fixed finite spherical source, bounded physical speed and energy
+force the full polygon and summed one-step least actions to converge to the
+orbital action, even as the pericentre shrinks. The result includes a
+bounded-speed stationary polygon following the same orbit in position.
+Unresolved logarithmic circles retain an error only by sending their
+energy to $-\infty$ at the fixed potential zero. The open question is
+what could require a common positive phase action on the regular orbits
+that already admit classical refinement.
+[Fixed-source theorem and countermodels](../notes/bounded-acceleration-return.md#uniform-action-refinement-under-one-spherical-source).
 [Polygon limits and gravitational bound](../notes/balaban-ode-lesson.md#tangent-orbits-under-the-two-impulse-orders).
 
 At sharp energy and $J>0$, passive Kepler circles have $I_r=0$ and

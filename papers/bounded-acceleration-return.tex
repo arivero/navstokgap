@@ -6,24 +6,30 @@
 \usepackage{amsmath,amssymb}
 \usepackage[margin=25mm]{geometry}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={A sharp mechanical cost for a finite-duration reversal},pdfauthor={navstokgap research working notes}}
+\hypersetup{pdftitle={Uniform polygon action under one spherical force and the sharp cost of a reversal},pdfauthor={navstokgap research working notes}}
 \newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{0}
 \begin{document}
-\section{A sharp mechanical cost for a finite-duration
-reversal}\label{a-sharp-mechanical-cost-for-a-finite-duration-reversal}
+\section{Uniform polygon action under one spherical force and the sharp
+cost of a
+reversal}\label{uniform-polygon-action-under-one-spherical-force-and-the-sharp-cost-of-a-reversal}
 
-A return with prescribed endpoint velocities \(+u\) and \(-u\) and
-acceleration ceiling \(a\) requires duration at least \(2u/a\). Its
-minimum kinetic action is \(mu^3/(3a)\), independent of any additional
-waiting time. Meanwhile its sampled polygon action converges with a
-sharp quadratic mesh bound. The endpoint reversal cost and the
-refinement error therefore have different limits. For a short orbit in
-one specified central force, freeing all interior polygon vertices
-preserves the leading full-action defect
-\((m h^2/24)\int|\ddot q|^2dt\). The rational-time counterexample admits
-a realization by a nonnegative spherical mass.
+Under one fixed finite nonnegative spherical source, the full action of
+sampled chords converges uniformly to the orbital action at bounded
+speed and energy. This includes eccentric orbits approaching a singular
+centre and the sum of the least actions between successive samples. A
+stationary polygon following the same orbit in position has the same
+limit if its speed is also bounded. On a regular short arc, freeing the
+interior vertices preserves the leading defect
+\((m h^2/24)\int|\ddot q|^2dt\).
+
+A separate constrained return with prescribed endpoint velocities \(+u\)
+and \(-u\) and acceleration ceiling \(a\) requires duration at least
+\(2u/a\). Its minimum kinetic action is \(mu^3/(3a)\), independent of
+additional waiting time. Its sampled kinetic action has a sharp
+quadratic mesh bound. The endpoint cost and the refinement error have
+different limits.
 
 \subsection{1. Model and sharp minimum
 (C043)}\label{model-and-sharp-minimum-c043}
@@ -176,7 +182,8 @@ straight and the potential is integrated exactly along it. For endpoints
 \] The calculation below concerns the stationary value of the sum over
 edges.
 \href{https://www.informationphilosopher.com/solutions/scientists/dirac/Lagrangian_1933.pdf\#page=5}{Dirac
-(1933), pp.~68--69, equations (8)--(11)} (reading: passage);
+(1933), pp.~68--70, equations (8)--(11) and their classical
+interpretation} (reading: passage);
 \href{https://www.cds.caltech.edu/~marsden/bib/2001/09-MaWe2001/MaWe2001.pdf}{Marsden
 and West, §§1.6 and 2.6, exact discrete Lagrangians and variational
 integrators} (reading: constructions).
@@ -260,6 +267,322 @@ strictly positive quadratic coefficient. The argument uses the
 Lagrangian integral along each edge. A different potential quadrature
 changes the discrete variational problem.
 
+\subsection{Uniform action refinement under one spherical
+source}\label{uniform-action-refinement-under-one-spherical-source}
+
+Fix the particle mass \(m\), the gravitational constant \(G\), the
+physical duration \(T\) and the entire spherical source. Write \(M(r)\)
+for its nondecreasing enclosed mass, \(M_\infty<\infty\) for its total
+mass, and use the same zero at infinity and the same units on every
+trial. The inward acceleration and the potential \textbf{per unit mass}
+are \[
+ g(r)=\frac{GM(r)}{r^2},\qquad
+ \Phi(r)=-\int_r^\infty g(s)\,ds,\qquad V(q)=m\Phi(|q|).
+\] These are the
+\href{balaban-ode-lesson.md\#what-a-nonnegative-spherical-source-supplies}{spherical
+shell laws}. Newton's source result concerns the attractions inside and
+outside a shell. The uniform action limit below is a consequence for a
+family of orbits.
+\href{https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082\#par469}{Newton,
+\emph{Principia}, 1713, Book I, Propositions LXX--LXXI} (reading:
+passages).
+
+Let \(q\) follow this force on \([0,T]\), with \(|\dot q|\le B\) and
+conserved specific energy \[
+ e=\tfrac12|\dot q|^2+\Phi(|q|)\ge e_* .
+\] These bounds are common to the family. The upper bound \(e\le B^2/2\)
+already follows from the energy zero. No lower bound on angular
+momentum, pericentre, period or the number of cells per revolution is
+required. Classical noncollisional orbits suffice. The estimate also
+admits Lipschitz continuations through a finite-depth centre that solve
+the equation on each open excursion from zero. At a positive-radius mass
+shell the force estimates allow a radial field between its two one-sided
+values.
+
+\textbf{Theorem.} For arbitrary partitions \(\pi\) of \([0,T]\), the
+linear sample interpolant \(I_\pi q\) satisfies \[
+ \sup_{q,\,|\pi|\le h}|S[I_\pi q]-S[q]|\longrightarrow0
+ \qquad(h\downarrow0).                                               \tag{2}
+\] There are two distinct possibilities at the centre.
+
+\textbf{Finite central potential.} Suppose \(\Phi(0)>-\infty\).
+Monotonicity gives \[
+ \frac{GM(r)}{2r}\le\int_r^{2r} g(s)\,ds\longrightarrow0 .
+\] In particular a circular orbit at radius \(r\) has squared speed
+\(rg(r)\to0\) as \(r\to0\). For eccentric trajectories the corresponding
+estimate is \[
+ \int_{\{|q|\le b\}}|\dot q|^2dt\ \le\ 2bB+T H(b),\qquad
+ H(b)=\sup_{r>0}\min(r,b)g(r)\longrightarrow0 .                       \tag{3}
+\] Indeed, for \(r\le d\) the term in the supremum is at most
+\(\sup_{s\le d}sg(s)\), and for \(r>d\) it is at most
+\(bGM_\infty/d^2\). First take \(d\) small, then \(b\) small. To prove
+the integral bound, use the convex radial function \(F_b(r)=r^2/2\) for
+\(r\le b\) and \(F_b(r)=br-b^2/2\) for \(r>b\). Its gradient has size at
+most \(b\). Along the orbit, \[
+ \frac{d}{dt}\big(\nabla F_b(q)\cdot\dot q\big)
+ =\dot q^{\mathsf T}D^2F_b(q)\dot q-\min(r,b)g(r).
+\] The Hessian term equals \(|\dot q|^2\) inside and is nonnegative
+outside. The identity holds almost everywhere, including the tangential
+contribution on an interval at \(r=b\). Integration proves (3). At a
+central passage the boundary term is zero from either side. Summing over
+the open excursions is legitimate since both integrands are bounded, and
+\(\dot q=0\) almost everywhere on the zero set. Thus repeated passages
+require no counting.
+
+The cell variance in §3 is bounded by the cell's integral of
+\(|\dot q|^2\). Every cell meeting \(|q|\le b\) is contained in
+\(|q|\le b+Bh\). On all other cells the acceleration is at most
+\(A_b=GM_\infty/b^2\). Therefore \[
+ \|\dot q-\partial_t(I_\pi q)\|_2^2
+ \le 2(b+Bh)B+T H(b+Bh)+T A_b^2h^2/12.                              \tag{4}
+\] Take \(Bh\le b\), then let \(h\downarrow0\) and \(b\downarrow0\) in
+that order. The kinetic action deficit is \(m/2\) times the left side.
+The radial function \(\Phi(|x|)\) is uniformly continuous on all of
+space, since it is continuous at zero and tends to zero at infinity. Its
+modulus of continuity \(\omega_\Phi\) bounds the full potential error by
+\(mT\omega_\Phi(Bh)\). This proves (2) in the finite-depth case using
+the speed bound alone.
+
+\textbf{Infinite central depth.} If \(\Phi(0)=-\infty\), the energy and
+speed imply \(\Phi(|q|)\ge e_*-B^2/2\). Choose \(b>0\) with
+\(\Phi(b)<e_*-B^2/2\). Every orbit stays outside \(b\), and for
+\(Bh<b/2\) all chords stay outside \(b/2\). The kinetic estimate on the
+orbit uses \(A_b\). On each cell the chord differs from the orbit by at
+most \(A_bh^2/8\), by the zero-endpoint Green kernel. The scalar radial
+Lipschitz bound therefore yields \[
+ |S[I_\pi q]-S[q]|
+ \le mT\left(A_b^2/24+A_{b/2}A_b/8\right)h^2 .
+\] The estimate is uniform at exterior radii of arbitrary size.
+
+\subsubsection{One-step actions and stationary
+polygons}\label{one-step-actions-and-stationary-polygons}
+
+For two samples \(x,y\) separated by \(d\), denote the least continuous
+action on that interval by \(s(x,y;d)\). This specifies a classical
+one-step value even when there are several stationary arcs. On a regular
+short interval with a unique minimizing classical arc it is the action
+of that arc. The exact action on the particular solution \(q\) always
+adds to \(S[q]\) when that same branch is used on every cell.
+\href{https://www.cds.caltech.edu/~marsden/bib/2001/09-MaWe2001/MaWe2001.pdf\#page=31}{Marsden
+and West, §1.6, equation (1.6.1)} (reading: definition and local
+uniqueness theorem).
+
+In the family of (2), even allowing the least action on each cell gives
+\[
+ 0\le S[q]-\sum_{[t_i,t_{i+1}]\in\pi}s(q(t_i),q(t_{i+1});d_i)
+ \longrightarrow0 \quad\hbox{uniformly}.                              \tag{5}
+\] Indeed \(-\Phi\) on the chords has a common upper bound \(C\) in
+either case of the theorem. A minimizing leg \(\gamma\) costs at most
+its chord, so \(\int|\dot\gamma|^2dt\le (B^2+2C)d\), since
+\(-\Phi\ge0\). Such a minimizer exists by weak kinetic lower
+semicontinuity, uniform path compactness on a bounded action sublevel
+and Fatou's lemma for \(-\Phi\), extended by \(+\infty\) at an
+infinite-depth centre. Put \(D=(B^2+2C)^{1/2}\). The leg stays within
+\(Dd\) of \(x\) and hence within \((B+D)d\) of the chord. In the
+infinite-depth case both stay outside \(b/2\) for all sufficiently small
+\(h\). The chord minimizes kinetic action between its endpoints, giving
+\[
+ 0\le L_d(x,y;d)-s(x,y;d)\le md\,\omega_\Phi((B+D)d),
+\] where the modulus is taken on the occupied radial range. Sum and
+apply (2) to get (5). In the infinite-depth case the one-step error also
+has a quadratic mesh bound. On a leg write \(w=\gamma-I_\pi q\). The
+kinetic excess over the chord is \(m\|\dot w\|_2^2/2\), and the
+potential difference is at most \(mA_{b/2}\int|w|dt\). Integration by
+parts against \(t-d/2\) on the cell in local time gives
+\(\int|w|dt\le d^{3/2}\|\dot w\|_2/\sqrt{12}\). Completing the square
+yields \(L_d-s\le mA_{b/2}^2d^3/24\).
+
+Dirac's quantum composition integrates over the intermediate positions
+and uses a supplied action in the phase. Equation (5) estimates the
+classical action on a specified set of samples.
+
+For the variational problem with \textbf{only the two outer endpoints
+fixed}, if \(q\) is a global minimizing orbit and \(p_\pi\) is a global
+polygon minimizer, then \[
+ 0\le S[p_\pi]-S[q]\le S[I_\pi q]-S[q].
+\] Thus (2) applies with no Hessian bound, speed hypothesis on the
+polygon or uniqueness of either minimizer.
+
+There is a separate conclusion for a stationary branch, including a
+saddle. Suppose \(h_n=|\pi_n|\to0\), \(p_n\) is stationary for the
+straight-edge action with the same outer endpoints as \(q_n\),
+\(\sup|\dot p_n|\le B_1\), and \(\|p_n-q_n\|_\infty\to0\). Stationarity
+means vanishing first variation for fixed-endpoint nodal tests. Away
+from zero we use the edge integral of the potential gradient against
+each affine vertex weight. A constant edge on a mass shell requires the
+indicated first variation to exist. At a finite-depth central contact
+the only test needed below has nodal values \(\eta(t_i)p_n(t_i)\), and
+its derivative is justified explicitly. Then \[
+ \|\dot p_n-\dot q_n\|_{L^2(0,T)}\longrightarrow0,\qquad
+ S[p_n]-S[q_n]\longrightarrow0.                                      \tag{6}
+\] Positional convergence here identifies the orbital branch. It does
+not assume convergence of either kinetic energy or velocity.
+
+\textbf{Proof.} Where the acceleration magnitude is bounded by \(A\),
+variation of one vertex gives \(|v_+-v_-|\le A(d_-+d_+)/2\) for its
+adjacent polygon velocities and cell durations. The factors \(d_\pm/2\)
+are the integrals of the affine vertex weights. On intervals away from
+the centre, the polygon velocities therefore have oscillation at most
+\(A(|t-s|+2h_n)\) between times \(s,t\) in an interior subinterval. The
+exact velocities have modulus \(A|t-s|\). If initial positions escape to
+infinity, both paths stay there up to their common bounded travel
+distance. One can take \(A\to0\), and each velocity is uniformly close
+to the common end-to-end average velocity. Otherwise extract a
+subsequence with both paths converging uniformly to one Lipschitz path
+\(x\). On \(\{x\ne0\}\) the local velocity bounds and convergence of
+displacement give convergence of both velocities to \(\dot x\),
+uniformly on compact subintervals. In the infinite-depth case the common
+central exclusion already finishes the argument.
+
+For a finite-depth centre the following discrete virial identity
+controls velocity on \(Z=\{t:x(t)=0\}\). Let \(\eta\) be a smooth test
+function supported inside \((0,T)\), let \(\eta_h=I_\pi\eta\), and vary
+a stationary polygon \(p\) by \(I_\pi(\eta p)\). On a cell write
+\(u=(t-t_i)/d_i\) and \(\Delta\) for the right endpoint value minus the
+left. Then \[
+ I_\pi(\eta p)-\eta_hp=u(1-u)\Delta\eta\,\Delta p .
+\] Its derivative pairs to zero with the constant cell velocity. In the
+potential term the same difference pairs with the potential gradient
+through \(d\Phi(|p|)/du\). Integration by parts in \(u\) gives \[
+ \int_0^T\!\left[\eta_h|\dot p|^2+\dot\eta_h\,p\cdot\dot p
+              -\eta_h b_p\right]dt=R_\pi,\qquad
+ |R_\pi|\le hT\|\dot\eta\|_\infty\operatorname{osc}\Phi,               \tag{7}
+\] where \(b_p=p\cdot\nabla\Phi(|p|)\) equals \(rg(r)\) at regular radii
+and is taken as zero at the centre. Indeed the error on a cell is
+\(d_i\Delta\eta\int_0^1u(1-u)d\Phi(|p|)/du\,du\). The radial distance is
+monotone on at most two parts of a straight chord and \(\Phi\) is
+absolutely continuous in radius down to zero, which justifies this
+integration also for a chord through zero. To justify the variation
+itself there, the perturbed chord at \(u\) equals \[
+ (1+\varepsilon\eta_h(u))\,
+ p\!\left(\frac{u(1+\varepsilon\eta(t_{i+1}))}{1+\varepsilon\eta_h(u)}\right)
+\] in the local cell coordinate. This is a smooth reparametrization
+fixing both ends followed by radial scaling. After changing variables,
+the radial derivative is bounded by a constant times \(\sup_r rg(r)\),
+and the Jacobian differentiates against the bounded potential. A
+constant central edge contributes zero. The exact orbit obeys (7) with
+\(\eta\) and zero remainder by the product rule, with zero boundary
+terms at central passages.
+
+For either sequence of paths, extract weak-star limits \(k\) of
+\(|\dot p|^2\) and \(b_0\) of \(b_p\) in \(L^\infty\), using \(q\) in
+place of \(p\) for the exact path. The squared speed is bounded by
+hypothesis and \(rg(r)\) is bounded and tends to zero at the centre.
+Hence \(b_0=0\) almost everywhere on \(Z\). Since
+\(p\cdot\dot p=(|p|^2)'/2\), (7) gives \((|x|^2/2)''=k-b_0\) in
+distributions. The first derivative of \(|x|^2/2\) is thus Lipschitz and
+vanishes on its zero-radius set \(Z\). A Lipschitz function has
+derivative zero almost everywhere on each of its level sets, so \(k=0\)
+almost everywhere on \(Z\). Both kinetic integrals over \(Z\) tend to
+zero. On the complement local convergence and bounded speeds give
+convergence in \(L^2\) by dominated convergence. This proves (6) on
+every extracted sequence. Uniform continuity of the occupied potential
+then gives the full action limit.
+
+For a fixed nonradial launch with enclosed mass continuous at positive
+radii, the initial data themselves identify the branch. Suppose the
+first vertex and first chord velocity tend to the given position and
+velocity. Take two nested annuli around the collision-free orbit. The
+gravitational field is continuous and bounded by some \(A\) on the outer
+one. Up to the first exit from the inner annulus the speed bound keeps
+even the entire current cell in the outer one for small \(h_n\). Summing
+the interior vertex equations makes the affine vertex weights add to
+one, except on the first and current cells. Thus the polygon velocity
+differs from its initial value plus the time integral of the field along
+the polygon by at most \(2Ah_n\). Compactness gives the Newton equation
+in the limit. The
+\href{balaban-ode-lesson.md\#what-a-nonnegative-spherical-source-supplies}{nonradial
+uniqueness result} identifies that limit with the given orbit and rules
+out a first exit. This verifies the position hypothesis in (6) on this
+physical branch.
+
+Outer endpoints alone cannot identify the branch in (6). For instance,
+take \(\kappa>0\), \(M(r)=\kappa r^5/G\) up to \(R\) and constant
+outside. In the core \(\Phi(r)-\Phi(0)=\kappa r^4/4\). Launch a radial
+orbit from zero to a turning point below \(R\) and back to zero, taking
+\(T\) to be that finite return time. The zero polygon is stationary for
+every partition. The moving orbit has the same endpoints and obeys
+\(\int|\dot q|^2dt=\kappa\int|q|^4dt\) by integration of
+\((q\cdot\dot q)'\). Its action exceeds the zero polygon's by
+\(m\kappa\int|q|^4dt/4>0\) on every mesh. Both have bounded energy and
+speed in the fixed field. This finite difference is between distinct
+classical motions.
+
+\subsubsection{What the physical bounds
+exclude}\label{what-the-physical-bounds-exclude}
+
+\textbf{Unresolved circles with a fixed speed.} A finite spherical
+source can have infinite central potential without any point mass. Fix
+\(R,c>0\) and take \(GM(r)=c^2\min(r,R)\). Its inner potential is
+\(\Phi(r)=c^2[\log(r/R)-1]\). Every inner circle has speed \(c\). Let
+\(h=T/N\) and choose \(0<a<\pi/2\). A regular polygon turning by \(2a\)
+at each step is stationary in every interior vertex at radius \[
+ \rho=\frac{ch}{2\sin a}.
+\] To see this, its chord speed is \(2\rho\sin a/h\). Its mean potential
+per edge is \(\Phi(\rho)+c^2(a\cot a-1)\), since \[
+ \int_0^1\tfrac12\log(1-4u(1-u)\sin^2a)\,du=a\cot a-1 .
+\] Reflection about a vertex radius cancels the tangential variations of
+the adjacent edges. The radial derivative from those two edges is the
+derivative of one edge when both endpoint radii vary together, by their
+reflection symmetry. That derivative is
+\(mh(4\rho\sin^2a/h^2-c^2/\rho)\), giving the stated radius.
+
+The exact circle at this same radius advances by \(2\sin a\) per step.
+Given any \(0<a_0<\pi/2\), choose integers \(k_N\) with
+\(\pi k_N/N\to a_0-\sin a_0\), and solve \(a_N-\sin a_N=\pi k_N/N\).
+Strict monotonicity gives \(a_N\to a_0\). Start the circle and polygon
+together. Their terminal angles differ by \(2\pi k_N\), so both outer
+endpoints coincide. Their speeds equal \(c\) and their positions differ
+by at most \(2\rho\to0\). The ratio of the time step to the circle's
+period tends to \(\sin a_0/\pi>0\). The kinetic actions agree exactly.
+Consequently \[
+ S[p_N]-S[q_N]=mc^2T(1-a_N\cot a_N)
+ \longrightarrow mc^2T(1-a_0\cot a_0)>0.                              \tag{8}
+\] The specific orbital energy \(c^2[\log(\rho/R)-1/2]\) tends to
+\(-\infty\) at the fixed zero. The same source permits a resolved
+sequence by taking \(k_N=1\), for which \(a_N\to0\) and the defect tends
+to zero. The comparison in (8) uses different winding counts. The actual
+sampled circle also retains a defect with the original winding. Take the
+circle radius \(ch/(2a)\) so that its true sample angles differ by
+\(2a\). Its chord speed is \(c\sin a/a\), and the same edge integral
+gives \[
+ \frac{S[I_\pi q]-S[q]}{mc^2T}
+ =\tfrac12\left[1+(\sin a/a)^2\right]-a\cot a
+ =a^2/6+O(a^4).
+\] This is positive for any sufficiently small fixed \(a>0\) and tends
+to zero as the orbital period is resolved. Both comparisons depend on
+the angular resolution and the physical duration.
+
+\textbf{Eccentric Kepler orbits at one energy.} The speed hypothesis has
+separate content for sampled chords. Use one point mass with
+\(\mu=GM_\infty\) and fix a semimajor axis \(A\). As the eccentricity
+\(e_K\uparrow1\), write \(\ell=A(1-e_K^2)\) and
+\(r(\nu)=\ell/(1+e_K\cos\nu)\) at true anomaly \(\nu\). All the specific
+energies equal \(-\mu/(2A)\). For any fixed dimensionless \(\lambda>0\),
+take one cell with endpoints at \(\pm\nu_\ell\), where
+\(\cos\nu_\ell=\exp(-\lambda\sqrt{A/\ell})\). Write
+\(b_\ell=r(\nu_\ell)\cos\nu_\ell\) for the closest chord radius and
+\(y_\ell=r(\nu_\ell)\sin\nu_\ell\) for its half-length. By
+\(r^2\dot\nu=\sqrt{\mu\ell}\) its duration is \[
+ d_\ell=\frac{\ell^{3/2}}{\sqrt\mu}
+ \int_{-\nu_\ell}^{\nu_\ell}\frac{ds}{(1+e_K\cos s)^2}
+ \sim \frac{4\ell^{3/2}}{3\sqrt\mu}.
+\] The limiting integral is \(4/3\) by the substitution \(\tan(s/2)\).
+Both the exact action on this cell and the chord kinetic action are
+\(O(m\sqrt{\mu\ell})\), since the orbital radius is at least \(\ell/2\)
+and \(y_\ell\sim\ell\). The chord stays clear of zero, but its
+integrated potential contribution to the action is \[
+ \frac{m\mu d_\ell}{y_\ell}\operatorname{arsinh}(y_\ell/b_\ell)
+ \longrightarrow \frac43m\lambda\sqrt{\mu A}.                         \tag{9}
+\] Indeed \(\log(y_\ell/b_\ell)=\lambda\sqrt{A/\ell}+o(1)\). Place the
+pericentre inside one fixed physical time interval. Outside this cell
+each individual orbit is smooth and collision-free, so its remaining
+partition may be made fine enough to give a total absolute error at most
+\(m\sqrt{\mu\ell}\) there, with mesh at most \(d_\ell\). The full
+sampled defect has the limit (9). The pericentre speed diverges. This
+example tests chord interpolation. It makes no stationarity claim about
+the near-central chord.
+
 \subsection{Consequence for STATE and source
 comparison}\label{consequence-for-state-and-source-comparison}
 
@@ -282,8 +605,13 @@ The written proofs establish the general minima and uniform convergence.
 Earlier integral and partition scripts remain historical artifacts,
 outside the active verification workflow.
 
-On a regular one-force arc the stationary polygon therefore has
-arbitrarily small positive action error. A dynamical positive common
-action scale still requires a premise beyond refinement of this
-trajectory.
+With physical speed and energy bounded, concentrating orbits of one
+fixed finite spherical source cannot retain a full-action discrepancy
+under subdivision. The conclusion now includes the sampled one-step
+least actions, the global minimizing polygon and bounded-speed
+stationary polygons following their orbital branch. The singular
+examples identify the independent physical bounds used in this closure.
+The remaining selection question is which dynamics could require a
+common positive phase action even on the regular trajectories where
+these action differences vanish.
 \end{document}
