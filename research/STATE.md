@@ -12,6 +12,15 @@ search the release first, publish a checked partial result, then
 rotate to the next project. A route-specific obstruction keeps its
 goal open.
 
+### Where a result continues
+
+| Result in hand | Next question and its home |
+|---|---|
+| An explicit magnetic midpoint slice loses one-step stability on long chords. | Navstokgap asks whether the proposed classical dynamics independently restricts the allowed trajectories. The analytical result assumes an action scale at the outset. Cite the published derivation when using this counterexample. [Physres1 paper (PDF)](https://github.com/arivero/physres1/blob/11a994fe1c68b704dda1ba51f10cbe05a1d932e9/papers/magnetic-midpoint/main.pdf) |
+| A mechanical implication has explicit premises, observable and conclusion. | Take its exact finite statement and countermodels to NewtonLean for formalization, with the historical source identified separately. [NewtonLean action arguments](https://github.com/arivero/newtonlean/tree/master/research/action-arguments) |
+| A Wilson estimate survives refinement on the pure-gauge history. | Continue the pure-gauge infrared estimate here. For a change to dynamical matter, carry the operator and its normalization to the corresponding PionGap model and check the new measure. [PionGap](https://github.com/arivero/piongap) |
+| A string-breaking calculation uses external endpoint charges. | QCDString owns the static-sector amplitude. PionGap follows up when a separate source-free spectrum or a hadronic coverage measurement is available. [Static-sector derivation](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/staggered-string-mixing.md) |
+
 Does the central-force argument in the *Principia* require a physical
 principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
