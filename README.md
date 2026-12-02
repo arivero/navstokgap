@@ -12,6 +12,18 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+## Start here for students
+
+The action programme starts with a question about scale. As a polygon is refined, its mesh tends to zero. Can the dynamics require its phase to refer to one common, positive action in mechanical units? In the 1997 tangent-groupoid appendix a dilation sends each member of a refining sequence back to a chosen slice $\epsilon_0$. Page 12 of the 2002 manuscript proposes identifying that reference with Planck’s constant and says its value would have to be determined experimentally. This is the question that organizes the examples. [1997 appendix, pp. 7–8](https://arxiv.org/pdf/dg-ga/9710026#page=7) · [2002 manuscript, p. 12](https://raw.githubusercontent.com/arivero/blog/e968152417072e6d002646182cd2e96db34bb8c1/research/ode.pdf#page=12)
+
+| Read in order | What the example decides |
+|---|---|
+| [Groupoid slices and normalized blocking](notes/groupoid-quantum-newton-states.md#6-regulators-and-a-normalized-blocking-test) | For $S^{\rm bare}=Z_S S$, the effective action unit in the phase is $\alpha/Z_S$. The Gaussian blocking calculation preserves every $a\ge0$, including zero. A fixed value can survive blocking even when the map cannot select one. |
+| [NewtonLean’s spring and second force](https://github.com/arivero/newtonlean/blob/eaea091a9258bdea41612c7ee91891969b15a6af/research/action-arguments/261201gptcodexv1Arg012.md#which-second-force-determines-the-matrix) | The extra motion determines which kinetic coefficient is common to the bodies, given the force profile and spring normalization. Multiplying the whole action by an unknown constant still preserves stationarity. |
+| [Phase comparison and surviving small-action trajectories](notes/galileo-two-path-interference.md#a-finite-translation-combiner-and-a-two-sided-action-bound) | Distinct scales can reproduce the tested readings. The next mechanism must supply an independent dynamical reason to exclude the remaining trajectories and carry the same normalization across systems. |
+
+Use the [source and units comparison](https://github.com/arivero/physres1/blob/11a994f/paper/notes/composition-forcing-vs-compatibility.md#81-source-trace-of-the-parameter) when passing between a time mesh, a dimensionless groupoid coordinate and a phase denominator with units of action.
+
 | Scientific question | Start here |
 | --- | --- |
 | How does refinement construct motion? | [Newton polygons](notes/balaban-ode-lesson.md), [quantum lift](notes/lipschitz-certificate-quantum-lift.md) |
