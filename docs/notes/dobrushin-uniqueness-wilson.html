@@ -951,6 +951,158 @@ field-strength-normalized operator or padding a vector in positive time
 and renormalizing its remaining norm defines a different test. Such
 tests can retain physical weight and remain available for the
 matched-word criterion.</p>
+<h3 id="fixed-microscopic-wilson-words-on-a-slice">Fixed microscopic
+Wilson words on a slice</h3>
+<p>The compact-energy weight estimate extends to translated finite
+microscopic Wilson words, including overlapping words and signed sums.
+Fix a spatial diameter <span class="math inline">\(D_0\)</span> in
+<strong>lattice units</strong> and a finite set of <span
+class="math inline">\(SU(3)\)</span> link representations, closed under
+conjugation. Take all nonconstant gauge-invariant product-Haar
+orthonormal spin networks whose link support has that diameter or
+smaller and uses those representations. In this basis a spin network is
+a product of the edge representation matrices contracted by
+gauge-invariant tensors at the vertices. Schur orthogonality on the
+links and orthonormal vertex tensors give the product-Haar
+orthonormality. Count each basis member once, including multiplicities.
+There are at most <span class="math inline">\(c_0 L^3\)</span> of them
+on a slice; only finitely many local patterns occur before translation.
+Fixed trace polynomials of bounded support are included after their
+finite matrix-coefficient decompositions. Assume <span
+class="math inline">\(L\)</span> large enough to fit the fixed
+neighborhoods below.</p>
+<p>For <span class="math inline">\(F=\sum_p c_p\Psi_p\)</span>, adding
+or removing constants at will, there are constants <span
+class="math inline">\(b&gt;0\)</span>, <span
+class="math inline">\(m&lt;\infty\)</span> depending only on the chosen
+local patterns such that on the finite Wilson law <span
+class="math display">\[
+  \operatorname{Var}(F\mid Y)\ge b(1+\beta)^{-m}\sum_p |c_p|^2
+  \quad\hbox{almost surely}.
+  \tag{3}
+\]</span> Here <span class="math inline">\(Y\)</span> can be any
+information on other slices that leaves the chosen spatial links free.
+The constants for elementary plaquettes proved earlier have the sharper
+exponent two.</p>
+<p>For the local estimate take a fixed box <span
+class="math inline">\(B\)</span> of spatial links. Conditional on its
+complement the Wilson log density has Lipschitz bound <span
+class="math inline">\(b_B\beta\)</span> in product group coordinates:
+only a fixed number of plaquettes meet <span
+class="math inline">\(B\)</span>. On a ball of radius <span
+class="math inline">\(h=h_0/(1+\beta)\)</span> about any maximizer, the
+density against probability Haar is at least <span
+class="math inline">\(e^{-b_B h_0}\)</span>. Indeed, the unnormalized
+density on the ball is at least this fraction of its maximum, and its
+normalizing integral against probability Haar is at most that maximum.
+All restrictions of our chosen words to this box, with the other
+variables fixed, lie in a finite-dimensional, left-translation-invariant
+space <span class="math inline">\(E_B\)</span> of analytic matrix
+coefficients, including the constants. The following local norm bound
+holds for this whole space: <span class="math display">\[
+\int_{B_h(g)} |f|^2\,dU\ge c_B h^{d_B+2k}\|f\|_{L^2(dU)}^2,
+\qquad f\in E_B,\quad 0&lt;h\le h_0,
+\]</span> where <span class="math inline">\(d_B=8|B|\)</span>. Indeed
+the degree-<span class="math inline">\(k\)</span> jet at the identity is
+injective for some finite <span class="math inline">\(k\)</span>: the
+descending kernels have zero intersection by analyticity and
+connectedness. On the fixed unit ball in exponential coordinates the
+<span class="math inline">\(L^2\)</span> norm of a degree-<span
+class="math inline">\(k\)</span> polynomial controls its coefficient
+norm. After scaling the coordinates by <span
+class="math inline">\(h\)</span>, the Taylor polynomial therefore has
+norm at least <span class="math inline">\(c h^k\|f\|_2\)</span>. The
+Taylor remainder is at most <span class="math inline">\(C
+h^{k+1}\|f\|_2\)</span> by finite dimensionality. Shrink <span
+class="math inline">\(h_0\)</span>, use the positive bounded Haar chart
+density and translate the ball. Applying the inequality to <span
+class="math inline">\(f-z\)</span> and minimizing over constants <span
+class="math inline">\(z\)</span> bounds its conditional Wilson variance
+below by <span class="math inline">\(c(1+\beta)^{-d_B-2k}\)</span> times
+its product-Haar variance.</p>
+<p>For every chosen basis member <span class="math inline">\(p\)</span>,
+take a box <span class="math inline">\(B_p\)</span> containing its
+support and every allowed word support that shares one or more of its
+links. Its size depends only on <span
+class="math inline">\(D_0\)</span>. Color the indices with a bounded
+number of colors so that boxes of one color are disjoint and neither an
+action plaquette nor any allowed word meets two of them. The conflict
+graph has bounded degree by finite range and the finite number of
+patterns per site. Choose one color carrying at least the reciprocal
+color count of <span class="math inline">\(\sum|c_p|^2\)</span>. Given
+the links outside its boxes, the Wilson laws on the boxes factor. Every
+term of <span class="math inline">\(F\)</span> touches at most one, so
+the conditional variance is a sum. In the <span
+class="math inline">\(B_p\)</span> Haar law the inner product of the
+box-dependent part with <span class="math inline">\(\Psi_p\)</span> is
+exactly <span class="math inline">\(c_p\)</span>. A different word
+sharing a link of <span class="math inline">\(p\)</span> lies wholly in
+<span class="math inline">\(B_p\)</span> and is orthogonal there. A word
+disjoint from those links is independent of the entire nonconstant <span
+class="math inline">\(\Psi_p\)</span> in Haar measure. Bessel’s
+inequality and the box comparison give (3), first conditional on the
+full exterior and then given <span class="math inline">\(Y\)</span>.</p>
+<p>For the spectral application, fix the source schedule for the chosen
+finite list and its symmetry images, including the derivative orders,
+support exponents, common origin matching and cell margins in the
+preceding fixed-stencil argument. Each basis label is a fixed finite
+matrix-coefficient contraction; on its fixed compact stencil its
+supremum is finite. For any one group derivative of order <span
+class="math inline">\(j\)</span>, the norm grows at most as <span
+class="math inline">\(C^j\)</span> for these finite representations in
+invariant coordinates. Use the complete regular and flagged source
+initialization of (21.21) and (22.14) with this list. The conclusion
+below applies when the complete top budgets are <span
+class="math inline">\(\exp(o(s_N))\)</span> and the copied stencils fit
+as in (23.15). Those are conditions on the chosen hierarchy; the
+box-variance inequality (3) needs none of them. Under these hypotheses
+the weight-four argument gives the same fixed-physical-separation bound
+for each of the finitely many pattern pairs, with a common constant from
+their finite maximum. The coefficient count and (3) replace the
+sharp-plaquette estimates in (2) by <span class="math display">\[
+  0\le C_F(r)/C_F(0)\le C_{D_0,\epsilon}(1+\beta)^m R^3 a^{5-\epsilon}
+  \quad (d_0\le ar\le R-d_0).
+\]</span> The fixed power of the logarithmically growing <span
+class="math inline">\(\beta\)</span> disappears in every fixed-period
+cutoff limit. The corresponding matched-word projection bound has the
+factor <span class="math inline">\((1+\beta)^{m/2}\)</span> and also
+tends to zero. The radius and the link representations are fixed before
+cutoff removal. Words on a fixed <strong>physical</strong> spatial grid
+or functions on a finite time slab can have increasing microscopic
+support and fall outside this result.</p>
+<h3 id="which-separations-could-dominate-the-homogeneous-response">Which
+separations could dominate the homogeneous response?</h3>
+<p>One useful reduction from a second calculation is conditional. At
+fixed physical period <span class="math inline">\(R\)</span>, let <span
+class="math inline">\(r\)</span> be spatial separation in fine lattice
+steps. Suppose that, for every fixed <span
+class="math inline">\(0&lt;\delta&lt;1\)</span> and some fixed <span
+class="math inline">\(q&gt;3\)</span>, one has <span
+class="math inline">\(|\operatorname{Cov}(w_0,w_x)|\le C_{\delta,q}
+r^{-q}\)</span> throughout <span class="math inline">\(a^{-\delta}\le
+r\le a^{-1}\)</span>, with a constant uniform along the cutoff tail. The
+number of lattice sites per shell is <span
+class="math inline">\(O(r^2)\)</span>, so that range contributes <span
+class="math inline">\(O_{\delta,q}(a^{\delta(q-3)})\)</span> to the
+homogeneous susceptibility. Larger separations cost <span
+class="math inline">\(O_\epsilon(R^3 a^{5-\epsilon})\)</span> by the
+fixed-physical-distance bound (1). Both errors still vanish after
+multiplication by <span class="math inline">\((1+\beta)^2\)</span> in
+the cutoff-first limit. At distances <span
+class="math inline">\(r&lt;a^{-\delta}\)</span> the matched local
+variance bound and Cauchy–Schwarz give <span
+class="math inline">\(O(a^{-3\delta})\)</span> for the normalized sum.
+Consequently the stated hypothesis would give <span
+class="math inline">\((1+\beta)^2\chi_L=O_{\eta,R}(a^{-\eta})\)</span>
+for every <span class="math inline">\(\eta&gt;0\)</span>. This still
+allows logarithmic growth.</p>
+<p>Estimate (1) keeps its physical cell side fixed. Applying its proof
+on shrinking cells requires uniform source budgets, fitting margins and
+a bound at the moving stopping level throughout the stated range of
+<span class="math inline">\(r\)</span>. The fixed-stencil example in
+§23.2 and the moving-cell estimates in the proof of (29.9) in the
+November manuscript distinguish these quantifiers. The mesoscopic
+hypothesis here remains open on the isotropic trajectory.</p>
 <h2 id="consequence-for-state">6. Consequence for STATE</h2>
 <p>The proved one-link criterion gives the displayed sufficient
 fixed-cutoff Wilson region and rate; its comparison with the polymer
@@ -969,6 +1121,10 @@ The next estimate is a common contraction at fixed physical lag for time
 increments of nontrivially normalized, physically smeared matched words,
 together with surviving positive-energy weight for at least one such
 probe.</p>
+<p>The box comparison also treats overlapping words with fixed
+microscopic support and a fixed finite representation list. Extending it
+to growing physical stencils or time-smeared fields requires new uniform
+estimates.</p>
 
 </main>
 <footer class="site"><div class="wrap">

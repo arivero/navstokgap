@@ -663,6 +663,131 @@ vector in positive time and renormalizing its remaining norm defines
 a different test. Such tests can retain physical weight and remain
 available for the matched-word criterion.
 
+### Fixed microscopic Wilson words on a slice
+
+The compact-energy weight estimate extends to translated finite
+microscopic Wilson words, including overlapping words and signed sums.
+Fix a spatial diameter $D_0$ in **lattice units** and a finite set of
+$SU(3)$ link representations, closed under conjugation. Take all
+nonconstant gauge-invariant product-Haar orthonormal spin networks
+whose link support has that diameter or smaller and uses those
+representations. In this basis a spin network is a product of the
+edge representation matrices contracted by gauge-invariant tensors at
+the vertices. Schur orthogonality on the links and orthonormal vertex
+tensors give the product-Haar orthonormality. Count each basis member
+once, including multiplicities. There are at most $c_0 L^3$ of them
+on a slice; only finitely many local patterns occur before translation.
+Fixed trace polynomials of bounded support are included after their
+finite matrix-coefficient decompositions. Assume $L$ large enough to
+fit the fixed neighborhoods below.
+
+For $F=\sum_p c_p\Psi_p$, adding or removing constants at will, there
+are constants $b>0$, $m<\infty$ depending only on the chosen local
+patterns such that on the finite Wilson law
+$$
+  \operatorname{Var}(F\mid Y)\ge b(1+\beta)^{-m}\sum_p |c_p|^2
+  \quad\hbox{almost surely}.
+  \tag{3}
+$$
+Here $Y$ can be any information on other slices that leaves the
+chosen spatial links free. The constants for elementary plaquettes
+proved earlier have the sharper exponent two.
+
+For the local estimate take a fixed box $B$ of spatial links. Conditional
+on its complement the Wilson log density has Lipschitz bound $b_B\beta$ in
+product group coordinates: only a fixed number of plaquettes meet $B$.
+On a ball of radius $h=h_0/(1+\beta)$ about any maximizer, the density
+against probability Haar is at least $e^{-b_B h_0}$. Indeed, the unnormalized density on the ball is at least this fraction of its maximum, and its normalizing integral against probability Haar is at most that maximum. All restrictions of our
+chosen words to this box, with the other variables fixed, lie in a
+finite-dimensional, left-translation-invariant space $E_B$ of analytic
+matrix coefficients, including the constants. The following local norm
+bound holds for this whole space:
+$$
+ \int_{B_h(g)} |f|^2\,dU\ge c_B h^{d_B+2k}\|f\|_{L^2(dU)}^2,
+ \qquad f\in E_B,\quad 0<h\le h_0,
+$$
+where $d_B=8|B|$. Indeed the degree-$k$ jet at the identity is
+injective for some finite $k$: the descending kernels have zero
+intersection by analyticity and connectedness. On the fixed unit ball
+in exponential coordinates the $L^2$ norm of a degree-$k$ polynomial
+controls its coefficient norm. After scaling the coordinates by $h$,
+the Taylor polynomial therefore has norm at least $c h^k\|f\|_2$.
+The Taylor remainder is at most $C h^{k+1}\|f\|_2$ by finite
+dimensionality. Shrink $h_0$, use the positive bounded Haar chart
+density and translate the ball. Applying the inequality to $f-z$ and
+minimizing over constants $z$ bounds its conditional Wilson variance
+below by $c(1+\beta)^{-d_B-2k}$ times its product-Haar variance.
+
+For every chosen basis member $p$, take a box $B_p$ containing its
+support and every allowed word support that shares one or more of
+its links. Its size depends only on $D_0$. Color the indices with a
+bounded number of colors so that boxes of one color are disjoint and
+neither an action plaquette nor any allowed word meets two of them.
+The conflict graph has bounded degree by finite range and the finite
+number of patterns per site. Choose one color carrying at least the
+reciprocal color count of $\sum|c_p|^2$. Given the links outside its
+boxes, the Wilson laws on the boxes factor. Every term of $F$ touches
+at most one, so the conditional variance is a sum. In the $B_p$ Haar
+law the inner product of the box-dependent part with $\Psi_p$ is
+exactly $c_p$. A different word sharing a link of $p$ lies wholly in
+$B_p$ and is orthogonal there. A word disjoint from those links is
+independent of the entire nonconstant $\Psi_p$ in Haar measure.
+Bessel's inequality and the box comparison give (3), first conditional
+on the full exterior and then given $Y$.
+
+For the spectral application, fix the source schedule for the chosen
+finite list and its symmetry images, including the derivative orders,
+support exponents, common origin matching and cell margins in the
+preceding fixed-stencil argument. Each basis label is a fixed finite
+matrix-coefficient contraction; on its fixed compact stencil its
+supremum is finite. For any one group derivative of order $j$, the
+norm grows at most as $C^j$ for these finite representations in
+invariant coordinates. Use the complete regular and flagged source
+initialization of (21.21) and (22.14) with this list. The conclusion
+below applies when the complete top budgets are $\exp(o(s_N))$ and
+the copied stencils fit as in (23.15). Those are conditions on the
+chosen hierarchy; the box-variance inequality (3) needs none of them.
+Under these hypotheses the weight-four argument gives the same
+fixed-physical-separation bound for each of the finitely many
+pattern pairs, with a common constant from their finite maximum.
+The coefficient count and (3) replace the sharp-plaquette estimates in
+(2) by
+$$
+  0\le C_F(r)/C_F(0)\le C_{D_0,\epsilon}(1+\beta)^m R^3 a^{5-\epsilon}
+  \quad (d_0\le ar\le R-d_0).
+$$
+The fixed power of the logarithmically growing $\beta$ disappears
+in every fixed-period cutoff limit. The corresponding matched-word
+projection bound has the factor $(1+\beta)^{m/2}$ and also tends to
+zero. The radius and the link representations are fixed before cutoff
+removal. Words on a fixed **physical** spatial grid or functions on a
+finite time slab can have increasing microscopic support and fall
+outside this result.
+
+### Which separations could dominate the homogeneous response?
+
+One useful reduction from a second calculation is conditional. At fixed
+physical period $R$, let $r$ be spatial separation in fine lattice steps.
+Suppose that, for every fixed $0<\delta<1$ and some fixed $q>3$, one has
+$|\operatorname{Cov}(w_0,w_x)|\le C_{\delta,q} r^{-q}$ throughout
+$a^{-\delta}\le r\le a^{-1}$, with a constant uniform along the cutoff
+tail. The number of lattice sites per shell is $O(r^2)$, so that range
+contributes $O_{\delta,q}(a^{\delta(q-3)})$ to the homogeneous
+susceptibility. Larger separations cost $O_\epsilon(R^3 a^{5-\epsilon})$
+by the fixed-physical-distance bound (1). Both errors still vanish after
+multiplication by $(1+\beta)^2$ in the cutoff-first limit. At distances
+$r<a^{-\delta}$ the matched local variance bound and Cauchy–Schwarz
+give $O(a^{-3\delta})$ for the normalized sum. Consequently the stated
+hypothesis would give $(1+\beta)^2\chi_L=O_{\eta,R}(a^{-\eta})$ for
+every $\eta>0$. This still allows logarithmic growth.
+
+Estimate (1) keeps its physical cell side fixed. Applying its proof on
+shrinking cells requires uniform source budgets, fitting margins and a
+bound at the moving stopping level throughout the stated range of $r$.
+The fixed-stencil example in §23.2 and the moving-cell estimates in
+the proof of (29.9) in the November manuscript distinguish these quantifiers. The
+mesoscopic hypothesis here remains open on the isotropic trajectory.
+
 ## 6. Consequence for STATE
 
 The proved one-link criterion gives the displayed sufficient fixed-cutoff
@@ -681,3 +806,5 @@ scheduled history by (2). The next estimate is a common contraction at
 fixed physical lag for time increments of nontrivially normalized,
 physically smeared matched words, together with surviving positive-energy
 weight for at least one such probe.
+
+The box comparison also treats overlapping words with fixed microscopic support and a fixed finite representation list. Extending it to growing physical stencils or time-smeared fields requires new uniform estimates.
