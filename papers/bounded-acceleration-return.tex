@@ -267,6 +267,104 @@ strictly positive quadratic coefficient. The argument uses the
 Lagrangian integral along each edge. A different potential quadrature
 changes the discrete variational problem.
 
+\subsection{A Newton orbit certified by a stationary
+polygon}\label{a-newton-orbit-certified-by-a-stationary-polygon}
+
+Can two prescribed positions and a stationary polygon identify an orbit
+even when the action has negative directions? The following estimate
+gives a neighbourhood containing exactly one orbit using quantities
+evaluated on the polygon. Fix \(m,T>0\), both endpoint positions, a
+partition of maximum step \(h\), and a polygon \(p\) stationary for the
+exact chord integrals above. Let \(X=H^1_0(0,T;\mathbb R^d)\) with
+\(\|v\|_X=\|\dot v\|_2\). Assume \(V\) is \(C^{2,1}\) on a spatial
+neighbourhood of the paths under consideration. A local Lipschitz bound
+on the Hessian suffices.
+
+\textbf{The residual.} Put \(G(t)=\int_0^t\nabla V(p(s))\,ds\).
+Integration by parts gives
+\(S'(p)v=\int_0^T(m\dot p+G)\cdot\dot v\,dt\). Derivatives of
+endpoint-fixed polygon variations are all cellwise constants of global
+mean zero. Stationarity therefore makes the cell means of \(m\dot p+G\)
+equal. Derivatives of the full space \(X\) are all square-integrable
+functions of global mean zero. Orthogonal projection onto that space,
+followed by the mean-zero Poincaré inequality on each cell \(I\), gives
+the exact dual norm \[
+ \eta^2=\|S'(p)\|_{X^*}^2
+ =\sum_I\int_I|G-G_I|^2\,dt
+ \le {h^2\over\pi^2}\int_0^T|\nabla V(p)|^2\,dt ,
+ \qquad G_I={1\over |I|}\int_I G\,dt .
+\] This formulation includes velocity jumps at the vertices. A related
+smooth-path calculation imposes endpoint conditions on a force residual.
+\href{https://arxiv.org/html/2612.07416v1\#A2.SS3}{Das-Ghosh and
+Patankar, Appendix B.3} (reading: passage).
+
+\textbf{Local theorem.} Suppose \(A=S''(p):X\to X^*\) is invertible with
+\(\|A^{-1}\|\le\beta\). On the closed ball \(p+B_R\) let \(C\) bound the
+Lipschitz constant of \(S''\) in these norms. If \[
+ \beta C R<1,\qquad \beta\eta+\tfrac12\beta C R^2\le R ,
+\] then this ball contains exactly one solution of the fixed-endpoint
+Newton equation. Indeed \(q\mapsto q-A^{-1}S'(q)\) is Lipschitz with
+constant \(\beta CR\). Taylor expansion about \(p\) bounds its distance
+from \(p\) by the second left-hand side. The contraction theorem gives a
+unique zero of \(S'\). Its weak equation \(m\ddot q=-\nabla V(q)\) has
+continuous right-hand side, so the solution is classical. For \(\eta>0\)
+the choice \(R=2\beta\eta\) suffices whenever \(\beta CR<1\) on that
+ball.
+
+\textbf{Checking the inverse at a saddle.} Split \(X\) orthogonally in
+the derivative norm into vertex hats and functions vanishing at every
+vertex, using nodal interpolation. Write \(a=S''(p)\). On the latter
+space its lower bound is \(c=m-\|\nabla^2V(p)\|_\infty h^2/\pi^2\).
+Split the hat space into the negative and positive eigenspaces of its
+symmetric form, with margins \(a_-,a_+>0\) in the derivative norm. Flip
+the sign of the negative component by an isometry \(J\). In \(a(v,Jv)\)
+all mixed terms with that component cancel. If positive hats are present
+and their coupling to a cell variation is bounded by \(d\) times the two
+norms, the positive block is bounded below by the least eigenvalue of
+the two-by-two matrix with diagonal \((a_+,c)\) and off-diagonal \(-d\).
+This is positive when \(c>0\) and \(d^2<a_+c\). For example one can take
+\(d=\|\nabla^2V(p)\|_\infty Th/\pi^2\) by the two Dirichlet
+inequalities. When all hats are negative,
+\(a(v,Jv)\ge\min(a_-,c)\|v\|_X^2\). In either case a positive lower
+bound \(\gamma\) gives \(\|Av\|_{X^*}\ge\gamma\|v\|_X\) and
+\(\beta\le1/\gamma\). Under the Riesz identification the operator is
+self-adjoint, so its closed range with zero orthogonal complement is all
+of \(X\).
+
+\textbf{A finite spherical source with three negative directions.} In
+units \(m=T=1\) take \(V(x)=8|x|^2+|x|^4/4\) in the unit ball. A smooth
+nonnegative spherical density proportional to \(48+5|x|^2\) there can
+taper to zero outside, with an additive potential constant fixing the
+displayed convention. Take two equal time cells and
+\(p(t)=(t-1/2)e_1/10\). The kinetic variation vanishes. The force term
+integrates an odd function against the even midpoint hat, so the polygon
+is stationary. Along \(p\) the potential Hessian lies between \(16I\)
+and \(16.0075I\). Each hat has \(\|v\|_2^2=\|\dot v\|_2^2/12\), hence
+all three hat directions have \(a(v,v)\le-\|v\|_X^2/3\). The fine
+directions have \(c\ge1-16.0075/(4\pi^2)>0.594\). Thus \(\beta\le3\),
+and the negative index is three because a positive subspace has
+codimension three.
+
+On either cell the nonconstant part of \(G\) is \(g(z)e_1\), with
+\(z=|t-1/2|\) and \(g(z)=4z^2/5+z^4/4000\). Writing
+\(E z^k=2^{-k}/(k+1)\) for the uniform mean on \([0,1/2]\), the exact
+variance \(E g^2-(E g)^2\) gives \(\eta<0.059633\). Endpoint vanishing
+gives \(|v(t)|\le\sqrt{t(1-t)}\,\|\dot v\|_2\) by subtracting the mean
+from the indicator of \([0,t]\). On the ball \(R=0.183\), all paths
+consequently satisfy \(|q|\le0.1415\). Here \(\|D^3V(q)\|\le6|q|\), so
+the embedding and two Dirichlet bounds give
+\(C\le 6(0.1415)/(2\pi^2)<0.044\). In particular \(3CR<0.025\) and \[
+ 3(0.059633)+\tfrac32(0.044)(0.183)^2 <0.182< R .
+\] The ball contains a unique orbit. The Hessian stays invertible on the
+segment from \(p\) to the orbit since \(\beta CR<1\). Continuity of the
+self-adjoint forms preserves the index three.
+
+At a conjugate time take \(V(x)=m\omega^2 x^2/2\), \(T=\pi/\omega\) and
+zero endpoints. The zero polygon has \(\eta=0\) while
+\(x(t)=a\sin(\omega t)\) gives distinct orbits arbitrarily close to it.
+Its amplitude direction is in \(\ker S''(0)\). Thus the inverse check
+carries information even for an exactly vanishing residual.
+
 \subsection{Uniform action refinement under one spherical
 source}\label{uniform-action-refinement-under-one-spherical-source}
 
@@ -613,5 +711,8 @@ stationary polygons following their orbital branch. The singular
 examples identify the independent physical bounds used in this closure.
 The remaining selection question is which dynamics could require a
 common positive phase action even on the regular trajectories where
-these action differences vanish.
+these action differences vanish. On a regular force tube the residual
+and Hessian test also identifies a local orbit directly from the
+stationary polygon, including the saddle above. Selecting a physical
+action unit remains open.
 \end{document}

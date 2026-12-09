@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-03. New research is mathematical physics. The
+Updated 2026-12-09. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -53,6 +53,7 @@ For one fixed finite spherical source, bounded physical speed and energy
 force the full polygon and summed one-step least actions to converge to the
 orbital action, even as the pericentre shrinks. The result includes a
 bounded-speed stationary polygon following the same orbit in position.
+A [cell residual and inverse-Hessian test](../notes/bounded-acceleration-return.md#a-newton-orbit-certified-by-a-stationary-polygon) now identifies a unique nearby orbit, including an index-three saddle.
 Unresolved logarithmic circles retain an error only by sending their
 energy to $-\infty$ at the fixed potential zero. The open question is
 what could require a common positive phase action on the regular orbits
