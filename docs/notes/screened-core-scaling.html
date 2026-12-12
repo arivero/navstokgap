@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How fast may the action approach criticality as a source shrinks?</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>How fast may the action approach criticality as a source shrinks?</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/screened-core-scaling.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/screened-core-scaling.pdf">PDF</a></p><p>A shrinking attractive Coulomb core can remain uniformly stable even
+when the reduced action approaches its critical value <strong>from
+below</strong>. For core radius <span
+class="math inline">\(\epsilon\)</span>, a fixed length <span
+class="math inline">\(R\)</span> and <span
+class="math inline">\(L=\log(R/\epsilon)\)</span>, the separating
+relative deficit is</p>
+<p><span class="math display">\[
+\frac{\pi^4}{12 L^2}+O(L^{-3}).
+\]</span></p>
+<p>We give a necessary and sufficient boundedness test that resolves the
+borderline, with two-sided energy estimates uniform in the level number.
+The result holds for the spinless relativistic generator with one or two
+kinetic terms and positive screened exchange. A further consequence is
+strong time subdivision on arbitrary grids from part of the formerly
+excluded side. The action is a parameter of the assumed wave
+dynamics.</p>
+<h2 id="fixed-physical-data-and-a-variable-action">Fixed physical data
+and a variable action</h2>
+<p>Use the <a href="screened-wave-action.html">point-source problem</a>
+in three spatial dimensions. Here <span
+class="math inline">\(D=-i\nabla\)</span>, <span
+class="math inline">\(r=|x|\)</span>, the light speed <span
+class="math inline">\(c\)</span> and strength <span
+class="math inline">\(\kappa\)</span> are fixed and positive, and <span
+class="math inline">\(N=1\)</span> or <span
+class="math inline">\(2\)</span>. Allow <span
+class="math inline">\(m_i\ge0\)</span>, <span
+class="math inline">\(M=\sum_i m_i\)</span> and a probability law <span
+class="math inline">\(P\)</span> of inverse ranges <span
+class="math inline">\(\mu\ge0\)</span> with finite mean <span
+class="math inline">\(\bar\mu\)</span>. The interaction and energy zero
+are held fixed outside the core,</p>
+<p><span class="math display">\[
+\begin{aligned}
+V(r)&amp;=\frac{\kappa}{r}\int e^{-\mu r}dP(\mu),\\
+H_\epsilon&amp;=\sum_i\left(\sqrt{a^2 c^2 |D|^2+m_i^2c^4}
+                         -m_i c^2\right)-V_\epsilon(r),\\
+0&amp;\le V_\epsilon\le \min(V,A\kappa/\epsilon),\qquad
+V_\epsilon=V\quad(r\ge B\epsilon).
+\end{aligned} \tag{1}
+\]</span></p>
+<p>The dimensionless constants <span
+class="math inline">\(A,B\ge1\)</span> are independent of <span
+class="math inline">\(\epsilon\)</span>. For example <span
+class="math inline">\(V_\epsilon=\min(V,\kappa/\epsilon)\)</span> has
+<span class="math inline">\(A=B=1\)</span>. Measurable radial cores
+suffice. Each cutoff Hamiltonian is self-adjoint on <span
+class="math inline">\(H^1\)</span> with form domain <span
+class="math inline">\(H^{1/2}\)</span>. Its essential spectrum is <span
+class="math inline">\([0,\infty)\)</span> by local compactness of the
+free resolvent and decay of the bounded potential. Let <span
+class="math inline">\(E_j\)</span> be the <span
+class="math inline">\(j\)</span>th min–max energy from below, counting
+multiplicity and using zero beyond the discrete levels.</p>
+<p>Write</p>
+<p><span class="math display">\[
+a_0=\frac{\pi\kappa}{2Nc},\qquad
+a=a_0(1-\delta),\qquad 0&lt;\delta\le1/16 .
+\]</span></p>
+<p>At or above <span class="math inline">\(a_0\)</span>, the <a
+href="https://github.com/arivero/navstokgap/blob/main/docs/BogdanMerz2023Hardy.md">sharp
+Hardy bound</a> (passage, (1.8)–(1.10)) gives stability above <span
+class="math inline">\(-Mc^2\)</span>. At a fixed lower action the
+core-removal infimum tends to minus infinity. We ask how the two limits
+meet. This is a regularized order-one kinetic operator in three
+dimensions. The <a
+href="low-dimensional-mass-gap.html#singular-quantum-mechanics-a-scale-is-not-a-completion-theorem">inverse-square
+Schrödinger extension</a> involves a different kinetic order and domain.
+We use no tower or boundary formula from that problem.</p>
+<h2 id="the-scale-of-each-level">The scale of each level</h2>
+<p>Put <span class="math inline">\(h=\pi/2\)</span> for the width of a
+strip, <strong>not an action</strong>, and <span
+class="math inline">\(\gamma=Na c/\kappa=h(1-\delta)\)</span>. Let <span
+class="math inline">\(k&gt;0\)</span> and <span
+class="math inline">\(\ell\)</span> be defined by</p>
+<p><span class="math display">\[
+\gamma k\coth(hk)=1,\qquad \ell=\pi/k .
+\tag{2}
+\]</span></p>
+<p>The left side increases strictly from <span
+class="math inline">\(1-\delta\)</span> to infinity. Also <span
+class="math inline">\(k&lt;1/2\)</span>. For instance the partial
+fraction identity <span class="math inline">\(x\coth
+x=1+2\sum_{n\ge1}x^2/(x^2+\pi^2 n^2)\)</span> already gives a strict
+excess at <span class="math inline">\(k=1/2\)</span> using its first
+summand. Taylor expansion gives</p>
+<p><span class="math display">\[
+k^2=\frac{12}{\pi^2}\delta+O(\delta^2),\qquad
+\ell=\frac{\pi^2}{\sqrt{12\delta}}+O(\sqrt\delta).
+\tag{3}
+\]</span></p>
+<p><strong>Theorem 1.</strong> With the exact <span
+class="math inline">\(\ell\)</span> in (2), for all <span
+class="math inline">\(j\ge1\)</span>,</p>
+<p><span class="math display">\[
+-Mc^2-\frac{A e^4\kappa}{\epsilon}e^{-j\ell}
+\ \le E_j\le\
+\kappa\bar\mu-\frac{\kappa}{32 B e^2\epsilon}e^{-j\ell}.
+\tag{4}
+\]</span></p>
+<p>The constants multiplying the exponentials are bounds. No exact
+prefactor or ratio of successive eigenvalues is asserted.</p>
+<p><strong>Consequences.</strong> For any fixed <span
+class="math inline">\(j\)</span> and an arbitrary joint sequence of
+cutoffs and actions in the stated range,</p>
+<ul>
+<li><span class="math inline">\(E_j\)</span> stays bounded below exactly
+when <span class="math inline">\(L-j\ell\)</span> is bounded above.</li>
+<li><span class="math inline">\(E_j\to-\infty\)</span> exactly when
+<span class="math inline">\(L-j\ell\to+\infty\)</span>.</li>
+<li>If <span class="math inline">\(\delta L^2\to d\)</span> finite and
+positive, level <span class="math inline">\(j\)</span> collapses for
+<span class="math inline">\(d&gt;j^2\pi^4/12\)</span> and remains
+bounded for <span class="math inline">\(d&lt;j^2\pi^4/12\)</span>. At
+equality use <span class="math inline">\(L-j\ell\)</span> itself.</li>
+</ul>
+<p>For example, <span
+class="math inline">\(\delta=\pi^4/(12L^2)\)</span> keeps the bottom
+bounded, as does any bounded <span
+class="math inline">\(O(L^{-3})\)</span> correction. Adding <span
+class="math inline">\(L^{-5/2}\)</span> instead drives the bottom to
+minus infinity although the scaled deficit has exactly the same limit.
+Changing <span class="math inline">\(R\)</span> shifts <span
+class="math inline">\(L\)</span> by a constant and cannot change either
+boundedness criterion.</p>
+<h2 id="the-radial-problem-is-a-local-strip-problem">The radial problem
+is a local strip problem</h2>
+<p>We give the reduction because it fixes the constant in (3). Replacing
+the kinetic energy by <span class="math inline">\(Nac|D|\)</span>
+changes the operator by a bounded multiplier between <span
+class="math inline">\(-Mc^2\)</span> and zero. Write <span
+class="math inline">\(K_\epsilon\)</span> for the resulting massless
+operator. In the orthogonal complement of the radial subspace, angular
+energy at least two and the radial Hardy inequality give <span
+class="math inline">\(|D|^2\ge9/(4r^2)\)</span> as forms. Operator
+monotonicity of the square root on this reducing subspace gives <span
+class="math inline">\(|D|\ge3/(2r)\)</span>, so <span
+class="math inline">\(K_\epsilon\ge0\)</span> there. Only the radial
+channel can lower (4) past <span
+class="math inline">\(-Mc^2\)</span>.</p>
+<p>For radial <span class="math inline">\(\psi\)</span>, <span
+class="math inline">\(\langle\psi,|D|\psi\rangle\)</span> is the minimum
+Dirichlet energy of an extension <span
+class="math inline">\(U(x,t)\)</span> to <span
+class="math inline">\(t&gt;0\)</span> with trace <span
+class="math inline">\(\psi\)</span> at <span
+class="math inline">\(t=0\)</span>. Fourier transforming in <span
+class="math inline">\(x\)</span> gives the minimizer <span
+class="math inline">\(e^{-t|p|}\widehat\psi(p)\)</span> and energy <span
+class="math inline">\(|p||\widehat\psi(p)|^2\)</span> in each mode. It
+is radial in <span class="math inline">\(x\)</span>. Put <span
+class="math inline">\(w=rU\)</span>. Integration by parts in <span
+class="math inline">\(r\)</span> changes the radial energy divided by
+<span class="math inline">\(4\pi\)</span> to <span
+class="math inline">\(\int_{r,t&gt;0}(|w_r|^2+|w_t|^2)\,dr\,dt\)</span>,
+with zero trace on <span class="math inline">\(r=0\)</span>. Explicitly
+<span
+class="math inline">\(r^2|U_r|^2=|w_r|^2-\partial_r(|w|^2/r)\)</span>.
+Work first with smooth data and pass by energy density. Conversely a
+finite-energy test extension with that side trace is admissible by the
+one-dimensional Hardy inequality in <span
+class="math inline">\(r\)</span>.</p>
+<p>Use polar coordinates in this quadrant,</p>
+<p><span class="math display">\[
+r=R e^s\cos y,\qquad t=R e^s\sin y,\qquad
+-\infty&lt;s&lt;\infty,\quad 0&lt;y&lt;h .
+\]</span></p>
+<p>The two-dimensional Dirichlet integral stays unchanged. Use <span
+class="math inline">\(w\)</span> also for the transformed function,
+<span class="math inline">\(w(s,h)=0\)</span>, and put <span
+class="math inline">\(g(s)=w(s,0)=r\psi(r)\)</span> with <span
+class="math inline">\(r=Re^s\)</span> on the bottom edge. Then</p>
+<p><span class="math display">\[
+\begin{aligned}
+\|\psi\|^2&amp;=4\pi\int r|g|^2\,ds,\\
+\frac{\langle\psi,(K_\epsilon+b)\psi\rangle}{4\pi\kappa}
+&amp;=\inf_{w(\cdot,0)=g}
+   \left\{\gamma\int_{\rm strip}|\nabla w|^2\,ds\,dy
+      -\int\left(D_\epsilon(s)-\frac{b
+r}{\kappa}\right)|g|^2\,ds\right\},\\
+D_\epsilon(s)&amp;=rV_\epsilon(r)/\kappa\le\min(1,A r/\epsilon).
+\end{aligned} \tag{5}
+\]</span></p>
+<p>Here <span class="math inline">\(b\ge0\)</span> has energy units. The
+minimizing extension is linear in <span
+class="math inline">\(\psi\)</span>. Its strip <span
+class="math inline">\(L^2\)</span> norm is bounded by the vertical
+derivative norm because the upper edge is Dirichlet and <span
+class="math inline">\((\pi/(2h))^2=1\)</span>. All the lower estimates
+apply to that minimizer. An arbitrary extension supplies an upper
+trial.</p>
+<h3 id="the-transverse-direction">The transverse direction</h3>
+<p>The form <span
+class="math inline">\(\int_0^h|u&#39;|^2-|u(0)|^2/\gamma\)</span>, with
+<span class="math inline">\(u(h)=0\)</span>, has precisely one negative
+eigenvalue <span class="math inline">\(-k^2\)</span> and corresponding
+unnormalized eigenfunction</p>
+<p><span class="math display">\[
+p_k(y)=\frac{\sinh(k(h-y))}{\sinh(kh)},\qquad p_k(0)=1.
+\]</span></p>
+<p>Integration by parts gives (2) as the boundary equation. The kernel
+of the endpoint evaluation has codimension one and carries a nonnegative
+form. Hence there is no second negative direction. In particular, on an
+interior interval of <span class="math inline">\(s\)</span> the lower
+comparison <span class="math inline">\(D_\epsilon-br/\kappa\le1\)</span>
+leaves only the projection on <span
+class="math inline">\(e_k=p_k/\|p_k\|_2\)</span> potentially negative.
+We retain the full longitudinal derivative on all channels.</p>
+<h3 id="a-lower-bound-with-bounded-end-corrections">A lower bound with
+bounded end corrections</h3>
+<p>Fix <span class="math inline">\(j\)</span> and let <span
+class="math inline">\(b=A e^4\kappa e^{-j\ell}/\epsilon\)</span>.
+Between <span class="math inline">\(r=\epsilon/(2A)\)</span> and <span
+class="math inline">\(r=\kappa/(2b)\)</span> the interval <span
+class="math inline">\(I\)</span> in <span
+class="math inline">\(s\)</span> has length <span
+class="math inline">\(j\ell-4&gt;0\)</span>. On either exterior
+half-line, <span
+class="math inline">\(D_\epsilon-br/\kappa\le1/2\)</span>. Since <span
+class="math inline">\(|u(0)|^2\le h\int_0^h|u&#39;|^2\)</span> and <span
+class="math inline">\(\gamma\ge15h/16\)</span>, each exterior part of
+(5) controls</p>
+<p><span class="math display">\[
+\gamma\int_{\rm exterior}
+\left(\|w_s\|_2^2+\tfrac14\|w\|_2^2\right)\,ds
+\ \ge\ \frac\gamma2\|w(s_{\rm end},\cdot)\|_2^2 .
+\]</span></p>
+<p>Complete the square in the longitudinal derivative for the last
+inequality. Put <span class="math inline">\(z(s)=\langle
+e_k,w(s,\cdot)\rangle\)</span>. Project on <span
+class="math inline">\(I\)</span> and use the two endpoint bounds. The
+energy divided by <span class="math inline">\(4\pi\kappa\)</span> is
+bounded below by</p>
+<p><span class="math display">\[
+\gamma\left\{\int_I(|z&#39;|^2-k^2|z|^2)\,ds+
+\tfrac12\sum_{\partial I}|z|^2\right\}.
+\]</span></p>
+<p>Extend <span class="math inline">\(z\)</span> linearly to zero over
+length two at each end. This uses exactly the two derivative allowances.
+The extended Dirichlet interval has length <span
+class="math inline">\(j\ell\)</span>. Orthogonality to its first <span
+class="math inline">\(j-1\)</span> sine modes makes the derivative norm
+squared at least <span class="math inline">\(k^2\)</span> times the
+extended norm squared. These are at most <span
+class="math inline">\(j-1\)</span> linear conditions on the original
+state, applied to its radial part. Min–max gives <span
+class="math inline">\(K_\epsilon\)</span>’s <span
+class="math inline">\(j\)</span>th energy at least <span
+class="math inline">\(-b\)</span>. The bounded kinetic correction proves
+the lower side of (4).</p>
+<h3 id="a-trial-space-that-keeps-the-prefactor-uniform-in-j">A trial
+space that keeps the prefactor uniform in j</h3>
+<p>Start at <span class="math inline">\(r=B\epsilon\)</span>. In the log
+coordinate put <span class="math inline">\(j\)</span> consecutive
+intervals of lengths <span
+class="math inline">\(L_i=\ell+\eta_i\)</span> with <span
+class="math inline">\(\eta_i=2^{i-j}\)</span> for <span
+class="math inline">\(1\le i\le j\)</span>. Denote their right radii by
+<span class="math inline">\(R_i\)</span>. The total padding is less than
+two. In particular</p>
+<p><span class="math display">\[
+R_j\le B\epsilon e^{j\ell+2},\qquad
+R_i/R_j\le e^{-(j-i)\ell}\le\eta_i .
+\]</span></p>
+<p>On interval <span class="math inline">\(i\)</span> let <span
+class="math inline">\(f\)</span> be its first sine with amplitude one,
+zero outside, and use <span
+class="math inline">\(w(s,y)=f(s)p_k(y)\)</span>. The extensions have
+disjoint interiors. Their traces are orthogonal and each is supported
+where <span class="math inline">\(V_\epsilon=V\)</span>. Since <span
+class="math inline">\(1-\int e^{-\mu r}dP\le\bar\mu r\)</span>, the
+screening correction to the Rayleigh quotient is at most <span
+class="math inline">\(\kappa\bar\mu\)</span>.</p>
+<p>With the unscreened potential the trial contribution to (5) at <span
+class="math inline">\(b=0\)</span> is</p>
+<p><span class="math display">\[
+-\gamma\|p_k\|_2^2
+       (k^2-\pi^2/L_i^2)L_i/2
+\le -\gamma\|p_k\|_2^2\,\frac{\pi^2\eta_i}{L_i^2}.
+\]</span></p>
+<p>Here <span class="math inline">\(\gamma\|p_k\|_2^2\ge1/16\)</span>
+because <span class="math inline">\(kh&lt;1\)</span> and <span
+class="math inline">\(p_k(y)\ge(h-y)/(2h)\)</span>. Measuring distance
+<span class="math inline">\(v\)</span> from the right endpoint gives
+<span class="math inline">\(\int r|f|^2\,ds\le R_i\pi^2 L_i^{-2}
+\int_0^\infty e^{-v}v^2\,dv=2\pi^2 R_i/L_i^2\)</span>. Thus every
+quotient is bounded above by <span
+class="math inline">\(\kappa\bar\mu-\kappa\eta_i/(32R_i)\)</span>. The
+same bound with <span class="math inline">\(\eta_i/R_i\)</span> replaced
+by <span class="math inline">\(1/R_j\)</span> holds on the span, by
+using the same linear combination of the disjoint trial extensions. The
+true kinetic energy need not be local on traces. It is the extension
+bound that permits this step. This proves (4).</p>
+<h2 id="time-evolution-from-the-lower-action-side">Time evolution from
+the lower-action side</h2>
+<p><strong>Theorem 2.</strong> Suppose <span
+class="math inline">\(\epsilon\downarrow0\)</span>, <span
+class="math inline">\(\delta&gt;0\)</span> and</p>
+<p><span class="math display">\[
+\limsup \delta L^2&lt;\pi^4/12 .
+\tag{6}
+\]</span></p>
+<p>Choose a sufficiently large fixed energy shift <span
+class="math inline">\(C\)</span> and write <span
+class="math inline">\(q_\epsilon\)</span> for the form of <span
+class="math inline">\(H_\epsilon+C\)</span>, <span
+class="math inline">\(q_*\)</span> for the shifted point-source
+Friedrichs form at <span class="math inline">\(a_0\)</span>. Then the <a
+href="screened-time-slices.html#simultaneous-removal-of-the-time-and-source-cutoffs">unequal-grid
+convergence theorem</a> continues to hold in <span
+class="math inline">\(q_*\)</span> norm under the same initial energy
+preparation condition, now approaching <span
+class="math inline">\(a_0\)</span> from below. The time mesh and <span
+class="math inline">\(\epsilon\)</span> need no relative rate.</p>
+<p><em>Proof.</em> Take a fixed <span
+class="math inline">\(\alpha\in(0,1)\)</span> close enough to one that
+(6) holds with <span class="math inline">\(\delta/\alpha\)</span> in
+place of <span class="math inline">\(\delta\)</span>. Split the massless
+kinetic coefficient exactly. For <span class="math inline">\(K_*=Na_0 c
+|D|-V\)</span> the following inequality holds on the kinetic form
+domain,</p>
+<p><span class="math display">\[
+H_\epsilon\ \ge\
+(1-\alpha)K_*+
+\alpha\left[Na_0(1-\delta/\alpha)c|D|-V_\epsilon\right]-Mc^2 .
+\]</span></p>
+<p>Indeed <span class="math inline">\(V_\epsilon\le V\)</span>. The
+square bracket is bounded below uniformly by (4). Since <span
+class="math inline">\(K_*\)</span> dominates the unshifted massive point
+form, for large fixed <span class="math inline">\(C\)</span> this gives
+<span class="math inline">\(q_\epsilon\ge(1-\alpha)q_*\)</span> and
+<span class="math inline">\(q_*\ge bI\)</span> with <span
+class="math inline">\(b&gt;0\)</span>. Every physical finite-step input
+now has a common limiting energy space. The strict relative margin of
+the potential against the free kinetic term is not needed.</p>
+<p>For <span class="math inline">\(v\in\mathcal D=C_c^\infty(\mathbb
+R^3\setminus\{0\})\)</span>, <span
+class="math inline">\((H_\epsilon+C)v\to(H_*+C)v\)</span> in <span
+class="math inline">\(L^2\)</span>: the potential is eventually
+unchanged there, and Fourier domination treats the kinetic multiplier.
+Thus all the weak equations and time compactness estimates in the
+time-slice proof still apply. The inputs have <span
+class="math inline">\(u_{0,\epsilon}\to u_0\)</span> in <span
+class="math inline">\(L^2\)</span> with <span
+class="math inline">\(q_\epsilon[u_{0,\epsilon}]\to q_*[u_0]\)</span>.
+Every <span class="math inline">\(u_0\)</span> of finite <span
+class="math inline">\(q_*\)</span> energy has such a sequence by
+approximation on <span class="math inline">\(\mathcal D\)</span>.</p>
+<p>For clarity, the step that changes in the proof is recovery of the
+strong norm. Along any sequence of vertices tending to a given time, let
+<span class="math inline">\(u_\epsilon\)</span> converge weakly in the
+common energy space to the identified solution <span
+class="math inline">\(u\)</span>. The real-time energy identity or the
+Euclidean derivative estimate gives <span class="math inline">\(\limsup
+q_\epsilon[u_\epsilon]\le q_*[u]\)</span> as before. For fixed <span
+class="math inline">\(v\in\mathcal D\)</span>, expand the square to
+obtain</p>
+<p><span class="math display">\[
+(1-\alpha)\limsup q_*[u_\epsilon-v]
+\le\limsup q_\epsilon[u_\epsilon-v]\le q_*[u-v].
+\]</span></p>
+<p>Now approximate <span class="math inline">\(u\)</span> by <span
+class="math inline">\(v\)</span> in <span
+class="math inline">\(q_*\)</span> and use the triangle inequality. This
+gives strong convergence at every sequence of vertices and hence the
+uniform result. <span class="math inline">\(\square\)</span></p>
+<h2 id="a-tunable-survivor-at-the-borderline">A tunable survivor at the
+borderline</h2>
+<p>Fix any energy <span class="math inline">\(b&gt;Mc^2\)</span>. For
+all sufficiently small <span class="math inline">\(\epsilon\)</span>
+there is a unique <span class="math inline">\(a_\epsilon&lt;a_0\)</span>
+in the range of Theorem 1 with <span
+class="math inline">\(E_1=-b\)</span>. The bottom is continuous as a
+function of <span class="math inline">\(a&gt;0\)</span> at fixed core,
+by the variational principle and local continuity of the positive
+kinetic multiplier relative to itself plus a constant. It increases
+strictly wherever negative. For two actions ordered increasingly, the
+higher-action negative eigenstate is a strict trial at the lower action
+because the multiplier difference is strictly positive off zero
+momentum. At <span class="math inline">\(a=a_0\)</span> the lower bound
+is <span class="math inline">\(-Mc^2\)</span> and at fixed positive
+deficit the bottom diverges downwards. This proves the assertion.</p>
+<p>Solving the two inequalities of (4) at <span
+class="math inline">\(j=1\)</span> gives</p>
+<p><span class="math display">\[
+\frac{b-Mc^2}{A e^4}
+\le \frac{\kappa}{\epsilon}e^{-\ell}
+\le 32B e^2(b+\kappa\bar\mu).
+\tag{7}
+\]</span></p>
+<p>In particular <span class="math inline">\(\ell=L+O(1)\)</span> and
+<span class="math inline">\(\delta=\pi^4/(12L^2)+O(L^{-3})\)</span>. At
+<span class="math inline">\(j=2\)</span> the lower bound in (4) now
+gives <span class="math inline">\(\liminf E_2\ge-Mc^2\)</span>. The
+tuning therefore retains one and only one energy below a fixed threshold
+strictly between <span class="math inline">\(-b\)</span> and <span
+class="math inline">\(-Mc^2\)</span>. Equation (7) alone does not ensure
+a surviving state. Concentration at the disappearing core could remove
+its weight from every fixed vector.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The class of admissible approaches to the lower action boundary is
+now narrower. A uniform lower energy bound fixes a logarithmic condition
+on the source radius and trial action, and (6) suffices for the same
+time evolution as the critical Friedrichs model. This is support for the
+standing action question. The point-source wave law and the strength are
+inputs. The law for the core and the possible finite boundary datum in
+(7) remain separate from the issue of why a classical mechanics would
+select one positive phase unit.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
