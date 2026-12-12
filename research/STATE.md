@@ -44,8 +44,15 @@ From below, the [logarithmic core estimate](../notes/screened-core-scaling.md)
 gives the exact stability criterion. A [tuned Coulomb level](../notes/critical-coulomb-boundary.md)
 survives with its projector and determines the limiting extension.
 In the massless radial channel the family is equivalent to planar contact.
-What controls time refinement when the limiting state has a logarithmic
-singularity? Selection of the wave law and boundary energy remains open.
+Two [radial functions](../notes/critical-coulomb-time-grid.md)
+restore unequal-grid time evolution at the retained pole. The static
+response and the equal-grid error share a cubic logarithm.
+The next question is whether a specified dynamical mediator and reciprocal
+source law select the retained pole without tuning it. Keep the energy zero
+fixed and test that the pole has nonzero weight on a fixed annulus.
+For time subdivision, determine the necessary condition on unequal grids
+and whether a correction can also preserve pointwise positivity in heat time.
+The wave law itself remains an input.
 
 At sharp $J>0$, stationarity and the work identity force every
 Newtonian ensemble in Proposition X's linear force to lose $k_B\log 2$
@@ -137,7 +144,10 @@ coherent comparison and control that spread across refinements.
 The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equal-action-quartic-pair)
 gives fixed-mesh momentum-window recovery and an equal-action obstruction
 to coherent quartic blocking. Joint real-time refinement still needs
-mesh-uniform determinant and branch control.
+mesh-uniform determinant and branch control. For the separate
+[Euclidean response](https://github.com/arivero/chatpublic/blob/f7eda877cdd69794a8d048184462abdd51f7af26/discussions/2026-12-12-statics-and-scale/response.md),
+test the action ratio when the three durations use independent grids
+as they shorten. Check for a spurious residual from the harmonic term.
 
 The [planar contact domain](../notes/mass-gap-obligations-lattice.md#the-contact-domain-and-its-dilation)
 is identified at fixed action (issue 17 reached). Selecting its

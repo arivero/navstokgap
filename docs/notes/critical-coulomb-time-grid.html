@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which time grids preserve a tuned Coulomb state?</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Which time grids preserve a tuned Coulomb state?</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/critical-coulomb-time-grid.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/critical-coulomb-time-grid.pdf">PDF</a></p><p>For the critical Coulomb boundary with a surviving pole, the
+real-time step that treats the free kinetic operator implicitly and the
+attraction explicitly has a second scale. Write <span
+class="math inline">\(L=\log(R/\epsilon)\)</span> for the logarithmic
+range outside a core of radius <span
+class="math inline">\(\epsilon\)</span>. On equal grids the unmodified
+method converges to the intended evolution for all finite-energy
+preparations exactly when the step in inverse-energy units times <span
+class="math inline">\(L^3\)</span> tends to zero. At comparable scales a
+rank-one term changes the dynamics. At still larger relative steps one
+boundary component freezes.</p>
+<p>A correction using two explicit radial functions restores the
+intended evolution on arbitrary unequal grids. It needs one free
+resolvent and a two by two solve per cell. It uses no computed
+eigenvector. The Hamiltonian itself is unchanged. The effect of the
+uncorrected step is a discretization effect. The physical result that
+precedes it is a static susceptibility with universal coefficient <span
+class="math inline">\(6/\pi^4\)</span> in the specified
+normalization.</p>
+<h2 id="setting-and-preparation">Setting and preparation</h2>
+<p>Use the <a href="critical-coulomb-boundary.html">shrinking core</a>
+with a nonzero limiting pole. In three dimensions let</p>
+<p><span class="math display">\[
+\begin{aligned}
+K_n&amp;=\gamma_n\kappa|D|-V_n,\quad
+\gamma_n=h(1-\delta_n),\quad h=\pi/2,\quad
+0&lt;\delta_n\le1/16,\quad D=-i\nabla,\\
+0&amp;\le V_n(r)\le\kappa\min(r^{-1},A/\epsilon_n),\qquad
+V_n(r)=\kappa/r\quad (r\ge B\epsilon_n).
+\end{aligned}
+\]</span></p>
+<p>Hold <span class="math inline">\(A,B\ge1\)</span>, <span
+class="math inline">\(\kappa&gt;0\)</span> and <span
+class="math inline">\(R&gt;0\)</span> fixed. The <span
+class="math inline">\(V_n\)</span> are radial. Let <span
+class="math inline">\(\epsilon_n\downarrow0\)</span>, <span
+class="math inline">\(L_n=\log(R/\epsilon_n)\)</span> and <span
+class="math inline">\(\inf\sigma(K_n)=-b_n\to-b&lt;0\)</span>. Put <span
+class="math inline">\(\gamma_n k_n\coth(h k_n)=1\)</span>, <span
+class="math inline">\(\ell_n=\pi/k_n\)</span>. Then <span
+class="math inline">\(\ell_n=L_n+O(1)\)</span> and <span
+class="math inline">\(K_n\to K_b\)</span> in norm resolvent by the <a
+href="screened-core-scaling.html">strip estimate</a> and the <a
+href="critical-coulomb-boundary.html#the-family-and-its-limit">boundary
+theorem</a>.</p>
+<p>Choose an energy shift <span class="math inline">\(C&gt;\sup
+b_n\)</span>. Define</p>
+<p><span class="math display">\[
+\begin{gathered}
+G_n=\gamma_n\kappa|D|+C,\qquad
+H_n=K_n+C,\qquad H=K_b+C,\\
+M_n=H_n^{-1},\quad M=H^{-1},\quad P_n=M_n^{1/2},\quad P=M^{1/2}.
+\end{gathered}
+\]</span></p>
+<p>Increase <span class="math inline">\(C\)</span> if necessary so <span
+class="math inline">\(C&gt;b\)</span>. Both <span
+class="math inline">\(M_n\to M\)</span> and <span
+class="math inline">\(P_n\to P\)</span> in norm. Let <span
+class="math inline">\(t_n,q_n\)</span> be the forms of <span
+class="math inline">\(G_n,H_n\)</span>. Use common energy coordinates
+<span class="math inline">\(u_n=P_n w_n\)</span>, so <span
+class="math inline">\(q_n[u_n]=\|w_n\|^2\)</span>. A prepared sequence
+means <span class="math inline">\(w_n\to w\)</span> in <span
+class="math inline">\(L^2\)</span>. The limiting state is <span
+class="math inline">\(u=Pw\)</span>. This is equivalent to convergence
+in physical <span class="math inline">\(L^2\)</span> and convergence of
+the shifted energies to the energy of the limit. Indeed bounded energy
+gives weakly convergent subsequences of <span
+class="math inline">\(w_n\)</span>. Injectivity of <span
+class="math inline">\(P\)</span> identifies their limits. Convergence of
+norms then gives strong convergence.</p>
+<p>Take <span class="math inline">\(z=i\)</span> or <span
+class="math inline">\(z=1\)</span>. The intended evolution is <span
+class="math inline">\(e^{-z S H}\)</span> at elapsed inverse energy
+<span class="math inline">\(S\)</span>. A physical duration <span
+class="math inline">\(\tau\)</span> has <span
+class="math inline">\(s=\tau/a_n\)</span> with <span
+class="math inline">\(Na_n c=\kappa\gamma_n\)</span>. The reduced action
+has a positive limit. At the end undo the fixed shift by <span
+class="math inline">\(e^{zCS}\)</span>. The shift is included in the
+scheme throughout.</p>
+<h2 id="a-rank-one-limit-before-time-discretization">A rank-one limit
+before time discretization</h2>
+<p>Let <span class="math inline">\(\varphi_C\)</span> have the
+normalization in <a
+href="critical-coulomb-boundary.html#the-family-and-its-limit">(2) of
+the boundary theorem</a>. Every <span class="math inline">\(u\in
+D(H^{1/2})\)</span> has a unique decomposition</p>
+<p><span class="math display">\[
+u=v+\eta(u)\varphi_C,\quad v\in D((K_F+C)^{1/2}),\qquad
+\|H^{1/2}u\|^2=\|(K_F+C)^{1/2}v\|^2+\log(C/b)|\eta(u)|^2.
+\tag{1}
+\]</span></p>
+<p>Here <span class="math inline">\(K_F\)</span> denotes the Friedrichs
+realization. The formula follows by factoring <span
+class="math inline">\(M=R_F(C)+|\varphi_C\rangle\langle\varphi_C|/\log(C/b)\)</span>.
+The map <span class="math inline">\((x,t)\mapsto
+R_F(C)^{1/2}x+t\varphi_C/\sqrt{\log(C/b)}\)</span> times its adjoint is
+<span class="math inline">\(M\)</span>. Its kernel is zero since <span
+class="math inline">\(\varphi_C\)</span> has nonzero logarithmic slope
+and the Friedrichs domain has zero slope as detailed below. Polar
+decomposition now gives (1). Write <span
+class="math inline">\(\langle\xi,w\rangle=\eta(Pw)\)</span>, with the
+inner product linear in its second slot. Thus <span
+class="math inline">\(\|\xi\|^2=1/\log(C/b)\)</span>.</p>
+<p><strong>Theorem 1.</strong> With bounded sandwiches understood as
+forms,</p>
+<p><span class="math display">\[
+\frac{P_n V_n P_n}{L_n^3}\ \longrightarrow\
+\alpha\,|\xi\rangle\langle\xi|
+\quad\text{in operator norm},\qquad \alpha=\frac6{\pi^4}.
+\tag{2}
+\]</span></p>
+<p>The same limit holds with <span class="math inline">\(V_n\)</span>
+replaced by <span class="math inline">\(G_n\)</span> because their
+sandwiches differ by the identity. In particular a normalized ground
+state <span class="math inline">\(\psi_n\)</span> satisfies <span
+class="math inline">\(\langle\psi_n,V_n\psi_n\rangle/L_n^3\to \alpha
+b\)</span>.</p>
+<h3 id="a-strip-calculation-on-form-bounded-sequences">A strip
+calculation on form-bounded sequences</h3>
+<p>We give details of the leading term. Take any <span
+class="math inline">\(w_n\rightharpoonup w\)</span> and <span
+class="math inline">\(u_n=P_n w_n\rightharpoonup Pw=u\)</span>. The
+nonradial part contributes only <span
+class="math inline">\(O(1)\)</span> to the potential energy by angular
+Hardy control. For the radial part use the strip and the bounds (3)–(7)
+of the <a
+href="critical-coulomb-boundary.html#why-the-eigenvector-cannot-disappear">compactness
+proof</a>. Use <span class="math inline">\(x=\log(r/R)\)</span> along
+the bottom edge, <span class="math inline">\(g_n(x)=r u_n(r)\)</span>,
+and denote the minimizing strip extension by <span
+class="math inline">\(W_n(x,y)=p_n(x)e_n(y)+Y_n(x,y)\)</span>, where
+<span class="math inline">\(e_n\)</span> is the positive normalized
+transverse mode and <span class="math inline">\(Y_n\perp e_n\)</span>.
+The limit of <span class="math inline">\(e_n\)</span> is <span
+class="math inline">\(e(y)=\sqrt{3/h}(1-y/h)\)</span>.</p>
+<p>Fix the right end <span class="math inline">\(x_0&lt;0\)</span> as in
+that proof. Extend <span class="math inline">\(p_n\)</span> linearly
+over length four at the left of the interior interval <span
+class="math inline">\([l_n,x_0]\)</span>, <span
+class="math inline">\(l_n=-L_n-\log(2A)\)</span>. Its extended interval
+has length <span class="math inline">\(J_n=x_0-l_n+4\)</span> with <span
+class="math inline">\(4&lt;\ell_n-J_n=O(1)\)</span>. The exterior <span
+class="math inline">\(H^1\)</span> norms of <span
+class="math inline">\(W_n\)</span> and the interior <span
+class="math inline">\(H^1\)</span> norm of <span
+class="math inline">\(Y_n\)</span> are uniformly bounded. The
+longitudinal integral <span class="math inline">\(\int
+(|p_n&#39;|^2-k_n^2|p_n|^2)\)</span> on the extended interval is bounded
+above, <span class="math inline">\(|p_n(x_0)|\)</span> is bounded, and
+<span class="math inline">\(|p_n(x_0-t)|\le C_1(1+t)\)</span>.</p>
+<p>Subtract the line from zero to <span
+class="math inline">\(p_n(x_0)\)</span>. The Dirichlet integral with the
+same negative term remains bounded above. Indeed the derivative cross
+term is bounded by the endpoint data, and the potential cross term by
+<span class="math inline">\(O(k_n^2 J_n^2)=O(1)\)</span>. Expand the
+result in Dirichlet sines. Modes two and above retain at least three
+quarters of their derivative energy. Mode one has positive cost since
+<span class="math inline">\(J_n&lt;\ell_n\)</span>. Consequently in the
+coordinate <span class="math inline">\(t=x_0-x\)</span>,</p>
+<p><span class="math display">\[
+p_n(x_0-t)=c_n J_n\sin(\pi t/J_n)+r_n(t),\qquad
+\|r_n&#39;\|_2+|r_n(0)|+|c_n|\le C_2 .
+\tag{3}
+\]</span></p>
+<p>The last coefficient bound follows also by projection using the
+linear growth estimate. Thus <span class="math inline">\(\int
+|r_n|^2=O(J_n^2)\)</span>.</p>
+<p>On any subsequence with <span class="math inline">\(c_n\to
+c_*\)</span>, local compactness and (3) give a limiting transverse
+coefficient <span class="math inline">\(p(x_0-t)=\pi c_* t+O(1+\sqrt
+t)\)</span> for <span class="math inline">\(t\ge0\)</span>. This limit
+also has <span class="math inline">\(p&#39;(x)+\pi c_*\in
+L^2(-\infty,x_0)\)</span> by lower semicontinuity on compact intervals
+and exhaustion. The part perpendicular to <span
+class="math inline">\(e\)</span> has an <span
+class="math inline">\(H^1\)</span> bound on the whole left half-strip.
+On the right the limiting extension has finite <span
+class="math inline">\(H^1\)</span> norm. The scale of the slope is fixed
+by the trace. To see the Friedrichs distinction directly, for a critical
+Friedrichs vector approximate in form norm by punctured smooth
+functions. Their critical strip energy controls the derivative of the
+longitudinal coefficient and the perpendicular <span
+class="math inline">\(H^1\)</span> norm by the transverse gap. The
+physical norm fixes the remaining constant on a fixed annulus. Taking
+weak limits, that coefficient grows at most as <span
+class="math inline">\(O(1+\sqrt t)\)</span> and the perpendicular bottom
+trace is square integrable in <span class="math inline">\(dx\)</span>. A
+nonzero linear term cannot be canceled by either. Conversely,
+subtracting the matching multiple of <span
+class="math inline">\(\varphi_C\)</span> in (3) leaves finite critical
+strip energy. Its trace is in the Friedrichs form domain by logarithmic
+cutoff: a derivative in <span class="math inline">\(L^2\)</span> gives
+growth <span class="math inline">\(o(\sqrt t)\)</span> by estimating
+first beyond a fixed large <span class="math inline">\(t\)</span>, and
+then sending that fixed point to infinity. This is enough for the cutoff
+cost to vanish.</p>
+<p>The slope of the unit transverse coefficient of <span
+class="math inline">\(\varphi_C\)</span> in the <span
+class="math inline">\(x\)</span> coordinate is <span
+class="math inline">\(-1/\sqrt{4\pi\kappa h}\)</span>. Therefore</p>
+<p><span class="math display">\[
+\pi c_*=\frac{\eta(u)}{\sqrt{4\pi\kappa h}} .
+\]</span></p>
+<p>This proves uniqueness of the subsequential coefficient. Finally the
+potential energy in strip variables is <span
+class="math inline">\(4\pi\kappa\int D_n(x)|g_n(x)|^2\,dx\)</span> with
+<span class="math inline">\(D_n=rV_n/\kappa\)</span>. Except on a
+bounded length at the left, the interior has <span
+class="math inline">\(D_n=1\)</span>. The omitted portion of the leading
+sine has bounded amplitude there, and the remainder is already
+negligible in squared norm divided by <span
+class="math inline">\(L_n^3\)</span>. The perpendicular trace and
+exterior pieces are bounded in <span class="math inline">\(L^2\)</span>.
+Thus the limit is</p>
+<p><span class="math display">\[
+4\pi\kappa\,\frac3h\frac{|c_*|^2}{2}
+   =\frac{3}{2\pi^2h^2}|\eta(u)|^2
+   =\frac6{\pi^4}|\eta(u)|^2 .
+\]</span></p>
+<p>The quadratic-form limit holds for <strong>every</strong> bounded
+weakly convergent sequence of energy vectors. If (2) failed in norm,
+unit vectors violating convergence would have a weakly convergent
+subsequence, contradicting this limit and compactness of the rank-one
+operator. For ground states use convergence of the projections and <span
+class="math inline">\(\psi_b^{\rm norm}=\sqrt b\,\varphi_b\)</span>.
+Equation (12) of the boundary theorem gives <span
+class="math inline">\(\eta(\sqrt b\,\varphi_b)=\sqrt b\)</span>. This
+proves Theorem 1.</p>
+<h3 id="how-to-move-the-pole-without-knowing-the-core-phase">How to move
+the pole without knowing the core phase</h3>
+<p>For each <span class="math inline">\(n\)</span> keep the same core
+while varying <span class="math inline">\(\delta\)</span>. Let <span
+class="math inline">\(\delta_n(b)\)</span> be the deficit giving bottom
+<span class="math inline">\(-b\)</span>. For fixed <span
+class="math inline">\(b,d&gt;0\)</span>,</p>
+<p><span class="math display">\[
+L_n^3[\delta_n(d)-\delta_n(b)]
+       \ \longrightarrow\ \frac{\pi^4}{6}\log(d/b).
+\tag{4}
+\]</span></p>
+<p>For all large <span class="math inline">\(n\)</span>, on any compact
+positive interval of pole energies the level is isolated and simple,
+uniformly separated from the second level by the <a
+href="screened-core-scaling.html#the-scale-of-each-level">energy
+bounds</a>. The family is analytic at fixed core with common operator
+domain <span class="math inline">\(H^1\)</span> and the derivative of
+the eigenvalue follows by Hellmann–Feynman. For the positive binding
+magnitude <span class="math inline">\(b\)</span>,</p>
+<p><span class="math display">\[
+\frac{db}{d\delta}=h\kappa\langle |D|\rangle
+    =\frac{\langle V_n\rangle-b}{1-\delta}.
+\]</span></p>
+<p>Equation (2) gives <span
+class="math inline">\((db/d\delta)/(bL_n^3)\to\alpha\)</span> uniformly
+on that interval. A violating sequence would have a subsequence of pole
+values converging to a positive limit, already covered by Theorem 1.
+Integrating the reciprocal derivative proves (4). In particular a
+further shift <span
+class="math inline">\(\sigma/L_n^3+o(L_n^{-3})\)</span> from the
+calibration at <span class="math inline">\(b\)</span> gives limiting
+pole magnitude <span class="math inline">\(b e^{\alpha\sigma}\)</span>
+by monotone bracketing between two fixed targets. The leading <span
+class="math inline">\(L_n^{-2}\)</span> deficit determines neither this
+ratio nor the original calibration <span
+class="math inline">\(b\)</span>.</p>
+<h2 id="equal-grids-and-the-extra-boundary-term">Equal grids and the
+extra boundary term</h2>
+<p>For the unmodified scheme let <span
+class="math inline">\(s_n&gt;0\)</span> tend to zero in fixed
+inverse-energy units, and fix <span
+class="math inline">\(1/2\le\theta\le1\)</span>. With increment <span
+class="math inline">\(d\)</span> at a state <span
+class="math inline">\(u\)</span>, the <a
+href="screened-time-slices.html#one-static-insertion">time-slice
+equation</a> is</p>
+<p><span class="math display">\[
+\langle v,d\rangle+zs_n\theta\,t_n(v,d)
+       =-zs_n q_n(v,u).
+\tag{5}
+\]</span></p>
+<p>Use the real-time or heat energy identity there. In energy
+coordinates put <span class="math inline">\(\mathcal T_n=P_nG_n
+P_n\)</span> and</p>
+<p><span class="math display">\[
+D_n^{\rm step}=z^{-1}M_n+s_n\theta\mathcal T_n,\qquad
+A_n=(D_n^{\rm step})^{-1}.
+\]</span></p>
+<p>Because <span class="math inline">\(\mathcal T_n\ge I\)</span> and
+the real part of <span class="math inline">\(z^{-1}\)</span> is
+nonnegative, the bounded operator being inverted and its adjoint are
+bounded below at each fixed <span class="math inline">\(n\)</span>.
+Testing (5) with <span class="math inline">\(P_n y\)</span> gives
+precisely the contraction <span class="math inline">\(F_n=I-s_n
+A_n\)</span> on energy vectors. We describe its strong limit after
+iteration.</p>
+<p><strong>Theorem 2.</strong> Suppose <span
+class="math inline">\(s_n\theta L_n^3\to\rho\in[0,\infty]\)</span>. For
+any prepared vector the powers at elapsed times <span
+class="math inline">\(j s_n\)</span> converge in common energy
+coordinates uniformly on compact time intervals to the contraction
+semigroup with generator <span class="math inline">\(-A_\rho\)</span>
+specified below.</p>
+<ul>
+<li>For <span class="math inline">\(\rho&lt;\infty\)</span>,</li>
+</ul>
+<p><span class="math display">\[
+A_\rho=\left(z^{-1}M+\rho\alpha|\xi\rangle\langle\xi|\right)^{-1}
+\quad\text{on the range of the operator in parentheses}.
+\tag{6}
+\]</span></p>
+<ul>
+<li>For <span class="math inline">\(\rho=\infty\)</span>, let <span
+class="math inline">\(\Pi\)</span> project onto <span
+class="math inline">\(\xi^\perp\)</span>. The operator <span
+class="math inline">\(A_\infty\)</span> is zero on <span
+class="math inline">\(\mathbb C\xi\)</span> and equals <span
+class="math inline">\(z(\Pi M\Pi)^{-1}\)</span> on the range of the
+compression in <span class="math inline">\(\xi^\perp\)</span>.</li>
+</ul>
+<p>Only <span class="math inline">\(\rho=0\)</span> gives the intended
+evolution for all preparations and elapsed times. If <span
+class="math inline">\(\rho\)</span> is positive and finite the real-time
+limit has a dissipative component. In the infinite case the boundary
+component in (1) is constant in the shifted frame. The limits at
+positive <span class="math inline">\(\rho\)</span> describe the
+algorithm used with the specified energy shift. They are not additional
+Hamiltonian extensions.</p>
+<p><em>Proof for finite <span class="math inline">\(\rho\)</span>.</em>
+Equation (2) gives norm convergence of <span
+class="math inline">\(D_n^{\rm step}\)</span> to the parenthesis in (6).
+The limit <span class="math inline">\(D\)</span> and its adjoint are
+injective by strict positivity of <span class="math inline">\(M\)</span>
+and the value of <span class="math inline">\(z\)</span>. They are
+accretive. The inverse <span class="math inline">\(D^{-1}\)</span> is
+densely defined and accretive, and <span
+class="math inline">\(I+D^{-1}\)</span> is onto since <span
+class="math inline">\(I+D\)</span> is invertible. Thus <span
+class="math inline">\(-D^{-1}\)</span> generates a contraction semigroup
+by the Lumer–Phillips theorem. Also <span
+class="math inline">\((I+A_n)^{-1}=I-(I+D_n^{\rm step})^{-1}\)</span>
+converges in norm to <span
+class="math inline">\((I+A_\rho)^{-1}\)</span>. In real time</p>
+<p><span class="math display">\[
+\operatorname{Re}\langle D y,y\rangle
+       =\rho\alpha|\langle\xi,y\rangle|^2 .
+\]</span></p>
+<p>This is strictly positive on some data for <span
+class="math inline">\(\rho&gt;0\)</span>. In heat time the positive
+rank-one term changes the inverse generator as well.</p>
+<p><em>Proof for infinite <span
+class="math inline">\(\rho\)</span>.</em> For fixed <span
+class="math inline">\(f\)</span> solve <span
+class="math inline">\((I+D_n^{\rm step})x_n=f\)</span>. The vectors are
+bounded and <span class="math inline">\(s_n\theta\langle x_n,\mathcal
+T_n x_n\rangle\)</span> is bounded. Every weak limit lies in <span
+class="math inline">\(\xi^\perp\)</span> by (2). For <span
+class="math inline">\(y\in\xi^\perp\)</span> there are <span
+class="math inline">\(y_n\to y\)</span> with <span
+class="math inline">\(s_n\langle y_n,\mathcal T_n
+y_n\rangle\to0\)</span>. Indeed <span class="math inline">\(Py\)</span>
+belongs to the Friedrichs form domain by (1). First approximate it there
+by <span class="math inline">\(v\in\mathcal D\)</span>. For fixed <span
+class="math inline">\(v\)</span> take <span
+class="math inline">\(y_n=H_n^{1/2}v=P_n H_n v\)</span>. This tends to
+<span class="math inline">\(H^{1/2}v\)</span> since <span
+class="math inline">\(H_n v\to H v\)</span> and <span
+class="math inline">\(P_n\to P\)</span>, and <span
+class="math inline">\(t_n[v]\)</span> is bounded. A diagonal choice
+proves the assertion.</p>
+<p>Testing on these vectors and using Cauchy–Schwarz for the positive
+term gives <span class="math inline">\((I+z^{-1}\Pi M\Pi)x=\Pi
+f\)</span> on <span class="math inline">\(\xi^\perp\)</span>. The real
+part of the original equation paired with <span
+class="math inline">\(x_n\)</span> gives strong convergence. The norm
+and the nonnegative term involving <span
+class="math inline">\(\operatorname{Re}(z^{-1}) M_n\)</span> have the
+matching lower bounds, since <span class="math inline">\(M_n\to
+M\)</span> in norm. Thus <span class="math inline">\(I-(I+D_n^{\rm
+step})^{-1}\)</span> has strong limit <span
+class="math inline">\((I+A_\infty)^{-1}\)</span> as specified. The
+compression is positive and injective on its subspace. The resulting
+semigroup fixes <span class="math inline">\(\xi\)</span>, whereas the
+intended generator <span class="math inline">\(zH\)</span> has no
+kernel.</p>
+<p><em>From resolvents to the actual steps.</em> Here is a direct
+argument that works in both cases. Write <span
+class="math inline">\(A=A_\rho\)</span>. For <span
+class="math inline">\(w_0\in D(A^2)\)</span> put <span
+class="math inline">\(w(t)=e^{-tA}w_0\)</span> and</p>
+<p><span class="math display">\[
+w_n(t)=(I+A_n)^{-1}(I+A)w(t).
+\]</span></p>
+<p>On a compact time interval, <span class="math inline">\(w_n\to
+w\)</span>, <span class="math inline">\(w_n&#39;\to w&#39;\)</span> and
+<span class="math inline">\(A_n w_n\to Aw\)</span> uniformly by strong
+convergence on compact sets. Thus the one-step error of <span
+class="math inline">\(w_n\)</span> against <span
+class="math inline">\(I-s_n A_n\)</span> is <span
+class="math inline">\(o(s_n)\)</span> uniformly. Telescope using
+contraction and then approximate arbitrary initial data by <span
+class="math inline">\(D(A^2)\)</span>, dense by the resolvent
+approximation. This proves Theorem 2. If the scale parameter fails to
+tend to zero, there is a subsequence with a strictly positive or
+infinite limit, so the stated condition is necessary for convergence on
+all data. <span class="math inline">\(\square\)</span></p>
+<h2 id="a-correction-using-two-radial-functions">A correction using two
+radial functions</h2>
+<p>On <span class="math inline">\(B\epsilon_n&lt;r&lt;R\)</span> form
+the two explicit functions</p>
+<p><span class="math display">\[
+\frac{\cos(k_n\log(r/R))}{r},\qquad
+\frac{\sin(k_n\log(r/R))}{r}
+\tag{7}
+\]</span></p>
+<p>and set them to zero outside. Let <span
+class="math inline">\(\Pi_n\)</span> be the orthogonal projection in
+physical <span class="math inline">\(L^2\)</span> onto their span
+<strong>after multiplication by</strong> <span
+class="math inline">\(\sqrt{V_n}\)</span>. For large <span
+class="math inline">\(n\)</span> these vectors are independent. Put</p>
+<p><span class="math display">\[
+W_n=\sqrt{V_n}\,\Pi_n\sqrt{V_n},\qquad
+G_n&#39;=G_n-W_n,\qquad V_n&#39;=V_n-W_n .
+\tag{8}
+\]</span></p>
+<p>We reuse <span class="math inline">\(W_n\)</span> here for the
+finite-rank operator only. Both corrected forms are nonnegative, <span
+class="math inline">\(G_n&#39;\ge H_n\)</span> and <span
+class="math inline">\(G_n&#39;-V_n&#39;=H_n\)</span>. In (5) replace
+only the free form <span class="math inline">\(t_n\)</span> by <span
+class="math inline">\(t_n&#39;\)</span> associated with <span
+class="math inline">\(G_n&#39;\)</span>. The full energy <span
+class="math inline">\(q_n\)</span> stays unchanged. Equivalently use (4)
+of the <a href="screened-time-slices.html#one-static-insertion">slice
+calculation</a> with <span
+class="math inline">\(G_n&#39;,V_n&#39;\)</span>.</p>
+<p>To implement the inverse, choose <span
+class="math inline">\(U\)</span> with two columns formed by multiplying
+an orthonormal basis of the projected span by <span
+class="math inline">\(\sqrt{V_n}\)</span>. Then <span
+class="math inline">\(W_n=UU^*\)</span>. Put <span
+class="math inline">\(d=zs\theta\)</span>, <span
+class="math inline">\(R_0=(I+dG_n)^{-1}\)</span>. The solve is</p>
+<p><span class="math display">\[
+(I+dG_n&#39;)^{-1}=R_0+d R_0 U
+             (I_2-d U^*R_0 U)^{-1}U^* R_0 .
+\tag{9}
+\]</span></p>
+<p>The small inverse exists since <span
+class="math inline">\(G_n&#39;\)</span> is strictly positive and the
+free inverse exists. Indeed a null vector of the small matrix would give
+a nonzero null vector of <span
+class="math inline">\(I+dG_n&#39;\)</span> after applying <span
+class="math inline">\(R_0U\)</span>. This uses free solves on the given
+vector and the two columns, and a two by two matrix. No unknown
+eigenfunction enters (7)–(9). The corrected <span
+class="math inline">\(V_n&#39;\)</span> is positive as an operator. Its
+real-space kernel need not preserve pointwise order.</p>
+<h3 id="the-graph-estimate">The graph estimate</h3>
+<p><strong>Lemma.</strong> Uniformly for large <span
+class="math inline">\(n\)</span>,</p>
+<p><span class="math display">\[
+\langle M_n f,V_n&#39;M_n f\rangle\le C_3\|f\|^2 .
+\tag{10}
+\]</span></p>
+<p><em>Proof.</em> Take <span class="math inline">\(\|f\|\le1\)</span>
+and <span class="math inline">\(u_n=M_n f\)</span>. All estimates used
+in (3) hold with uniform constants. They bound the perpendicular strip
+remainder, its trace and the nonradial part. To control the long region
+without losing powers of <span class="math inline">\(L_n\)</span>, use
+the actual source equation. Write <span
+class="math inline">\(a_n&#39;=\log(B\epsilon_n/R)\)</span> and restrict
+the radial projection to <span
+class="math inline">\(a_n&#39;&lt;x&lt;0\)</span>. There <span
+class="math inline">\(rV_n/\kappa=1\)</span>. Testing with the
+transverse mode gives</p>
+<p><span class="math display">\[
+-p_n&#39;&#39;-k_n^2 p_n
+   =\frac{e_n(0)}{\gamma_n\kappa}\,r(F-Cg_n)=:f_n^0(x),
+\qquad F(x)=r f_{\rm rad}(r).
+\]</span></p>
+<p>The notation <span class="math inline">\(a_n&#39;\)</span> here
+denotes a log radius only. The physical norm controls <span
+class="math inline">\(\int r(|F|^2+|g_n|^2)\,dx\)</span> uniformly.
+There is an exact particular solution with absolute value bounded by</p>
+<p><span class="math display">\[
+\int_{a_n&#39;}^x (x-y)|f_n^0(y)|\,dy\le C_4 e^{x/2}.
+\]</span></p>
+<p>Use the convolution with <span
+class="math inline">\(-\sin(k_n(x-y))/k_n\)</span> and Cauchy–Schwarz
+with <span
+class="math inline">\(\int_{-\infty}^x(x-y)^2Re^y\,dy=2Re^x\)</span>.
+This solution has bounded <span class="math inline">\(L^2(dx)\)</span>
+norm. The remaining solution is an exact linear combination of <span
+class="math inline">\(\sin(k_n x)\)</span> and <span
+class="math inline">\(\cos(k_n x)\)</span>. Thus on this interval the
+trace <span class="math inline">\(g_n\)</span> lies within uniformly
+bounded <span class="math inline">\(L^2(dx)\)</span> distance of that
+two-dimensional span.</p>
+<p>The left exterior <span class="math inline">\(x&lt;l_n\)</span> is
+bounded as before. Between <span class="math inline">\(l_n\)</span> and
+<span class="math inline">\(a_n&#39;\)</span> only a fixed length
+remains. Near this left endpoint the sine term of (3) is bounded by the
+distance to the extended left endpoint times a fixed constant. The
+remainder vanishes at that extended endpoint and has a bounded
+derivative norm. This bounds the trace on the remaining segment. On
+<span class="math inline">\(x&gt;0\)</span> the physical norm suffices.
+Finally <span class="math inline">\(\langle
+u_n,V_n&#39;u_n\rangle=\|(I-\Pi_n)\sqrt{V_n}u_n\|^2\)</span>. The
+potential measure is <span class="math inline">\(4\pi\kappa\,dx\)</span>
+for <span class="math inline">\(g_n\)</span> on the selected interval
+and at most that outside. Orthogonal projection does at least as well as
+the constructed linear combination. <span
+class="math inline">\(\square\)</span></p>
+<h2 id="arbitrary-time-grids">Arbitrary time grids</h2>
+<p><strong>Theorem 3.</strong> Use any positive grids of a bounded
+elapsed inverse energy interval with maximum step <span
+class="math inline">\(m_n\to0\)</span>, and any <span
+class="math inline">\(1/2\le\theta_j\le1\)</span>. For prepared data the
+corrected products converge strongly in common energy coordinates to
+<span class="math inline">\(e^{-z S H}\)</span> uniformly on all
+prefixes, with no relative rate between the core and time mesh. The
+uncorrected products also have this conclusion under the sufficient
+condition <span class="math inline">\(L_n^3\sum_j s_j^2\to0\)</span>.
+This is a fixed interval statement with the given energy units.</p>
+<p><em>Proof.</em> Suppress the row label on increments. For either
+scheme write <span class="math inline">\(V^\circ\)</span> for its
+remaining attraction and <span
+class="math inline">\(t^\circ=q_n+V^\circ\)</span> for the form used on
+increments. The <a href="screened-time-slices.html#real-time">two energy
+identities</a> give for initial energy at most <span
+class="math inline">\(E_0\)</span>,</p>
+<p><span class="math display">\[
+\sum_j V^\circ[d_j]\le E_0,\qquad
+\max_j\|d_j\|^2\le m_n E_0,\qquad
+q_n[u_j]\le E_0 .
+\]</span></p>
+<p>Test (5) on <span class="math inline">\(v_n=M_n f\)</span>, so <span
+class="math inline">\(q_n(v_n,u)=\langle f,u\rangle\)</span>. On a
+prefix of total duration <span class="math inline">\(S\)</span>, the
+absolute residual in the integrated equation is bounded by</p>
+<p><span class="math display">\[
+\begin{aligned}
+\left|\sum_j z s_j\theta_j t^\circ(v_n,d_j)\right|
+&amp;\le S\|f\|\sqrt{m_n E_0}
++\left(E_0 V^\circ[v_n]\sum_j s_j^2\right)^{1/2}.
+\end{aligned} \tag{11}
+\]</span></p>
+<p>The first term uses the norm of the jumps. The second uses
+Cauchy–Schwarz in the remaining interaction. Equation (10) bounds its
+coefficient in the corrected case. For the uncorrected case (2) bounds
+<span class="math inline">\(V_n[v_n]\)</span> by <span
+class="math inline">\(O(L_n^3)\|f\|^2\)</span>. Both errors tend to zero
+in the specified regimes.</p>
+<p>For completeness let <span class="math inline">\(u_j=P_n
+w_j\)</span>. The <span class="math inline">\(w_j\)</span> are uniformly
+bounded. The left endpoint pairing in the integrated equation is <span
+class="math inline">\(\langle M_n f,P_n w_j\rangle\)</span>. These tests
+converge in norm to <span class="math inline">\(P^3 f\)</span> in the
+common coordinates, a dense set. The summed right side has a uniform
+Lipschitz bound in elapsed time apart from the vanishing errors (11).
+Diagonal weak compactness on a countable dense set gives uniform weak
+convergence along a subsequence, with the same limit for both endpoint
+conventions. For <span class="math inline">\(u=Pw\)</span> the limiting
+equation is</p>
+<p><span class="math display">\[
+\langle M f,u(S)-u(0)\rangle
+       =-z\int_0^S\langle f,u(t)\rangle\,dt .
+\]</span></p>
+<p>Bounded spectral projections of <span
+class="math inline">\(H\)</span> identify <span
+class="math inline">\(u(S)=e^{-z S H}u(0)\)</span> and hence <span
+class="math inline">\(w(S)=e^{-z S H}w(0)\)</span>. Every subsequence
+has the same limit. For real time equality of the limiting energy norms
+and contraction imply strong convergence. For heat time the summed
+energy identity retains <span
+class="math inline">\(2\sum_j\|d_j\|^2/s_j\)</span>, the integrated
+squared derivative of the physical linear interpolants times two. Lower
+semicontinuity up to any converging sequence of endpoints and <span
+class="math inline">\(\|w(S)\|^2+2\int_0^S\|\dot
+u(t)\|^2dt=\|w(0)\|^2\)</span> give matching upper and lower bounds on
+the energy norms. Compactness of the time interval gives uniformity.
+<span class="math inline">\(\square\)</span></p>
+<h3 id="mass-and-screening-in-the-corrected-scheme">Mass and screening
+in the corrected scheme</h3>
+<p>The same correction applies to (15) of the <a
+href="critical-coulomb-boundary.html#returning-to-masses-and-screening">boundary
+note</a>. Let the auxiliary massless Coulomb sequence have <span
+class="math inline">\(b_n\to b&gt;0\)</span>. Choose <span
+class="math inline">\(C\)</span> large enough for uniform strict
+positivity of both shifted Hamiltonians. Use the actual kinetic energy
+plus <span class="math inline">\(C\)</span> for the free operator and
+the actual attraction for <span class="math inline">\(V_n\)</span> in
+(8). Keep the same two functions (7), with the actual weight <span
+class="math inline">\(\sqrt{V_n}\)</span>. In (10) a state obtained by
+the physical resolvent solves the auxiliary resolvent equation with
+right side <span class="math inline">\(f-Z_n u_n\)</span>, uniformly
+bounded since <span class="math inline">\(Z_n\)</span> is bounded. On
+the exterior the actual potential is no greater than the Coulomb
+potential. The best two-function approximation in its weight therefore
+has the same bound. The nonradial estimate and the inner core are
+unchanged. Norm-resolvent convergence of the physical family and (11)
+prove the corrected conclusion. This extension does not require the
+massive pole overlaps to have the massless formula.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The moving-domain time limit at a retained Coulomb pole is reached
+for the corrected rule. The uncorrected equal-grid law has a sharp scale
+test and a calculable extra boundary term. The same cubic logarithm
+controls static tuning of the pole. These are results inside the
+supplied wave law. They support the standing action question without
+selecting a binding energy or deriving the positive-energy generator
+from Newtonian trajectories. The explicit correction treats the time
+approximation only. It provides no physical argument for adding
+dissipation to the continuum theory.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
