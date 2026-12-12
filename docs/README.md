@@ -147,6 +147,7 @@ history in which Newton carries interference from optics into mechanics.
   [scalar exchange](BanksMcCullough2020FifthForce.md).
 - [Cone and time-refinement source-to-model map](../notes/cut-paradox-two-faces.md#exact-free-kernel-composition):
   [Rivero 1998](Rivero_FeynmanFormula_1998.md), [Rivero 1999](Rivero_Cone_1999.md),
+  [Rivero 2002](Rivero_RevisitingGroupoid_2002.md),
   [Brouder](Brouder_RungeKutta_1999.md), and
   [Cariñena et al.](CarinenaEtAl_TangentGroupoid_1999.md).
 - [H04](../references/batches/H04.md): verified 1570 Plutarch pages and bounded

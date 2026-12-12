@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time subdivision at a critical attraction</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Time subdivision at a critical attraction</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/screened-time-slices.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/screened-time-slices.pdf">PDF</a></p><p>A free resolvent and one evaluation of the static attraction per cell
+suffice for a real-time wave limit on every positive time grid. This
+holds even when the kinetic and potential energies can both diverge on a
+state of finite combined energy. The source core and time mesh can
+shrink at unrelated rates. We prove strong convergence in the combined
+energy norm on prepared finite-energy states, uniformly on bounded time
+intervals. The same step covers Euclidean time. A direct exponential
+insertion of the attractive potential can instead blow up under joint
+refinement.</p>
+<p>Two finite facts make the limit possible. At least half the kinetic
+term must be taken implicitly for a uniform free-mode stability theorem
+in this family. The squared error in the integrated weak equation is at
+most linear in the mesh, with a sharp coefficient. The <a
+href="https://github.com/arivero/newtonlean/blob/dc8832e2c089e94c2641925752d3524f0cbc3434/ModernLib/Diagnostic/WaveSlice.lean">rational
+proofs in NewtonLean</a> include both statements for real time. The
+continuum statements below are written proofs.</p>
+<h2 id="two-compositions-and-a-singular-force">Two compositions and a
+singular force</h2>
+<p><a
+href="https://github.com/arivero/navstokgap/blob/main/docs/Rivero_FeynmanFormula_1998.md">Rivero
+1998</a> (full-read, (5)–(10)) asks how a time mesh and an action
+regulator can be controlled together. <a
+href="https://a.rivero.nom.es/research/ode.pdf">Revisiting the Tangent
+Groupoid</a> (passage, 8 August 2002, pp. 1–4 and 11–12) compares
+composition at a fixed resolution with addition of elapsed times. The
+final discussion leaves the physical reference scale to measurement. We
+give one construction in which chart changes cancel exactly, elapsed
+times add in the limit, and a stability test constrains the action
+independently of both operations.</p>
+<p>Use the <a href="screened-wave-action.html">screened wave model</a>.
+In three dimensions let <span class="math inline">\(D=-i\nabla\)</span>,
+<span class="math inline">\(r=|x|\)</span>, <span
+class="math inline">\(m_i&gt;0\)</span>, <span
+class="math inline">\(N=1\)</span> or <span
+class="math inline">\(2\)</span>, <span class="math inline">\(M=\sum_i
+m_i\)</span>, <span class="math inline">\(a\)</span> a reduced action
+and <span class="math inline">\(c\)</span> the speed of light. With
+<span class="math inline">\(P\)</span> a probability law on nonnegative
+inverse ranges, put</p>
+<p><span class="math display">\[
+\begin{aligned}
+T_a &amp;=\sum_i\left(\sqrt{a^2c^2 |D|^2+m_i^2c^4}-m_i c^2\right),\\
+V(r)&amp;=\frac{\kappa}{r}\int e^{-\mu r}\,dP(\mu),\qquad \kappa&gt;0,\\
+G_a&amp;=T_a+C,\qquad H_a=G_a-V,\qquad C&gt;Mc^2 .
+\end{aligned} \tag{1}
+\]</span></p>
+<p>The energy shift is fixed in physical units. Undo it in the final
+propagator by the scalar <span class="math inline">\(e^{zCt/a}\)</span>.
+Use <span class="math inline">\(z=i\)</span> in real time and <span
+class="math inline">\(z=1\)</span> in Euclidean time.</p>
+<p>Write <span class="math inline">\(t_a\)</span> for the form of <span
+class="math inline">\(G_a\)</span> and <span
+class="math inline">\(q_a\)</span> for the Friedrichs form of <span
+class="math inline">\(H_a\)</span> from the common smooth core <span
+class="math inline">\(\mathcal D=C_c^\infty(\mathbb
+R^3\setminus\{0\})\)</span>. We take <span class="math inline">\(a\ge
+a_0=\pi\kappa/(2Nc)\)</span>. By the <a
+href="screened-wave-action.html#the-point-source-stability-scale">point-source
+estimate</a>,</p>
+<p><span class="math display">\[
+(C-Mc^2)\|f\|^2\le q_a[f]\le t_a[f]
+\qquad(f\in H^{1/2}).
+\tag{2}
+\]</span></p>
+<p>The kinetic form domain is <span
+class="math inline">\(H^{1/2}\)</span>. Its elements belong to the
+completed energy space <span class="math inline">\(\mathcal
+Q_a=D(q_a)\)</span>. At the endpoint we never assume the reverse
+inclusion. In particular evaluating <span class="math inline">\(G_a
+u\)</span> and <span class="math inline">\(V u\)</span> separately on a
+general limiting state would beg the domain question.</p>
+<h3 id="a-failure-under-refinement">A failure under refinement</h3>
+<p>For a capped potential <span
+class="math inline">\(V_\epsilon=\min(V,\kappa/\epsilon)\)</span>
+consider</p>
+<p><span class="math display">\[
+B_{s,\epsilon}=e^{-sG_a/2}e^{sV_\epsilon}e^{-sG_a/2},
+\qquad s=\tau/a .
+\]</span></p>
+<p>Choose a normalized smooth compactly supported <span
+class="math inline">\(f\)</span> positive near zero. Then <span
+class="math inline">\(e^{-sG_a/2}f\)</span> tends uniformly to <span
+class="math inline">\(f\)</span> by Fourier domination. For small <span
+class="math inline">\(\epsilon\)</span>, <span
+class="math inline">\(V_\epsilon=\kappa/\epsilon\)</span> on <span
+class="math inline">\(r&lt;\epsilon/2\)</span>. Hence <span
+class="math inline">\(\langle f,B_{s,\epsilon} f\rangle\ge b\epsilon^3
+e^{s\kappa/\epsilon}\)</span> for some fixed <span
+class="math inline">\(b&gt;0\)</span>. Along <span
+class="math inline">\(\epsilon=\ell_0(s/s_0)^2\)</span> for fixed
+reference units <span class="math inline">\(\ell_0,s_0&gt;0\)</span>
+this diverges. Even the product at a fixed positive duration fails on
+equal grids. For <span class="math inline">\(s=t/(na)\)</span>, the
+spectral Jensen inequality bounds <span class="math inline">\(\langle
+f,B_{s,\epsilon}^n f\rangle\)</span> below by the <span
+class="math inline">\(n\)</span>th power of the one-cell expectation.
+This tests that particular exponential rule. It is consistent with
+convergence at a fixed bounded potential.</p>
+<h2 id="one-static-insertion">One static insertion</h2>
+<p>Suppress subscripts temporarily. Let <span
+class="math inline">\(G\)</span> have positive closed form <span
+class="math inline">\(t\)</span>, and let <span
+class="math inline">\(q\)</span> be a closed positive form with <span
+class="math inline">\(D(t)\subset D(q)\)</span>, <span
+class="math inline">\(q\le t\)</span> there and <span
+class="math inline">\(q\ge bI\)</span> for <span
+class="math inline">\(b&gt;0\)</span>. The inner product and forms are
+linear in the second entry. For the starting state <span
+class="math inline">\(u\in D(q)\)</span>, physical duration <span
+class="math inline">\(\tau&gt;0\)</span>, <span
+class="math inline">\(s=\tau/a\)</span> and <span
+class="math inline">\(1/2\le\theta\le1\)</span>, solve for <span
+class="math inline">\(d\in D(t)\)</span> by</p>
+<p><span class="math display">\[
+\langle v,d\rangle+zs\theta\,t(v,d)=-zs\,q(v,u)
+       \qquad(v\in D(t)),\qquad u&#39;=u+d .
+\tag{3}
+\]</span></p>
+<p>The right side is bounded in the form norm of <span
+class="math inline">\(t\)</span>. In that norm the left side has
+operator <span class="math inline">\(G^{-1}+zs\theta I\)</span>,
+invertible with inverse norm at most <span
+class="math inline">\(1/(s\theta)\)</span> for <span
+class="math inline">\(z=i,1\)</span>. This proves existence and
+uniqueness. For regular data the rule reads</p>
+<p><span class="math display">\[
+(I+zs\theta G)u&#39;=(I-zs(1-\theta)G+zsV)u .
+\tag{4}
+\]</span></p>
+<p>Here <span class="math inline">\(q=t-V\)</span> and <span
+class="math inline">\(V\)</span> is the attractive magnitude. Only a
+free resolvent is inverted. For rough data (3) defines the same update
+without imposing separate finite energies on <span
+class="math inline">\(u\)</span>.</p>
+<h3 id="real-time">Real time</h3>
+<p>Let <span class="math inline">\(J\)</span> be multiplication by <span
+class="math inline">\(i\)</span> and use real parts for the following
+quadratic expansions. Tests <span class="math inline">\(d,Jd\)</span>
+give <span class="math inline">\(\operatorname{Re}q(d,u)=-\theta
+t[d]\)</span> and <span
+class="math inline">\(s\operatorname{Re}q(Jd,u)=\|d\|^2\)</span>.
+Consequently</p>
+<p><span class="math display">\[
+\begin{aligned}
+q[u&#39;]+(2\theta-1)t[d]+(t-q)[d]&amp;=q[u],\\
+2\theta\|d\|^2+s\,q[u+\theta d-\theta Jd]
+      +2s\theta^2(t-q)[d]&amp;=s\,q[u].
+\end{aligned} \tag{5}
+\]</span></p>
+<p>These identities use <span class="math inline">\(t\)</span> only on
+increments. In particular <span class="math inline">\(2\theta\|d\|^2\le
+s q[u]\)</span>. The threshold <span class="math inline">\(1/2\)</span>
+is sharp. On a free eigenmode of energy <span
+class="math inline">\(E\)</span> the squared amplification is</p>
+<p><span class="math display">\[
+\frac{1+(1-\theta)^2s^2E^2}{1+\theta^2s^2E^2}.
+\]</span></p>
+<p>For a fixed <span class="math inline">\(0\le\theta&lt;1/2\)</span>
+and an unbounded free spectrum as in (1) the equal-step product norms at
+fixed duration are unbounded. For any fixed <span
+class="math inline">\(n\)</span> the essential supremum sees <span
+class="math inline">\(sE\)</span> arbitrarily large. The uniform
+boundedness principle precludes strong convergence for all initial
+energy vectors.</p>
+<h3 id="euclidean-time">Euclidean time</h3>
+<p>Testing (3) with <span class="math inline">\(d\)</span> for <span
+class="math inline">\(z=1\)</span> gives</p>
+<p><span class="math display">\[
+q[u&#39;]+2\|d\|^2/s+(2\theta-1)t[d]+(t-q)[d]=q[u].
+\tag{6}
+\]</span></p>
+<p>At <span class="math inline">\(\theta=1\)</span>, the update <span
+class="math inline">\((I+sG)^{-1}(I+sV)\)</span> also preserves
+nonnegativity for bounded <span class="math inline">\(V\ge0\)</span>.
+This follows from Gaussian subordination of the free semigroup and its
+Laplace integral for the resolvent. For the singular interaction the
+property passes to the limit on nonnegative kinetic-form data by the
+bounded-core approximation. At fixed <span
+class="math inline">\(s\)</span> the right sides converge in the dual
+kinetic norm by Cauchy–Schwarz for <span
+class="math inline">\(V-V_\epsilon\)</span> and dominated convergence.
+The positive heat limit does not give a path probability for real
+time.</p>
+<h3 id="what-can-be-tested-at-the-last-vertex">What can be tested at the
+last vertex</h3>
+<p>On a row of cells write <span
+class="math inline">\(s_j=\tau_j/a\)</span>, <span
+class="math inline">\(S=\sum s_j\)</span>, <span
+class="math inline">\(h=\max s_j\)</span>. For <span
+class="math inline">\(z=i\)</span> or <span
+class="math inline">\(1\)</span>, <span class="math inline">\(v\in
+D(G)\)</span> and <span class="math inline">\(q[u_0]\le
+E_0\)</span>,</p>
+<p><span class="math display">\[
+\left|\langle v,u_{\rm end}-u_0\rangle+
+       z\sum_j s_j q(v,u_{j-1})\right|
+\le S\|Gv\|\sqrt{h E_0/2}.
+\tag{7}
+\]</span></p>
+<p>Indeed (5) or (6) gives <span
+class="math inline">\(\theta_j^2\|d_j\|^2\le s_j E_0/2\)</span>. Sum (3)
+and use <span class="math inline">\(|t(v,d_j)|\le\|Gv\|\|d_j\|\)</span>.
+Every prefix or subinterval obeys the corresponding estimate. The real
+pairing with <span class="math inline">\(Jd\)</span> in the <a
+href="https://github.com/arivero/newtonlean/blob/dc8832e2c089e94c2641925752d3524f0cbc3434/research/action-arguments/261212gptcodexv1Arg014.md">Lean
+note</a> is one quadrature of this identity. A unit-frequency real-time
+mode with <span class="math inline">\(s=\theta=1\)</span> attains the
+bound. Crucially, a bound on <span class="math inline">\(Gu_j\)</span>
+was never used.</p>
+<h2
+id="simultaneous-removal-of-the-time-and-source-cutoffs">Simultaneous
+removal of the time and source cutoffs</h2>
+<p>Use any sequence of partitions of <span
+class="math inline">\([0,T]\)</span> with maximum physical duration
+tending to zero. On row <span class="math inline">\(n\)</span> take one
+<span class="math inline">\(a_n\ge a_0\)</span> with <span
+class="math inline">\(a_n\to a\ge a_0\)</span>, and one measurable <span
+class="math inline">\(0\le V_n\le V\)</span> with <span
+class="math inline">\(V_n\to V\)</span> almost everywhere. These include
+the uncut choice <span class="math inline">\(V_n=V\)</span>. The row
+operators and forms are <span
+class="math inline">\(G_n=T_{a_n}+C\)</span>, <span
+class="math inline">\(t_n\)</span> and <span
+class="math inline">\(q_n=t_n-V_n\)</span> on the smooth core, with
+Friedrichs completion for <span class="math inline">\(q_n\)</span>. The
+<span class="math inline">\(\theta_j\)</span> may vary arbitrarily in
+<span class="math inline">\([1/2,1]\)</span> within each row. Neither
+the data <span class="math inline">\(V_n,a_n\)</span> nor the energy
+zero are changed from one cell to the next on a row.</p>
+<p><strong>Theorem.</strong> Suppose <span
+class="math inline">\(u_{0,n}\to u_0\)</span> in <span
+class="math inline">\(L^2\)</span>, <span
+class="math inline">\(u_0\in\mathcal Q_a\)</span>, <span
+class="math inline">\(u_{0,n}\in D(q_n)\)</span> and <span
+class="math inline">\(q_n[u_{0,n}]\to q_a[u_0]\)</span>. For real or
+Euclidean time (3) gives</p>
+<p><span class="math display">\[
+\max_{j}\big\|u_{j,n}-e^{-zt_{j,n}H_a/a}u_0\big\|_{\mathcal Q_a}
+\longrightarrow0.
+\tag{8}
+\]</span></p>
+<p>Here <span class="math inline">\(\|u\|_{\mathcal
+Q_a}^2=q_a[u]\)</span> and <span class="math inline">\(t_{j,n}\)</span>
+in an exponent is elapsed physical time. Fixed kinetic-form inputs
+qualify. Every limiting finite-energy vector admits such preparations,
+even if it has infinite free energy. There is no relative rate condition
+between the mesh, <span class="math inline">\(a_n-a\)</span> and the
+core size. The side <span class="math inline">\(a_n\ge a_0\)</span> is
+part of the hypothesis.</p>
+<h3 id="comparing-the-energy-spaces">Comparing the energy spaces</h3>
+<p>Write <span class="math inline">\(q=q_a\)</span> and <span
+class="math inline">\(t=t_a\)</span>. On <span
+class="math inline">\(\mathcal D\)</span> put <span
+class="math inline">\(D_n=t_n-t\)</span> and <span
+class="math inline">\(B_n=V-V_n\)</span>. If <span
+class="math inline">\(a=a_0\)</span> then <span
+class="math inline">\(D_n\ge0\)</span>. If <span
+class="math inline">\(a&gt;a_0\)</span>, the bound <span
+class="math inline">\(q\ge(1-a_0/a)t\)</span> holds since <span
+class="math inline">\(V\le Na_0 c |D|\)</span> and <span
+class="math inline">\(G_a\ge Nac|D|\)</span>. The multiplier derivative
+in action is bounded by <span class="math inline">\(Nc|p|\)</span>, so
+<span class="math inline">\(|D_n[f]|\le(|a_n-a|/a)t[f]\)</span>. In
+either case</p>
+<p><span class="math display">\[
+q_n=q+D_n+B_n\ \ge\ (1-o(1))q .
+\tag{9}
+\]</span></p>
+<p>The inequality extends by completion and embeds <span
+class="math inline">\(D(q_n)\)</span> in <span
+class="math inline">\(\mathcal Q_a\)</span> for large <span
+class="math inline">\(n\)</span>. At the endpoint the two additional
+nonnegative forms are bounded above by <span
+class="math inline">\(q_n\)</span> and extend separately on this space
+by density. Above the endpoint the signed difference <span
+class="math inline">\(D_n\)</span> has relative form bound <span
+class="math inline">\(o(1)\)</span> against <span
+class="math inline">\(q\)</span>, and <span class="math inline">\(B_n\le
+q_n\)</span> for large <span class="math inline">\(n\)</span> since
+<span class="math inline">\(t_n\ge V\)</span>. Thus for every fixed
+<span class="math inline">\(v\in\mathcal D\)</span> and any <span
+class="math inline">\(q_n\)</span>-bounded vectors <span
+class="math inline">\(w_n\)</span>,</p>
+<p><span class="math display">\[
+q_n(v,w_n)-q(v,w_n)\longrightarrow0,
+\qquad \sup_n\|G_n v\|&lt;\infty .
+\tag{10}
+\]</span></p>
+<p>For the nonnegative differences use Cauchy–Schwarz and convergence on
+<span class="math inline">\(v\)</span>, and for a signed multiplier use
+its absolute value. These estimates are uniform on the bounded balls in
+question. Dominated convergence gives <span
+class="math inline">\(q_n[v]\to q[v]\)</span> for fixed <span
+class="math inline">\(v\in H^{1/2}\)</span>. To prepare an arbitrary
+limiting vector, approximate it by a sequence in <span
+class="math inline">\(\mathcal D\)</span> in the <span
+class="math inline">\(q\)</span> norm, passing to the next approximant
+only once its row energy is close to its limiting energy.</p>
+<h3 id="identifying-the-evolution">Identifying the evolution</h3>
+<p>Linearly interpolate the computed vertices. By (5), (6) and (9) the
+curves are bounded in <span class="math inline">\(\mathcal Q_a\)</span>.
+On <span class="math inline">\(\mathcal D\)</span> the scalar pairings
+with the curves have uniformly bounded slopes by (3), (10) and the jump
+bounds. A diagonal subsequence on a countable dense set gives uniform
+convergence of scalar pairings on <span
+class="math inline">\([0,T]\)</span>, first for those tests and then for
+all <span class="math inline">\(L^2\)</span> tests. These tests are
+dense in the energy dual, since the embedding <span
+class="math inline">\(\mathcal Q_a\hookrightarrow L^2\)</span> is
+continuous and injective. Hence this is uniform weak convergence in
+<span class="math inline">\(\mathcal Q_a\)</span> to a weakly continuous
+<span class="math inline">\(u\)</span>. The left and right step
+functions have the same limit, since their <span
+class="math inline">\(L^2\)</span> jumps tend uniformly to zero.</p>
+<p>Now (7) and (10) give, with physical time denoted by <span
+class="math inline">\(b\)</span>,</p>
+<p><span class="math display">\[
+\langle v,u(b)-u_0\rangle=
+-\frac z a\int_0^b q(v,u(s))\,ds .
+\tag{11}
+\]</span></p>
+<p>This holds first on <span class="math inline">\(\mathcal D\)</span>,
+then for all <span class="math inline">\(v\in\mathcal Q_a\)</span> by
+form density. On every bounded spectral subspace of <span
+class="math inline">\(H_a\)</span> this is a bounded linear evolution
+equation: test with its projected vectors, which belong to the operator
+domain. Uniqueness there and exhaustion identify <span
+class="math inline">\(u(b)=e^{-zbH_a/a}u_0\)</span>. No assertion that
+<span class="math inline">\(\mathcal D\)</span> is an operator core at
+critical coupling is needed. Every convergent subsequence has this
+limit.</p>
+<h3 id="recovering-the-strong-norm">Recovering the strong norm</h3>
+<p>Take any times at row vertices tending to <span
+class="math inline">\(b\)</span>. For <span
+class="math inline">\(z=i\)</span> the exact solution conserves <span
+class="math inline">\(q\)</span>. The upper bound from (5), (9) and the
+initial energy therefore matches the weak lower bound at <span
+class="math inline">\(b\)</span>. Equality of the limiting norms gives
+strong convergence.</p>
+<p>For <span class="math inline">\(z=1\)</span> the linear interpolants
+<span class="math inline">\(U_n\)</span> also satisfy, at each vertex
+<span class="math inline">\(b_n\)</span>,</p>
+<p><span class="math display">\[
+q_n[U_n(b_n)]+2a_n\int_0^{b_n}\|\dot U_n\|^2
+       \le q_n[u_{0,n}] .
+\]</span></p>
+<p>This follows by summing (6). The derivatives have weak limits in
+<span class="math inline">\(L^2([0,T],L^2)\)</span>, identified with
+<span class="math inline">\(\dot u\)</span> by the scalar pairings.
+Apply lower semicontinuity up to any time strictly smaller than <span
+class="math inline">\(b\)</span> and then increase to <span
+class="math inline">\(b\)</span>. The exact heat solution satisfies</p>
+<p><span class="math display">\[
+q[u(b)]+2a\int_0^b\|\dot u\|^2=q[u_0]
+\]</span></p>
+<p>by integration on each spectral value. Thus the same norm argument
+applies, including at the initial endpoint. The exact solution is
+strongly continuous in <span class="math inline">\(\mathcal
+Q_a\)</span>. Sequential compactness of the time interval proves (8) and
+the analogous uniform conclusion for linear interpolation. <span
+class="math inline">\(\square\)</span></p>
+<p>The control also allows any finite number of fixed bounded insertions
+that are continuous in the relevant energy spaces and preserve the
+preparation condition. For example between two intervals in the uncut
+fixed-action problem insert a smooth compact multiplier away from the
+origin. On that annulus local kinetic control follows from (7) of the <a
+href="screened-wave-action.html#a-null-sequence-at-both-ends-of-scale">binding
+note</a>. In particular, the positive kernel controls the local <span
+class="math inline">\(H^{1/2}\)</span> differences, with the separated
+part bounded by the local mass and the kinetic kernel tail. Equivalently
+a smooth two-function localization of the subordinated form has bounded
+error, because <span
+class="math inline">\(\int\min(1,|z|^2)J_0(z)\,dz&lt;\infty\)</span>.
+The attraction commutes with the cutoffs and is bounded on the retained
+annulus.</p>
+<h3 id="an-all-state-range">An all-state range</h3>
+<p>At <span class="math inline">\(\theta=1\)</span> the result extends
+by density to strong <span class="math inline">\(L^2\)</span>
+convergence for <strong>all</strong> fixed <span
+class="math inline">\(L^2\)</span> inputs, provided <span
+class="math inline">\(a_n\ge2\kappa/(Nc)\)</span>. The ordinary
+three-dimensional Hardy inequality gives</p>
+<p><span class="math display">\[
+\|V_n f\|\le2\kappa\||D|f\|\le\|G_n f\|,\qquad f\in H^1 .
+\]</span></p>
+<p>For real time, <span
+class="math inline">\(\|(I-isV_n)f\|^2=\|f\|^2+s^2\|V_n f\|^2
+\le\|(I-isG_n)f\|^2\)</span>. The same comparison for <span
+class="math inline">\(I+sV_n\)</span> follows using <span
+class="math inline">\(V_n\le G_n\)</span> as forms for the linear terms.
+Apply the bound to the adjoint of (4) to get <span
+class="math inline">\(L^2\)</span> contraction. Density then gives the
+stated extension. The constant in this one-step real-time contraction
+test is sharp for the point interaction by concentrating near-sharp
+Hardy trials at the origin. For that necessity, cancel the identity
+terms in the adjoint test, rescale on <span
+class="math inline">\(\mathcal D\)</span> and use <span
+class="math inline">\(rV(r)\to\kappa\)</span> and the leading multiplier
+<span class="math inline">\(Nac|p|\)</span>. Throughout <span
+class="math inline">\(a_0\le a&lt;2\kappa/(Nc)\)</span> the combined
+energy conclusion (8) remains valid. Failure of the one-step norm test
+alone proves no failure of <span class="math inline">\(L^2\)</span>
+product convergence.</p>
+<h2 id="what-changes-under-a-zoom">What changes under a zoom?</h2>
+<p>Let <span class="math inline">\((U_\lambda
+f)(x)=\lambda^{-3/2}f(x/\lambda)\)</span>, <span
+class="math inline">\(\lambda&gt;0\)</span>. In the following change of
+chart the coordinates on the right use <span
+class="math inline">\(r&#39;=r/\lambda\)</span>. Direct conjugation
+yields</p>
+<p><span class="math display">\[
+U_\lambda^{-1}H(a,m,P,\kappa,C)U_\lambda
+   =\lambda^{-1}H(a,\lambda m,P_\lambda,\kappa,\lambda C),
+\quad P_\lambda=\operatorname{Law}(\lambda\mu),\quad\mu\sim P .
+\tag{12}
+\]</span></p>
+<p>A capped core becomes <span
+class="math inline">\(\epsilon/\lambda\)</span>. The same identity holds
+for <span class="math inline">\(G\)</span>. Thus (3) in the new chart
+has durations <span class="math inline">\(\tau/\lambda\)</span> and the
+same <span class="math inline">\(a\)</span>, <span
+class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(\theta\)</span>. In particular the critical law
+<span class="math inline">\(P_*\)</span> of the binding calculation maps
+to precisely the law for the new masses. This zoom is the degree-one
+relativistic scaling. It differs from the degree-two scaling of a free
+Schrödinger kinetic energy. It changes parameters as specified in
+(12).</p>
+<p>For cell maps <span class="math inline">\(Q_j\)</span> in one
+physical frame, compute each in its own chart by <span
+class="math inline">\(\widetilde Q_j=U_j^{-1}Q_j U_j\)</span>. The
+intermediate argument is transferred by <span
+class="math inline">\(U_{j+1}^{-1}U_j\)</span>. Hence exactly at finite
+mesh</p>
+<p><span class="math display">\[
+U_n\widetilde Q_n (U_n^{-1}U_{n-1})\widetilde Q_{n-1}
+\cdots (U_2^{-1}U_1)\widetilde Q_1 U_1^{-1}=Q_n\cdots Q_1.
+\]</span></p>
+<p>These chart changes may be arbitrary. The estimated mesh is measured
+after returning to common physical units. Fixed-chart composition and
+addition of physical durations are compatible in the limit. No semigroup
+identity for a finite raw step was assumed.</p>
+<h2 id="a-finite-resolution-test-for-the-static-premise">A finite
+resolution test for the static premise</h2>
+<p>Use the unshifted <span class="math inline">\(T_a\)</span> here and
+put <span class="math inline">\(A_s=(I+sT_a)^{-1/2}\)</span>. For <span
+class="math inline">\(z=1,\theta=1\)</span>, the symmetrically
+represented single step is</p>
+<p><span class="math display">\[
+P_s=A_s(I+sV)A_s,\qquad
+I-P_s=s A_s(T_a-V)A_s .
+\]</span></p>
+<p>Both equalities are form identities defining bounded operators. The
+range of <span class="math inline">\(A_s\)</span> is <span
+class="math inline">\(H^{1/2}\)</span>. Thus <span
+class="math inline">\(P_s\le I\)</span> for one <span
+class="math inline">\(s&gt;0\)</span> exactly when the unshifted form is
+nonnegative, and then for every <span
+class="math inline">\(s&gt;0\)</span>. The same equivalence holds with
+<span class="math inline">\(V+\lambda W\)</span>. At the <a
+href="screened-wave-action.html#a-critical-attraction-with-a-positive-exchange-spectrum">critical
+positive exchange law</a> this makes the marginal binding condition
+independent of time resolution without identifying the energy and
+Hilbert norms. This symmetric representation at one step does not
+authorize discarding changes of representation between unequal
+steps.</p>
+<h3 id="one-matrix-element-detects-collapse">One matrix element detects
+collapse</h3>
+<p>A stronger test is available using the actual ordered products,
+without an energy norm bound on all states. Take <span
+class="math inline">\(\theta=z=1\)</span>, <span
+class="math inline">\(V_n=\min(V,\kappa/\epsilon_n)\)</span> with <span
+class="math inline">\(\epsilon_n\downarrow0\)</span>, and choose any one
+fixed smooth compactly supported <span
+class="math inline">\(f\ge0\)</span> strictly positive near zero. For
+this test use a fixed <strong>inverse energy</strong> <span
+class="math inline">\(B&gt;0\)</span>. Take arbitrary positive <span
+class="math inline">\(s_j\)</span> summing to <span
+class="math inline">\(B\)</span> with <span class="math inline">\(\max
+s_j\to0\)</span>. The corresponding physical duration is <span
+class="math inline">\(a_n B\)</span>. Let <span
+class="math inline">\(U_n\)</span> be the row product of (4), with the
+same <span class="math inline">\(C\)</span> as in (1).</p>
+<p><strong>Proposition.</strong> If <span class="math inline">\(\langle
+f,U_n f\rangle\)</span> stays bounded for a sequence <span
+class="math inline">\(a_n&gt;0\)</span>, then <span
+class="math inline">\(\liminf a_n\ge a_0\)</span>. For a fixed <span
+class="math inline">\(a&gt;0\)</span> boundedness holds exactly for
+<span class="math inline">\(a\ge a_0\)</span>. Sequences approaching the
+critical value from below require a finer test.</p>
+<p><em>Proof.</em> Suppose along a subsequence <span
+class="math inline">\(a_n\to b&lt;a_0\)</span>, allowing <span
+class="math inline">\(b=0\)</span>. Choose a normalized nonnegative
+smooth trial <span class="math inline">\(\phi\)</span> on a compact
+annulus with</p>
+<p><span class="math display">\[
+Nbc\langle\phi,|D|\phi\rangle
+-\kappa\int|\phi|^2/r&lt;0.
+\]</span></p>
+<p>Sharpness supplies the trial. Taking absolute values lowers the
+massless difference form, and positive smooth approximation in the
+annulus preserves strictness. Set <span
+class="math inline">\(\phi_R(x)=R^{-3/2}\phi(x/R)\)</span>. Choose a
+smooth nonnegative cutoff of <span class="math inline">\(V\)</span>
+supported away from zero, <span class="math inline">\(W_R\le V\)</span>,
+agreeing with <span class="math inline">\(V\)</span> on the support of
+<span class="math inline">\(\phi_R\)</span>. For each fixed <span
+class="math inline">\(R\)</span>, eventually <span
+class="math inline">\(V_n\ge W_R\)</span>. Every free resolvent
+preserves order on nonnegative functions. Therefore the ordered product
+with <span class="math inline">\(W_R\)</span> gives a lower bound on
+<span class="math inline">\(U_n f\)</span> pointwise.</p>
+<p>That bounded-potential product converges strongly to <span
+class="math inline">\(e^{-B(G_b-W_R)}\)</span>, taking <span
+class="math inline">\(G_0=C\)</span>. To verify it, each step has norm
+at most <span class="math inline">\(1+s\|W_R\|_\infty\)</span>, and its
+difference quotient is <span
+class="math inline">\((I+sG_n)^{-1}(W_R-G_n)\)</span> on <span
+class="math inline">\(H^1\)</span>. As <span
+class="math inline">\(n\)</span> increases and the mesh vanishes this
+tends to <span class="math inline">\(W_R-G_b\)</span> uniformly on
+compact subsets of <span class="math inline">\(H^1\)</span> by Fourier
+domination. The exact orbit of <span class="math inline">\(f\)</span> is
+compact there by graph-norm continuity for <span
+class="math inline">\(b&gt;0\)</span>. At zero use the explicit smooth
+multiplication orbit. Telescoping against that orbit gives the
+assertion.</p>
+<p>For all sufficiently small <span class="math inline">\(R\)</span>,
+the trial energy at <span class="math inline">\(b\)</span> is at most
+<span class="math inline">\(-d/R\)</span> with <span
+class="math inline">\(d&gt;0\)</span> fixed by the strict inequality
+above. Moreover <span class="math inline">\(f\ge c_1
+R^{3/2}\phi_R\)</span> for a fixed <span
+class="math inline">\(c_1&gt;0\)</span>. Positivity of the
+bounded-potential semigroup and spectral Jensen now give</p>
+<p><span class="math display">\[
+\liminf_n\langle f,U_n f\rangle
+\ge c_1^2 R^3
+\langle\phi_R,e^{-B(G_b-W_R)}\phi_R\rangle
+\ge c_1^2 R^3 e^{Bd/R}.
+\]</span></p>
+<p>After the row limit send <span class="math inline">\(R\)</span> to
+zero. This contradicts boundedness. At fixed <span
+class="math inline">\(a\ge a_0\)</span>, (8) gives the finite limit at
+duration <span class="math inline">\(aB\)</span>. The same conclusion
+holds if <span class="math inline">\(a_n\to a\)</span> from within the
+stable range, by applying the proof with inverse-energy time as
+parameter. <span class="math inline">\(\square\)</span></p>
+<p>The test uses unnormalized propagation and the fixed energy zero. An
+independent normalization of every row could conceal growth. Positivity
+at the centre matters when the action tends to zero. This result
+supplies a sufficient physical condition to exclude that limit in the
+stated class.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The missing principle is what would compel a positive phase action on
+classically refinable motions. This provides support by constructing the
+real-time limit for a singular screened attraction at the lower end of
+the stability interval. It also distinguishes a genuine loss of
+stability under core removal from failure of an exponential
+discretization. One fixed Euclidean matrix element already excludes zero
+action. The positive-energy law, point-source class and unnormalized
+response are independent premises. The convergence theorem has <span
+class="math inline">\(a\)</span> bounded away from zero. There is no
+joint semiclassical convergence claim, no derivation of the real-time
+path measure as a positive probability and no result on the quartic
+branch weights in the <a
+href="rivero-1998-conjecture-central-forces.html">earlier
+conjecture</a>.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

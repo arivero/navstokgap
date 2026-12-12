@@ -38,8 +38,11 @@ A [screened attraction](../notes/screened-orbit-action.md) gives an exact
 orbital action interval. For the [spinless wave generator](../notes/screened-wave-action.md)
 stability under source shrinkage and marginal binding on a fixed annulus
 can select a unique phase action. A common positive scalar field allows
-unequal masses in the displayed odd-state construction. What independently
-requires the wave law, the spin sector and marginal binding remains open.
+unequal masses in the displayed odd-state construction. [Real-time slices](../notes/screened-time-slices.md)
+converge in energy on arbitrary grids up to critical attraction. One
+bounded unnormalized Euclidean response excludes zero action. What
+independently requires the wave law, the spin sector and marginal
+binding remains open.
 
 At sharp $J>0$, stationarity and the work identity force every
 Newtonian ensemble in Proposition X's linear force to lose $k_B\log 2$
