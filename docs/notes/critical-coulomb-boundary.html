@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A shrinking Coulomb core and the planar contact interaction</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>A shrinking Coulomb core and the planar contact interaction</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/critical-coulomb-boundary.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/critical-coulomb-boundary.pdf">PDF</a></p><p>A finite level can survive removal of a three-dimensional Coulomb
+core in a spinless relativistic Hamiltonian. We prove convergence of the
+state and of the resolvent in operator norm. In the massless unscreened
+case the <strong>whole radial family</strong> obtained this way is
+unitarily equivalent to the two-dimensional radial point interaction,
+with the energy of the surviving pole as parameter. One unitary works
+for every choice of that energy. In particular two normalized bound
+states at energies <span class="math inline">\(-b\)</span> and <span
+class="math inline">\(-d\)</span> have overlap</p>
+<p><span class="math display">\[
+\frac{\sqrt{bd}\log(b/d)}{b-d}.
+\]</span></p>
+<p>Lengths dilate differently in the two spatial models. Energies and
+spectral weights are the quantities identified by the equivalence. The
+comparison supplies a test of what the finite reference scale in a
+refinement can carry. It does not derive the wave law or a universal
+value of Planck’s constant.</p>
+<h2 id="the-family-and-its-limit">The family and its limit</h2>
+<p>Take the massless case of the <a
+href="screened-core-scaling.html">logarithmic core estimate</a>, with
+<span class="math inline">\(D=-i\nabla\)</span>, <span
+class="math inline">\(r=|x|\)</span>, positive strength <span
+class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(h=\pi/2\)</span> the strip width. On <span
+class="math inline">\(L^2(\mathbb R^3)\)</span> consider</p>
+<p><span class="math display">\[
+\begin{aligned}
+K_n&amp;=\kappa\gamma_n |D|-V_n,\qquad
+\gamma_n=h(1-\delta_n),\qquad 0&lt;\delta_n\le1/16,\\
+0&amp;\le V_n(r)\le\kappa\min(r^{-1},A/\epsilon_n),\qquad
+V_n(r)=\kappa/r\quad (r\ge B\epsilon_n).
+\end{aligned} \tag{1}
+\]</span></p>
+<p>The radii <span class="math inline">\(\epsilon_n\)</span> tend to
+zero. The radial core shapes need not agree. Constants <span
+class="math inline">\(A,B\ge1\)</span> are uniform. In physical units
+<span class="math inline">\(\gamma_n=Na_n c/\kappa\)</span> with <span
+class="math inline">\(N\)</span> kinetic terms and reduced phase action
+<span class="math inline">\(a_n\)</span>. Use the physical zero at
+infinite separation and write <span
+class="math inline">\(-b_n=\inf\sigma(K_n)\)</span>. Let <span
+class="math inline">\(K_F\)</span> be the nonnegative Friedrichs
+realization of <span class="math inline">\(K=\kappa(h|D|-1/r)\)</span>
+on the punctured smooth core <span class="math inline">\(\mathcal
+D\)</span>.</p>
+<p><strong>Theorem 1.</strong> Suppose <span class="math inline">\(\sup
+b_n&lt;\infty\)</span>.</p>
+<ol type="1">
+<li>If <span class="math inline">\(b_n\to0\)</span>, then <span
+class="math inline">\(K_n\to K_F\)</span> in norm resolvent.</li>
+<li>If <span class="math inline">\(b_n\to b&gt;0\)</span>, then <span
+class="math inline">\(K_n\to K_b\)</span> in norm resolvent, for one
+self-adjoint extension of <span class="math inline">\(K\)</span>
+determined by <span class="math inline">\(b\)</span> alone. It has a
+simple eigenvalue <span class="math inline">\(-b\)</span>, no other
+negative spectrum and the same nonradial part as <span
+class="math inline">\(K_F\)</span>. The ground projections converge in
+norm. Every <span class="math inline">\(b&gt;0\)</span> is
+attainable.</li>
+<li>For <span class="math inline">\(\lambda&gt;b\)</span>, writing <span
+class="math inline">\(R_F(\lambda)=(K_F+\lambda)^{-1}\)</span>,</li>
+</ol>
+<p><span class="math display">\[
+(K_b+\lambda)^{-1}=R_F(\lambda)+
+       \frac{|\varphi_\lambda\rangle\langle\varphi_\lambda|}
+            {\log(\lambda/b)},\qquad
+\langle\varphi_b,\varphi_d\rangle
+      =\frac{\log(b/d)}{b-d}.
+\tag{2}
+\]</span></p>
+<p>The diagonal value is <span class="math inline">\(1/b\)</span>. The
+vectors are radial and solve the punctured equation at the corresponding
+negative energy. The conclusions concern all limits of (1) with a
+uniform lower bound, by passage to subsequences of the real numbers
+<span class="math inline">\(b_n\)</span>.</p>
+<p>The choice of extension is a real issue. For the normalized spinless
+expression <span class="math inline">\(|D|-\alpha/r\)</span>, the
+essential self-adjointness threshold is <span
+class="math inline">\(1/2\)</span>, below the sharp stability value
+<span class="math inline">\(2/\pi\)</span>. See <a
+href="https://arxiv.org/pdf/1403.4438v2#page=3">Fall and Felli</a>
+(passage, introduction and Corollary 1.3). The <a
+href="https://doi.org/10.1063/1.532106">1997 study by Le Yaouanc, Oliver
+and Raynal</a> (abstract only) also studies extensions near critical
+coupling. We prove the cutoff limit here without assuming a
+classification of all extensions or claiming priority for the extension
+mechanism.</p>
+<h2 id="why-the-eigenvector-cannot-disappear">Why the eigenvector cannot
+disappear</h2>
+<p>We detail the compactness argument. The near-critical variational
+estimate by itself would allow a normalized state to concentrate at the
+vanishing core.</p>
+<h3 id="the-interval-on-the-logarithmic-scale">The interval on the
+logarithmic scale</h3>
+<p>Fix <span class="math inline">\(R&gt;0\)</span> and use the
+notation</p>
+<p><span class="math display">\[
+L_n=\log(R/\epsilon_n),\qquad
+\gamma_n k_n\coth(h k_n)=1,\qquad \ell_n=\pi/k_n .
+\]</span></p>
+<p>Equation (4) of the <a href="screened-core-scaling.html">core
+estimate</a> gives</p>
+<p><span class="math display">\[
+\frac{\kappa}{32 B e^2 R}e^{L_n-\ell_n}
+\le b_n\le\frac{A e^4\kappa}{R}e^{L_n-\ell_n}.
+\tag{3}
+\]</span></p>
+<p>Hence <span class="math inline">\(L_n-\ell_n\)</span> is bounded
+above, <span class="math inline">\(k_n\to0\)</span> and <span
+class="math inline">\(\gamma_n\to h\)</span>. The second level is at
+least <span class="math inline">\(-A e^4\kappa
+e^{L_n-2\ell_n}/R\)</span>, which tends to zero. Every fixed negative
+bottom <span class="math inline">\(-b\)</span> can be obtained by
+varying the action as in the <a
+href="screened-core-scaling.html#a-tunable-survivor-at-the-borderline">energy
+tuning argument</a>.</p>
+<p><strong>Compactness claim.</strong> Let <span
+class="math inline">\(\|\psi_n\|\)</span> and <span
+class="math inline">\(\langle\psi_n,K_n\psi_n\rangle\)</span> be bounded
+above. In this claim energy denotes the form value. The states are
+precompact in <span class="math inline">\(L^2\)</span> on every fixed
+ball. The following description also holds for subsequential weak limits
+of the radial parts.</p>
+<p>The nonradial part is uniformly bounded in <span
+class="math inline">\(H^{1/2}\)</span> by <span
+class="math inline">\(1/r\le(2/3)|D|\)</span> in that sector. The radial
+part has uniformly bounded energy because the nonradial form is
+nonnegative. Its lower bound follows from (3). We now work radially. Use
+the minimizing harmonic extension in (5) of the core estimate, on the
+strip <span class="math inline">\(-\infty&lt;s&lt;\infty\)</span>, <span
+class="math inline">\(0&lt;y&lt;h\)</span>. Thus <span
+class="math inline">\(w_n(s,h)=0\)</span> and, on the lower edge,</p>
+<p><span class="math display">\[
+r=Re^s,\quad g_n(s)=r\psi_n(r)=w_n(s,0),\quad
+\|\psi_n\|^2=4\pi\int r|g_n|^2ds.
+\]</span></p>
+<p>Put <span class="math inline">\(D_n(s)=rV_n(r)/\kappa\)</span>. The
+massless energy divided by <span
+class="math inline">\(4\pi\kappa\)</span> is</p>
+<p><span class="math display">\[
+\gamma_n\int\|\partial_s w_n\|^2 ds+
+\int\left(\gamma_n\|\partial_y w_n\|^2-D_n|g_n|^2\right)ds .
+\tag{4}
+\]</span></p>
+<p>Strip norms in the integrands are in <span
+class="math inline">\(L^2(0,h)\)</span>. Let <span
+class="math inline">\(e_n\)</span> be the positive unit vector
+proportional to <span class="math inline">\(\sinh(k_n(h-y))\)</span>.
+Write <span class="math inline">\(w_n=z_n e_n+Y_n\)</span>, with <span
+class="math inline">\(Y_n\perp e_n\)</span> at each <span
+class="math inline">\(s\)</span>. The transverse form with <span
+class="math inline">\(D_n\)</span> replaced by one equals <span
+class="math inline">\(-\gamma_n k_n^2|z_n|^2\)</span> plus a term
+bounded below by <span
+class="math inline">\(c_0\|\partial_yY_n\|^2\)</span> for all large
+<span class="math inline">\(n\)</span>, <span
+class="math inline">\(c_0&gt;0\)</span>.</p>
+<p>To check uniformity, the limiting form is nonnegative by <span
+class="math inline">\(|u(0)|^2\le h\|u&#39;\|^2\)</span>. Equality
+requires a multiple of <span
+class="math inline">\(e(y)=\sqrt{3/h}(1-y/h)\)</span>, the limit of
+<span class="math inline">\(e_n\)</span>. If the bound failed, choose
+perpendicular vectors with unit derivative norm and transverse form
+tending to zero. Uniform compactness in one dimension and weak lower
+semicontinuity would give a nonzero equality vector perpendicular to
+<span class="math inline">\(e\)</span>, a contradiction.</p>
+<h3 id="controlling-the-long-interior">Controlling the long
+interior</h3>
+<p>Let <span class="math inline">\(l_n=-L_n-\log(2A)\)</span>. On <span
+class="math inline">\(s&lt;l_n\)</span> we have <span
+class="math inline">\(D_n\le1/2\)</span>. As in the lower bound of the
+core estimate, half of this exterior energy pays at least <span
+class="math inline">\(\gamma_n|z_n(l_n)|^2/4\)</span>. The other half
+controls a fixed positive multiple of the entire exterior <span
+class="math inline">\(H^1\)</span> norm squared. Choose a fixed negative
+<span class="math inline">\(s_0\)</span> so far to the left that</p>
+<p><span class="math display">\[
+J_n=s_0-l_n+4,\qquad d_n=\ell_n-J_n&gt;4
+\]</span></p>
+<p>for all large <span class="math inline">\(n\)</span>. Eventually
+<span class="math inline">\(J_n&gt;0\)</span>. Extend <span
+class="math inline">\(z_n\)</span> linearly to zero at <span
+class="math inline">\(l_n-4\)</span>. The boundary allowance pays for
+this extension. The interior contribution including that allowance is
+bounded below by a positive multiple of <span
+class="math inline">\(\|Y_n\|_{H^1((l_n,s_0)\times(0,h))}^2\)</span>
+plus</p>
+<p><span class="math display">\[
+\gamma_n\int_{l_n-4}^{s_0} (|z_n&#39;|^2-k_n^2|z_n|^2)\,ds .
+\]</span></p>
+<p>The displayed integral without its prefactor splits exactly as</p>
+<p><span class="math display">\[
+k_n\cot(k_nJ_n)|z_n(s_0)|^2+
+\int_{l_n-4}^{s_0}(|v_n&#39;|^2-k_n^2|v_n|^2)\,ds ,
+\tag{5}
+\]</span></p>
+<p>where <span class="math inline">\(v_n\)</span> is obtained by
+subtracting <span
+class="math inline">\(z_n(s_0)\sin(k_n(s-l_n+4))/\sin(k_nJ_n)\)</span>.
+The remainder vanishes at both ends. Its form <span
+class="math inline">\(\mathcal E_n\)</span> is nonnegative by <span
+class="math inline">\(J_n&lt;\ell_n\)</span>. The boundary coefficient
+is at least <span class="math inline">\(-1/d_n\)</span> by <span
+class="math inline">\(\cot x\le 1/x\)</span> on <span
+class="math inline">\((0,\pi)\)</span>. On <span
+class="math inline">\(s\ge s_0\)</span> the negative trace integral is
+bounded by the physical norm times <span
+class="math inline">\(e^{-s_0}/(4\pi R)\)</span>. Also</p>
+<p><span class="math display">\[
+|z_n(s_0)|^2\le \|w_n(s_0,\cdot)\|^2
+\le\int_{s_0}^\infty
+        (\|\partial_s w_n\|^2+\|\partial_y w_n\|^2)\,ds .
+\]</span></p>
+<p>The last step uses integration in <span
+class="math inline">\(s\)</span> and vertical Poincaré with constant
+one. The possible negative boundary term in (5) is therefore absorbed.
+This bounds the outer <span class="math inline">\(H^1\)</span> norm, the
+inner half-line norm, the perpendicular norm and <span
+class="math inline">\(\mathcal E_n\)</span> uniformly. For any smaller
+fixed <span class="math inline">\(s_0\)</span> the argument applies
+again.</p>
+<p>For <span class="math inline">\(0\le t\le J_n\)</span>, the diagonal
+Green function of <span
+class="math inline">\(-\partial_s^2-k_n^2\)</span> on the Dirichlet
+interval gives</p>
+<p><span class="math display">\[
+|v_n(s_0-t)|^2\le\mathcal E_n
+   \frac{\sin(k_nt)\sin(k_n(J_n-t))}{k_n\sin(k_nJ_n)}
+\le \mathcal E_n(t+t^2/d_n).
+\tag{6}
+\]</span></p>
+<p>Indeed the two sine solutions joined continuously with unit downward
+derivative jump represent evaluation in this positive form, so
+Cauchy–Schwarz gives the first inequality. The second uses <span
+class="math inline">\(0\le\sin(k_n(J_n-t))/\sin(k_nJ_n)\le1+t/d_n\)</span>.
+The subtracted sine has the same linear bound times <span
+class="math inline">\(|z_n(s_0)|\)</span>. Consequently <span
+class="math inline">\(|z_n(s_0-t)|\le C(1+t)\)</span> on the strip
+interior.</p>
+<p>This bound, the <span class="math inline">\(H^1\)</span> trace
+estimate on <span class="math inline">\(Y_n\)</span> and the inner
+half-line estimate imply</p>
+<p><span class="math display">\[
+\int_{s&lt;s_0-T} r|g_n|^2\,ds\le C_{s_0}(1+T)^2 e^{-T}
+\qquad(T&gt;0).
+\tag{7}
+\]</span></p>
+<p>On every compact strip segment local <span
+class="math inline">\(H^1\)</span> boundedness gives compact <span
+class="math inline">\(L^2\)</span> traces. Together these prove the
+compactness claim. For a limiting extension <span
+class="math inline">\(w=ze+Y\)</span> we obtain <span
+class="math inline">\(Y\in H^1\)</span> on the left half-strip and <span
+class="math inline">\(w\in H^1\)</span> on every right half-strip.
+Bounds on <span class="math inline">\(Y\)</span> follow by exhaustion
+from the uniform perpendicular estimate and <span
+class="math inline">\(e_n\to e\)</span> in <span
+class="math inline">\(H^1(0,h)\)</span>.</p>
+<h2 id="the-logarithmic-coefficient-and-the-surviving-state">The
+logarithmic coefficient and the surviving state</h2>
+<p>Consider bounded-energy radial sequences solving <span
+class="math inline">\((K_n+\lambda_n)\psi_n=f_n\)</span> with <span
+class="math inline">\(\lambda_n\to\lambda&gt;0\)</span> and <span
+class="math inline">\(f_n\)</span> bounded in <span
+class="math inline">\(L^2\)</span>, converging weakly to <span
+class="math inline">\(f\)</span>. This includes normalized ground states
+with <span class="math inline">\(\lambda_n=b_n\to b&gt;0\)</span>. On a
+subsequence take the limits above and write <span
+class="math inline">\(F(s)=r f(r)\)</span>. Testing the extension
+variational equation on smooth strip functions <span
+class="math inline">\(X\)</span> compact in <span
+class="math inline">\(s\)</span>, vanishing at <span
+class="math inline">\(y=h\)</span> and with bottom trace <span
+class="math inline">\(x_0\)</span>, gives in the limit</p>
+<p><span class="math display">\[
+h\iint \nabla\overline X\cdot\nabla w-\int\overline{x_0}g
++\frac{\lambda}{\kappa}\int r\overline{x_0}g
+=\frac1\kappa\int r\overline{x_0}F .
+\tag{8}
+\]</span></p>
+<p>The harmonic lift makes the equation valid for any such extension of
+the test trace. On the fixed support we eventually have <span
+class="math inline">\(D_n=1\)</span>. Local weak convergence of
+derivatives and compact trace convergence justify (8). We use <span
+class="math inline">\(\langle u,v\rangle=\int\bar u v\)</span>.</p>
+<p>Projection onto <span class="math inline">\(e\)</span> cancels the
+limiting transverse form, leaving</p>
+<p><span class="math display">\[
+-h z&#39;&#39;=\frac{e(0)}{\kappa} r(F-\lambda g).
+\]</span></p>
+<p>On a left half-line the right side is integrable with every
+polynomial weight by Cauchy–Schwarz in <span
+class="math inline">\(r\,ds\)</span>. Its integral over <span
+class="math inline">\((-\infty,s)\)</span> is <span
+class="math inline">\(O(e^{s/2})\)</span>. Consequently</p>
+<p><span class="math display">\[
+z(s)=\alpha+\beta s+O(e^{s/2}),\qquad
+z&#39;(s)=\beta+O(e^{s/2})\qquad(s\to-\infty).
+\tag{9}
+\]</span></p>
+<p>The trace of <span class="math inline">\(Y\)</span> need only be
+square integrable there. In particular the slope of <span
+class="math inline">\(z\)</span> is fixed by the physical trace <span
+class="math inline">\(g\)</span>, since a nonzero affine difference
+could not be canceled by two square-integrable remainders.</p>
+<h3 id="zero-slope-means-finite-friedrichs-energy">Zero slope means
+finite Friedrichs energy</h3>
+<p>If <span class="math inline">\(\beta=0\)</span>, the limiting
+extension has finite nonnegative critical energy</p>
+<p><span class="math display">\[
+h\int\|\partial_s w\|^2 ds+
+\int\left(h\|\partial_y w\|^2-|g|^2\right)ds .
+\tag{10}
+\]</span></p>
+<p>The integrand in parentheses is evaluated at each <span
+class="math inline">\(s\)</span> before integration. It vanishes on the
+critical transverse vector, including cross terms. The assertion follows
+from (9), the left <span class="math inline">\(H^1\)</span> bound on
+<span class="math inline">\(Y\)</span> and the right <span
+class="math inline">\(H^1\)</span> bound on <span
+class="math inline">\(w\)</span>. Multiply by a cutoff changing from
+zero to one on <span class="math inline">\([-2J,-J]\)</span> with slope
+<span class="math inline">\(O(1/J)\)</span>. The extra derivative cost
+tends to zero by (9) with <span class="math inline">\(\beta=0\)</span>
+and the integrable perpendicular remainder. Cut off at large positive
+<span class="math inline">\(s\)</span> as well. By (5) of the core
+estimate these traces have uniformly bounded critical form and converge
+to <span class="math inline">\(\psi\)</span> in <span
+class="math inline">\(L^2\)</span>. They can be approximated on each
+compact annulus by smooth traces with the same bound, using <span
+class="math inline">\(H^1\)</span> approximation of the extensions.
+Closedness puts <span class="math inline">\(\psi\)</span> in the
+Friedrichs form domain.</p>
+<p>More generally if <span class="math inline">\(b_n\to0\)</span>, then
+<span class="math inline">\(d_n\to\infty\)</span> in (5) by (3). For
+every sufficiently negative fixed <span
+class="math inline">\(s_0\)</span> the lower bound on the energy to its
+left is now <span class="math inline">\(-o(1)\)</span>, including the
+boundary term. On its right the negative trace term passes to the limit
+in <span class="math inline">\(L^2(ds)\)</span> by compactness on
+bounded intervals and the uniform <span
+class="math inline">\(e^{-s}\)</span> tail bound from the physical norm.
+Weak lower semicontinuity bounds (10) on <span
+class="math inline">\(s\ge s_0\)</span> by the same global upper bound
+independent of <span class="math inline">\(s_0\)</span>. Exhaustion
+gives (10) finite. Thus (9) has <span
+class="math inline">\(\beta=0\)</span>.</p>
+<p>For a zero-slope limit the punctured equation determines the vector
+uniquely as <span class="math inline">\(R_F(\lambda) f\)</span>. Indeed
+testing against <span class="math inline">\(v\in\mathcal D\)</span>
+passes directly since <span class="math inline">\(K_n v\to K v\)</span>
+in <span class="math inline">\(L^2\)</span>. The form equation extends
+from <span class="math inline">\(\mathcal D\)</span> by Friedrichs
+density. The nonradial part always obeys this argument because of its
+uniform <span class="math inline">\(H^{1/2}\)</span> control. In
+particular the difference of two radial solutions of (8)–(9) with the
+same slope, right side and punctured equation is zero as a physical
+state.</p>
+<h3 id="tightness-at-infinity">Tightness at infinity</h3>
+<p>If <span class="math inline">\(b_n\to b&gt;0\)</span>, choose a
+normalized ground state. It is radial for large <span
+class="math inline">\(n\)</span> by the nonradial bound. It can be taken
+nonnegative since the difference form of <span
+class="math inline">\(|D|\)</span> decreases on taking the modulus. Let
+<span class="math inline">\(\chi_R\)</span> vanish inside a ball of
+radius <span class="math inline">\(R\)</span>, equal one outside <span
+class="math inline">\(2R\)</span>, with gradient bounded by <span
+class="math inline">\(C/R\)</span>. For the massless form the
+localization error satisfies</p>
+<p><span class="math display">\[
+\left|\langle\chi_R u,|D|\chi_R u\rangle
+-\operatorname{Re}\langle\chi_R^2u,|D|u\rangle\right|
+\le C&#39;\|u\|^2/R .
+\tag{11}
+\]</span></p>
+<p>Indeed expand the form with kernel <span
+class="math inline">\(1/(\pi^2|x-y|^4)\)</span> as in the <a
+href="screened-wave-action.html#a-null-sequence-at-both-ends-of-scale">ground-state
+calculation</a>. The error kernel is bounded by a constant times <span
+class="math inline">\(\min(1,|x-y|^2/R^2)|x-y|^{-4}\)</span>, whose
+integral is <span class="math inline">\(O(1/R)\)</span>. Testing the
+eigenvector equation yields <span
+class="math inline">\((b_n-\kappa/R)\|\chi_R\psi_n\|^2\le
+C&#39;&#39;/R\)</span>. Thus (7) and (11) give precompactness on the
+entire space. A subsequential limit at <span
+class="math inline">\(-b\)</span> has norm one and nonzero slope by
+nonnegativity of <span class="math inline">\(K_F\)</span>. Rescale this
+limit so that <span class="math inline">\(\beta=-1\)</span>, calling the
+vector <span class="math inline">\(\psi_b\)</span>. This fixes it
+uniquely by the zero-slope argument. Different choices of core and
+subsequence therefore give the same projection. It also follows that a
+fixed annulus has nonzero limiting weight for some choice of annulus. In
+fact the nonnegative eigenstate is strictly positive almost everywhere.
+On any fixed annulus carrying some weight the equation <span
+class="math inline">\(\psi_n=(\kappa\gamma_n|D|+b_n)^{-1}V_n\psi_n\)</span>
+bounds the normalized nonnegative states below by the same expression
+restricted to that annulus. The restricted source converges strongly
+there, and the free resolvent has strictly positive convolution kernel
+by integration of the Poisson semigroup.</p>
+<h2 id="the-pole-fixes-the-limit">The pole fixes the limit</h2>
+<p>At every <span class="math inline">\(d&gt;0\)</span> such a solution
+<span class="math inline">\(\psi_d\)</span> exists by tuning the bottom
+to <span class="math inline">\(-d\)</span>. Under dilation, uniqueness
+with slope <span class="math inline">\(-1\)</span> gives, for <span
+class="math inline">\(\rho=b/d\)</span>,</p>
+<p><span class="math display">\[
+\psi_b(x)=\rho\,\psi_d(\rho x),\qquad
+\alpha_b=\alpha_d-\log\rho .
+\]</span></p>
+<p>Indeed this scales the core radius to <span
+class="math inline">\(\epsilon_n/\rho\)</span> and the energy to <span
+class="math inline">\(-b\)</span>, with the same bounds on the core
+shape. In strip coordinates the shift is <span
+class="math inline">\(s\mapsto s+\log\rho\)</span>. The coefficient of
+<span class="math inline">\(s\)</span> stays unchanged.</p>
+<h3 id="green-identity-and-normalization">Green identity and
+normalization</h3>
+<p>Take two real solutions in (8) with <span
+class="math inline">\(F=0\)</span>, energies <span
+class="math inline">\(-b,-d\)</span> and slopes <span
+class="math inline">\(-1\)</span>. Test each against the other’s
+extension times a smooth longitudinal cutoff <span
+class="math inline">\(\chi\)</span> and subtract. This gives</p>
+<p><span class="math display">\[
+h\int\chi&#39;(s)\big[
+  \langle\partial_s w_b,w_d\rangle_y-
+  \langle w_b,\partial_s w_d\rangle_y\big]\,ds
++\frac{b-d}{4\pi\kappa}\langle\psi_d,\chi\psi_b\rangle=0 .
+\]</span></p>
+<p>Use unit-width transitions translated to the two ends of the strip.
+The <span class="math inline">\(H^1\)</span> remainders give zero at
+both ends by Cauchy–Schwarz. Their cross terms with <span
+class="math inline">\(e\)</span> vanish by orthogonality. On the left
+(9) gives <span
+class="math inline">\(\alpha_b-\alpha_d=-\log(b/d)\)</span> for the
+limiting bracket. Hence with <span
+class="math inline">\(\varphi_b=\psi_b/\sqrt{4\pi\kappa h}\)</span> we
+obtain the Gram formula in (2), including its diagonal by strong
+continuity of dilations. This normalization uses the physical
+three-dimensional norm, not the unweighted strip trace.</p>
+<h3 id="strong-convergence-and-the-rank-one-term">Strong convergence and
+the rank-one term</h3>
+<p>Take <span class="math inline">\(\lambda&gt;\lim b_n=b\ge0\)</span>.
+For fixed <span class="math inline">\(f\)</span>, the vectors <span
+class="math inline">\(u_n=(K_n+\lambda)^{-1}f\)</span> are uniformly
+bounded in norm and energy on the tail. They have weakly convergent
+subsequences with local strong convergence. Every weak limit <span
+class="math inline">\(u\)</span> solves the punctured equation. If <span
+class="math inline">\(b=0\)</span> it equals <span
+class="math inline">\(R_F(\lambda) f\)</span>. For <span
+class="math inline">\(b&gt;0\)</span> subtract a multiple of <span
+class="math inline">\(\varphi_\lambda\)</span> to remove the slope. The
+remainder has finite Friedrichs energy and is <span
+class="math inline">\(R_F(\lambda) f\)</span>. Thus the difference of
+any weak operator limit and <span
+class="math inline">\(R_F(\lambda)\)</span> is self-adjoint with range
+contained in <span class="math inline">\(\mathbb
+C\varphi_\lambda\)</span>. Existence of weak operator subsequences uses
+separability and the uniform norm bound.</p>
+<p>Subtraction of two equal-slope solutions also gives</p>
+<p><span class="math display">\[
+R_F(\lambda)\varphi_b
+    =\frac{\varphi_b-\varphi_\lambda}{\lambda-b}.
+\tag{12}
+\]</span></p>
+<p>The normalized ground states converge up to phase and the limiting
+resolvent must act on <span class="math inline">\(\varphi_b\)</span> by
+<span class="math inline">\((\lambda-b)^{-1}\)</span>. Substituting the
+rank-one form and using the Gram formula fixes its coefficient as <span
+class="math inline">\(1/\log(\lambda/b)\)</span>. This proves uniqueness
+of the weak limit in (2). It is positive and dominates the injective
+<span class="math inline">\(R_F(\lambda)\)</span>. It has dense range,
+hence is the resolvent of a self-adjoint operator by inversion and
+subtraction of <span class="math inline">\(\lambda\)</span>. The
+punctured test equation shows that this operator extends <span
+class="math inline">\(K\)</span>.</p>
+<h3 id="why-convergence-holds-in-operator-norm">Why convergence holds in
+operator norm</h3>
+<p>Separate the free resolvent <span
+class="math inline">\(P_n=(\kappa\gamma_n|D|+\lambda)^{-1}\)</span>,
+which converges in norm by the Fourier multipliers. The differences
+<span class="math inline">\(L_n&#39;=(K_n+\lambda)^{-1}-P_n\)</span> are
+collectively compact along the sequence. To prove this take any bounded
+inputs <span class="math inline">\(f_n\)</span>. Put <span
+class="math inline">\(u_n=(K_n+\lambda)^{-1} f_n\)</span> and <span
+class="math inline">\(v_n=u_n-P_n f_n\)</span>. Local precompactness
+follows from (7), the nonradial estimate and the uniform free <span
+class="math inline">\(H^1\)</span> bound. On the exterior use</p>
+<p><span class="math display">\[
+(\kappa\gamma_n|D|+\lambda)v_n=V_n u_n.
+\]</span></p>
+<p>Test by <span class="math inline">\(\chi_R^2 v_n\)</span> and use
+(11). The right side in absolute value is at most <span
+class="math inline">\(\kappa\|v_n\|\|u_n\|/R\)</span>. This gives <span
+class="math inline">\(\lambda\|\chi_R v_n\|^2=O(1/R)\)</span>, proving
+precompactness. All these operations are on individual bounded
+cores.</p>
+<p>Consequently <span class="math inline">\(L_n&#39;\)</span> converges
+strongly on each fixed input to the weak limit <span
+class="math inline">\(L&#39;\)</span>, and <span
+class="math inline">\(L&#39;\)</span> is compact. For bounded <span
+class="math inline">\(f_n\)</span> take a subsequence with <span
+class="math inline">\(f_n\rightharpoonup f\)</span>. Self-adjointness
+and strong convergence on tests give <span
+class="math inline">\(L_n&#39;f_n\rightharpoonup L&#39;f\)</span>, hence
+strong convergence by precompactness. Also <span
+class="math inline">\(L&#39;f_n\to L&#39;f\)</span>. The sequential test
+for operator norm proves norm convergence. The resolvent identity gives
+the same conclusion at the other common resolvent parameters. Norm
+convergence of the isolated spectral projection and the second level
+estimate now give all spectral assertions of Theorem 1.</p>
+<h2 id="a-single-unitary-for-the-radial-family">A single unitary for the
+radial family</h2>
+<p>Let <span class="math inline">\(\mathcal H_{\rm rad}\)</span> be the
+radial subspace in three dimensions. Define initially on the listed
+vectors</p>
+<p><span class="math display">\[
+\mathcal U\varphi_b(E)=\frac{1}{E+b},\qquad
+\mathcal U:\mathcal H_{\rm rad}\longrightarrow L^2((0,\infty),dE).
+\tag{13}
+\]</span></p>
+<p>The Gram identity makes this an isometry on their span. We check both
+density statements. For the target, the derivatives in <span
+class="math inline">\(b\)</span> at one fixed <span
+class="math inline">\(b_0&gt;0\)</span> put all powers <span
+class="math inline">\((E+b_0)^{-j}\)</span>, <span
+class="math inline">\(j\ge1\)</span>, in the closed span. Under <span
+class="math inline">\(x=1/(E+b_0)\)</span> the unitary change of measure
+multiplies functions by <span class="math inline">\(1/x\)</span>. The
+resulting polynomials are dense on <span
+class="math inline">\((0,1/b_0)\)</span>.</p>
+<p>On the source side the normalized ground states are all radial
+dilations of any one of them. The unitary logarithmic map</p>
+<p><span class="math display">\[
+\psi(r)\longmapsto (4\pi)^{1/2}(Re^s)^{3/2}\psi(Re^s)
+\]</span></p>
+<p>takes these dilations to translations. The image of a fixed state has
+exponentially decreasing squared tails in the log coordinate by (7) and
+(11), with the harmless polynomial in (7). Its Fourier transform
+therefore extends analytically to a strip around the real axis. It is
+not identically zero, so it is nonzero almost everywhere on the real
+axis. If an <span class="math inline">\(L^2\)</span> function is
+orthogonal to every translate, the product of its conjugate Fourier
+transform with this transform is in <span
+class="math inline">\(L^1\)</span> and has zero Fourier transform. Thus
+the function vanishes. This proves density and completes the unitary
+construction.</p>
+<p>By (12) the image of <span
+class="math inline">\(R_F(\lambda)\)</span> is multiplication by <span
+class="math inline">\(1/(E+\lambda)\)</span>. Equation (2) adds the
+rank-one term with vector <span
+class="math inline">\(1/(E+\lambda)\)</span> and coefficient <span
+class="math inline">\(1/\log(\lambda/b)\)</span>. These are exactly the
+<a
+href="mass-gap-obligations-lattice.html#a-contact-pole-in-two-spatial-dimensions">planar
+contact resolvents</a>. To check all constants, in that calculation use
+kinetic energy <span class="math inline">\(E=\alpha p^2\)</span> and
+pole <span class="math inline">\(b=\alpha p_B^2\)</span>. The planar
+radial measure is <span
+class="math inline">\(p\,dp/(2\pi)=dE/(4\pi\alpha)\)</span>. Division of
+the wave function by <span
+class="math inline">\(\sqrt{4\pi\alpha}\)</span> is the unitary change
+to <span class="math inline">\(dE\)</span>. Its two factors cancel the
+<span class="math inline">\(4\pi\alpha\)</span> in the rank-one
+coefficient. This proves the equivalence on the entire radial space
+including the continuum, not just equality of pole energies.</p>
+<p>One prediction at fixed external normalization is the transition
+probability on changing the binding parameter from <span
+class="math inline">\(b\)</span> to <span
+class="math inline">\(d\)</span>,</p>
+<p><span class="math display">\[
+\left|\left\langle\sqrt b\,\varphi_b,\sqrt d\,\varphi_d
+           \right\rangle\right|^2
+  =\left(\frac{\log(b/d)}{2\sinh(\tfrac12\log(b/d))}\right)^2 .
+\tag{14}
+\]</span></p>
+<p>It is one at equality. It decays as <span
+class="math inline">\(\log^2(b/d)\,d/b\)</span> at large <span
+class="math inline">\(b/d\)</span>. The spatial transformation is
+nonlocal, and (13) does not identify position observables or higher
+angular momentum sectors. An energy scaling by <span
+class="math inline">\(\rho\)</span> corresponds to a radial argument
+change by <span class="math inline">\(\rho\)</span> in the massless
+Coulomb model and by <span class="math inline">\(\sqrt\rho\)</span> in
+the planar contact model. The same functional dependence on energy
+coexists with different exponents in length.</p>
+<h2 id="returning-to-masses-and-screening">Returning to masses and
+screening</h2>
+<p>Now take (1) of the <a href="screened-core-scaling.html">core
+estimate</a>, allowing masses and a finite mean inverse range <span
+class="math inline">\(\bar\mu\)</span>. Use its actual core inside <span
+class="math inline">\(B\epsilon_n\)</span> and replace only its exterior
+attraction by <span class="math inline">\(\kappa/r\)</span> to obtain
+the auxiliary <span class="math inline">\(K_n\)</span> of (1). The
+physical Hamiltonian can be written</p>
+<p><span class="math display">\[
+H_n=K_n+Z_n,\qquad
+Z_n=\sum_i\left(\sqrt{a_n^2 c^2 |D|^2+m_i^2c^4}
+                   -a_n c |D|-m_i c^2\right)
++{\bf1}_{r\ge B\epsilon_n}\,[\kappa/r-V(r)] .
+\tag{15}
+\]</span></p>
+<p>The corrections are uniformly bounded between <span
+class="math inline">\(-Mc^2\)</span> and <span
+class="math inline">\(\kappa\bar\mu\)</span>. The kinetic part converges
+in operator norm as <span class="math inline">\(a_n\to a_0\)</span>. For
+instance its logarithmic derivative in action is bounded in magnitude by
+<span class="math inline">\(\sum_i m_ic^2\)</span>, by rationalization.
+Let <span class="math inline">\(Z\)</span> be the limiting expression,
+with <span class="math inline">\(a_0\)</span> and no indicator.</p>
+<p>Whenever <span class="math inline">\(b_n\to b\ge0\)</span> for the
+auxiliary problem, (15) converges in norm resolvent to <span
+class="math inline">\(K_b+Z\)</span>, with <span
+class="math inline">\(K_0=K_F\)</span>. Indeed the limiting resolvent is
+locally compact by the local compactness proof and norm convergence.
+Multiplying it by the uniformly bounded potential difference supported
+on the shrinking ball gives norm tending to zero. Thus at sufficiently
+large <span class="math inline">\(\lambda\)</span> the factors <span
+class="math inline">\(I+Z_n(K_n+\lambda)^{-1}\)</span> converge in norm
+with uniformly bounded inverses, proving the assertion. This argument
+also covers recoil in the specified instantaneous kinetic model.</p>
+<p><strong>Corollary.</strong> Tune the physical bottom to a fixed <span
+class="math inline">\(-d\)</span> with <span
+class="math inline">\(d&gt;Mc^2\)</span> as in the <a
+href="screened-core-scaling.html#a-tunable-survivor-at-the-borderline">core
+estimate</a>. Then the physical resolvent and its ground projection have
+unique norm limits, independent of the allowed core shapes. In fact the
+auxiliary <span class="math inline">\(b_n\)</span> lie in <span
+class="math inline">\([d-Mc^2,d+\kappa\bar\mu]\)</span> by (15). A
+subsequential limit <span class="math inline">\(b\)</span> must give an
+eigenvalue <span class="math inline">\(-d\)</span> of <span
+class="math inline">\(K_b+Z\)</span> by the isolated second-level bound.
+Fix <span class="math inline">\(\lambda&gt;d+\kappa\bar\mu\)</span> and
+put <span class="math inline">\(B_\lambda=Z+(d-\lambda)I\)</span>. Since
+<span class="math inline">\(K_F+Z+d\)</span> is strictly positive, <span
+class="math inline">\(I+R_F(\lambda) B_\lambda\)</span> is invertible.
+Applying (2) to the eigenvector equation shows that</p>
+<p><span class="math display">\[
+\log(\lambda/b)=-\langle\varphi_\lambda,
+      B_\lambda(I+R_F(\lambda)B_\lambda)^{-1}
+                 \varphi_\lambda\rangle .
+\]</span></p>
+<p>Indeed if the rank-one coefficient of the putative eigenvector
+vanished, invertibility would force the vector to vanish. The right side
+is independent of <span class="math inline">\(b\)</span>. Thus every
+subsequence gives the same <span class="math inline">\(b\)</span>. The
+rank-one formula in this argument is the massless one before adding
+<span class="math inline">\(Z\)</span>. Formula (14) is not asserted
+unchanged for the massive screened problem.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The previous question about the weight of the tuned level is resolved
+for the whole radial core class (1). At a common limiting action the
+shrinking source can carry a second finite datum, the binding energy.
+The same limiting differential expression with the Friedrichs choice has
+no such massless bound state. A physical action and a choice of domain
+are separate. The result is support for the standing Newton question. It
+does not impose a critical attraction or identify a physical rule for
+selecting a boundary energy. One further test is to take the time grid
+to zero together with these tuned cores. The stability proof for the
+earlier time slices assumed a fixed limiting energy space. The
+logarithmic state retained here lies outside that Friedrichs space.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

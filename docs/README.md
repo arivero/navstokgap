@@ -145,6 +145,9 @@ history in which Newton carries interference from optics into mechanics.
   [massive form comparison](JakubowskiKaletaSzczypkowski2024Critical.md),
   [generalized free fields](DuetschRehren2002Generalized.md) and
   [scalar exchange](BanksMcCullough2020FifthForce.md).
+- [The critical Coulomb boundary](../notes/critical-coulomb-boundary.md)
+  uses the [self-adjointness threshold](FallFelli_Relativistic_2014.md)
+  to distinguish the extension question from stability.
 - [Cone and time-refinement source-to-model map](../notes/cut-paradox-two-faces.md#exact-free-kernel-composition):
   [Rivero 1998](Rivero_FeynmanFormula_1998.md), [Rivero 1999](Rivero_Cone_1999.md),
   [Rivero 2002](Rivero_RevisitingGroupoid_2002.md),
