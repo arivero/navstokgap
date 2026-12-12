@@ -116,8 +116,13 @@ constituent coefficients, [translated packets](../notes/lean-verification-quantu
 extend the endpoint test to nonconstant Lipschitz springs. The
 [ordered response](../notes/lean-verification-quantum-newton.md#103-the-ordered-coordinate-response-at-a-lipschitz-force)
 per unit action stays separated from zero on short restoring grids
-at controlled packet width. What could require a positive response
-in physical units as the trial action shrinks?
+at controlled packet width.
+
+[Releasing a centre of force](../notes/three-continuum-limits.md#61-can-the-centre-of-force-stay-fixed-when-the-supports-are-released)
+gives an exact action threshold for a rotor and a necessary bound for
+a smooth well. Newton's obstacle argument protects the motion of the
+whole. What requires the supports to remain concentric, or limits
+their release energy, under reciprocal dynamics?
 
 In scalar free flight, a common translation combiner and a bound on the incident
 spread of squared wavenumber give a two-sided sector-action interval. Finite
@@ -145,6 +150,15 @@ blocking with the same inclusion remains open.
 The goal is continuum pure $SU(3)$ on $\mathbb R^4$ with a finite positive
 physical spectral gap. The [pion](../notes/three-continuum-limits.md) is
 a symmetry benchmark.
+
+The [Planck-gap comparison](../notes/three-continuum-limits.md#63-varying-plancks-constant-on-the-four-dimensional-wilson-theory)
+holds the classical position-scheme coupling fixed at a physical
+length. The energy edge collapses faster than any power of the trial
+action on this family. Its sign at fixed action remains open.
+For the [full linear stress coupling](../notes/three-continuum-limits.md#66-what-would-decide-the-full-linear-stress-coupling),
+uniform stability at some fixed stiffness is equivalent to
+$r^4\|I_r\|=O(\sqrt{\log(1/r)})$ in (P19). Prove or disprove this
+estimate on the selected history.
 
 The [thermal trace test](../notes/thermal-action-central-force.md#the-four-dimensional-trace-test)
 passes for gapless Maxwell. A uniform non-Abelian long-wavelength

@@ -21,6 +21,34 @@ and uses the limiting polygon in the area-law argument. This passage-level
 check supports attribution; the modern receding-centre derivation has its own
 [draft audit](../notes/newton-insertion-action.md#a-genuine-receding-centre-subtract-before-taking-the-limit).
 
+## Recoil and the centre of force
+
+The [Definition II passage](Newton_Principia_Motte1846.html#Page_73)
+specifies quantity of motion by velocity and quantity of matter.
+[Laws I–III](Newton_Principia_Motte1846.html#Page_83) and
+[Corollary IV](Newton_Principia_Motte1846.html#Page_87) distinguish
+directed changes of momentum from the motion of the common centre.
+In the [Scholium, pp. 92–93](Newton_Principia_Motte1846.html#Page_92)
+Newton interposes an obstacle between attracting bodies. He counts
+the obstacle in the isolated system and invokes Law I against spontaneous
+acceleration of that whole. At the [opening of Book I, Section XI,
+p. 194](Newton_Principia_Motte1846.html#Page_194), he returns from the
+immovable centre to mutual attractions by invoking Law III and
+Corollary IV.
+
+The 1713 text was checked separately in the Newton Project TEI witnesses.
+[NATP00081, ¶¶1–6](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00081#par1)
+includes the three laws, [¶17](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00081#par17)
+the common-centre corollary, and [¶26](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00081#par26)
+the obstacle argument. [NATP00082, ¶396](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00082#par396)
+qualifies the immovable centre with *quale tamen vix extat in rerum natura*.
+Reading on 12 December 2026: selected passages in the held English HTML
+and in the archived [Laws XML](https://github.com/arivero/newtonlean/blob/c2072ad85616ec24f9920379268ce9c9280d56ab/docs/m1/NATP00081.xml#L65-L104)
+and [Book I XML](https://github.com/arivero/newtonlean/blob/c2072ad85616ec24f9920379268ce9c9280d56ab/docs/m1/NATP00082.xml#L641-L645).
+The argument protects the motion of the whole. Stability of the
+internal relative displacement in a ground state is an additional
+premise in the [modern comparison](../notes/three-continuum-limits.md).
+
 ## Corollary 1 to Proposition XIII
 
 On 11 October 1709 Newton sent Roger Cotes a proposed addition to
