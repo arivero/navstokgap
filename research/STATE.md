@@ -35,10 +35,11 @@ inverse-square orbits at a given launch.
 [Edition passages and letter](../docs/Newton_Principia_Motte1846.md#corollary-1-to-proposition-xiii).
 
 A [screened attraction](../notes/screened-orbit-action.md) gives an exact
-interval of angular actions admitting a radial well below escape, including
-kinetic recoil. The force and masses set the interval. Whether binding and
-stability of the wave generator constrain a common phase action across
-sectors and core regularizations remains open.
+orbital action interval. For the [spinless wave generator](../notes/screened-wave-action.md)
+stability under source shrinkage and marginal binding on a fixed annulus
+can select a unique phase action. A common positive scalar field allows
+unequal masses in the displayed odd-state construction. What independently
+requires the wave law, the spin sector and marginal binding remains open.
 
 At sharp $J>0$, stationarity and the work identity force every
 Newtonian ensemble in Proposition X's linear force to lose $k_B\log 2$

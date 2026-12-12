@@ -139,6 +139,12 @@ history in which Newton carries interference from optics into mechanics.
   [Rivero 2005](Rivero_DiscreteGeometry_2005.md),
   [Rivero 2006](Rivero_QuantumArea_2006.md) and the
   [fixed-force stability criterion](batches/B31/fixed-force-source-companion.md).
+- [Wave binding](../notes/screened-wave-action.md) uses the
+  [spinless Yukawa problem](LuchaSchoeberl2014Yukawa.md),
+  [sharp Hardy bound](BogdanMerz2023Hardy.md),
+  [massive form comparison](JakubowskiKaletaSzczypkowski2024Critical.md),
+  [generalized free fields](DuetschRehren2002Generalized.md) and
+  [scalar exchange](BanksMcCullough2020FifthForce.md).
 - [Cone and time-refinement source-to-model map](../notes/cut-paradox-two-faces.md#exact-free-kernel-composition):
   [Rivero 1998](Rivero_FeynmanFormula_1998.md), [Rivero 1999](Rivero_Cone_1999.md),
   [Brouder](Brouder_RungeKutta_1999.md), and

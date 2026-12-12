@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Action at the binding threshold of a screened relativistic particle</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Action at the binding threshold of a screened relativistic
+particle</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/screened-wave-action.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/screened-wave-action.pdf">PDF</a></p><p><strong>Result.</strong> Keep a static attraction and the zero of
+energy fixed while removing a small source core. In a specified
+positive-energy wave model, uniform stability forces a lower bound on
+the reduced action. There is a positive continuum of exchanged masses
+for which a second requirement selects exactly that lower end. The
+requirement is sensitivity to every weak attraction in a fixed annulus.
+We construct the exchange spectrum from the masses, the strength and
+<span class="math inline">\(c\)</span> without using a numerical action
+unit. The construction also gives strict bounds on the screening at
+which a single Yukawa force loses its last bound state.</p>
+<p>The wave generator is a physical premise. This tests the question
+left by the <a href="screened-orbit-action.html">classical orbital
+calculation</a>. It does not deduce wave kinetics or critical
+preparation from the existence of regular Newtonian trajectories.</p>
+<h2 id="which-scale-is-allowed-to-move">Which scale is allowed to
+move?</h2>
+<p>In three spatial dimensions write <span
+class="math inline">\(r=|x|\)</span>, <span
+class="math inline">\(D=-i\nabla\)</span> and <span
+class="math inline">\(a&gt;0\)</span> for a trial reduced phase action.
+An identification with the physical <span
+class="math inline">\(\hbar\)</span> would give <span
+class="math inline">\(h_P=2\pi a\)</span>. Let <span
+class="math inline">\(N=1\)</span> for a fixed source or <span
+class="math inline">\(N=2\)</span> for the relative coordinate of a pair
+in its centre-of-momentum frame. The masses <span
+class="math inline">\(m_i\)</span>, strength <span
+class="math inline">\(\kappa\)</span> and speed <span
+class="math inline">\(c\)</span> are positive. Use the instantaneous
+spinless generator</p>
+<p><span class="math display">\[
+\begin{aligned}
+T_a&amp;=\sum_{i=1}^N\big(\sqrt{a^2 c^2 |D|^2+m_i^2c^4}-m_i c^2\big),\\
+H_a&amp;=T_a-V_P,\qquad
+V_P(r)=\frac{\kappa}{r}F_P(r),\qquad
+F_P(r)=\int e^{-\mu r}\,dP(\mu).
+\end{aligned} \tag{1}
+\]</span></p>
+<p>Here <span class="math inline">\(V_P\)</span> denotes the positive
+magnitude of attraction. The probability law <span
+class="math inline">\(P\)</span> of inverse ranges is held fixed as
+<span class="math inline">\(a\)</span> varies. We assume positive
+inverse ranges with finite first moment and finite inverse first moment
+unless stated otherwise. The continuum at rest and infinite separation
+has energy zero. A variable additive subtraction would change the
+stability problem.</p>
+<p>Forms are first evaluated on <span class="math inline">\(\mathcal
+D=C_c^\infty(\mathbb R^3\setminus\{0\})\)</span>. Where semibounded we
+use the Friedrichs realization. The core of physical size <span
+class="math inline">\(\epsilon\)</span> can for instance replace <span
+class="math inline">\(V_P\)</span> by <span
+class="math inline">\(\min(V_P,\kappa/\epsilon)\)</span>. More generally
+take bounded measurable <span class="math inline">\(0\le V_\epsilon\le
+V_P\)</span> converging almost everywhere to <span
+class="math inline">\(V_P\)</span>. Define <span
+class="math inline">\(E_\epsilon(a,\lambda)\)</span> as the bottom of
+<span class="math inline">\(T_a-V_\epsilon-\lambda W\)</span>, where
+<span class="math inline">\(W\ge0\)</span> is any fixed, nonzero smooth
+bump of energy units supported in an annulus and <span
+class="math inline">\(\lambda\ge0\)</span> is dimensionless. At finite
+cutoff this operator is self-adjoint on <span
+class="math inline">\(H^1\)</span>. Its essential spectrum starts at
+zero by compactness of the bounded decaying perturbation relative to the
+free resolvent. Thus negative bottom means binding.</p>
+<p>This is the positive-energy dispersion used in <a
+href="relativistic-dispersion-blocks.html">relativistic time slices</a>.
+The singular potential needs a separate form argument. Different <a
+href="self-sufficiency-contrast.html">Dirac and Klein–Gordon domain
+choices</a> have their own thresholds. For the two equal-mass spinless
+Yukawa problem see <a href="https://arxiv.org/pdf/1410.5241v1">Lucha and
+Schöberl</a> (passage, §§2.2–3.2, Coulomb comparison and localized
+collapse trials).</p>
+<h3 id="the-point-source-stability-scale">The point-source stability
+scale</h3>
+<p>Write <span class="math inline">\(M=\sum_i m_i\)</span> and</p>
+<p><span class="math display">\[
+a_0=\frac{\pi\kappa}{2Nc}.
+\tag{2}
+\]</span></p>
+<p><strong>Proposition 1.</strong> At every <span
+class="math inline">\(a\ge a_0\)</span>, the unperturbed energy is
+bounded below by <span class="math inline">\(-Mc^2\)</span>, uniformly
+in the core. For any <span
+class="math inline">\(\epsilon_j\downarrow0\)</span>, if <span
+class="math inline">\(E_{\epsilon_j}(a_j,0)\)</span> is bounded below
+then <span class="math inline">\(\liminf_j a_j\ge a_0\)</span>.</p>
+<p>Indeed <span class="math inline">\(Nac|D|-Mc^2\le T_a\le
+Nac|D|\)</span>. The sharp three-dimensional Hardy–Kato–Herbst
+inequality is <span class="math inline">\(|D|\ge 2/(\pi r)\)</span> as
+forms (<a href="https://arxiv.org/pdf/2305.00881v1#page=3">Bogdan and
+Merz</a>, passage, (1.8)–(1.10), including density). This proves
+sufficiency. For any <span class="math inline">\(b&lt;a_0\)</span>,
+sharpness gives a normalized <span class="math inline">\(f\in\mathcal
+D\)</span> with <span class="math inline">\(\langle
+f,(Nbc|D|-\kappa/r)f\rangle&lt;0\)</span>. For <span
+class="math inline">\(f_R(x)=R^{-3/2}f(x/R)\)</span>, multiplying the
+energy by <span class="math inline">\(R\)</span> and taking <span
+class="math inline">\(R\downarrow0\)</span> gives this negative upper
+bound at every <span class="math inline">\(a\le b\)</span>, since <span
+class="math inline">\(F_P(0+)=1\)</span>. First choose <span
+class="math inline">\(R\)</span> for a specified negative target, then
+remove the core on that fixed trial. A subsequence with <span
+class="math inline">\(a_j\le b\)</span> violates any uniform lower
+bound. This proof assumes no relative rate of shrinkage of the source
+and motion scales.</p>
+<p>At fixed <span class="math inline">\(a\ge a_0\)</span> the bottom of
+the cutoff problem converges to the form infimum on <span
+class="math inline">\(\mathcal D\)</span>. The lower bound follows by
+comparison on the common core, which is dense in the cutoff form domain
+<span class="math inline">\(H^{1/2}\)</span>. For the upper bound use
+one fixed near-minimizer and dominated convergence. The statement
+concerns energies. No assumption on convergence of unbounded parts of
+the energy separately is needed.</p>
+<h2 id="a-critical-attraction-with-a-positive-exchange-spectrum">A
+critical attraction with a positive exchange spectrum</h2>
+<p>Pick <span class="math inline">\(i\)</span> uniformly from the <span
+class="math inline">\(N\)</span> terms and independently <span
+class="math inline">\(t\)</span> uniformly in <span
+class="math inline">\((0,1)\)</span>. Define a law <span
+class="math inline">\(P_*\)</span> by the random inverse range</p>
+<p><span class="math display">\[
+S=\frac{\nu_i}{\sqrt{1-t^2}},\qquad
+\nu_i=\frac{2N m_i c^2}{\pi\kappa}=\frac{m_i c}{a_0}.
+\tag{3}
+\]</span></p>
+<p>This specification uses only parameters already present in the
+classical energy. The choice of the distribution itself needs
+justification. It is the one making the positive function <span
+class="math inline">\(h(x)=1/r\)</span> a zero-energy solution of the
+rest-subtracted equation at the stability scale. The function is locally
+square integrable and fails to be square integrable at infinity.</p>
+<p><strong>Theorem 2.</strong> At <span
+class="math inline">\(a_0\)</span> the form of <span
+class="math inline">\(T_{a_0}-V_{P_*}\)</span> is nonnegative.
+Subtracting any <span class="math inline">\(\lambda W\)</span> with
+<span class="math inline">\(\lambda&gt;0\)</span> gives a negative
+trial. For this same fixed <span class="math inline">\(P_*\)</span>, the
+two conditions</p>
+<p><span class="math display">\[
+\inf_j E_{\epsilon_j}(a_j,0)&gt;-\infty,\qquad
+E_{\epsilon_j}(a_j,\lambda)&lt;0
+\ \text{eventually for each fixed }\lambda&gt;0
+\tag{4}
+\]</span></p>
+<p>force <span class="math inline">\(a_j\to a_0\)</span>. The constant
+choice <span class="math inline">\(a_j=a_0\)</span> realizes them and
+has unperturbed bottom zero for every core as above. If <span
+class="math inline">\(a_j\ge a_0\)</span> and <span
+class="math inline">\(a_j\to a_0\)</span>, both conditions hold too.</p>
+<h3 id="derivation-of-the-spectrum">Derivation of the spectrum</h3>
+<p>Put <span
+class="math inline">\(B_\nu=\sqrt{|D|^2+\nu^2}-\nu\)</span>. In Fourier
+convention <span class="math inline">\(\widehat{1/r}=4\pi/|p|^2\)</span>
+we have</p>
+<p><span class="math display">\[
+\widehat{B_\nu h}(p)=\frac{4\pi}{\sqrt{|p|^2+\nu^2}+\nu}.
+\]</span></p>
+<p>For <span class="math inline">\(k&gt;0\)</span>,</p>
+<p><span class="math display">\[
+\frac1{\sqrt{k^2+\nu^2}+\nu}
+=\frac2\pi\int_\nu^\infty
+      \frac{\sqrt{1-\nu^2/s^2}}{k^2+s^2}\,ds .
+\tag{5}
+\]</span></p>
+<p>Indeed <span class="math inline">\(v=\sqrt{s^2-\nu^2}\)</span> gives
+the rational integrand <span
+class="math inline">\(v^2/[(v^2+\nu^2)(v^2+\nu^2+k^2)]\)</span> before
+the factor <span class="math inline">\(2/\pi\)</span>. Partial fractions
+give (5). Inverting each resolvent gives <span
+class="math inline">\(e^{-sr}/r\)</span> for the numerator <span
+class="math inline">\(4\pi\)</span>. The identity holds as tempered
+distributions by positive integration against nonnegative Fourier tests
+and by the locally integrable inverse kernels. Integration by parts in
+<span class="math inline">\(s\)</span> gives</p>
+<p><span class="math display">\[
+\frac{B_\nu h}{h}
+=\frac2\pi\int_\nu^\infty e^{-sr}\sqrt{1-\nu^2/s^2}\,ds
+=\frac{2}{\pi r}\int_0^1 e^{-\nu r/\sqrt{1-t^2}}\,dt .
+\tag{6}
+\]</span></p>
+<p>Thus <span class="math inline">\(T_{a_0}h=V_{P_*}h\)</span>. The
+massless limit of the single-term formula is <span
+class="math inline">\(2/(\pi r)\)</span>. For the full unshifted massive
+operator a different weight gives the Bessel-ratio Hardy potential in <a
+href="https://arxiv.org/pdf/2208.00687v3">Jakubowski, Kaleta and
+Szczypkowski</a> (passage, (1.1)–(1.2) and Corollary 1.3). The
+subtraction in (1) and the choice of <span
+class="math inline">\(h\)</span> matter to (6).</p>
+<h3 id="a-null-sequence-at-both-ends-of-scale">A null sequence at both
+ends of scale</h3>
+<p>Gaussian subordination gives the jump kernel</p>
+<p><span class="math display">\[
+J_\nu(z)=\frac1{2\sqrt\pi}
+\int_0^\infty e^{-\nu^2t}(4\pi t)^{-3/2}
+                 e^{-|z|^2/(4t)}\frac{dt}{t^{3/2}},
+\quad 0&lt;J_\nu(z)\le J_0(z)=\frac1{\pi^2|z|^4}.
+\]</span></p>
+<p>This follows by integrating <span
+class="math inline">\(1-e^{-t|p|^2}\)</span> against the same
+subordinator density. The elementary ground-state identity gives</p>
+<p><span class="math display">\[
+\begin{aligned}
+\mathcal Q_*[hf]
+&amp;=\langle hf,(T_{a_0}-V_{P_*})hf\rangle\\
+&amp;=\frac{a_0 c}{2}\sum_i\iint
+   |f(x)-f(y)|^2 h(x)h(y) J_{\nu_i}(x-y)\,dx\,dy .
+\end{aligned} \tag{7}
+\]</span></p>
+<p>To see it expand the square in the free form. The excess over the
+weighted difference is the pairing of <span class="math inline">\(B_\nu
+h\)</span> with <span class="math inline">\(h|f|^2\)</span>. One can
+first omit <span class="math inline">\(|x-y|&lt;\delta\)</span>
+symmetrically. On the compact support away from zero the linear Taylor
+term cancels, the quadratic remainder is integrable, and the singularity
+of <span class="math inline">\(h\)</span> at the origin is locally
+integrable against the separated kernel. This justifies passage to (6)
+and (7).</p>
+<p>Choose <span class="math inline">\(f(x)=g(\log(r/r_0))\)</span> for
+any <span class="math inline">\(r_0&gt;0\)</span>. With the majorant
+<span class="math inline">\(J_0\)</span>, the double integral including
+its factor <span class="math inline">\(1/2\)</span> becomes</p>
+<p><span class="math display">\[
+2\int_{\mathbb R^2}\frac{|g(s)-g(t)|^2}{\sinh^2(s-t)}\,ds\,dt
+\le 2\|g&#39;\|_2^2\int_\mathbb R\frac{v^2}{\sinh^2v}\,dv .
+\tag{8}
+\]</span></p>
+<p>The angular integral of <span
+class="math inline">\(|x-y|^{-4}\)</span> at radii <span
+class="math inline">\(r,R\)</span> is <span
+class="math inline">\(16\pi^2/(r^2-R^2)^2\)</span>. Translation by <span
+class="math inline">\(v\)</span> costs at most <span
+class="math inline">\(|v|\|g&#39;\|_2\)</span> in <span
+class="math inline">\(L^2\)</span>. For smooth compact <span
+class="math inline">\(0\le g\le1\)</span> equal to one near zero, use
+<span class="math inline">\(g(s/n)\)</span>. Its squared derivative norm
+falls as <span class="math inline">\(1/n\)</span>. The resulting <span
+class="math inline">\(f_n\)</span> tend to one locally and <span
+class="math inline">\(\mathcal Q_*[hf_n]\to0\)</span>. This simultaneous
+logarithmic cutoff at short and long distances is an energy calculation
+before normalization. The annular integral <span
+class="math inline">\(\int W h^2 f_n^2\)</span> tends to a strictly
+positive constant. Hence a fixed sufficiently large <span
+class="math inline">\(n\)</span> gives negative energy after the
+perturbation, surviving cutoff removal. At no stage does <span
+class="math inline">\(h\)</span> have to be a normalized state.</p>
+<p>Finally <span class="math inline">\(T_a\ge(a/a_0)T_{a_0}\)</span> for
+<span class="math inline">\(a\ge a_0\)</span> by convexity of each
+Fourier multiplier as a function of <span
+class="math inline">\(a\)</span> vanishing at zero. Thus</p>
+<p><span class="math display">\[
+T_a-V_\epsilon\ \ge\ (a/a_0-1)V_{P_*}
+\qquad (P=P_*).
+\]</span></p>
+<p>On the annulus <span class="math inline">\(W/V_{P_*}\)</span> is
+bounded. An action exceeding <span class="math inline">\(a_0\)</span> by
+a fixed positive amount therefore defeats some fixed <span
+class="math inline">\(\lambda&gt;0\)</span> in (4). Proposition 1
+supplies the other side. The same compact negative trial works if <span
+class="math inline">\(a_j\to a_0\)</span> from above, by continuity on
+that trial. This proves Theorem 2.</p>
+<h2 id="a-strict-interval-for-one-exchanged-mass">A strict interval for
+one exchanged mass</h2>
+<p>For the law (3) the arithmetic and geometric means are</p>
+<p><span class="math display">\[
+\mu_{\rm A}=\frac{Mc^2}{\kappa},\qquad
+\mu_{\rm G}=\frac{eN}{\pi}\frac{(\prod_i m_i)^{1/N}c^2}{\kappa}.
+\tag{9}
+\]</span></p>
+<p>Indeed <span
+class="math inline">\(\int_0^1(1-t^2)^{-1/2}\,dt=\pi/2\)</span> and
+<span class="math inline">\(-\tfrac12\int_0^1\log(1-t^2)\,dt=1-\log
+2\)</span>. Logarithms of dimensional inverse ranges below are always
+relative to the same arbitrary reference, which cancels.</p>
+<p><strong>Theorem 3.</strong> For <span
+class="math inline">\(P=\delta_\mu\)</span> there is a number <span
+class="math inline">\(\mu_{\rm B}\)</span> strictly between <span
+class="math inline">\(\mu_{\rm G}\)</span> and <span
+class="math inline">\(\mu_{\rm A}\)</span>. Some strictly stable action
+<span class="math inline">\(a&gt;a_0\)</span> admits a bound state below
+escape at sufficiently small core exactly for <span
+class="math inline">\(0&lt;\mu&lt;\mu_{\rm B}\)</span>. For <span
+class="math inline">\(\mu\ge\mu_{\rm B}\)</span> no action <span
+class="math inline">\(a\ge a_0\)</span> gives negative energy even in
+the point problem. In particular for equal masses <span
+class="math inline">\(m\)</span>,</p>
+<p><span class="math display">\[
+\frac e\pi&lt;\frac{\mu_{\rm B}\kappa}{Nmc^2}&lt;1 .
+\tag{10}
+\]</span></p>
+<p>The upper endpoint <span class="math inline">\(1\)</span> in this
+comparison is exactly the classical loss of all radial wells below
+escape in the <a
+href="screened-orbit-action.html#the-whole-interval-of-angular-actions-including-recoil">one-line
+mechanical theorem</a>. There is a nonempty interval in which the
+classical motion exists but no stable wave action can give binding. The
+assertion optimizes over actions. It gives bounds, not a closed formula
+for <span class="math inline">\(\mu_{\rm B}\)</span>.</p>
+<h3 id="binding-from-one-logarithmic-moment">Binding from one
+logarithmic moment</h3>
+<p>There is a useful stronger inverse result. For general <span
+class="math inline">\(P\)</span>, put <span
+class="math inline">\(\mu_{\rm geom}(P)=\exp\int\log\mu\,dP\)</span> in
+the same units. At <span class="math inline">\(a_0\)</span> the
+difference of the two potentials on the sequence in (8) tends to</p>
+<p><span class="math display">\[
+\lim_n\int(V_P-V_{P_*})h^2 f_n^2\,dx
+=4\pi\kappa\int_0^\infty\frac{F_P(r)-F_{P_*}(r)}r\,dr
+=4\pi\kappa\log\frac{\mu_{\rm G}}{\mu_{\rm geom}(P)} .
+\tag{11}
+\]</span></p>
+<p>For two fixed rates <span class="math inline">\(b,d&gt;0\)</span> the
+integral of <span class="math inline">\((e^{-br}-e^{-dr})/r\)</span>
+equals <span class="math inline">\(\log(d/b)\)</span>, obtained by
+integrating <span class="math inline">\(e^{-sr}\)</span> in the rate and
+then in <span class="math inline">\(r\)</span>. Its absolute integral is
+<span class="math inline">\(|\log(d/b)|\)</span>. Independent sampling
+of the two rates and the log moments justify the exchanges and the
+cutoff limit.</p>
+<p>If <span class="math inline">\(\mu_{\rm geom}(P)&lt;\mu_{\rm
+G}\)</span>, a fixed trial has negative energy at <span
+class="math inline">\(a_0\)</span>. The trial persists at slightly
+larger action. If the means agree and the form is nonnegative, the
+sequence has form value tending to zero. Cauchy–Schwarz for this
+nonnegative form makes its pairing with every <span
+class="math inline">\(\phi\in\mathcal D\)</span> tend to zero. The same
+is true of (7). Subtraction gives <span
+class="math inline">\((V_P-V_{P_*})h=0\)</span> on every annulus.
+Uniqueness of the Laplace transform forces <span
+class="math inline">\(P=P_*\)</span>. Thus at the given log moment,
+<strong>absence of binding at the stability endpoint fixes the entire
+exchange spectrum</strong>. A single line at <span
+class="math inline">\(\mu_{\rm G}\)</span> differs from <span
+class="math inline">\(P_*\)</span>. It binds and, by continuity on its
+fixed negative trial, so do some strictly larger inverse ranges.</p>
+<h3 id="an-open-region-without-binding">An open region without
+binding</h3>
+<p>Jensen’s inequality gives <span
+class="math inline">\(F_{P_*}(r)&gt;e^{-\mu_{\rm A}r}\)</span> at every
+positive <span class="math inline">\(r\)</span>. Thus at <span
+class="math inline">\(\mu_{\rm A}\)</span> the form at <span
+class="math inline">\(a_0\)</span> dominates both (7) and a positive
+multiplication term,</p>
+<p><span class="math display">\[
+\mathcal B[\psi]=\mathcal Q_*[\psi]+\int D_0|\psi|^2,\qquad
+D_0(r)=\frac{\kappa}{r}(F_{P_*}(r)-e^{-\mu_{\rm A}r})&gt;0 .
+\]</span></p>
+<p>Pointwise strictness on open annuli alone would not give the strict
+upper inequality in (10). We need control uniformly near the singular
+centre. For every fixed <span class="math inline">\(R&gt;0\)</span>
+there is <span class="math inline">\(C_R&lt;\infty\)</span> such
+that</p>
+<p><span class="math display">\[
+\int_{r&lt;R}|\psi|^2\le C_R\mathcal B[\psi],
+\qquad \psi\in\mathcal D .
+\tag{12}
+\]</span></p>
+<p><em>Proof.</em> Write <span class="math inline">\(\psi=hf\)</span>
+and split the ball into shells <span
+class="math inline">\(A_j=\{R_j/2&lt;r&lt;R_j\}\)</span>, <span
+class="math inline">\(R_j=2^{-j}R\)</span>, <span
+class="math inline">\(j\ge0\)</span>. Use the ordinary volume mean <span
+class="math inline">\(b_j\)</span> and variance <span
+class="math inline">\(v_j\)</span> of <span
+class="math inline">\(f\)</span> on <span
+class="math inline">\(A_j\)</span>. For <span
+class="math inline">\(|z|\le2R\)</span>, the subordination integral
+restricted to <span class="math inline">\(|z|^2\le t\le2|z|^2\)</span>
+gives <span class="math inline">\(J_{\nu_1}(z)\ge c_R |z|^{-4}\)</span>
+with <span class="math inline">\(c_R&gt;0\)</span>. On <span
+class="math inline">\(A_j^2\)</span> and <span
+class="math inline">\(A_j\times A_{j+1}\)</span> the combined weight
+<span class="math inline">\(h(x)h(y)J_{\nu_1}(x-y)\)</span> is at least
+a constant times <span class="math inline">\(R_j^{-6}\)</span>. The
+volume products cancel that power. Restrict (7) to these disjoint sets
+and use the variance identity and Jensen to get</p>
+<p><span class="math display">\[
+\sum_{j\ge0}\big(v_j+|b_j-b_{j+1}|^2\big)
+       \le C&#39;_R\mathcal Q_*[\psi].
+\]</span></p>
+<p>The positive minimum of <span class="math inline">\(D_0\)</span> on
+the closed outer shell controls <span
+class="math inline">\(|b_0|^2\)</span> by a constant times <span
+class="math inline">\(\mathcal B[\psi]\)</span>. Telescoping gives <span
+class="math inline">\(|b_j|^2\le 2|b_0|^2+
+2j\sum_k|b_k-b_{k+1}|^2\)</span>. The mass in <span
+class="math inline">\(A_j\)</span> is at most a constant times <span
+class="math inline">\(R_j(v_j+|b_j|^2)\)</span>. The sum converges since
+<span class="math inline">\(\sum_j(1+j)2^{-j}&lt;\infty\)</span>. This
+proves (12) without assuming radial wave functions. <span
+class="math inline">\(\square\)</span></p>
+<p>Choose <span class="math inline">\(b\)</span> with <span
+class="math inline">\(\min_i\nu_i&lt;b&lt;\mu_{\rm A}\)</span>. Some
+positive <span class="math inline">\(P_*\)</span> weight lies below a
+strictly smaller rate than <span class="math inline">\(b\)</span>. Thus
+<span class="math inline">\(F_{P_*}(r)\ge e^{-b r}\)</span> outside a
+sufficiently large ball. To use the interior estimate while retaining
+exterior positivity, choose this ball so that <span
+class="math inline">\(F_{P_*}(r)\ge2e^{-b r}\)</span> outside it. For
+<span class="math inline">\(b\le\mu\le\mu_{\rm A}\)</span> the extra
+attraction relative to the mean line is at most <span
+class="math inline">\(\kappa(\mu_{\rm A}-\mu)\)</span> inside. Outside,
+it is at most <span class="math inline">\(D_0/2\)</span>, since <span
+class="math inline">\(e^{-\mu r}\le F_{P_*}/2\)</span>. The new form at
+<span class="math inline">\(a_0\)</span> therefore dominates</p>
+<p><span class="math display">\[
+\left(\tfrac12-\kappa C_R(\mu_{\rm A}-\mu)\right)\mathcal B .
+\]</span></p>
+<p>This proves an open interval without binding below <span
+class="math inline">\(\mu_{\rm A}\)</span>. Since a negative trial is an
+open condition in <span class="math inline">\(\mu\)</span> and persists
+under longer range, the binding set at <span
+class="math inline">\(a_0\)</span> is an open initial interval. A
+negative trial at <span class="math inline">\(a_0\)</span> persists at
+slightly larger <span class="math inline">\(a\)</span> and sufficiently
+small core. Conversely a negative cutoff trial at <span
+class="math inline">\(a\ge a_0\)</span> gives a negative form at <span
+class="math inline">\(a_0\)</span> by comparison. This proves Theorem
+3.</p>
+<h2
+id="does-marginal-binding-determine-an-action-for-a-general-spectrum">Does
+marginal binding determine an action for a general spectrum?</h2>
+<p>For a fixed <span class="math inline">\(P\)</span> let</p>
+<p><span class="math display">\[
+R(a)=\sup_{0\ne f\in\mathcal D}
+       \frac{\langle f,V_P f\rangle}{\langle f,T_a f\rangle},
+\qquad
+I=\int\frac{dP(\mu)}{\mu},\qquad \overline m=M/N .
+\]</span></p>
+<p><strong>Theorem 4.</strong> There is exactly one <span
+class="math inline">\(a_{\rm B}\)</span> with <span
+class="math inline">\(R(a_{\rm B})=1\)</span>. It lies in the
+interval</p>
+<p><span class="math display">\[
+a_0\le a_{\rm B}\le
+\frac{a_0+\sqrt{a_0^2+8\overline m\kappa I/N}}2 .
+\tag{13}
+\]</span></p>
+<p>For any core sequence tending to zero, the two conditions</p>
+<p><span class="math display">\[
+\liminf_j E_{\epsilon_j}(a_j,0)\ge0,\qquad
+E_{\epsilon_j}(a_j,\lambda)&lt;0
+\ \text{eventually for each fixed }\lambda&gt;0
+\tag{14}
+\]</span></p>
+<p>imply <span class="math inline">\(a_j\to a_{\rm B}\)</span>. If <span
+class="math inline">\(a_{\rm B}&gt;a_0\)</span>, the constant choice
+<span class="math inline">\(a_j=a_{\rm B}\)</span> works for
+<strong>every</strong> nonzero annular bump <span
+class="math inline">\(W\)</span> as specified above. If <span
+class="math inline">\(a_{\rm B}=a_0\)</span> the existence test matters.
+Theorem 2 passes. A line with <span class="math inline">\(\mu=\mu_{\rm
+A}\)</span> fails at that fixed action by the strictly positive annular
+margin <span class="math inline">\(D_0\)</span>.</p>
+<p><em>Proof.</em> Dilation at the origin and sharpness as in
+Proposition 1 give <span class="math inline">\(R(a)\ge a_0/a\)</span>.
+To control the opposite end, for <span
+class="math inline">\(p&gt;0\)</span> the symbol satisfies</p>
+<p><span class="math display">\[
+T_a(p)\ge ac\sum_i\frac{p^2}{p+2m_i c/a}
+\ge \frac{Nac\,p^2}{p+2\overline m c/a}.
+\]</span></p>
+<p>Consequently for <span class="math inline">\(V=V_P\)</span>, the
+positive Birman–Schwinger operator at zero, initially a form on compact
+tests away from the origin, obeys</p>
+<p><span class="math display">\[
+\begin{aligned}
+K_a&amp;=\sqrt V\,T_a^{-1}\sqrt V\\
+&amp;\le \frac{1}{Nac}\sqrt V\,|D|^{-1}\sqrt V
+     +\frac{2\overline m}{Na^2}\sqrt V\,|D|^{-2}\sqrt V .
+\end{aligned} \tag{15}
+\]</span></p>
+<p>The first term has norm at most <span
+class="math inline">\(a_0/a\)</span> by the sharp Hardy bound. In the
+second, the kernel of <span class="math inline">\(|D|^{-2}\)</span> is
+<span class="math inline">\(1/(4\pi|x-y|)\)</span>. The Schur test with
+weight <span class="math inline">\(\sqrt V\)</span> bounds the sandwich
+by <span class="math inline">\(\int_0^\infty r V(r)\,dr=\kappa
+I\)</span>, since the convolution with a radial nonnegative charge is
+maximal at zero. This last assertion also follows by angular integration
+giving <span class="math inline">\(1/\max(r,s)\)</span>. The sandwich is
+compact. In fact <span class="math inline">\(V\in L^{3/2}\)</span> by
+Minkowski and <span class="math inline">\(\|e^{-\mu
+r}/r\|_{3/2}=\mathrm{const}/\mu\)</span>. The Sobolev bound <span
+class="math inline">\(|D|^{-1}:L^2\to L^6\)</span> permits approximation
+of <span class="math inline">\(\sqrt V\,|D|^{-1}\)</span> in operator
+norm by smooth compact multipliers in place of <span
+class="math inline">\(\sqrt V\)</span>. For each of those, local <span
+class="math inline">\(H^1\)</span> control and Rellich give
+compactness.</p>
+<p>The bounded operator <span class="math inline">\(B_a=\sqrt
+V\,T_a^{-1/2}\)</span> obtained by taking adjoints in this form estimate
+satisfies <span class="math inline">\(B_aB_a^*=K_a\)</span> and <span
+class="math inline">\(R(a)=\|B_a\|^2\)</span>. Indeed <span
+class="math inline">\(T_a^{1/2}\mathcal D\)</span> is dense since the
+multiplier is injective and <span class="math inline">\(\mathcal
+D\)</span> is a form core. Thus <span class="math inline">\(R(a)\le
+a_0/a+2\overline m\kappa I/(Na^2)\)</span>. For <span
+class="math inline">\(s\ge1\)</span>,</p>
+<p><span class="math display">\[
+s T_a\le T_{sa}\le s^2 T_a,\qquad
+s^{-2}R(a)\le R(sa)\le s^{-1}R(a).
+\]</span></p>
+<p>The first inequality uses convexity and the second rationalization of
+the square root. Hence continuity and strict decrease give (13). If
+<span class="math inline">\(a_j\)</span> stays below <span
+class="math inline">\(a_{\rm B}\)</span> by a fixed amount along a
+subsequence, a single fixed negative trial at that smaller action
+violates the first condition in (14). If it stays above by a fixed
+amount, the form dominates a fixed positive multiple of <span
+class="math inline">\(V\)</span> and defeats the second condition on the
+annulus. This proves necessity.</p>
+<p>At <span class="math inline">\(a=a_{\rm B}&gt;a_0\)</span> the norm
+one is an isolated eigenvalue of <span
+class="math inline">\(K_a\)</span>. Indeed (15) bounds the top of its
+essential spectrum by <span class="math inline">\(a_0/a&lt;1\)</span>.
+An eigenvector <span class="math inline">\(w\)</span> for the top can be
+chosen strictly positive almost everywhere. The multiplier inverse is
+the integral of <span class="math inline">\(e^{-tT_a}\)</span> over
+<span class="math inline">\(t&gt;0\)</span> on positive tests. Each
+semigroup has strictly positive kernel by Gaussian subordination and
+convolution. Since <span class="math inline">\(V&gt;0\)</span>, taking
+absolute values increases the Rayleigh quotient weakly and the
+eigenvector equation makes this choice strictly positive. Choose <span
+class="math inline">\(\psi_n\in\mathcal D\)</span> with <span
+class="math inline">\(T_a^{1/2}\psi_n\to B_a^* w\)</span>, normalizing
+<span class="math inline">\(\|w\|=1\)</span>. Then <span
+class="math inline">\(\sqrt V\psi_n\to w\)</span> and <span
+class="math inline">\(\langle\psi_n,(T_a-V)\psi_n\rangle\to0\)</span>,
+whereas</p>
+<p><span class="math display">\[
+\int W|\psi_n|^2\longrightarrow\int\frac W V |w|^2&gt;0 .
+\]</span></p>
+<p>A fixed trial again suffices for each <span
+class="math inline">\(\lambda\)</span>. This proves the attainability
+assertion. <span class="math inline">\(\square\)</span></p>
+<p>The distinction at <span class="math inline">\(a_0\)</span> is a
+distinction of scales. A sequence concentrating at the singular centre
+already saturates the quotient there when the point form is nonnegative.
+It may have no response on a fixed annulus. A low-energy test confined
+to the shrinking core would miss this distinction.</p>
+<h2 id="field-interpretation-and-scope">Field interpretation and
+scope</h2>
+<p>The support and weights in (3) have a positive field realization at
+the level of static exchange. In inverse-length-squared units the
+spectral law of <span class="math inline">\(\sigma=S^2\)</span> is the
+equal mixture of the densities</p>
+<p><span class="math display">\[
+\rho_i(\sigma)=
+\frac{\nu_i^2\,{\bf1}_{\{\sigma&gt;\nu_i^2\}}}
+{2\sigma^2\sqrt{1-\nu_i^2/\sigma}} .
+\tag{16}
+\]</span></p>
+<p>The integral of each is one by the substitution in (3). Superpose
+free scalar two-point functions with this measure and take Gaussian
+higher functions. Positivity follows by integration, and the commutator
+vanishes at spacelike separation term by term (<a
+href="https://arxiv.org/pdf/math-ph/0209035v1">Dütsch and Rehren</a>,
+passage, (1.1), (2.8)–(2.11)). Integrating the three-dimensional static
+resolvent <span class="math inline">\(e^{-\sqrt\sigma r}/(4\pi
+r)\)</span> against (16) gives <span
+class="math inline">\(V_{P_*}\)</span> in magnitude for source product
+<span class="math inline">\(4\pi\kappa\)</span>. See <a
+href="https://arxiv.org/pdf/2009.12399v1#page=6">Banks and
+McCullough</a> (passage, (2.5)–(2.7)) for the scalar exchange
+convention.</p>
+<p>The lower edge, the whole density and the normalization are specified
+together. A single massive pole fails (11) at the geometric mean. This
+answers one part of the <a
+href="https://arxiv.org/html/gr-qc/0603123v1">2006 field question</a>
+(full-read, pp. 5–6) with a positive local scalar field and prescribed
+sources. The binding calculation used an instantaneous potential. It has
+yet to be justified for mobile matter dynamically coupled to that field,
+with recoil, retardation and self-energy treated consistently. No
+electroweak interaction or Standard Model mass is inferred.</p>
+<h2 id="can-unequal-masses-use-the-same-field">Can unequal masses use
+the same field?</h2>
+<p>Use the same action <span class="math inline">\(a\)</span> and clock
+in two species. Let <span class="math inline">\(T_i\)</span> denote the
+single kinetic term of (1). A common set of scalar fields with real
+reciprocal couplings gives a finite positive semidefinite matrix measure
+<span class="math inline">\(d\rho\)</span> and</p>
+<p><span class="math display">\[
+V_{ij}(r)=\frac1r\int e^{-\mu r}\,d\rho_{ij}(\mu),\qquad
+H_{ij}=T_i+T_j-V_{ij}.
+\tag{17}
+\]</span></p>
+<p>This specifies the interaction more tightly than simply permitting <a
+href="thermal-action-central-force.html#two-interacting-oscillators-and-a-common-action">energy
+exchange</a>. The diagonal channels involve two copies of the same
+species. Call a nonnegative form <strong>marginal on an annulus</strong>
+if subtracting every positive multiple of a specified bump <span
+class="math inline">\(W\)</span> there gives a negative trial.</p>
+<p><strong>Theorem 5.</strong> Suppose <span
+class="math inline">\(H_{11},H_{22}\)</span> are nonnegative on the full
+common spatial test space. If <span
+class="math inline">\(H_{12}\)</span> is marginal on an annulus, then
+the masses coincide and all three spectral measures are equal. When the
+identical pairs are restricted to odd spatial states, a common field can
+instead give marginal binding for the unlike pair with different masses.
+The construction below works for <span class="math inline">\(1\le
+m_2/m_1\le4\)</span>.</p>
+<p><em>Full spaces.</em> The identity</p>
+<p><span class="math display">\[
+H_{12}=\tfrac12(H_{11}+H_{22})+
+\frac1{2r}\int e^{-\mu r}\,d(\rho_{11}+\rho_{22}-2\rho_{12})
+\tag{18}
+\]</span></p>
+<p>contains a positive measure in its last term. Unless it vanishes,
+this term has positive minimum on the support of <span
+class="math inline">\(W\)</span>, contradicting marginality. The vector
+<span class="math inline">\((1,-1)\)</span> must then be null for every
+matrix weight, which gives identical measures.</p>
+<p>If <span class="math inline">\(m_1&lt;m_2\)</span>, we now have <span
+class="math inline">\(H_{12}\ge T_1-T_2\)</span>. Differentiating in
+mass and using <span class="math inline">\(1-(1+z)^{-1/2}\ge
+z/[2(1+z)]\)</span> for <span class="math inline">\(z\ge0\)</span>
+gives</p>
+<p><span class="math display">\[
+T_1-T_2\ \ge\
+\frac{(m_2-m_1)c^2}{2}\frac{|D|^2}{|D|^2+(m_2c/a)^2}.
+\]</span></p>
+<p>This difference controls an annular bump even though it vanishes at
+zero momentum. With <span class="math inline">\(S_W=\sup_x\int
+W(y)/(4\pi|x-y|)\,dy\)</span> the inverse sandwich estimate used in (15)
+gives</p>
+<p><span class="math display">\[
+H_{12}\ \ge\
+\frac{(m_2-m_1)c^2}{2(\|W\|_\infty+(m_2c/a)^2 S_W)}\,W .
+\]</span></p>
+<p>This contradicts marginality. Exchanging the labels completes the
+proof.</p>
+<p><em>Odd identical-pair states.</em> Fix <span
+class="math inline">\(\kappa\)</span> and take <span
+class="math inline">\(N=2\)</span>, <span
+class="math inline">\(a=a_0\)</span> and <span
+class="math inline">\(d\rho_{ij}=\kappa\,dP_*\)</span> for all three
+pairs, with <span class="math inline">\(P_*\)</span> built once from
+<span class="math inline">\(m_1,m_2\)</span>. Theorem 2 gives the
+unlike-pair result on the full space, including its response to radial
+bumps. A spin-independent model of identical fermions in a symmetric
+spin state uses odd spatial functions. On this subspace the radial Hardy
+inequality and angular eigenvalue at least two give <span
+class="math inline">\(|D|^2\ge9/(4r^2)\)</span>. Operator monotonicity
+of the positive square root gives, for <span
+class="math inline">\(s=3/2\)</span>, <span class="math inline">\(x=m_i
+cr/a\)</span>,</p>
+<p><span class="math display">\[
+2T_i\ge\frac{2ac}r\,s\,e^{-\operatorname{arsinh}(x/s)},\qquad
+V_{ii}\le\frac{4ac}{\pi r}e^{-x/4}.
+\]</span></p>
+<p>The second bound uses the lower spectral edge <span
+class="math inline">\(m_1c/a\)</span>. For <span
+class="math inline">\(z=x/s\ge0\)</span>, the minimum of <span
+class="math inline">\(\exp(3z/8-\operatorname{arsinh}z)\)</span> occurs
+at <span class="math inline">\(z=\sqrt{55}/3\)</span>. Its value is
+<span
+class="math inline">\(3\exp(\sqrt{55}/8)/(8+\sqrt{55})&gt;4/(3\pi)\)</span>.
+For example use <span
+class="math inline">\(\sqrt{55}/8&gt;9/10\)</span>, the first four terms
+of the exponential series and <span
+class="math inline">\(\pi&gt;3\)</span>. Hence both diagonal forms have
+a strict margin on every compact annulus. This gives one reciprocal
+field with identical couplings and different masses. The restriction on
+the spin state is essential to this construction. Admitting the spin
+singlet of like spin-half fermions allows even spatial functions again.
+The factor four is a sufficient range of mass ratios. No optimality
+claim is needed. <span class="math inline">\(\square\)</span></p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The missing input is still a physical law requiring a common positive
+phase action on motions that admit classical refinement. This result is
+support. It gives a selection theorem inside an already specified wave
+class, with an explicit positive spectrum and an independently stated
+binding test. Stability alone gives (2) as a lower bound. If a bounded
+source core is retained permanently, the attraction is bounded and
+stability alone permits <span
+class="math inline">\(a\downarrow0\)</span>. If only a single bound
+state at finite binding is required, a whole interval can remain.</p>
+<p>At fixed <span class="math inline">\(N\)</span>, scaling all masses,
+<span class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(a\)</span> by the same factor leaves (3) and the
+threshold conditions invariant after a change of energy units. For two
+specimens of type (3) sharing one action, (2) requires the same <span
+class="math inline">\(\kappa/N\)</span>. Nothing in positive spectral
+exchange alone enforces that relation. Theorem 5 identifies the allowed
+spatial states as a deciding premise even at fixed reciprocal coupling.
+A dynamical justification for marginal binding and for the occupied spin
+sector would have to survive removal of the static-source
+approximation.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
