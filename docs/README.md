@@ -135,6 +135,10 @@ history in which Newton carries interference from optics into mechanics.
   [Cinque](batches/B09/Cinque_Telegraph_2022.md),
   [Nelson's abstract](batches/B09/Nelson_APS_1966.md) and
   [Hall–Reginatto](batches/B09/Hall_Reginatto_2002.md).
+- [Screened orbital motion](../notes/screened-orbit-action.md) builds on
+  [Rivero 2005](Rivero_DiscreteGeometry_2005.md),
+  [Rivero 2006](Rivero_QuantumArea_2006.md) and the
+  [fixed-force stability criterion](batches/B31/fixed-force-source-companion.md).
 - [Cone and time-refinement source-to-model map](../notes/cut-paradox-two-faces.md#exact-free-kernel-composition):
   [Rivero 1998](Rivero_FeynmanFormula_1998.md), [Rivero 1999](Rivero_Cone_1999.md),
   [Brouder](Brouder_RungeKutta_1999.md), and

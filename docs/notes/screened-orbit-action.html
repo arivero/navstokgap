@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which screened forces can sustain a minimum orbital area?</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Which screened forces can sustain a minimum orbital area?</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/screened-orbit-action.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/screened-orbit-action.pdf">PDF</a></p><p>A minimum length and area, read during a sufficiently short tick, can
+force a lower bound on the strength of an attractive interaction. The
+sharp question is whether any bound motion realizes it. For the mixed
+clock convention proposed in 2006 and a single Yukawa potential of
+inverse range <span class="math inline">\(\mu\)</span>, a circle below
+escape exists for some strength exactly when <span
+class="math inline">\(\mu\ell&lt;1/4\)</span>, where <span
+class="math inline">\(\ell\)</span> is the imposed length. We give the
+entire open interval of strengths. A consistent proper-time convention
+changes the endpoint to <span class="math inline">\(1/2\)</span>.</p>
+<p>There is also a clock-independent restriction. In the fixed-source
+model any radial well below escape with purely attractive exchanges of
+inverse range at least <span class="math inline">\(\mu_0&gt;0\)</span>
+needs angular action <span class="math inline">\(L&lt;mc/\mu_0\)</span>.
+Thus the dimensional seesaw estimate and a nonzero Bohr angular quantum
+cannot both describe a light test particle bound by a heavy mediator
+alone. Two moving bodies have a different sharp threshold. These are
+results about admitted trajectories in specified Hamiltonians. Whether
+the dynamics independently requires a positive common action remains
+open.</p>
+<h2 id="what-is-being-tested">What is being tested</h2>
+<p><a href="https://arxiv.org/html/gr-qc/0404086v2">Rivero,
+gr-qc/0404086v2</a> (full-read, 14 March 2005, pp. 1–4) uses a source
+mass in the first orbital-radius question and a test mass in the angular
+condition on p. 2. The attachment on p. 3 distinguishes cancellation of
+the gravitational coupling in four spacetime dimensions from a
+radius-independent circular area rate in five. It asks which way the
+second equality moves under a correction. With the usual factor <span
+class="math inline">\(1/2\)</span> in geometric area, a full Planck area
+per Planck time gives four times the reduced Compton radius in the
+Newtonian inverse-square calculation. A half gives one, as in the <a
+href="https://github.com/arivero/newtonlean/blob/c2072ad85616ec24f9920379268ce9c9280d56ab/research/action-arguments/261125gptcodexv1Arg010.md#3-the-planck-matching-and-its-units">finite
+normalization check</a> (passage, §3). We retain the full area in the
+inequalities below.</p>
+<p><a href="https://arxiv.org/html/gr-qc/0603123v1">Rivero,
+gr-qc/0603123v1</a> (full-read, 30 March 2006, pp. 1–10) imposes an
+upper time bound in addition to lower length and area bounds. Page 4
+suggests boosting the length. Pages 5–6 introduce angular quantization
+and ask about a field description. We separate these steps. The orbital
+area in these papers is distinct from the area between a trajectory and
+its inertial continuation in the <a
+href="newton-insertion-action.html#the-source-geometry-and-three-different-areas">Galileo
+comparison</a>.</p>
+<h2 id="a-well-a-circular-solution-and-an-escape-energy">A well, a
+circular solution and an escape energy</h2>
+<p>Use a static attractive field, test mass <span
+class="math inline">\(m&gt;0\)</span>, angular momentum magnitude <span
+class="math inline">\(L&gt;0\)</span>, light speed <span
+class="math inline">\(c&gt;0\)</span> and radial coordinate <span
+class="math inline">\(r&gt;0\)</span>. Set <span
+class="math inline">\(V(\infty)=0\)</span>. The Hamiltonian and its
+value at a radial turning point are</p>
+<p><span class="math display">\[
+H=\sqrt{m^2c^4+c^2(p_r^2+L^2/r^2)}+V(r),\qquad U_L(r)=H(r,0).
+\]</span></p>
+<p>This is the <a
+href="action-unit-dimensional-selection.html#singular-and-softened-relativistic-coulomb-cores">relativistic
+Coulomb model</a> with a changed potential. No curved metric, radiative
+loss or spin is included. A radial well means a strict local minimum of
+<span class="math inline">\(U_L\)</span> with a neighbouring compact
+radial oscillation. We say <strong>below escape</strong> when the energy
+is less than <span class="math inline">\(mc^2\)</span>. A local barrier
+can also trap motions above this value. An isolated unstable circular
+solution is a third case.</p>
+<p>At a turning point put</p>
+<p><span class="math display">\[
+u=\frac{L}{mcr},\qquad g=\sqrt{1+u^2},\qquad
+\beta=\frac{u}{g},\qquad K=r^2V&#39;(r)&gt;0.
+\]</span></p>
+<p>At a circle <span class="math inline">\(v=c\beta\)</span> and <span
+class="math inline">\(g\)</span> is the Lorentz factor. Since <span
+class="math inline">\(r^2 U_L&#39;=K-Lc\beta\)</span>, balance requires
+<span class="math inline">\(K=Lc\beta\)</span>. At balance,</p>
+<p><span class="math display">\[
+\frac{\omega_r^2}{\omega_\varphi^2}
+=\frac{r^3 U_L&#39;&#39;}{K}=\frac1{g^2}+\frac{rK&#39;}K .
+\tag{1}
+\]</span></p>
+<p>Indeed <span class="math inline">\(H_{p_rp_r}=1/(mg)\)</span>, <span
+class="math inline">\(H_{rp_r}=0\)</span> at the circle and <span
+class="math inline">\(\omega_\varphi=c\beta/r\)</span>. This recovers <a
+href="https://arxiv.org/pdf/physics/0407049v1#page=5">Aguirregabiria,
+Hernández and Rivas</a> (passage, §III, (13)–(25) and (28)–(30),
+including their Yukawa test). For <span
+class="math inline">\(V&#39;\propto r^{2-D}\)</span> in spacetime
+dimension <span class="math inline">\(D\)</span>, (1) is <span
+class="math inline">\(5-D-\beta^2\)</span>. At <span
+class="math inline">\(D=5\)</span> the specified kinetic correction
+makes every moving circle unstable. In a theory that also changes the
+force the last term of (1) must be calculated anew.</p>
+<h3 id="a-positive-spectrum-and-the-sharp-upper-cutoff">A positive
+spectrum and the sharp upper cutoff</h3>
+<p>Take a nonzero finite positive measure <span
+class="math inline">\(d\rho(\mu)\)</span> on <span
+class="math inline">\([0,\infty)\)</span> and</p>
+<p><span class="math display">\[
+V(r)=-\frac1r\int e^{-\mu r}\,d\rho(\mu),\qquad
+K(r)=\int G(\mu r)\,d\rho(\mu),\qquad G(x)=(1+x)e^{-x}.
+\]</span></p>
+<p>This is the attractive scalar channel of the <a
+href="https://github.com/arivero/chatpublic/blob/f7eda877cdd69794a8d048184462abdd51f7af26/discussions/2026-12-12-statics-and-scale/static-area.md#a-physical-premise">static
+exchange construction</a> (passage, the potential and its logarithmic
+derivative). Here the strengths include all mass factors. Positivity of
+a matrix of exchanges alone does not ensure the required sign of a cross
+channel. The exponentials permit differentiation at every <span
+class="math inline">\(r&gt;0\)</span>. Define</p>
+<p><span class="math display">\[
+x=\mu r,\quad q=\mu L/(mc)=ux,\quad
+dw=\frac{e^{-x}}{mc^2r}\,d\rho,\quad
+W=\int dw,\quad B=\int x\,dw,\quad
+\langle f\rangle=\frac{\int f\,dw}{W}.
+\]</span></p>
+<p>The weighting uses the potential. At balance <span
+class="math inline">\(g(W+B)=g^2-1\)</span>. Two identities now separate
+stability and binding,</p>
+<p><span class="math display">\[
+\begin{aligned}
+(1+\langle x\rangle)g^2\frac{\omega_r^2}{\omega_\varphi^2}
+   &amp;=\langle 1+x-g^2x^2\rangle
+     =\frac54-\langle q^2+(x-1/2)^2\rangle,\\
+(g+1)\left(1-\frac{U_L}{mc^2}\right)&amp;=W-gB .
+\end{aligned} \tag{2}
+\]</span></p>
+<p>The first follows from <span class="math inline">\(rK&#39;=-\int x^2
+e^{-x}\,d\rho\)</span>. The second uses <span
+class="math inline">\(U_L/(mc^2)=g-W\)</span>. A nondegenerate restoring
+circle therefore requires <span class="math inline">\(\langle
+q^2\rangle&lt;5/4\)</span>. Binding below escape requires <span
+class="math inline">\(\langle q\rangle&lt;\beta&lt;1\)</span>. Both
+tests hold for arbitrary continuous spectra. The <a
+href="https://github.com/arivero/newtonlean/blob/c2072ad85616ec24f9920379268ce9c9280d56ab/ModernLib/Diagnostic/ScreenedOrbit.lean">Lean
+proof</a> checks the finite rational inequalities and two balanced
+examples.</p>
+<p><strong>Theorem 1.</strong> Suppose the support lies in <span
+class="math inline">\([\mu_0,\infty)\)</span> and put <span
+class="math inline">\(q_0=\mu_0L/(mc)\)</span>. A radial well requires
+<span class="math inline">\(q_0&lt;\sqrt5/2\)</span>. A well below
+escape requires <span class="math inline">\(q_0&lt;1\)</span>. Both
+upper limits are sharp over strengths and spectra with that lower
+edge.</p>
+<p><em>Proof.</em> The sign of the logarithmic derivative of <span
+class="math inline">\(K/(Lc\beta)\)</span> is the sign of the first
+right side of (2) at every radius, without the balance condition. If
+<span class="math inline">\(q_0\ge\sqrt5/2\)</span>, the ratio decreases
+strictly. Equality of the derivative can occur only for one line at
+<span class="math inline">\(x=1/2\)</span> and <span
+class="math inline">\(q_0^2=5/4\)</span>, hence at most at one radius. A
+crossing of one is then a maximum of <span
+class="math inline">\(U_L\)</span>. This excludes even a degenerate
+minimum. For any compact allowed radial interval with two distinct
+turning points and lower potential in its interior, an interior
+minimizing circle has energy at most that of the orbit. The second
+identity in (2) applies there. This includes eccentric motion without
+assuming that all trajectories are circular.</p>
+<p>For a single positive <span class="math inline">\(\mu_0\)</span>,
+take <span class="math inline">\(x=1/2\)</span> and set the strength by
+balance. Every <span class="math inline">\(q_0&lt;\sqrt5/2\)</span>
+gives strict restoring curvature. For binding choose any <span
+class="math inline">\(\beta\in(q_0,1)\)</span>, set <span
+class="math inline">\(u=\beta/\sqrt{1-\beta^2}\)</span> and <span
+class="math inline">\(x=q_0/u\)</span>. Then <span
+class="math inline">\(gx&lt;1\)</span> and <span
+class="math inline">\(1+x-g^2x^2&gt;0\)</span>. Balance gives the
+required strength. At <span class="math inline">\(\mu_0=0\)</span> use
+the Coulomb circle. A strict minimum has small compact oscillations
+since <span class="math inline">\(H\)</span> increases strictly with
+<span class="math inline">\(|p_r|\)</span> and has positive momentum
+curvature. Energy bounds momentum on such a compact annulus, so the
+solutions are complete. <span class="math inline">\(\square\)</span></p>
+<p>A weak long-range component can evade a support condition. Its size
+matters. At any circular minimum, the fraction of <span
+class="math inline">\(K\)</span> from <span
+class="math inline">\(\mu\ge\mu_H&gt;0\)</span> satisfies, with <span
+class="math inline">\(Q=\mu_H L/(mc)\)</span>,</p>
+<p><span class="math display">\[
+\frac{K_H}{K}\le
+\frac{u(u+Q)}{Q^2(1+u^2)}
+\le \frac{1+\sqrt{1+Q^2}}{2Q^2}.
+\tag{3}
+\]</span></p>
+<p>Indeed the force-weighted mean of <span
+class="math inline">\(x^2/(1+x)\)</span> is at most <span
+class="math inline">\(1/g^2\)</span> by (1). The function increases on
+<span class="math inline">\(x\ge0\)</span>. Bounding its heavy part by
+its value at <span class="math inline">\(Q/u\)</span> gives the first
+inequality. The maximum of <span
+class="math inline">\((u^2+Qu)/(1+u^2)\)</span> is the larger eigenvalue
+of the symmetric two by two matrix with diagonal <span
+class="math inline">\(1,0\)</span> and off-diagonal <span
+class="math inline">\(Q/2\)</span>. For <span
+class="math inline">\(Q&gt;\sqrt5/2\)</span> the second bound is below
+one and sharp as a supremum. Choose the maximizing <span
+class="math inline">\(u\)</span>, split the required <span
+class="math inline">\(Lc\beta\)</span> between a massless line and a
+line at <span class="math inline">\(\mu_H\)</span>, and approach the
+first bound from below. This asserts local stability only.</p>
+<h2 id="the-short-clock-as-an-existence-problem">The short clock as an
+existence problem</h2>
+<p>For this section take a single line of strength <span
+class="math inline">\(\kappa&gt;0\)</span> and inverse range <span
+class="math inline">\(\mu\ge0\)</span>. At a circle the traversed arc
+and geometric area in source time <span class="math inline">\(\Delta
+t\)</span> are <span class="math inline">\(v\Delta t\)</span> and <span
+class="math inline">\(rv\Delta t/2\)</span>. Require them to exceed
+<span class="math inline">\(\ell\)</span> and <span
+class="math inline">\(\ell^2\)</span>, respectively, with a tick shorter
+than <span class="math inline">\(\ell/c\)</span>. In the original
+coordinate convention the length requirement is impossible since <span
+class="math inline">\(v&lt;c\)</span>. There are two useful
+alternatives.</p>
+<ul>
+<li><strong>Mixed.</strong> As on p. 4, take <span
+class="math inline">\(gv\Delta t\)</span> in the length condition and
+retain <span class="math inline">\(rv\Delta t/2\)</span> in the area
+condition.</li>
+<li><strong>Proper.</strong> Use a proper-time tick <span
+class="math inline">\(\Delta\tau&lt;\ell/c\)</span>. Both source-frame
+increments then use <span class="math inline">\(\Delta
+t=g\Delta\tau\)</span>.</li>
+</ul>
+<p>Existence of a positive tick is enough. We impose no floor on an
+arbitrary mathematical subdivision. With <span
+class="math inline">\(y=1/g\)</span>, <span
+class="math inline">\(R=r/\ell\)</span>, <span
+class="math inline">\(d=\mu\ell\)</span>, the conditions for a circle
+below escape become</p>
+<p><span class="math display">\[
+\begin{aligned}
+&amp;u&gt;1,\quad 0&lt;y&lt;1/\sqrt2,\quad \beta=\sqrt{1-y^2},\\
+&amp;R&gt;R_0,\qquad
+R_0=\begin{cases}
+  2/\beta &amp;\text{mixed},\\
+  2/u &amp;\text{proper},
+\end{cases}
+\qquad dR&lt;y .
+\end{aligned} \tag{4}
+\]</span></p>
+<p>For example, the dimensionless mixed tick must exceed both <span
+class="math inline">\(1/u\)</span> and <span
+class="math inline">\(2/(R\beta)\)</span> and be less than one. The last
+inequality in (4) is (2). It already ensures strict radial stability for
+one line. The strength is fixed by</p>
+<p><span class="math display">\[
+C=\frac{\kappa}{mc^2\ell}=\frac{R\beta^2}{yG(dR)} .
+\tag{5}
+\]</span></p>
+<h3 id="all-strengths-when-the-action-is-free">All strengths when the
+action is free</h3>
+<p><strong>Theorem 2.</strong> For <span
+class="math inline">\(d&gt;0\)</span> the allowed strengths are exactly
+the open intervals below. An empty domain means that no strength
+works.</p>
+<p>In the mixed case the domain is <span
+class="math inline">\(0&lt;d&lt;1/4\)</span>. Write <span
+class="math inline">\(y_-^2=(1-\sqrt{1-16d^2})/2\)</span> with <span
+class="math inline">\(y_-&gt;0\)</span>. Then</p>
+<p><span class="math display">\[
+\frac{2}{G(2\sqrt2\,d)}
+&lt; C &lt; \frac{(1-y_-)e^{y_-}}{d}. \tag{6}
+\]</span></p>
+<p>In the proper case the domain is <span
+class="math inline">\(0&lt;d&lt;1/2\)</span>. Write <span
+class="math inline">\(\beta_*=\max(1/\sqrt2,2d)\)</span> and <span
+class="math inline">\(y_*=\sqrt{1-\beta_*^2}\)</span>. Then</p>
+<p><span class="math display">\[
+\frac{2\beta_*}{G(2d y_*/\beta_*)}
+&lt; C &lt; \frac1d. \tag{7}
+\]</span></p>
+<p>At <span class="math inline">\(d=0\)</span> the intervals are <span
+class="math inline">\((2,\infty)\)</span> and <span
+class="math inline">\((\sqrt2,\infty)\)</span>, respectively.</p>
+<p><em>Proof.</em> The mixed interval for <span
+class="math inline">\(R\)</span> is nonempty exactly when <span
+class="math inline">\(2d&lt;\beta y\)</span>. On <span
+class="math inline">\(0&lt;y&lt;1/\sqrt2\)</span>, <span
+class="math inline">\(\beta y\)</span> increases to <span
+class="math inline">\(1/2\)</span>. This gives <span
+class="math inline">\(y_-&lt;y&lt;1/\sqrt2\)</span>. For the proper
+clock the test is <span class="math inline">\(2d&lt;\beta\)</span>,
+hence <span class="math inline">\(0&lt;y&lt;y_*\)</span>. In either case
+the allowed open strip is connected and (5) increases strictly in <span
+class="math inline">\(R\)</span>.</p>
+<p>At the upper boundary <span class="math inline">\(R=y/d\)</span>, (5)
+becomes <span class="math inline">\((1-y)e^y/d\)</span>, decreasing in
+<span class="math inline">\(y\)</span>. At the lower boundary it becomes
+<span class="math inline">\(2u/G(2d/\beta)\)</span> or <span
+class="math inline">\(2\beta/G(2d/u)\)</span>. Put <span
+class="math inline">\(\eta(x)=x^2/(1+x)\)</span>. The logarithmic
+derivatives of these last two expressions with respect to <span
+class="math inline">\(u\)</span> are respectively <span
+class="math inline">\(1-y^2\eta(x)\)</span> and <span
+class="math inline">\(y^2-\eta(x)\)</span> with <span
+class="math inline">\(x=dR_0&lt;y\)</span>. Both are positive. The
+smallest allowed <span class="math inline">\(u\)</span> and the smallest
+allowed <span class="math inline">\(y\)</span> therefore give the stated
+infimum and supremum. Continuity and the strict inequalities give every
+intermediate value. For zero screening take <span
+class="math inline">\(G=1\)</span> and allow <span
+class="math inline">\(R\)</span> to increase without bound. <span
+class="math inline">\(\square\)</span></p>
+<p>The product bound on p. 2 of the 2006 paper is thus sharp for
+mixed-clock Coulomb circles. Every strength just above the bound works.
+The strict endpoint is excluded. The short tick and the two geometrical
+floors are independent premises.</p>
+<h3 id="what-changes-when-the-angular-action-is-specified">What changes
+when the angular action is specified</h3>
+<p>Put <span class="math inline">\(j=L/(2mc\ell)\)</span>, <span
+class="math inline">\(q=\mu L/(mc)\)</span>. At fixed <span
+class="math inline">\(L\)</span> an exact construction is to choose
+<span class="math inline">\(\beta\)</span> in</p>
+<p><span class="math display">\[
+\max(1/\sqrt2,q)&lt;\beta&lt;
+\begin{cases}
+  \sqrt{1-j^{-2}} &amp;\text{mixed, with } j&gt;1,\\
+  1 &amp;\text{proper, with } j&gt;1 .
+\end{cases}
+\tag{8}
+\]</span></p>
+<p>Take <span class="math inline">\(r=L/(mcu)\)</span> and <span
+class="math inline">\(\kappa/(Lc)=\beta/G(q/u)\)</span>. Indeed the area
+condition becomes <span class="math inline">\(j&gt;g\)</span> or <span
+class="math inline">\(j&gt;1\)</span>. The energy condition is <span
+class="math inline">\(q&lt;\beta\)</span>. The logarithmic derivative of
+the strength with respect to <span class="math inline">\(u\)</span> is
+<span class="math inline">\(y^2-\eta(q/u)&gt;0\)</span> on this
+interval. Thus each strength between the two limiting strengths
+determines one such circle. In particular <span
+class="math inline">\(K/(Lc)&gt;1/\sqrt2\)</span> in both
+conventions.</p>
+<p>To track the seesaw argument, supply an action <span
+class="math inline">\(a&gt;0\)</span>, a mass <span
+class="math inline">\(M_\ell=a/(c\ell)\)</span> and the
+<strong>additional</strong> ansatz <span
+class="math inline">\(\kappa=ac\,A(m/M_w)^2\)</span> for a constant
+<span class="math inline">\(A&gt;0\)</span> and mass <span
+class="math inline">\(M_w\)</span>. Then <span class="math inline">\(C=A
+m M_\ell/M_w^2\)</span>. Formula (6) really does put the scale <span
+class="math inline">\(M_w^2/M_\ell\)</span> at the lower end of an
+interval, up to the specified coefficient and range correction. But with
+a mediator mass <span class="math inline">\(M\)</span> defined by <span
+class="math inline">\(\mu=Mc/a\)</span> and <span
+class="math inline">\(L=na\)</span> for a positive integer <span
+class="math inline">\(n\)</span>, (8) also requires</p>
+<p><span class="math display">\[
+nM&lt;m,\qquad \frac{\kappa}{ac}&gt;\frac{n}{\sqrt2}.
+\tag{9}
+\]</span></p>
+<p>A heavy mediator and light orbiting particle fail the first test
+regardless of strength. An interaction weak in these units fails the
+second. If lighter exchanges are added, (3) bounds the heavy share at a
+stable circle. A very small long-range correction is insufficient when
+<span class="math inline">\(Q\gg1\)</span> and the boosted rule still
+holds.</p>
+<p>Here <span class="math inline">\(a=\hbar\)</span> would be an
+identification made at the outset and <span
+class="math inline">\(h_P=2\pi\hbar\)</span> the ordinary Planck
+constant. No static weak potential has been derived from a Fermi
+amplitude, and a neutrino mass bound or a gauge group does not follow.
+The test isolates the role of each extra premise in the proposed
+classical argument.</p>
+<h2 id="the-whole-interval-of-angular-actions-including-recoil">The
+whole interval of angular actions, including recoil</h2>
+<p>We can dispense with the clock altogether and ask what the force
+itself selects. Section VII of the 2005 revision considers two moving
+bodies. Use their centre-of-momentum frame with relative coordinate
+<span class="math inline">\(r\)</span> and conjugate radial momentum
+<span class="math inline">\(p_r\)</span>. Take either one kinetic term
+for a fixed source or two for a moving pair,</p>
+<p><span class="math display">\[
+H_N=\sum_{i=1}^{N}\sqrt{m_i^2c^4+c^2(p_r^2+L^2/r^2)}
+             -\frac{\kappa e^{-\mu r}}{r},\qquad N=1,2 .
+\]</span></p>
+<p>This is an instantaneous potential model in a specified frame. The
+two-body formula includes kinetic recoil and makes no assumption of a
+fully covariant interaction. All <span
+class="math inline">\(m_i,\kappa,L\)</span> are positive. Write <span
+class="math inline">\(\overline m=N^{-1}\sum m_i\)</span>, <span
+class="math inline">\(b=\mu L/c\)</span>, <span
+class="math inline">\(z=rc/L\)</span> and <span
+class="math inline">\(\alpha=\kappa/(Lc)\)</span>. Here <span
+class="math inline">\(b\)</span> has mass units and <span
+class="math inline">\(z\)</span> inverse mass units. Define</p>
+<p><span class="math display">\[
+\Phi_b(z)=\sum_i \exp\{bz-\operatorname{arsinh}(m_i z)\},\qquad
+A(b)=\inf_{z&gt;0}\Phi_b(z).
+\]</span></p>
+<p><strong>Theorem 3.</strong> A compact radial well below <span
+class="math inline">\(\sum m_ic^2\)</span> exists exactly when</p>
+<p><span class="math display">\[
+b&lt;\overline m,\qquad A(b)&lt;\alpha&lt;N .
+\tag{10}
+\]</span></p>
+<p>For fixed strengths and masses, some angular action works exactly
+when <span class="math inline">\(\mu\kappa&lt;c^2\sum m_i\)</span>. For
+<span class="math inline">\(\mu&gt;0\)</span> the full allowed set then
+is one open interval</p>
+<p><span class="math display">\[
+\frac{\kappa}{Nc}&lt;L&lt;L_*,\qquad
+\frac{\kappa}{L_*c}=A(\mu L_*/c),\qquad
+L_*&lt;\frac{c\overline m}{\mu}.
+\tag{11}
+\]</span></p>
+<p>For <span class="math inline">\(\mu=0\)</span> the upper end is
+infinite.</p>
+<p><em>Proof.</em> Rationalize each kinetic increment above rest. At
+<span class="math inline">\(p_r=0\)</span>,</p>
+<p><span class="math display">\[
+\frac{U_L-\sum m_i c^2}{c^2}
+   =\frac{e^{-bz}}{z}\,[\Phi_b(z)-\alpha].
+\tag{12}
+\]</span></p>
+<p>Each exponent has strictly positive second derivative <span
+class="math inline">\(m_i^3 z/(1+m_i^2z^2)^{3/2}\)</span> at positive
+<span class="math inline">\(z\)</span>, so <span
+class="math inline">\(\Phi_b\)</span> is strictly convex. Its value at
+zero is <span class="math inline">\(N\)</span> and its right derivative
+there is <span class="math inline">\(N(b-\overline m)\)</span>. At
+infinity it diverges for <span class="math inline">\(b&gt;0\)</span>.
+For <span class="math inline">\(b=0\)</span> it decreases to zero.
+Consequently <span class="math inline">\(A(b)=N\)</span> for <span
+class="math inline">\(b\ge\overline m\)</span>. For <span
+class="math inline">\(0&lt;b&lt;\overline m\)</span> there is exactly
+one positive minimizer.</p>
+<p>If <span class="math inline">\(\alpha\ge N\)</span>, convexity makes
+<span class="math inline">\((\Phi_b(z)-\alpha)/z\)</span> strictly
+increasing. Wherever it is negative, multiplication by <span
+class="math inline">\(e^{-bz}\)</span> preserves strict increase. Thus a
+plunge region below escape cannot have an interior minimum there. If
+<span class="math inline">\(\alpha&lt;N\)</span>, the energy tends to
+positive infinity at the origin and to the escape energy at infinity. It
+takes some lower value precisely when <span
+class="math inline">\(\alpha&gt;A(b)\)</span>. In that case a minimum is
+attained at positive finite <span class="math inline">\(r\)</span>, and
+the nonconstant analytic potential gives an isolated minimum with nearby
+oscillations. This proves (10).</p>
+<p>The function <span class="math inline">\(A\)</span> is continuous and
+strictly increasing from <span class="math inline">\(0\)</span> to <span
+class="math inline">\(N\)</span> on <span
+class="math inline">\([0,\overline m]\)</span>. Indeed for an interior
+<span class="math inline">\(b\)</span> the positive minimizer depends
+continuously on <span class="math inline">\(b\)</span> by strict
+positive curvature, and comparison at the larger parameter’s minimizer
+gives strict increase. At zero use a fixed large <span
+class="math inline">\(z\)</span> before taking <span
+class="math inline">\(b\)</span> down to zero. At <span
+class="math inline">\(\overline m\)</span> the minimizer tends to zero
+since the derivative is then positive at every fixed <span
+class="math inline">\(z&gt;0\)</span>. As <span
+class="math inline">\(L\)</span> increases, <span
+class="math inline">\(\kappa/(Lc)\)</span> decreases. At <span
+class="math inline">\(L=\kappa/(Nc)\)</span> it equals <span
+class="math inline">\(N\)</span>. The range parameter there is <span
+class="math inline">\(\mu\kappa/(Nc^2)\)</span>, which must be less than
+<span class="math inline">\(\overline m\)</span>. This condition also
+suffices by continuity and gives the unique upper crossing in (11).
+<span class="math inline">\(\square\)</span></p>
+<p>For equal masses <span class="math inline">\(m\)</span> and <span
+class="math inline">\(0&lt;p=b/m&lt;1\)</span> the minimum is
+explicit,</p>
+<p><span class="math display">\[
+A(b)=N\exp\{\sqrt{1-p^2}-\operatorname{arcosh}(1/p)\}.
+\]</span></p>
+<p>With one particle the <span class="math inline">\(\mu=0\)</span>
+limit reproduces <span class="math inline">\(L&gt;\kappa/c\)</span>.
+With two unequal masses the bound involves their arithmetic mean. The
+infinite-source-mass limit is not uniform at <span
+class="math inline">\(r=0\)</span>. At each fixed positive <span
+class="math inline">\(z\)</span> the second kinetic increment disappears
+as <span class="math inline">\(m_2\)</span> tends to infinity, while it
+contributes one to <span class="math inline">\(\Phi_b(0)\)</span> at
+every finite mass. In particular a pair can use angular actions below
+the fixed-source threshold only with <span
+class="math inline">\(\kappa/(Lc)\ge1\)</span>. This escape from the
+one-body bound is unavailable at small coupling in angular units.</p>
+<h3 id="a-necessary-mean-condition-with-several-ranges">A necessary mean
+condition with several ranges</h3>
+<p>For a positive mixture replace <span class="math inline">\(\alpha
+e^{-bz}\)</span> in (12), after distributing the exponential, by <span
+class="math inline">\(P(z)=\int e^{-bz}\,d\sigma(b)\)</span>, where
+<span class="math inline">\(d\sigma\)</span> is the pushforward of <span
+class="math inline">\(d\rho/(Lc)\)</span> by <span
+class="math inline">\(b=\mu L/c\)</span>. Let <span
+class="math inline">\(T(z)=\Phi_0(z)\)</span>. At any stationary circle
+below escape, <span class="math inline">\(P&gt;T\)</span> and <span
+class="math inline">\(T&#39;-P&#39;=(T-P)/z&lt;0\)</span>. Hence</p>
+<p><span class="math display">\[
+\frac{\int b e^{-bz}\,d\sigma}{P}
+   &lt;\frac{-T&#39;}{T}
+   =\frac{\sum_i e^{-\operatorname{arsinh}(m_i z)}
+                m_i/\sqrt{1+m_i^2z^2}}{\sum_i
+e^{-\operatorname{arsinh}(m_i z)}}
+   &lt;\overline m.
+\]</span></p>
+<p>The last step uses <span
+class="math inline">\(m_i/\sqrt{1+m_i^2z^2}&lt;m_i\)</span> and weights
+decreasing with <span class="math inline">\(m_i\)</span>. Pairing the
+two terms proves the weighted mean bound. Thus the support cutoff <span
+class="math inline">\(b_0&lt;\overline m\)</span> survives recoil,
+arbitrary positive exchange spectra and eccentric motion. The complete
+interval (11) used a single line. Signed forces, a resolved source core,
+retardation and a changing dispersion law each require a new
+calculation.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The actual missing premise is a positive common phase action on
+regular motions that admit classical refinement. A singular attractive
+field with a known strength can constrain the allowed
+<strong>orbital</strong> actions from both sides. This is support for
+that question. The long-term goal stands where it was. Rescaling every
+mass, <span class="math inline">\(L\)</span> and the potential strengths
+together leaves the clock tests and trajectories invariant. Even for one
+fixed allowed <span class="math inline">\(L\)</span>, the angular phase
+condition alone permits <span class="math inline">\(a=L/n\to0\)</span>,
+as in the <a
+href="rivero-1998-conjecture-central-forces.html">central-force phase
+calculation</a>. A stronger test would impose stability and binding on
+the actual positive-energy wave generator at one trial action across
+angular sectors. It would have to survive the <a
+href="action-unit-dimensional-selection.html#singular-and-softened-relativistic-coulomb-cores">regular-core
+countermodel</a> and state which boundary or core law the dynamics
+admits.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

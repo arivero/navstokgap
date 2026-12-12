@@ -34,6 +34,12 @@ uniqueness argument added to Proposition XIII. It concerns tangent
 inverse-square orbits at a given launch.
 [Edition passages and letter](../docs/Newton_Principia_Motte1846.md#corollary-1-to-proposition-xiii).
 
+A [screened attraction](../notes/screened-orbit-action.md) gives an exact
+interval of angular actions admitting a radial well below escape, including
+kinetic recoil. The force and masses set the interval. Whether binding and
+stability of the wave generator constrain a common phase action across
+sectors and core regularizations remains open.
+
 At sharp $J>0$, stationarity and the work identity force every
 Newtonian ensemble in Proposition X's linear force to lose $k_B\log 2$
 of entropy on doubling the frequency. In the oscillator families

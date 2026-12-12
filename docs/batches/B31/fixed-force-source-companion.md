@@ -80,3 +80,17 @@ the central equilibrium and remains nonstationary for every (R>0). A speed
 floor is an independent excitation premise; positivity of energy alone does not
 exclude arbitrarily small circles. The external potential supplies no mediator
 or physical mechanism selecting that floor.
+
+## Screened-force extension
+
+On 12 December 2026 the [versioned record](https://arxiv.org/abs/physics/0407049v1)
+and [arXiv PDF](https://arxiv.org/pdf/physics/0407049) supplied the further
+passages in §III, printed pp. 4–6, (13)–(25) and (28)–(30). The version
+stamp is 12 July 2004. The local study copy
+`.build/orbital-sources/physics-0407049.pdf` has SHA-256
+`3c3662c24d217d5f2c394462b6c9e00d4198faef4483823568ef8be59a7ffe77`.
+Reading used `pdftotext -layout`. Rights remain with the authors.
+The local force-slope criterion includes Yukawa screening in the original.
+The [new calculation](../../../notes/screened-orbit-action.md) asks for
+a well at fixed angular action, the below-escape test, positive mixtures,
+clock constraints and recoil. Those conclusions require further arguments.
