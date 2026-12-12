@@ -100,11 +100,14 @@ the limiting action without a ground-state choice. A positive floor
 for that reading remains open.
 [Concentration under joint refinement](../notes/newton-neighbouring-motions.md#concentration-under-joint-refinement).
 
-With one reciprocal spring the two calibrated cross accelerations
-fix the ratio of the mean cell actions. Both trap responses also
-detect dispersion invisible to the spring. The outstanding action
-test is positivity of a single ordered reading. The Wilson gap calculation is recorded below.
-[Two-body transfer and exchange control](../notes/newton-neighbouring-motions.md#two-refining-bodies-with-one-reciprocal-spring).
+In the [two-body wave model](../notes/newton-neighbouring-motions.md#two-refining-bodies-with-one-reciprocal-spring)
+the traps detect dispersion invisible to the spring. For constant
+constituent coefficients, [translated packets](../notes/lean-verification-quantum-newton.md#104-a-final-momentum-test-for-a-nonlinear-lipschitz-spring)
+extend the endpoint test to nonconstant Lipschitz springs. The
+[ordered response](../notes/lean-verification-quantum-newton.md#103-the-ordered-coordinate-response-at-a-lipschitz-force)
+per unit action stays separated from zero on short restoring grids
+at controlled packet width. What could require a positive response
+in physical units as the trial action shrinks?
 
 In scalar free flight, a common translation combiner and a bound on the incident
 spread of squared wavenumber give a two-sided sector-action interval. Finite

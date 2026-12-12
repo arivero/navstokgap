@@ -1,17 +1,25 @@
 # Quantum-to-Newton results: literature and Lean verification targets
 
-**Result and verification specification, 2026-10-27.** The recent
-0+1 construction yields several precise propositions worth formal
-checking, but their being new to this repository is not evidence of
-publication priority. The strongest distinctive candidates are the
+**Result, 12 December 2026.** A final momentum test compares the
+two trial actions for every nonconstant globally Lipschitz spring
+on a sufficiently short interval, uniformly in the grid, under the
+translated-packet premise in §10.4. One-body ordered responses admit
+a finite-separation error bound. At a force corner their pointwise
+limit can differ from either one-sided classical slope (§10.3).
+NewtonLean now constructs the four free centre-of-mass records on a
+supplied fibre and checks the rational stability, covariance and
+impulse-order estimates (§10). The operator arguments are written
+proofs.
+
+The earlier 0+1 construction supplies further verification targets.
+The strongest distinctive candidates are the
 specified $C^{1,1}$ product/packet package and its sharp-rate example,
 the explicitly rescaled wall stresses, and the Gaussian preparation
 test at a bounded $C^1$ cusp. Each has substantial close prior art.
 The universal constructive-lifting conjecture and an independent
 positive-action necessity theorem remain **open**.
 
-The targets below are exact mathematical specifications, **not Lean
-declarations that have been compiled**. Their written proofs are in
+Targets A–G below remain mathematical specifications. Their written proofs are in
 the linked notes and are unrefereed; the $C^{1,1}$ lift received the
 internal Sol check recorded there. The targets state real quantifiers
 and boundary/domain conventions so a later Lean development can
@@ -27,12 +35,17 @@ verify the corresponding concrete target.
 | Coherent packets follow classical flow; smooth-observable semiclassics | [Hepp (1974)](https://doi.org/10.1007/BF01646348), abstract and theorem statements in the maintained note | Established mechanism, not a new proof of classical mechanics as such. |
 | Uniform observable time-splitting estimates | [Borns--Weil--Fang, Theorem 2 and §3.2](https://arxiv.org/pdf/2208.07957) (passages read); [Fang--Qu, Theorem 1](https://arxiv.org/html/2507.02783v1) (statement read) | Prior uniform-in-$\hbar$ observable estimates. The former uses smooth bounded symbol classes; the latter treats periodic, spatially discretized polynomial observables and higher-order splittings. Neither passage alone establishes the exact $C^{1,1}$, arbitrary-partition, coherent-packet package below. |
 | Reflected Gaussian and wall impulse | [Belloni--Doncheski--Robinett (2004), equations (8)--(11), (16)--(19)](https://arxiv.org/pdf/quant-ph/0408182) (passages read); [De Vincenzo (2013), equations (38)--(39)](https://www.scielo.org.mx/scielo.php?pid=S1870-35422013000200001&script=sci_arttext) (passage read) | The odd-image Gaussian and collision-force analysis already exist. The particular measure limit, scaled profile and Neumann comparison in Target D are precise specializations whose exact priority remains unverified. |
+
+**Singular limits and representations**
+
+| Repository proposition | Closest checked precedent | Proper status |
+| --- | --- | --- |
 | Preparation-dependent singular-flow selection | [Athanassoulis--Paul, Theorem 2.1 and Lemma 5.3](https://arxiv.org/pdf/1011.1651) (statements and relevant passages read) include cutoff $-|x|^{1+\theta}$, including $\theta=1/2$; [Chabu, Theorem 1.12 and §3](https://arxiv.org/pdf/1608.03716) (statements and passages read) gives identical incoming and different outgoing limits for $-|x|$. | Neither selection failure nor this power-law cusp is new as such. Target E specifies pure Gaussian preparations, a common incoming trajectory and their explicit mixtures for the bounded $C^1$ cusp. In Chabu's theorem the two profiles may also be chosen equal, so equality of initial position densities is not by itself a new general phenomenon. Exact coverage of Target E by prior results has not been settled. |
 | Tangent groupoid, its continuous field and strict quantization | [Cariñena et al. (1998/99)](https://arxiv.org/abs/math/9802102), including Rivero, and [Landsman--Ramazan (2000)](https://arxiv.org/abs/math-ph/0001005) (abstracts and groupoid passages read) | Established background; Target B is a particular state-level estimate on that field, not the invention of the groupoid or of strict quantization. |
 | Normalized Euclidean tower | Brownian-bridge/Feynman--Kac and martingale constructions; [Dimock I](https://arxiv.org/abs/1108.1335) and [II](https://arxiv.org/abs/1212.5562) (selected sections in the guide) | Target G packages standard ingredients in a 0+1 illustration. Dimock's papers treat three-dimensional scalar $\phi^4$, not this quantum-mechanical theorem or a four-dimensional gauge construction. |
 | Relativistic one-particle limit | [Carmona--Masters--Simon](https://doi.org/10.1016/0022-1236(90)90049-Q) and [Hiroshima--Ichinose--Lőrinczi](https://arxiv.org/abs/1109.5829) (abstracts read) | Known relativistic Schrödinger and subordinate-process framework. Target F is a particular joint estimate; no literature priority has been established. |
 
-The table is a bounded search, not an exhaustive novelty determination.
+These comparisons cover selected sources. Literature priority remains open.
 The primary proofs and their retained limitations remain in the
 [Lipschitz lift](lipschitz-certificate-quantum-lift.md),
 [smooth construction](quantum-blocks-construct-newton.md),
@@ -357,19 +370,16 @@ identified with the original bare finite-lattice density.
 
 ## 10. The bridge to newtonlean
 
-The inspected newtonlean master commit is
-[8138e944](https://github.com/arivero/newtonlean/commit/8138e9449b4f961c4adbebcb6090acc0d2fd5aaf).
-Its toolchain is Lean 4.34.1 core/Std only, with no mathlib.
-The current session did not compile it. Its
-[FiniteEstimates.cell](https://github.com/arivero/newtonlean/blob/8138e9449b4f961c4adbebcb6090acc0d2fd5aaf/BarrowLib/Polygon/FiniteEstimates.lean)
-uses **drift then kick**:
+NewtonLean uses Lean 4.34.1 core/Std. Its
+[CentralSchedule.cell](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/BarrowLib/Polygon/CentralSchedule.lean#L25-L37)
+uses **drift then kick** (reading: definition).
 $$\operatorname{DK}_s(q,v)=(q+sv,\ v+sa(q+sv)), \tag{H0}$$
 whereas (2), after $v=p/m$ and $a=-V'/m$, is **kick then drift**:
 $$\operatorname{KD}_s(q,v)=(q+s[v+sa(q)],\ v+sa(q)). \tag{H1}$$
-Equality of the two cells is false. The following finite rational
-lemma is an exact interface target, requiring no quantum foundations.
+The two cells differ in general. The following rational estimate
+controls their accumulated discrepancy.
 
-**Target H.** Let $a:\mathbb Q\to\mathbb Q$ be
+**Target H, finite statement proved.** Let $a:\mathbb Q\to\mathbb Q$ be
 $\Lambda$-Lipschitz, with $\Lambda\in\mathbb Q_{\ge0}$. Let
 $s_0,\ldots,s_{n-1}\in\mathbb Q_{\ge0}$, $\tau\in\mathbb Q_{>0}$,
 and put $\|(q,v)\|_\tau=|q|+\tau|v|$.
@@ -388,11 +398,18 @@ at most $(1+s_j/\tau)(1+\tau\Lambda s_j)$. The empty product is one.
 The analogous statement for real data with $\sum_js_j=T$ implies
 $$\|z_n^{KD}-z_n^{DK}\|_\tau
  \le(A+\tau\Lambda B)T|\pi|e^{(1/\tau+\tau\Lambda)T}. \tag{H3}$$
-The rational statement is intended as a finite algebraic lemma; (H3)
-also uses real exponential bounds and is a separate completion step.
+[same_launch and mesh_cost](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/ModernLib/Diagnostic/LipschitzResponse.lean#L414-L488)
+prove (H2) and the upper bound $T|\pi|$ times the full product for
+the sum, with the acceleration and velocity bounds needed on DK alone.
+[read_schedule](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/ModernLib/Diagnostic/HarmonicResponse.lean#L30-L43)
+projects the represented schedule to the scalar recurrence when its
+first acceleration depends on the first coordinate alone (reading:
+compiled proofs and kernel replay). The real exponential in (H3)
+is a separate step.
 
 The existing
-[GeneralForcePolygonCurve.polygonMap_uniform_convergence](https://github.com/arivero/newtonlean/blob/8138e9449b4f961c4adbebcb6090acc0d2fd5aaf/ModernLib/Polygon/GeneralForcePolygonCurve.lean)
+[GeneralForcePolygonCurve.polygonMap_uniform_convergence](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/ModernLib/Polygon/GeneralForcePolygonCurve.lean#L84-L96)
+(reading: statement and proof)
 constructs a uniformly convergent position polygon on its own binary
 time and Cauchy-quotient representations, under a regional
 CentralOracle, force-sampling, confinement and short-window
@@ -406,18 +423,19 @@ agree. The axis-embedded harmonic oscillator is a suitable special
 case; general $V$ need not define an inward central force.
 
 The
-[Reverse/Classical/ClassicalTrajectory.lean](https://github.com/arivero/newtonlean/blob/8138e9449b4f961c4adbebcb6090acc0d2fd5aaf/Reverse/Classical/ClassicalTrajectory.lean)
-interfaces assume localized trajectories, free dynamics, the
+[Reverse/Classical/ClassicalTrajectory.lean](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/Reverse/Classical/ClassicalTrajectory.lean)
+interfaces of the general chain assume trajectories, free dynamics, the
 momentum--velocity relation and additive impulses; the
-[QuantumTheory](https://github.com/arivero/newtonlean/blob/8138e9449b4f961c4adbebcb6090acc0d2fd5aaf/Reverse/Parent/QuantumKKFamily.lean)
-carrier has no Hilbert-space or operator structure. Targets A--F
+[QuantumTheory](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/Reverse/Parent/QuantumKKFamily.lean)
+carrier has no Hilbert-space or operator structure (reading: both
+sets of declarations). Targets A--F
 could provide evidence for restricted, explicitly embedded versions of
 some of these interfaces. They do not automatically discharge the
 interfaces for arbitrary composite bodies or prove a quantum gravity
 parent. Historical Newton propositions keep their given-trajectory
 premise; none of these modern targets is a historical premise.
 
-For context only, current mathlib documentation has
+For context only, the mathlib documentation lists
 [Picard--Lindelöf](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/ODE/ExistUnique.html),
 [Schwartz Fourier analysis](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.html),
 and [Brownian-motion definitions](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/BrownianMotion/Basic.html).
@@ -427,6 +445,468 @@ core-only rule, a full quantum development must construct its analytic
 foundations or remain explicitly conditional; a dependency expansion
 requires separate user direction. In either route, check the actual
 compiled theorem types and axiom dependencies at the pinned toolchain.
+
+### 10.1 What the free fibre supplies
+
+In §§10.1–10.4 the symbol $a$ changes role from the acceleration in
+(H0)–(H3). Here $a>0$ denotes a supplied action, $m>0$ a mass, $J$ a prescribed
+momentum impulse and $h$ a time step. On $L^2(\mathbb R)$ use
+$Q=x$, $P=-ia\partial_x$ with their maximal multiplication and
+Fourier-multiplication domains. The common Schwartz space is invariant
+under
+$$
+ D_h=\exp[-ihP^2/(2ma)],\qquad K_J=\exp[iJQ/a].
+$$
+In the momentum transform with kernel
+$(2\pi a)^{-1/2}e^{-ipx/a}$, $Q=ia\partial_p$ and $D_h$ multiplies
+by $e^{-ihp^2/(2ma)}$. Differentiating this multiplier and the position
+multiplier of $K_J$ gives
+$$
+ D_h^*QD_h=Q+hP/m,\qquad D_h^*PD_h=P,\qquad
+ K_J^*QK_J=Q,\qquad K_J^*PK_J=P+J .                            \tag{H4}
+$$
+Schwartz invariance follows since derivatives of each phase have
+polynomial growth. The identities also hold on $D(Q)\cap D(P)$ by
+the same weak derivatives. Thus the real means move by
+$(q,p)\mapsto(q+hp/m,p+J)$ for one drift and a prescribed impulse.
+Each axis of the planar model has the same formulas. Free motion is
+the case $J=0$.
+
+For a quadratic potential $m\omega^2Q^2/2$, replace $K_J$ by
+$K_h^V=e^{-ihm\omega^2 Q^2/(2a)}$. In the product $K_h^V D_h$
+the kick adds $-hm\omega^2(Q+hP/m)$ to momentum. Both the observables
+and their means therefore follow (H0) exactly. This supplies a
+state-dependent central force on the plane for the isotropic quadratic
+model. A prescribed translation in (H4) alone would leave the force
+schedule free.
+
+**Source convention.** The pinned PaperLib
+[Schwartz momentum](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/HeisenbergAlgebra.lean#L136-L148)
+is $-i\partial_x$. Its
+[maximal operators](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/HeisenbergAlgebra.lean#L613-L706)
+use angular Fourier conjugation. The
+[commutator and linear canonical formulas](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/HeisenbergAlgebra.lean#L805-L875)
+act on Schwartz inputs embedded into $L^2$. For the pair $(Q,P/a)$,
+the drift matrix has upper-right entry $ha/m$ and the quadratic
+kick matrix has lower-left entry $-hm\omega^2/a$. The other two
+off-diagonal entries are zero and the diagonals are one. Multiplying
+the second observable by $a$ gives the physical shears.
+[Metaplectic covariance](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/Metaplectic/Operator.lean#L729-L744)
+conjugates a time-frequency shift by the implementer and its inverse.
+The [polynomial composition theorem](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/Microlocal/MoyalPolynomial.lean#L1433-L1438)
+uses parameter one. Reading for these links: source definitions and
+theorem passages. No upstream dependency enters the rational build.
+The explicit multipliers here fix the phases and the inhomogeneous
+translation directly. No independent build or transitive axiom audit
+of PaperLib is claimed.
+
+**From kinetic energy to the four records.** For the supplied
+zero-inverse-light-speed fibre use $K(p)=|p|^2/(2m)$. For every vector
+$u$ the centred difference is exactly
+$$
+ \frac{K(p+u)-K(p-u)}2=u\cdot p/m .                              \tag{H5}
+$$
+Choose fixed units for the rational inputs. The map from each
+represented fraction to the reals sends its numerator and positive
+denominator to their real quotient. It factors through the normalized
+rational value, preserves order, addition, multiplication and division
+by a nonzero mass, and is applied coordinatewise. The two unit
+directions in (H5) give the velocity in those coordinates. For every
+rational centre there is a translated, modulated normalized Gaussian
+with exactly those real means. Induction using (H4) shows that the
+means at all rational vertices equal the images of the rational
+recurrence. This uses rational masses, times, impulses and initial
+centres in fixed units, and rational squared frequency when a trap
+is used. The wave functions and general quantum expectations need
+no rational encoding.
+
+[QuadraticCOM](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/Reverse/Classical/QuadraticCOM.lean)
+constructs the trajectory record (1) from $q+tv,p$, proves uniform
+increments and conserved momentum (2), and obtains the velocity
+relation (3) by (H5) from the actual fibre kinetic theorem. It
+constructs (4) by choosing momentum translations. The resulting
+[free model satisfies all six law predicates](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/Reverse/Principia/Laws.lean#L85-L98)
+(reading: module and corollary, compiled and kernel replayed).
+The interface takes the stable sector and its fibre as inputs. Choosing
+Hamiltonian centre transport and the external impulse law specifies
+a model. The real calculation (H4) justifies these choices in that
+model. The trajectory record itself puts no bound on a packet.
+The general many-body reduction still needs its dynamical hypotheses.
+
+### 10.2 Localization on all prefixes of an arbitrary grid
+
+Choose position and momentum units $q_*,p_*>0$ and time unit $t_*$.
+In this subsection the variables are dimensionless, with
+$S_{\rm CM}=q_*p_*$, $\varepsilon=a/S_{\rm CM}$, dimensionless mass
+$m=m_{\rm phys}q_* /(p_*t_*)$ and $[Q,P]=i\varepsilon I$.
+The position and velocity scales can be chosen to give $m=1$.
+Below $h_j=t_{j+1}-t_j$ and $Q,P$ are in the chosen dimensionless
+units until §10.4.
+Fix the dimensionless force, launch and time window when comparing
+$\varepsilon$. Increasing the action unit in a physical family needs
+these uniform mechanical controls. Evaluation at inverse light speed
+zero has no implication about convergence from finite light speeds.
+
+Use a Gaussian with symmetrized covariance $\varepsilon\Sigma_0$,
+$\Sigma_0+i\mathcal J/2\ge0$, with $\mathcal J$ the canonical
+symplectic matrix. For the pure isotropic case $\Sigma_0=I/2$.
+For any quadratic cells and prescribed translations, (H4) gives
+$R_j=S_jR_0+d_j$ for $R=(Q,P)^t$ and each prefix. Here $S_j$ is in
+momentum coordinates, obtained from the velocity matrix by conjugating
+by $\operatorname{diag}(1,m)$. Subtract the means and symmetrize to
+obtain
+$$
+ \bar R_j=S_j\bar R_0+d_j,\qquad
+ \Sigma_j=\varepsilon S_j\Sigma_0 S_j^t .
+$$
+Conjugating $e^{i\xi\cdot R}$ gives the translated characteristic
+function at $S_j^t\xi$, so the Wigner density remains Gaussian.
+For a real symbol $f$ with bounded Hessian, taking its Gaussian Wigner
+pairing (ordinary Weyl expectation for Schwartz symbols), Taylor's
+formula and the vanishing first centred moment give
+$$
+ |\langle\operatorname{Op}^W_\varepsilon(f)\rangle_j-f(\bar R_j)|
+ \le \tfrac12\varepsilon\|\nabla^2f\|_\infty
+                          \operatorname{tr}(S_j\Sigma_0 S_j^t).   \tag{H6}
+$$
+The inequality also holds for the quadratic-form pairing defined by
+this integral for symbols of at most quadratic growth. No joint
+probability law for noncommuting measurements is asserted.
+
+For free drift with $\Sigma_0=I/2$ the trace per coordinate is exactly
+$\varepsilon(2+(t_j/m)^2)/2$ and the determinant is $\varepsilon^2/4$.
+Prescribed impulses affect only the centre. For a mass-one oscillator
+write $L=\omega^2$. Each column in position and velocity has sum of
+absolute values at most
+$$
+ G_j(\tau,L)=\prod_{i<j}(1+h_i/\tau)(1+\tau Lh_i)
+ \le e^{(1/\tau+\tau L)T}                                      \tag{H7}
+$$
+when $\tau=1$. Indeed the first factor bounds the drift and the second
+bounds the kick in the norm $|q|+\tau|v|$. Thus the trace per pair
+is at most $\varepsilon G_j(1,L)^2$. For fixed positive mass the
+coordinate conjugation costs at most
+$\max(m,1/m)$ in the matrix norm. For general $\Sigma_0$ use
+$\operatorname{tr}(S\Sigma_0 S^t)\le\|S\|_2^2\operatorname{tr}\Sigma_0$
+with the Euclidean operator norm, bounded by the Frobenius norm using
+the same column bounds. This is uniform in every prefix and every
+positive subdivision up to fixed $T$. The isotropic planar drift
+and force split into two such copies.
+
+**Actual Lipschitz steps.** Let $V$ be real $C^{1,1}$ with globally
+$L$-Lipschitz acceleration $F=-V'/m$. Put $U=P/m$. Compare with
+the drift-first classical vertices $(q_j,v_j)$, taking initial
+means $(q_0,mv_0)$. For any unit state in $D(Q)\cap D(P)$ let
+$u_j=\|(Q-q_j)\psi_j\|$ and $v_j^{\rm err}=\|(U-v_j)\psi_j\|$.
+The two factors preserve this domain. The kick's weak derivative
+adds a multiplier of at most linear growth, and the Fourier drift
+has the corresponding momentum estimate. The drift carries the
+position deviation to the new vertex and the kick leaves position
+unchanged. By spectral calculus,
+$\|(F(Q)-F(q))\psi\|\le L\|(Q-q)\psi\|$. Hence
+$$
+ u_{j+1}\le u_j+h_jv_j^{\rm err},\qquad
+ v_{j+1}^{\rm err}\le v_j^{\rm err}+h_j L u_{j+1},\qquad
+ u_j+\tau v_j^{\rm err}\le G_j(\tau,L)(u_0+\tau v_0^{\rm err}).
+                                                                    \tag{H8}
+$$
+This compares deviations to the classical polygon itself. It allows
+non-Gaussian states and keeps $\tau>0$ independent of the mesh.
+
+For the ODE $\dot q=v,\dot v=F(q)$, global Lipschitz continuity gives
+a unique solution. Along it take $A=\sup_{[0,T]}|F(q)|$ and
+$B=\sup_{[0,T]}|v|$. A cell starting on that solution has position
+error at most $Ah^2/2$ by twice integrating acceleration. The
+velocity error is at most $LBh^2/2+LAh^3/2$, by comparing the
+force integral with the exact right-endpoint force, then moving the
+endpoint by the drift error. Stability (H7) and summation therefore
+bound the weighted error of the quantum means from the ODE by
+$$
+ e^{(1/\tau+\tau L)T}\left[
+ u_0+\tau v_0^{\rm err}
+ +\tfrac12(A+\tau LB+\tau LAT)T|\pi|\right].                    \tag{H9}
+$$
+For the isotropic packet the first two terms total
+$(1+\tau/m)\sqrt{\varepsilon/2}$. The same norm bounds also control
+Weyl tests (3) by the spectral inequality
+$\|(e^{iX}-1)\psi\|\le\|X\psi\|$ applied to the centred linear
+combination of $Q,P$, then integration against $|\widehat f|$.
+For an $L^2$ spread relative to a classical point one needs no
+positivity of the Wigner distribution for this argument. For a
+quadratic force the means are exact on the polygon, so (H6) and
+the classical part of (H9) give $O_T(\varepsilon+|\pi|)$ for smooth
+bounded tests with bounded first two derivatives. The
+[corner example](lipschitz-certificate-quantum-lift.md#5-why-the-square-root-rate-cannot-generally-be-improved)
+(reading: dilation proof) explains the square-root rate under the
+weaker hypothesis. These limits allow every joint schedule.
+A common rate in the physical action alone would require further
+uniformity in the choice of units.
+
+[NewtonLean, LipschitzResponse](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/ModernLib/Diagnostic/LipschitzResponse.lean)
+(reading: full module, Lean 4.34.1 build and kernel replay) proves
+the rational stability recurrence, the last bound in (H8) **given
+the first two scalar inequalities**, and the harmonic trace bound
+for the prescribed two covariance columns. It also proves
+$G_j\le 2^{2^n}$ whenever $2(1/\tau+\tau L)T\le2^n$ and
+$t_j\le T$. For the short case, multiplying the product by
+$1-(1/\tau+\tau L)t_j$ gives at most one by successive applications
+of $(1-x-y)(1+x)\le1-y$ for $x,y\ge0$. Compare each scalar factor
+$1+x$ with $(1+x/2)^2$ to iterate. This argument halves numbers
+in an estimate. It does not replace a trajectory by its refinement.
+The operator domains, Wigner pairing and real analytic limits in
+(H4)–(H9) are written derivations.
+
+### 10.3 The ordered coordinate response at a Lipschitz force
+
+Keep the units of §10.2. For a Schwartz launch $\psi$ of centre
+$(q_0,mv_0)$ let $\psi_s=e^{imsQ/\varepsilon}\psi$, giving initial
+velocity $v_0+s$. Write $Q_\pi$ for the final Heisenberg position
+and $J_\pi(s)=\langle[Q,Q_\pi]\rangle_{\psi_s}/i$ as a form, using
+$\langle Q\psi_s,Q_\pi\psi_s\rangle-\langle Q_\pi\psi_s,Q\psi_s\rangle$
+for the commutator expectation. The path is differentiable in the
+common first-moment graph domain and the finite factors act continuously
+there. Thus
+$$
+ \partial_s\langle Q_\pi\rangle_{\psi_s}=mJ_\pi(s)/\varepsilon.
+$$
+For $d>0$, denote by $b_\pi(d)$ the classical final position difference
+for the two launches at $s=d,0$, divided by $d$. Their initial errors
+$E_0=u_0+\tau v_0^{\rm err}$ are identical. Integrating the derivative
+and using (H8) at the two ends gives
+$$
+ \left|\frac{m}{\varepsilon d}\int_0^d J_\pi(s)\,ds-b_\pi(d)\right|
+ \le \frac{2G_n(\tau,L)E_0}{d}.                                \tag{H9a}
+$$
+For restoring slopes in $[-L,0]$, use the [arbitrary-grid response
+bounds](rotation-composition-universality.md#response-on-an-arbitrary-drift-first-grid)
+(reading: (R1)–(R2)). For example when $5LT^2<24$, the average
+normalized response has positive lower bound
+$T(1-5LT^2/24)-2G_n E_0/d$ whenever this expression is positive.
+The approximation error tends to zero uniformly in the grid if
+$E_0/d\to0$. Comparison to an ODE secant via (H9) also requires
+$|\pi|/d\to0$ for bounded launches by that estimate. These lower
+bounds concern the response divided by the trial action.
+
+**Pointwise response with one more derivative.** Suppose in addition
+$F'$ is $M$-Lipschitz. Use the isotropic pure packet
+$\psi=(\pi\varepsilon)^{-1/4}\exp[-(x-q_0)^2/(2\varepsilon)
++imv_0(x-q_0)/\varepsilon]$. Remove the scalar modulation phase by
+using $Q-q_0$ instead of $Q$. At zero shift the initial derivative
+is $N\chi$, where
+$$
+ N=m/\sqrt{2\varepsilon},\qquad
+ \chi=i\sqrt{2/\varepsilon}(Q-q_0)\psi .
+$$
+This first Hermite packet is a unit vector. Its initial position
+and momentum second moments about the same centre are three times
+those of $\psi$, by direct integration and differentiation of the
+Gaussian. Write $E_0(\chi)=\sqrt3 E_0(\psi)$ for the corresponding
+weighted error. For the classical derivative $b_\pi(0)$ with respect
+to initial velocity,
+$$
+ \left|mJ_\pi(0)/\varepsilon-b_\pi(0)\right|
+ \le \tau M N E_0(\chi) E_0(\psi) T G_n(\tau,L)^2
+ =O_T(\sqrt\varepsilon).                                       \tag{H9b}
+$$
+Indeed the differentiated mean starts at $(0,1)$ in position and
+velocity. It follows the classical linearized drift exactly. At a
+kick expand $F$ at the drifted classical point $x$. The constant
+term has zero derivative by normalization. The linear part gives
+$F'(x)$ times the position derivative. The remaining force derivative
+is bounded by
+$$
+ M N\|(Q-x)\chi_{\rm drift}\|\,\|(Q-x)\psi_{\rm drift}\| .
+$$
+This follows by pairing the two evolved packets against the Taylor
+remainder, bounded by $M|Q-x|^2/2$, and using Cauchy–Schwarz with one
+position factor on each. Both norms satisfy (H8) through this drift.
+Multiplication by $\tau h_j$ and propagation through the remaining
+cells cost at most $\tau h_j M N E_0(\chi)E_0(\psi)G_n^2$ since all
+amplification factors are at least one. Summation gives (H9b).
+For linear $F$ the remainder vanishes identically.
+The discrete classical derivative also converges to the ODE derivative
+at rate $O_T(|\pi|)$ on bounded launches. Apply the local integration
+estimate of (H9) to the enlarged position and variation system
+$\ddot q=F(q)$, $\ddot b=F'(q)b$ on a common bounded tube. Both
+variations are bounded there by (H7) and the corresponding continuous
+Gronwall bound. The acceleration pair is Lipschitz there by the
+hypothesis on $F'$, and its drift-first update is exactly the
+differentiated cell. This step does not differentiate an error bound.
+
+**A corner test.** Take $F(q)=-k\max(q,0)$ with $k>0$, two steps
+$h,s>0$, and the isotropic packet at rest at zero. The terminal
+position is
+$$
+ Q+(h+s)P/m-khs\,(Q+hP/m)_+ .
+$$
+The positive part uses spectral calculus. The drifted quadrature has
+a symmetric continuous Gaussian law, and a velocity shift translates
+it by $h$ times that shift. Its mean positive part has derivative
+$h/2$ at zero shift by dominated convergence. Thus the normalized
+ordered response is $h+s-ks h^2/2$ at every $\varepsilon>0$.
+The right and left classical slopes are $h+s-ks h^2$ and $h+s$.
+Uniform mean localization alone cannot choose either one-sided
+derivative. This is a fixed-grid test of the stronger inference.
+
+### 10.4 A final momentum test for a nonlinear Lipschitz spring
+
+A nonconstant globally Lipschitz spring suffices to compare the two
+action constants on a fixed short interval, **using only the final
+momentum bracket**. The states needed for the test include translated
+localized packets. The result holds on every subdivision of that
+interval. It uses no intermediate commutation assumption. It extends
+the [harmonic reversed-grid calculation](rotation-composition-universality.md#a-spring-tested-only-at-the-last-vertex)
+(reading: (R1)–(R3)). The exact harmonic formula gives a longer
+window and a state-independent scalar defect.
+
+**Mechanical prescription and domain.** Take one coordinate per body,
+$Q_i=x_i$, $P_i=-ia_i\partial_i$ on $L^2(\mathbb R^2)$, first with
+$a_i>0$. Work in physical units. Let $H$ be the constant positive
+definite symmetric inverse kinetic matrix, $e=(1,-1)^t$,
+$r=e^t Q$, $v=e^t HP$, $\gamma=e^t He$, $P_\Sigma=P_A+P_B$.
+Let $f=V'$ be $L$-Lipschitz. The impulse on A is $-h f(r')$.
+From $r_0=r,v_0=v$ prescribe
+$$
+\begin{aligned}
+ r_{j+1}&=r_j+h_jv_j,&v_{j+1}&=v_j-\gamma h_j f(r_{j+1}),\\
+ P_A^\pi&=P_A-\sum_j h_j f(r_{j+1}),&P_B^\pi&=P_\Sigma-P_A^\pi .
+\end{aligned}                                                    \tag{H10}
+$$
+The final kick belongs to the sum. Each $r_j$ in the functional
+calculus is a self-adjoint position. The following construction
+specifies the rows even if the full map fails compatibility.
+
+Use the common domain $\mathcal D=H^1\cap D(|x|)$ with the sum graph
+norm. Put $\lambda=e^t\operatorname{diag}(a_A,a_B)He$, so
+$[r,v]=i\lambda I$ initially on Schwartz space. If $\lambda\ne0$,
+use the relative free and kick factors
+$$
+ \exp[-ihv^2/(2\lambda)],\qquad
+ \exp[-ih\gamma V(r)/\lambda].
+$$
+The first acts by a Fourier phase and the second by a position phase.
+The weak derivatives of both phases grow at most linearly, so they
+and their inverses preserve $\mathcal D$ continuously. Differentiation
+gives (H10) for the conjugated relative pair, including for negative
+$\lambda$. This realizes the **relative** recursion. Conjugation of
+each individual momentum by these factors need not give (H10)'s
+two individual impulses. For $\lambda=0$ the translation generated
+by $v$ leaves $r$ fixed, so the pair strongly commutes. Use the
+classical recursion in their joint spectral calculus. All its
+coordinates grow at most linearly in the initial pair at each finite
+grid. In either construction the displayed sums define symmetric
+maps $\mathcal D\to L^2$ bounded in the graph norm. This also follows
+directly from the growth estimate for $f$ in the recursion.
+
+Define the defect using forms, with inner product linear in the second
+slot, by
+$$
+ \mathcal C_\pi=\sup_{\psi\in\mathcal S,\ \|\psi\|=1}
+ |\langle P_A^\pi\psi,P_B^\pi\psi\rangle
+       -\langle P_B^\pi\psi,P_A^\pi\psi\rangle|.
+$$
+Allow an infinite supremum. If the two final momenta are joint unitary
+conjugates of the initial ones on these inputs then this form vanishes,
+by strong commutation of the initial momenta. The form does not assume
+that products of two unbounded final momenta act on every test state.
+
+**Translation test.** Set $b=a_A-a_B$ and
+$\psi_s=e^{-isP_\Sigma}\psi$. The translation vector is $(a_A s,a_B s)$,
+so the initial relative position moves by $bs$ and the relative velocity
+is unchanged. The path is differentiable in $\mathcal D$ for Schwartz
+input. Differentiating $\langle P_A^\pi\rangle_{\psi_s}$ gives the
+displayed form without absolute values divided by $i$, since
+$P_\Sigma=P_A^\pi+P_B^\pi$. Therefore
+$$
+ |\langle P_A^\pi\rangle_{\psi_s}-\langle P_A^\pi\rangle_\psi|
+ \le |s|\mathcal C_\pi .                                        \tag{H11}
+$$
+The parameter $s$ has inverse momentum units. In fact only relative
+translations over a finite **physical** distance need to be tested.
+Let $T_d$ translate the first coordinate alone by $d$ and $U_c$
+translate both by $c$. Then $\psi_s=U_{a_Bs}T_{bs}\psi$.
+Both $P_i$ and $r$ commute with $U_c$. The relative factors or the
+joint calculus above preserve this symmetry. Thus the mean and the
+defect form have the same values on $\psi_s$ as on $T_{bs}\psi$.
+Equivalently the derivative of the mean along $T_d\psi$, multiplied
+by $b$, is the defect form divided by $i$ there. This uses a pure
+relative potential with constant kinetic matrix. A trap breaking
+common translation symmetry would require another argument.
+
+Choose $x\ne y$ with $f(x)\ne f(y)$ and a normalized real Schwartz
+packet with initial relative centre $x$, zero mean velocities,
+$\|(r-x)\psi\|=u$ and $\|v\psi\|=v_*$. For $b\ne0$ take
+$s=(y-x)/b$. The translated packet has the same two errors about $y$.
+Let $M=\max(|f(x)|,|f(y)|)$ and put
+$$
+ U_T=\frac{u+Tv_*+\gamma M T^2/2}{1-\gamma LT^2/2},
+ \qquad \gamma LT^2<2.
+$$
+For either input the maximum over vertices of
+$\|(r_j-x)\psi\|$ (with the corresponding centre and state) is at
+most $U_T$. Indeed every earlier kick at $t_{j+1}$ contributes
+$-\gamma h_j(t-t_{j+1})f(r_{j+1})$ to position at $t$.
+The right-endpoint sum of $h_j(t-t_{j+1})$ is at most $t^2/2$.
+Spectral calculus bounds each force norm by $M$ plus $L$ times
+the maximum error, which can be absorbed. Each mean impulse then
+differs from $-T f(x)$ or $-T f(y)$ by at most $TLU_T$. By (H11),
+$$
+ \frac{\mathcal C_\pi}{T}\ge
+ |a_A-a_B|\,\frac{(|f(y)-f(x)|-2LU_T)_+}{|y-x|}.               \tag{H12}
+$$
+It holds trivially for $b=0$. Choose $u$ with
+$2Lu<|f(y)-f(x)|/2$, then fix the packet before taking $T$ small.
+The resulting $v_*$ is finite. Thus one fixed positive time works
+uniformly in the partition. For varying actions in a bounded range
+the same spatial packet gives a uniform upper bound on $v_*$ at fixed
+$H$. Even as $b\to0$ the supremum in (H12) can be restricted to
+$T_d\psi$ between $d=0$ and $d=y-x$. A restricted state model must
+admit these packets or supply another comparison.
+
+Taking $T\downarrow0$ first with a fixed packet, then $u\downarrow0$
+and finally the supremum of the force secants, gives
+$$
+ \liminf_{T\downarrow0}\ \inf_{\pi\text{ on }[0,T]}
+             \mathcal C_\pi/T\ \ge |a_A-a_B|\operatorname{Lip}(f).
+$$
+A constant force just translates the momenta and has zero defect
+for arbitrary constants. The sharp coefficient at short times for
+a linear force agrees with (R3).
+
+**A longer window under a lower slope bound.** Suppose
+$0<l\le(f(y)-f(x))/(y-x)\le L$ globally for $y>x$.
+Compare two classical relative launches $d>0$ apart with common
+velocity. Divide their position difference by $d$. It starts at one
+and remains between $1-\gamma Lt^2/2$ and one at all vertices for
+$\gamma LT^2\le2$, by the same impulse sum and induction. The
+difference of the impulses on A thus has magnitude at least
+$lTd(1-\gamma LT^2/2)$. The rational proof
+[impulse_secant](https://github.com/arivero/newtonlean/blob/3101e7f14c21dad0ee2e074efd4efc8c5fd697f3/ModernLib/Diagnostic/LipschitzResponse.lean#L74-L83)
+uses acceleration $F=-\gamma f$ and bounds the relative velocity
+difference (reading: proof and preceding invariant, kernel replayed).
+
+Now compare each translated quantum packet to its own classical launch
+using (H8) on the relative recursion with Lipschitz constant $\gamma L$.
+The spectral and triangle estimates work on the initial vector in
+the Heisenberg picture as well. Each mean impulse error is at most
+$TL e^{(1/\tau+\tau\gamma L)T}(u+\tau v_*)$ for any $\tau>0$.
+This bound is independent of the separation $d$. In (H11) take
+$|s|=d/|b|$ with the appropriate sign and send $d\to\infty$. This
+proves, for the unrestricted translates,
+$$
+ \mathcal C_\pi\ge |a_A-a_B|\,lT(1-\gamma LT^2/2).
+                                                                    \tag{H13}
+$$
+This step uses global force control and unrestricted separation.
+The fixed-pair estimate (H12) is available when the lower slope is
+zero. For example $f(r)=kR\tanh(r/R)$ with $k,R>0$ has zero
+infimum slope and a positive secant from $0$ to $R$.
+Both tests permit the common action to shrink freely. For equal
+positive constants the actual two-body phases with the physical
+kinetic energy and $V$ implement the joint prescription. For a common
+zero the corresponding classical drift and kick remain defined.
+Neither the comparison nor its localization premise excludes that
+classical branch.
 
 ## 11. Ordering at finite mesh and in the joint limit
 
@@ -611,11 +1091,14 @@ assumed as the conclusion.
 
 ## 12. Consequence for STATE
 
-These targets distinguish standard inputs, repository-specific
-statements and unknown publication priority. They expose a finite
-classical comparison that can be attempted under newtonlean's present
-rules, and the substantial analytic foundations needed for an
-end-to-end quantum verification. The constant-force calculation
+The finite impulse-order comparison is reached. The free model
+constructs the four rational records from the supplied fibre and
+specified dynamics. The packet and nonlinear spring arguments add
+uniform finite-grid tests under explicit assumptions on states,
+force and observables. The remaining positive-action question is
+why admissible preparations would require a positive unscaled ordered
+reading. A verified Hilbert-space construction and the dynamics of
+general composites remain open. The constant-force calculation
 separates fixed-action slice independence from joint-limit
 distinguishability and from operator-ordering ambiguity. The universal
 lifting conjecture, positive-action necessity and the four-dimensional

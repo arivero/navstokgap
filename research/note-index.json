@@ -59,18 +59,23 @@
     {
       "path": "notes/lean-verification-quantum-newton.md",
       "title": "Quantum-to-Newton results: literature and Lean verification targets",
-      "summary": "Precise classical, operator, packet, sharpness, wall, cusp, relativistic and Euclidean Lean targets with close prior art and a finite rational drift-kick versus kick-drift comparison for newtonlean; exact constant-force overlap exposes joint-limit ray separation and a variable-mass example shows factor-ordering ambiguity.",
+      "summary": "NewtonLean checks the rational impulse-order estimate H2, free centre-of-mass records, covariance and packet bounds. Written operator proofs give ordered response estimates, the force-corner counterexample and a nonlinear spring endpoint test. Targets A–G cover classical, packet, wall, cusp, relativistic and Euclidean comparisons. The constant-force overlap separates rays in a joint limit. General lifting and action necessity remain open.",
       "thematic_area": "refinement/comparison",
-      "strongest_result": "Precise classical, operator, packet, sharpness, wall, cusp, relativistic and Euclidean Lean targets with close prior art and a finite rational drift-kick versus kick-drift comparison for newtonlean; exact constant-force overlap exposes joint-limit ray separation and a variable-mass example shows factor-ordering ambiguity..",
+      "strongest_result": "Translated packets give a short-time lower bound for the final momentum defect of a nonconstant Lipschitz spring. One-body ordered response tracks classical secants and, for Lipschitz force derivative, the pointwise tangent.",
       "status": "result",
       "proof_status": "mixed",
       "retrieval_priority": 3,
-      "current_relevance": "Canonical maintained argument; read its assumptions and correcting countermodels.",
+      "current_relevance": "Separates a controlled response per trial action from positivity in physical units. Specifies the rational checks and the remaining analytic assumptions.",
       "relations": [
         {
           "type": "uses",
           "target": "notes/lipschitz-certificate-quantum-lift.md",
           "reason": "States its exact C1,1 product, packet and sharpness targets."
+        },
+        {
+          "type": "uses",
+          "target": "notes/rotation-composition-universality.md",
+          "reason": "Uses the arbitrary-grid bound and extends the harmonic final momentum test to nonlinear forces."
         },
         {
           "type": "uses",
@@ -105,14 +110,22 @@
         "cusp selection",
         "relativistic",
         "drift kick",
+        "H2 same_launch",
+        "QuadraticCOM",
+        "LipschitzResponse",
+        "Gaussian covariance",
+        "ordered coordinate secant",
+        "translated packet",
+        "nonlinear spring",
         "ordering ambiguity",
         "Gaussian overlap",
         "literature priority"
       ],
       "role": "synthesis,infrastructure",
       "value": "synthesis,known-boundary",
-      "limitations": "Specifications are not compiled Lean proofs; mathematical claims retain the linked notes' unrefereed status. New-to-repository does not establish literature priority. Newtonlean remains core-only and requires an explicit model and completion bridge.",
-      "content_coverage": "Full consolidated arguments and later corrections read; mechanical link-only changes preserve the established proof scope. Internal model checks are not independent peer review."
+      "limitations": "The operator and real-limit proofs are written. The rational model prescribes free Hamiltonian transport and external impulses. The nonlinear test requires translated packets in the form domain. A force corner can separate one-sided classical and quantum tangents. No positive action or general composite limit follows.",
+      "content_coverage": "Read the changed derivations and surrounding estimates. Checked the new rational modules on Lean 4.34.1. PaperLib comparison uses pinned source passages only.",
+      "completed_work": "Verified H2 and the free fibre model and derived nonlinear response and localization bounds."
     },
     {
       "path": "notes/dirichlet-wall-impulse.md",
