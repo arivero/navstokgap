@@ -92,8 +92,12 @@ spatial covariance alone permits unequal constants.</p>
 <p>For a simultaneous force kick, dividing the central commutator defect
 by the tested duration and coupling gives the action mismatch on each
 edge. Shortest paths and effective resistance bound the accumulation of
-those mismatches on growing graphs. A common positive floor can then
-propagate from a separately supplied reference.</p>
+those mismatches on growing graphs. For alternating free motion and
+spring impulses, a test of the <strong>last two momenta alone</strong>
+recovers the mismatch with the reversed-grid response as its
+coefficient. The sharp time window uniform over all grids is given in
+(R2). The matrix estimate (R6) also covers a whole network in one run. A
+common positive floor still needs a separately supplied reference.</p>
 <p>The hierarchy begins with reciprocal spring calibration and ends with
 the extra phase premise on a spin sphere. Reciprocal forces fix inertia
 ratios. A supplied phase constant <span
@@ -291,7 +295,7 @@ hypotheses.</p>
 class="math inline">\(q_i\mapsto Rq_i\)</span>, <span
 class="math inline">\(p_i\mapsto Rp_i\)</span> is an algebra
 automorphism for every <span class="math inline">\(R\in
-SO(A3)\)</span>.</li>
+SO(3)\)</span>.</li>
 <li><strong>Mechanical closure:</strong> for one real <span
 class="math inline">\(h\)</span>, <span
 class="math inline">\([L_a,L_b]=ih\sum_c\epsilon_{abc}L_c\)</span> on
@@ -314,8 +318,8 @@ additionally needs a strongly continuous unitary action with these
 generators. Lie commutator identities alone leave those domain and
 integrability obligations open. For <span
 class="math inline">\(h\ne0\)</span>, such an action is a representation
-of <span class="math inline">\(SU(A2)\)</span>; descent to <span
-class="math inline">\(SO(A3)\)</span> additionally requires a full <span
+of <span class="math inline">\(SU(2)\)</span>; descent to <span
+class="math inline">\(SO(3)\)</span> additionally requires a full <span
 class="math inline">\(2\pi\)</span> rotation to act as the identity.</p>
 <p>The orbit-phase premise <span
 class="math inline">\(e^{iL\theta/h_i}\)</span> yields (A1) only after
@@ -613,10 +617,427 @@ e^{LT}(\|e_0\|+\sum_{k=0}^{m-1}\delta_k)\)</span>. Convergence follows
 if the initial error and the sum tend to zero and <span
 class="math inline">\(L\)</span> is bounded as the mesh shrinks. For
 joint time and graph refinement the right hand side must tend to zero
-along the joint sequence to use this estimate. Any inference about
-action mismatch still needs the edge calibration. Establishing these
-bounds for alternating products requires the actual step maps and a
-domain estimate.</p>
+along the joint sequence to use this estimate. Inferring the converse
+from the endpoint requires control of cancellation. The following spring
+calculation supplies it for specified alternating products.</p>
+<h3 id="response-on-an-arbitrary-drift-first-grid">Response on an
+arbitrary drift-first grid</h3>
+<p>The final momentum test for a spring needs just one scalar response.
+Put <span class="math inline">\(w=\omega^2\ge0\)</span>, let <span
+class="math inline">\(h_j=t_j-t_{j-1}&gt;0\)</span>, <span
+class="math inline">\(t_0=0\)</span>, <span
+class="math inline">\(t_n=T\)</span>, and use the cell and product <span
+class="math display">\[
+M_h=\begin{pmatrix}1&amp;h\\-wh&amp;1-wh^2\end{pmatrix},\qquad
+S_\pi=M_{h_n}\cdots M_{h_1}=\begin{pmatrix}A_\pi&amp;B_\pi\\
+C_\pi&amp;D_\pi\end{pmatrix}.
+\]</span> The variables are position and <strong>velocity</strong>.
+Drift precedes the kick at the new position. Thus <span
+class="math inline">\(B_\pi\)</span> has time units and the response to
+a unit of initial momentum at mass <span
+class="math inline">\(m\)</span> is <span
+class="math inline">\(B_\pi/m\)</span>. The following estimates hold
+without a step ratio or a minimum number of cells.</p>
+<p><strong>Finite bound.</strong> For <span
+class="math inline">\(5wT^2\le24\)</span>, <span class="math display">\[
+T(1-5wT^2/24)\le B_\pi\le T .                                  \tag{R1}
+\]</span> The same inequalities hold for the secant response to initial
+velocity of a nonlinear acceleration <span
+class="math inline">\(F\)</span> with all its secant slopes in <span
+class="math inline">\([-w,0]\)</span>. Take two launches at equal
+position with velocity difference <span
+class="math inline">\(d&gt;0\)</span>. Divide their position difference
+by <span class="math inline">\(d\)</span> and call the result <span
+class="math inline">\(x\)</span>. At each right endpoint the difference
+of the kicks divided by <span class="math inline">\(d\)</span> is <span
+class="math inline">\(-h_j w_j x(t_j)\)</span> with <span
+class="math inline">\(0\le w_j\le w\)</span> (take <span
+class="math inline">\(w_j=0\)</span> at equality). For any vertex <span
+class="math inline">\(u\)</span>, <span class="math display">\[
+x(u)=u-\sum_{t_j\le u} h_j (u-t_j)w_j x(t_j).
+\]</span> Induct on vertices. The current kick contributes zero. If all
+earlier values lie in <span class="math inline">\([0,t_j]\)</span>, the
+loss lies between zero and <span class="math inline">\(w\sum_{t_j\le
+u}h_j t_j(u-t_j)\)</span>. The least nonincreasing majorant of <span
+class="math inline">\(r(u-r)\)</span> on <span
+class="math inline">\([0,u]\)</span> equals <span
+class="math inline">\(u^2/4\)</span> up to <span
+class="math inline">\(u/2\)</span> and <span
+class="math inline">\(r(u-r)\)</span> thereafter. Each right-endpoint
+rectangle lies below its integral on that cell. The whole integral is
+<span class="math inline">\(u^3/8+u^3/12=5u^3/24\)</span>, closing the
+induction. In the harmonic case <span
+class="math inline">\(x(T)=B_\pi\)</span>. <a
+href="https://github.com/arivero/newtonlean/blob/49264cab2903f896ffafd489e44eb014e169179f/ModernLib/Diagnostic/HarmonicResponse.lean">NewtonLean,
+HarmonicResponse</a> (reading: full module, Lean 4.34.1 build and
+dependency check). Its rational proof tracks free extrapolation to every
+future <span class="math inline">\(u\)</span> with budget <span
+class="math inline">\(6tu^2-(2t-u)_+^3\)</span> through time <span
+class="math inline">\(t\)</span>, which is 24 times the partial integral
+of this majorant.</p>
+<p>A single step attains the upper bound. Two equal steps give <span
+class="math inline">\(T(1-wT^2/8)\)</span>. For unequal steps <span
+class="math inline">\(B_{(h,s)}-B_{(s,h)}=whs(s-h)\)</span>, so
+orientation matters. The coefficient <span
+class="math inline">\(5/24\)</span> is optimal among bounds of the form
+<span class="math inline">\(T(1-cwT^2)\)</span> even on arbitrarily
+short intervals. Indeed the first-order loss divided by <span
+class="math inline">\(w\)</span> at <span
+class="math inline">\(w=0\)</span> is the right-endpoint sum above. Take
+one step to <span class="math inline">\(T/2\)</span>, then refine the
+second half. Its sum approaches the majorant integral. First choose a
+finite list with sum greater than <span
+class="math inline">\(cT^3\)</span> for any <span
+class="math inline">\(c&lt;5/24\)</span>, then take <span
+class="math inline">\(w&gt;0\)</span> small. This also gives rational
+examples by continuity.</p>
+<p><strong>What this response calibrates.</strong> On the Schwartz core
+let <span class="math inline">\([Q_0,P_0]=iaI\)</span>, with one
+supplied <span class="math inline">\(a&gt;0\)</span>, and implement
+these same cells by the free and quadratic phase factors of the network
+proof below, with inverse mass <span class="math inline">\(1/m\)</span>
+and stiffness <span class="math inline">\(mw\)</span>. Then <span
+class="math inline">\(Q_T=A_\pi Q_0+(B_\pi/m)P_0\)</span>. For every
+unit vector in the core, <span class="math display">\[
+J_\pi=\langle[Q_0,Q_T]\rangle/i=a B_\pi/m,\qquad
+\frac{J_\pi}{\partial q_T/\partial p_0}=a
+\quad (B_\pi\ne0).
+\]</span> The force and clock fix the denominator. This works at finite
+mesh, with no ground-state choice. A lower bound <span
+class="math inline">\(J_\pi\ge j_*&gt;0\)</span> at fixed short <span
+class="math inline">\(T\)</span> would imply <span
+class="math inline">\(a\ge mj_*/T\)</span>. Mechanical refinement alone
+allows every <span class="math inline">\(a\)</span> to be rescaled
+together with <span class="math inline">\(J_\pi\)</span>. Compare the <a
+href="newton-neighbouring-motions.html#concentration-under-joint-refinement">quarter-period
+test</a> (reading: proposition and proof), which allows different trial
+actions within a period under a specified wave-number matching rule.
+Here each trial holds its constituent constants fixed along the
+grid.</p>
+<p><strong>Exact infimum.</strong> For <span
+class="math inline">\(\omega&gt;0\)</span> let <span
+class="math inline">\(z=\omega T\)</span> and let <span
+class="math inline">\(r\)</span> be the unique nonnegative solution of
+<span class="math inline">\(r+\arctan r=z\)</span>. Put <span
+class="math inline">\(z_* = \sqrt2+\arctan\sqrt2\)</span>. Then <span
+class="math display">\[
+\inf_{\pi}\omega B_\pi=\frac{r(2-r^2)}{\sqrt{1+r^2}},
+\qquad 0&lt; z\le z_*
+.                                            \tag{R2}
+\]</span> The infimum uses all finite positive subdivisions. A first
+drift of length <span class="math inline">\(r/\omega\)</span> with its
+full terminal kick, followed by arbitrarily fine steps for the remaining
+time, approaches it. Thus <span class="math inline">\(z_*\)</span> is
+the first loss of a strictly positive margin uniform over all
+partitions. The first large cell in this optimization stays macroscopic
+at fixed <span class="math inline">\(z\)</span>. Along vanishing maximum
+step the response tends instead to <span
+class="math inline">\(\sin(z)/\omega\)</span> by consistency and
+stability. The <a
+href="balaban-newton-time-blocking.html#the-action-hessian-and-elimination">oscillator
+Hessian comparison</a> (reading: (10)–(11) and (16)–(17)) uses
+trapezoidal weights <span class="math inline">\((h_j+h_{j+1})/2\)</span>
+at the interior vertices. Those are different from <span
+class="math inline">\(h_j\)</span> on an unequal grid. The two
+equal-step formulas agree.</p>
+<p><em>Proof.</em> Scale time by <span
+class="math inline">\(\omega\)</span> and position by <span
+class="math inline">\(\omega\)</span> for the unit-velocity launch. In
+the rest of this proof <span class="math inline">\(x\)</span> is
+dimensionless. Replace the atoms of size <span
+class="math inline">\(\omega h_j\)</span> at <span
+class="math inline">\(\omega t_j\)</span> by any positive measure <span
+class="math inline">\(\mu\)</span> on <span
+class="math inline">\([0,z]\)</span> of mass <span
+class="math inline">\(z\)</span> with <span
+class="math inline">\(\mu([0,t])\le t\)</span>. This allows a unit rate
+of impulse to be postponed. Solve <span class="math display">\[
+x(t)=t-\int (t-s)_+ x(s)\,d\mu(s).
+\]</span> The larger class is compact after rescaling to probability
+measures on <span class="math inline">\([0,1]\)</span>. Equivalently its
+quantiles dominate the uniform quantiles, or its integrals against
+continuous increasing functions dominate the uniform integrals. These
+closed inequalities characterize the constraint by approximation of
+interval indicators.</p>
+<p>The integral equation has a uniformly convergent iteration series.
+Its term with <span class="math inline">\(j\)</span> integrations has
+modulus at most <span class="math inline">\(z^{2j+1}/j!\)</span>, since
+the kernel vanishes at ties and forces strict ordering. Each term after
+rescaling integrates a continuous product of positive parts against a
+product measure. Thus the endpoint minimum <span
+class="math inline">\(M(z)\)</span> exists and is continuous in <span
+class="math inline">\(z\)</span> on bounded intervals. The same series
+gives <span class="math inline">\(M(z)=z+O(z^3)\)</span> near zero. At
+<span class="math inline">\(z_*\)</span>, an atom of mass <span
+class="math inline">\(\sqrt2\)</span> at <span
+class="math inline">\(\sqrt2\)</span> followed by Lebesgue measure to
+<span class="math inline">\(z_*\)</span> gives zero by the oscillator
+solution below. There is therefore a first zero <span
+class="math inline">\(z_0\in(0,z_*]\)</span>.</p>
+<p>Fix <span class="math inline">\(z&lt;z_0\)</span> and a minimizing
+measure. Then <span class="math inline">\(x(t)&gt;0\)</span> for <span
+class="math inline">\(0&lt;t\le z\)</span>. Indeed truncate the measure
+at <span class="math inline">\(t\)</span> and put the missing mass at
+<span class="math inline">\(t\)</span>, which does not change <span
+class="math inline">\(x(t)\)</span>. The resulting measure is admissible
+for duration <span class="math inline">\(t\)</span>. Define the backward
+solution <span class="math display">\[
+y(t)=z-t-\int (s-t)_+ y(s)\,d\mu(s).
+\]</span> Both functions are continuous with slopes of bounded
+variation. Their slope measures on the interior are respectively <span
+class="math inline">\(-x\,d\mu\)</span> and <span
+class="math inline">\(-y\,d\mu\)</span>. Thus <span
+class="math inline">\(x&#39;y-xy&#39;\)</span> is constant, including
+through the jumps, equal to <span
+class="math inline">\(x(z)&gt;0\)</span> at the right boundary. Since
+<span class="math inline">\((y/x)&#39;=-x(z)/x^2\)</span> almost
+everywhere and <span class="math inline">\(y(z)=0\)</span>, <span
+class="math inline">\(y\)</span> is positive to the left in the
+interior. Both functions are concave. The product <span
+class="math inline">\(xy\)</span> has a unique maximum at some <span
+class="math inline">\(a\in(0,z)\)</span> since its logarithm is concave
+and any interval of maxima would force both functions constant there by
+strict concavity of the logarithm on values and concavity of each
+function. That would contradict the Wronskian.</p>
+<p>For any admissible <span class="math inline">\(\nu\)</span>, the
+derivative of the endpoint along <span
+class="math inline">\((1-\eta)\mu+\eta\nu\)</span> at <span
+class="math inline">\(\eta=0\)</span> is <span class="math display">\[
+-\int x(s)y(s)\,d(\nu-\mu)(s).
+\]</span> In the iteration series mark each integration in turn. The
+earlier integrations sum to <span class="math inline">\(x(s)\)</span>,
+the later ones to <span class="math inline">\(y(s)\)</span>, leaving the
+minus sign of the marked interaction. Absolute convergence follows from
+the same ordered bound with <span class="math inline">\(\mu+\nu\)</span>
+and the extra factor <span class="math inline">\(j\)</span>. Minimality
+therefore requires maximizing <span class="math inline">\(\int
+xy\,d\nu\)</span>. Assign each uniform time <span
+class="math inline">\(s\)</span> its quantile image <span
+class="math inline">\(t\ge s\)</span>. The unique best image is <span
+class="math inline">\(\max(s,a)\)</span> because the product increases
+strictly up to <span class="math inline">\(a\)</span> and decreases
+strictly afterwards. These choices are jointly admissible. Hence the
+minimizing measure must be <span
+class="math inline">\(a\delta_a+\mathbf1_{(a,z)}dt\)</span>.</p>
+<p>For this family the position and outgoing slope at <span
+class="math inline">\(a\)</span> are <span
+class="math inline">\(a,1-a^2\)</span>. The endpoint and its derivative
+with respect to the switch time are <span class="math display">\[
+f_z(a)=a\cos(z-a)+(1-a^2)\sin(z-a),\qquad
+f_z&#39;(a)=a\{a\cos(z-a)-\sin(z-a)\}.
+\]</span> Since <span class="math inline">\(z\le z_*&lt;\pi\)</span>,
+the interior critical point requires <span
+class="math inline">\(z-a&lt;\pi/2\)</span> and <span
+class="math inline">\(a+\arctan a=z\)</span>. Substitution gives (R2)
+below <span class="math inline">\(z_0\)</span>. Continuity forces <span
+class="math inline">\(z_0=z_*\)</span>. The single initial step and fine
+tail converge weakly to the optimizing measure, so the infimum is the
+same in the original class, including at the threshold. <span
+class="math inline">\(\square\)</span></p>
+<p>The bound in (R2) also bounds restoring secants from below up to the
+threshold, after dividing by <span
+class="math inline">\(\omega\)</span>. Subtract the constant-<span
+class="math inline">\(w\)</span> recurrence from the variable one. Each
+additional velocity increment <span
+class="math inline">\(h_j(w-w_j)x(t_j)\)</span> is transported to the
+chosen endpoint by the constant-<span class="math inline">\(w\)</span>
+response of its remaining suffix. These responses are nonnegative by
+(R2), including zero on the empty suffix. Induction over prefixes gives
+<span class="math inline">\(x(t_j)\ge B_{\pi|_{[0,t_j]}}\ge0\)</span>
+and then <span class="math inline">\(x(T)\le T\)</span> by the loss
+formula. This uses only secant bounds on the actual pairs of
+positions.</p>
+<h3 id="a-spring-tested-only-at-the-last-vertex">A spring tested only at
+the last vertex</h3>
+<p>Take one coordinate per body. Write <span
+class="math inline">\(q,p\)</span> as two-component columns, <span
+class="math inline">\(e=(1,-1)^{\mathsf T}\)</span> and let <span
+class="math inline">\(H\)</span> be a constant symmetric positive
+definite inverse kinetic matrix. A cell of duration <span
+class="math inline">\(h\)</span> acts by <span class="math display">\[
+q&#39;=q+hHp,\qquad p&#39;=p-h\kappa e e^{\mathsf T}q&#39;,\qquad
+\kappa&gt;0.
+\]</span> With <span
+class="math inline">\(H=\operatorname{diag}(1/m_A,1/m_B)\)</span> this
+is precisely <a
+href="https://github.com/arivero/newtonlean/blob/49264cab2903f896ffafd489e44eb014e169179f/ModernLib/Diagnostic/ReciprocalPhase.lean#L54-L80">NewtonLean’s
+reciprocal spring</a> at zero constant load (reading: cell, schedule and
+momentum theorem). Define <span class="math inline">\(\gamma=e^{\mathsf
+T}He&gt;0\)</span> and <span
+class="math inline">\(w=\kappa\gamma\)</span>. The relative pair <span
+class="math inline">\((x,v)=(e^{\mathsf T}q,e^{\mathsf T}Hp)\)</span>
+obeys <span class="math inline">\(M_h\)</span> exactly.</p>
+<p>Give the initial pairs the brackets of (A10a) with constants <span
+class="math inline">\(a_A,a_B\)</span>, on a common invariant polynomial
+domain. For a concrete realization take <span
+class="math inline">\(Q_i\)</span> multiplication and <span
+class="math inline">\(P_i=-ia_i\partial_i\)</span> on Schwartz
+functions. One can add commuting constants to the momenta. Propagate the
+<strong>linear expressions</strong> by the mechanical cells and test
+whether a common unitary could implement the endpoint. In particular the
+terminal momenta must still commute for such an implementation
+preserving the products on the domain. No intermediate bracket test is
+assumed. The resulting commutator is a scalar times the identity, so its
+bounded extension has an unambiguous norm.</p>
+<p><strong>Endpoint theorem.</strong> With <span
+class="math inline">\(\pi^R\)</span> the reversed duration list, <span
+class="math display">\[
+[P_A^\pi,P_B^\pi]
+=i\kappa(a_B-a_A)B_{\pi^R}(w)\,I.                              \tag{R3}
+\]</span> Every cell is self-adjoint for the bilinear pairing <span
+class="math inline">\(v\tilde v-wx\tilde x\)</span>. Transferring one
+factor at a time to the other argument reverses the order. The initial
+data <span class="math inline">\((1,0)\)</span> and <span
+class="math inline">\((0,1)\)</span> give <span
+class="math inline">\(C_\pi=-w B_{\pi^R}\)</span> and the two velocity
+inputs give <span class="math inline">\(D_\pi=D_{\pi^R}\)</span>. Total
+momentum is conserved and <span class="math inline">\(\Delta
+v=\gamma\Delta p_A\)</span>. Consequently <span class="math display">\[
+p_A^\pi=p_A-\kappa B_{\pi^R}(q_A-q_B)
+       +\frac{D_\pi-1}{\gamma}\,e^{\mathsf T}Hp,\qquad
+p_B^\pi=p_A+p_B-p_A^\pi .
+\]</span> Commuting the first row with <span
+class="math inline">\(P_A+P_B\)</span> proves (R3), including the sign.
+The kinetic cross term enters the tested frequency through <span
+class="math inline">\(\gamma\)</span>. No diagonalization or
+simultaneous measurement of positions and velocities is needed.</p>
+<p>At fixed <span class="math inline">\(\sqrt w T&lt;z_*\)</span> and
+<span class="math inline">\(T&gt;0\)</span>, divide the observed defect
+norm by <span class="math inline">\(\kappa\)</span> times the lower
+response in (R2) to bound <span
+class="math inline">\(|a_A-a_B|\)</span>. For <span
+class="math inline">\(5wT^2&lt;24\)</span> the simpler rational divisor
+is <span class="math inline">\(\kappa T(1-5wT^2/24)\)</span>. The bounds
+are independent of the number and ordering of the steps. Vanishing final
+defects force matching even if the two constants vary between trials,
+provided this divisor stays uniformly positive. At the first loss of
+uniformity reverse the optimizing sequence in (R2) to hide a fixed
+mismatch. At unit masses, <span class="math inline">\(\kappa=1\)</span>
+and two unit steps, <span class="math inline">\(w=2\)</span> and <span
+class="math inline">\(B_{\pi^R}=0\)</span> exactly. This cancellation
+concerns the terminal momentum test only. If the maximum step vanishes
+at fixed <span class="math inline">\(T\)</span>, the divisor tends in
+magnitude to <span class="math inline">\(\kappa|\sin(\sqrt w T)|/\sqrt
+w\)</span>, so full refinement can recover the test beyond the
+all-partition window except at resonances.</p>
+<p>Two independently chosen finite sampling grids with common duration
+admit a sorted union. Drift both bodies and recompute each spring
+impulse on that union. This operation preserves the clocks and can
+change both paths. The original course of either body cannot be held
+fixed while inserting the missing kicks. The <a
+href="https://github.com/arivero/newtonlean/blob/49264cab2903f896ffafd489e44eb014e169179f/ModernLib/Diagnostic/SpringEndpoint.lean">rational
+endpoint proof</a> (reading: full module, Lean 4.34.1 build and
+dependency check) covers the two momentum rows, (R3)’s alternating
+coefficient, (R1)’s margin, the zero example, common breakpoints and
+paths of separately tested edges. It uses <span
+class="math inline">\(K\)</span> for the inverse matrix denoted here by
+<span class="math inline">\(H\)</span>. The <a
+href="https://github.com/arivero/newtonlean/blob/49264cab2903f896ffafd489e44eb014e169179f/ModernLib/Diagnostic/AppliedForce.lean#L106-L125">one-body
+load test</a> (reading: theorem and proof) can separately remove a
+kinetic cross term under its measured-response and fixed spring-gain
+hypotheses.</p>
+<h3
+id="one-terminal-test-on-a-network-with-independent-spring-clocks">One
+terminal test on a network with independent spring clocks</h3>
+<p>The preceding edge tests can be replaced by a single evolution on the
+whole graph. Let <span class="math inline">\(H\)</span> now be the
+constant positive definite symmetric inverse kinetic matrix on <span
+class="math inline">\(n\)</span> bodies. Each undirected edge <span
+class="math inline">\(e=ij\)</span> has <span
+class="math inline">\(\kappa_e&gt;0\)</span> and <span
+class="math inline">\(b_e=e_i-e_j\)</span> in the vertex basis. Give
+each edge an arbitrary positive subdivision of <span
+class="math inline">\([0,T]\)</span>. Drift with velocity <span
+class="math inline">\(Hp\)</span> to each time in the union, and kick by
+<span class="math inline">\(-L_s q(s)\)</span>, where <span
+class="math display">\[
+L_s=\sum_{e\text{ due at }s}\kappa_e h_{e,s} b_e b_e^{\mathsf T},
+\qquad L=\sum_s L_s=T\sum_e\kappa_e b_e b_e^{\mathsf T}.
+\]</span> Here <span class="math inline">\(h_{e,s}\)</span> is the time
+since <em>that edge’s</em> previous kick or the start. The two ends get
+opposite impulses at the same event. This hypothesis excludes a delayed
+reaction at just one end. The displacement used at a kick is its current
+value.</p>
+<p>Write the last two blocks of the transfer as <span
+class="math inline">\(p&#39;=Cq+Dp\)</span>. Set <span
+class="math inline">\(A=\operatorname{diag}(a_i)\)</span> and <span
+class="math inline">\(E_{ij}I=[P&#39;_i,P&#39;_j]/i\)</span>. Each drift
+and kick is a symplectic shear by symmetry of its matrix. Multiplying
+the standard symplectic form through the product gives <span
+class="math inline">\(CD^{\mathsf T}=DC^{\mathsf T}\)</span>,
+independently of the trial constants. Where <span
+class="math inline">\(D\)</span> is invertible, <span
+class="math inline">\(F=D^{-1}C\)</span> is symmetric and <span
+class="math display">\[
+E=CAD^{\mathsf T}-DAC^{\mathsf T},\qquad
+(D^{-1}ED^{-\mathsf T})_{ij}=F_{ij}(a_j-a_i).                  \tag{R4}
+\]</span> This is exact at any duration with invertible <span
+class="math inline">\(D\)</span>. Thus the relevant graph for equality
+is the support of the off-diagonal entries of <span
+class="math inline">\(F\)</span>. In particular no independent switching
+off of spectators is needed if all the intended edges survive in <span
+class="math inline">\(F\)</span>.</p>
+<p><strong>An explicit short-time margin.</strong> Use maximum absolute
+row sum for matrix norms and entrywise absolute value inside sums. Put
+<span class="math display">\[
+l=\left\|\sum_s |L_s|\right\|_\infty
+   =2T\max_i\sum_{e\ni i}\kappa_e,\qquad
+\theta=T\|H\|_\infty l .
+\]</span> For <span class="math inline">\(\theta&lt;1/2\)</span> one has
+<span class="math display">\[
+\|D^{-1}\|_\infty\le\frac{1-\theta}{1-2\theta},\qquad
+\|F+L\|_\infty\le\frac{2l\theta}{1-2\theta}.                  \tag{R5}
+\]</span> Indeed the two initial-data blocks <span
+class="math inline">\(X,Y\)</span> of <span
+class="math inline">\(q(t)\)</span> satisfy <span
+class="math display">\[
+(X(t),Y(t))=(I,tH)-\sum_{s\le t}(t-s)HL_s(X(s),Y(s)).
+\]</span> For any block <span class="math inline">\(Z(s)\)</span>, each
+absolute row sum of <span class="math inline">\(\sum_s c_s L_s
+Z(s)\)</span> is bounded by <span
+class="math inline">\(l\sup_s\|Z(s)\|_\infty\)</span> when <span
+class="math inline">\(|c_s|\le1\)</span>, by summing first over the
+output columns. Thus the suprema of <span
+class="math inline">\(\|X\|_\infty,\|Y\|_\infty\)</span> are at most
+<span class="math inline">\(1/(1-\theta),
+T\|H\|_\infty/(1-\theta)\)</span> respectively, and <span
+class="math inline">\(\sup\|X-I\|_\infty\le\theta/(1-\theta)\)</span>.
+The impulse sums <span class="math inline">\(C=-\sum L_sX(s)\)</span>,
+<span class="math inline">\(D=I-\sum L_sY(s)\)</span> give <span
+class="math inline">\(\|C+L\|_\infty\le l\theta/(1-\theta)\)</span> and
+<span class="math inline">\(\|D-I\|_\infty\le\theta/(1-\theta)\)</span>.
+The Neumann series and <span
+class="math inline">\(F+L=D^{-1}(C+L+(D-I)L)\)</span> prove (R5).</p>
+<p>Whenever <span
+class="math inline">\(m_e=T\kappa_e-2l\theta/(1-2\theta)&gt;0\)</span>,
+(R4) gives <span class="math display">\[
+|a_j-a_i|\le
+\frac{(1-\theta)^2}{(1-2\theta)^2}
+\frac{\max_{r,s}|E_{rs}|}{m_e}.                               \tag{R6}
+\]</span> The two row sums in each transformed entry explain the square.
+On every fixed connected graph with positive couplings these margins
+hold on a common short interval since the correction is <span
+class="math inline">\(O(T^3)\)</span>. For example if the weighted
+degrees are bounded by <span class="math inline">\(d_*\)</span>, the
+inverse matrix norms by <span class="math inline">\(H_*\)</span> and the
+tested spanning-tree springs below by <span
+class="math inline">\(k_*&gt;0\)</span>, it suffices to take <span
+class="math inline">\(2T^2H_*d_*&lt;1/4\)</span> and <span
+class="math inline">\(16T^2H_*d_*^2&lt;k_*\)</span>. This works
+uniformly in the number of bodies. Use the right side of (R6) as an
+upper edge cost in the path and resistance bounds below. A growing
+diameter can still magnify the error. If <span
+class="math inline">\(D\)</span> is singular or a required entry
+vanishes, this particular inversion gives no such inference.</p>
+<p>Every common positive <span class="math inline">\(a\)</span>
+implements these maps on the standard Schwartz core by the free Fourier
+multiplier and the position quadratic phase with that denominator. The
+multiplier exponents are <span class="math inline">\(-ih p^{\mathsf
+T}Hp/(2a)\)</span> and <span class="math inline">\(-iq^{\mathsf T}L_s
+q/(2a)\)</span>. Both preserve Schwartz space, and differentiation gives
+the indicated shears. Common zero also passes every coefficient test in
+the commuting classical model. Scaling all action constants to zero
+together leaves every mechanical response unchanged.</p>
 <h3 id="uniform-matching-on-growing-interaction-graphs">Uniform matching
 on growing interaction graphs</h3>
 <p><strong>Shortest paths.</strong> For a connected finite graph, fix a
@@ -838,8 +1259,9 @@ href="https://github.com/arivero/navstokgap/issues/5">issue #5</a>
 concerns when the reciprocal force premise applies. The <a
 href="thermal-action-central-force.html#two-interacting-oscillators-and-a-common-action">two-oscillator
 exchange example</a> (passage) allows unequal actions with equilibrium
-and cyclic work. Establishing the calibrated aggregate estimate for a
-specified alternating dynamics and justifying the uniform reference
+and cyclic work. For the alternating spring systems, (R3) and (R6) give
+edge costs from final momentum brackets. A bound on their accumulation
+along a growing family and justification of the uniform reference
 response remain physical obligations. Identifying the propagated action
 with a universal physical <span class="math inline">\(\hbar\)</span>
 requires further input.</p>
@@ -879,7 +1301,7 @@ this choice open: pullback rotates classical phase-space functions in
 while measured classical angular momenta act by multiplication.</p>
 <p>For <span class="math inline">\(h\ne0\)</span>, supply self-adjoint
 angular generators integrating to a unitary <span
-class="math inline">\(SU(A2)\)</span> representation. Its irreducible
+class="math inline">\(SU(2)\)</span> representation. Its irreducible
 sectors have</p>
 <p><span class="math display">\[
 J^2=h^2j(j+1),\qquad J_z=hm,\qquad
@@ -898,7 +1320,7 @@ below. Its highest weight <span class="math inline">\(j\)</span> has
 <span class="math inline">\(-j\)</span>, so <span
 class="math inline">\(2j\)</span> is a nonnegative integer. A full
 rotation acts by <span class="math inline">\(e^{-2\pi
-im}=(-1)^{2j}\)</span>; <span class="math inline">\(SO(A3)\)</span>
+im}=(-1)^{2j}\)</span>; <span class="math inline">\(SO(3)\)</span>
 descent retains integer <span class="math inline">\(j\)</span>.</p>
 <p>For ordinary scalar orbital wavefunctions, <span
 class="math inline">\(L=q\times(-ih\nabla)\)</span> has integer orbital
@@ -921,7 +1343,7 @@ fractional for half-integer <span class="math inline">\(j\)</span>.
 Conditional on fixed <span class="math inline">\(|h|&gt;0\)</span>, the
 smallest nonzero <span class="math inline">\(J^2\)</span> among all
 integer sectors is <span class="math inline">\(2h^2\)</span>, and among
-all <span class="math inline">\(SU(A2)\)</span> sectors it is <span
+all <span class="math inline">\(SU(2)\)</span> sectors it is <span
 class="math inline">\(3h^2/4\)</span>. A chosen representation can omit
 these sectors; the scalar sector <span
 class="math inline">\(j=0\)</span> always remains an allowed
@@ -1160,13 +1582,16 @@ canonical Newton derivations or mechanical rotation closure equate
 constituent algebra constants; a common spin phase imposes an integral
 ratio. These implications retain their different premises. On growing
 interaction graphs, control of calibrated path lengths or of the
-resistance times the quadratic defect gives uniform matching. A positive
-floor propagates with a uniform positive reference and a sufficiently
-small graph error. The common scale freedom, the classical zero branch
-and arbitrarily small local cap actions survive. Identification of a
-universal nonzero physical <span class="math inline">\(\hbar\)</span>
-still needs independent physical preparation, state/dynamics and
-calibration laws.</p>
+resistance times the quadratic defect gives uniform matching. For
+drift-first spring polygons the terminal comparison is reached,
+including an explicit all-grid time window and a sufficient short-time
+bound for independent edge clocks. A positive floor propagates with a
+uniform positive reference and a sufficiently small graph error. The
+common scale freedom, the classical zero branch and arbitrarily small
+local cap actions survive. Identification of a universal nonzero
+physical <span class="math inline">\(\hbar\)</span> still needs
+independent physical preparation, state/dynamics and calibration
+laws.</p>
 
 </main>
 <footer class="site"><div class="wrap">
