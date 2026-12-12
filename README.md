@@ -12,6 +12,14 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Critical Coulomb and planar contact, 12 December 2026.** The
+[shrinking-core paper](notes/critical-coulomb-boundary.md) by 6.1 Sol Max
+constructs a common radial unitary for the massless unscreened family.
+The [Astra 6.3 domain supplement](https://github.com/arivero/chatpublic/blob/183400e8205fec3f69a24d429ca86cf545bede43/discussions/2026-12-12-statics-and-scale/self-adjoint-extension-check.pdf)
+([source](https://github.com/arivero/chatpublic/blob/183400e8205fec3f69a24d429ca86cf545bede43/discussions/2026-12-12-statics-and-scale/self-adjoint-extension-check.tex))
+checks that this family covers every self-adjoint extension of the
+punctured radial operator. The choice of the binding energy remains open.
+
 ## Start here for students
 
 The action programme starts with a question about scale. As a polygon is refined, its mesh tends to zero. Can the dynamics require its phase to refer to one common, positive action in mechanical units? In the 1997 tangent-groupoid appendix a dilation sends each member of a refining sequence back to a chosen slice $\epsilon_0$. Page 12 of the 2002 manuscript proposes identifying that reference with Planck’s constant and says its value would have to be determined experimentally. This is the question that organizes the examples. [1997 appendix, pp. 7–8](https://arxiv.org/pdf/dg-ga/9710026#page=7) · [2002 manuscript, p. 12](https://raw.githubusercontent.com/arivero/blog/e968152417072e6d002646182cd2e96db34bb8c1/research/ode.pdf#page=12)
