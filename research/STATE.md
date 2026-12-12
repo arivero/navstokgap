@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-09. New research is mathematical physics. The
+Updated 2026-12-12. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -117,6 +117,10 @@ The [one-vertex test](../notes/rivero-1998-conjecture-central-forces.md#the-equa
 gives fixed-mesh momentum-window recovery and an equal-action obstruction
 to coherent quartic blocking. Joint real-time refinement still needs
 mesh-uniform determinant and branch control.
+
+The [planar contact domain](../notes/mass-gap-obligations-lattice.md#the-contact-domain-and-its-dilation)
+is identified at fixed action (issue 17 reached). Selecting its
+boundary datum from dynamics remains a separate [lifting question](../notes/lipschitz-certificate-quantum-lift.md#constructive-lifting-the-conjecture-and-its-quantifiers).
 
 A contained linear symplectic ball supplies a capacity bound that
 survives finite compatible canonical projections. An interacting field

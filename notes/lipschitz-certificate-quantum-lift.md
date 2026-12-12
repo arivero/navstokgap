@@ -140,6 +140,24 @@ The common-hypothesis implication $\mathcal H\Rightarrow[C\ \mathrm{and}\ (\fora
 
 The [1998 stationary-phase test](rivero-1998-conjecture-central-forces.md) preserves the action differences, Hessian square-root weights and signatures lost by a classical critical-point distribution. Its fixed-partition remainder is not a uniform quantum refinement estimate. Classical completion at a cusp or wall also need not select a unique quantum preparation or boundary condition ([cusp](cusp-quantum-preparation-selection.md), [wall](dirichlet-wall-impulse.md)). Neither the lifting conjecture nor this bounded theorem derives a universal positive physical action.
 
+**What a singular certificate must specify.** Take the free action on
+the punctured plane. On any compact family of straight segments missing
+the origin by a common positive distance the polygon is exact. Every
+planar point interaction below agrees with the free differential operator
+on smooth test functions supported there. Even a complete list of those
+local operator tests leaves the zero angular mode undecided. The
+[cutoff calculation and domain identification](mass-gap-obligations-lattice.md#the-contact-domain-and-its-dilation)
+(reading: derivation) give two possible prescriptions at supplied action
+$s>0$. Closing the free kinetic form gives the Friedrichs domain with no
+negative pole. Matching a binding wave number $\kappa>0$ instead gives
+the logarithmic domain of length $2e^{-\gamma}/\kappa$ and one pole
+at $-s^2\kappa^2/(2m)$. A dilation changes this length and preserves the
+free domain. A lift targeting that particular bound state must obtain
+the boundary datum from the input or derive it. The fixed-$s$ evolution
+limit for a fixed state supplies no joint estimate of type (C).
+This example tests uniqueness of the target given local data. The
+existence conjecture allows a procedure to choose a compatible lift.
+
 ## 1. The input certificate and quantum target
 
 Let $m>0$, $V\in C^1(\mathbb R;\mathbb R)$, and suppose
@@ -532,6 +550,8 @@ from the classical force data and the named analytic toolkit, and
 uses the classical polygon certificate in the observable limit.
 Finite exchange networks supply a second action class with a constructive
 lift, including irrationally related orbit lengths. Requiring exact orbit
-phases would exclude the same example. The universal observable-lifting
+phases would exclude the same example. In the planar contact test the
+pole specifies a boundary domain beyond the local free-motion data.
+The universal observable-lifting
 conjecture, singular completion and the Newtonian necessity of a positive
 physical action remain open.

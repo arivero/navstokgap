@@ -1316,6 +1316,177 @@ the retained pole with that squared overlap as its pole weight.
 The flat source supplies no nonzero weak limit with which to make
 the same measurement.
 
+#### The contact domain and its dilation
+
+The cutoff limit above is the free Laplacian off the origin with one
+logarithmic boundary condition. Its length is $\ell=2e^{-\gamma}/\kappa$,
+where $\gamma$ is Euler's constant. This identifies the **operator**,
+including the normalization of the resolvent and the phase of the
+deficiency vectors. The length changes under dilation even though the
+differential expression scales homogeneously. The action $s$ is supplied.
+
+**Partial waves.** Use the inverse Fourier transform
+$$
+ (Uf)(x)=\int e^{ik\cdot x}f(k)\,\frac{d^2k}{(2\pi)^2}
+$$
+from $\mathcal H_2$ onto $L^2(d^2x)$, extended by Plancherel. Use
+$e^{in\theta}/\sqrt{2\pi}$ in position and $\sqrt{2\pi}e^{in\varphi}$
+in momentum, with radial measures $r\,dr$ and $p\,dp$, $p=|k|$.
+The plane-wave angular integral then gives the unitary radial map
+$$
+ f_n(p)\longmapsto i^{|n|}\int_0^\infty
+ J_{|n|}(pr) f_n(p)\,p\,dp .
+$$
+Here $J_{-j}=(-1)^jJ_j$ for integer $j$. On test functions supported
+away from the origin, the spatial operator divided by $\alpha=s^2/(2m)$
+acts in channel $n$ by
+$$
+ h(n^2)f=-r^{-1}(rf')'+n^2r^{-2}f .
+$$
+The rank-one term acts only at $n=0$. All other channels retain the
+free domain.
+
+To check the domains, start each radial operator on
+$C_c^\infty(0,\infty)$. Its adjoint has $f,rf'$ locally absolutely
+continuous on the open half-line and $f,h(n^2)f\in L^2(r\,dr)$.
+This follows in both directions by testing the distributional equation
+on compact subintervals and integrating $(rf')'$ there. Infinity is
+limit point, for instance by the two modified Bessel solutions at
+negative energy, one growing, one decaying. At zero the zero-energy
+solutions are $r^{\pm |n|}$ for $n\ne0$, and $1,\log r$ for $n=0$.
+Weyl's endpoint criterion gives essential self-adjointness in every
+nonzero channel (the singular solution already fails at $|n|=1$)
+and indices $(1,1)$ at zero angular momentum. Compare
+[PaperLib's radial measure and test domain](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBessel.lean#L481-L542)
+and [deficiency spaces and indices](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBesselDeficiency.lean#L1018-L1094)
+(reading: definitions and theorem passages, $\sigma=n^2$).
+For the Bessel conventions see [DLMF §10.40(i)](https://dlmf.nist.gov/10.40#i)
+and [§10.31, Eq. 2](https://dlmf.nist.gov/10.31#E2) (reading: formulas).
+
+For $n=0$ and $w=h(0)f$, Cauchy–Schwarz gives
+$$
+ rf'(r)=B-\int_0^r t w(t)\,dt,\qquad
+ |rf'(r)-B|\le (r/\sqrt2)\|w\|_{L^2((0,r),t\,dt)} .
+$$
+The integral converges, giving the constant $B$. Integrating once more
+gives $f(r)=A+B\log(r/\ell_0)+o(r)$ for any reference length
+$\ell_0>0$. With the inner product linear in its second slot,
+$\langle f,hg\rangle-\langle hf,g\rangle=\bar A_f B_g-\bar B_f A_g$.
+The far endpoint contributes zero by the limit-point property. Cut off
+the two zero solutions smoothly at large radius to realize arbitrary
+traces. Thus the closed minimal domain has both traces zero, and the
+self-adjoint domains are the maximal-domain restrictions
+$$
+ B=0\quad\text{or}\quad A=bB,\quad b\in\mathbb R,\qquad
+ \ell=\ell_0e^{-b}.
+$$
+Indeed the self-adjoint trace lines equal their own annihilators in
+this boundary form. The Friedrichs extension has $B=0$ since a nonzero
+$B$ makes $\int_0^1 |f'|^2r\,dr$ infinite. The whole-plane free domain
+$H^2(\mathbb R^2)$ gives this same radial extension by continuity at
+zero and self-adjointness. Denote the direct sum with the finite-$b$
+condition by $h_\ell$, using the square-summable graph norms.
+
+**Matching the resolvent.** Write $v_q(r)=K_0(qr)$ for $q>0$.
+The inverse transform of $(|k|^2+q^2)^{-1}$ is $v_q/(2\pi)$.
+Indeed integrate the heat kernel $(4\pi t)^{-1}\exp(-r^2/(4t))$
+against $e^{-q^2t}dt$ and use
+[DLMF 10.32.10](https://dlmf.nist.gov/10.32#E10) (reading: formula).
+The integral also converges in $L^2$ since the heat kernel norm is
+$O(t^{-1/2})$. Thus $U\eta_{\infty,-\alpha q^2}$ has radial
+coefficient $v_q/(\sqrt{2\pi}\alpha)$ in channel zero. The denominator
+above tends to $\log(q/\kappa)/(2\pi\alpha)$. For radial input $g$
+in that channel the transformed limiting resolvent therefore gives
+$$
+ f=f_{\rm free}+c_q v_q,\qquad
+ f_{\rm free}=(\alpha h_{\rm F}+\alpha q^2)^{-1}g,\qquad
+ c_q=\frac{\langle v_q,g\rangle}{\alpha\log(q/\kappa)} ,
+$$
+where $h_{\rm F}$ is the free radial operator and $q\ne\kappa$.
+Evaluation of the free convolution at zero gives
+$f_{\rm free}(0)=\langle v_q,g\rangle/\alpha$ in radial normalization.
+Put $b_q=\log(q\ell_0/2)+\gamma$. The expansion
+$v_q=-\log(r/\ell_0)-b_q+o(1)$ gives
+$$
+ B=-c_q,\qquad A=f_{\rm free}(0)-b_qc_q=-b_\kappa c_q .
+$$
+This is $A=b_\kappa B$ even when $c_q=0$. Off zero the added term
+solves the homogeneous equation. Hence at $q>\kappa$ the transformed
+resolvent maps into this domain and is a right inverse of
+$\alpha(h_\ell+q^2)$. Self-adjointness and surjectivity give zero
+kernel. Equality at this one resolvent point proves
+$$
+ U H_\kappa U^{-1}=H_\ell:=\alpha h_\ell,\qquad
+ \ell=2e^{-\gamma}/\kappa .
+$$
+As a normalization check, $U\phi_\kappa=(\kappa/\sqrt\pi)K_0(\kappa r)$
+in the full plane. The eigenvalue is $-s^2\kappa^2/(2m)$.
+
+**Which phase?** Take $r/L$ as the numerical radial coordinate in
+PaperLib, with length unit $L>0$. Its
+[mode](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBesselDeficiency.lean#L780-L792)
+uses the [Macdonald integral](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/SpecialFunctions/ComplexBesselK.lean#L55-L66).
+The [extension domain](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBesselDeficiency.lean#L1250-L1315)
+adds to the closed minimal domain the line through
+$u_++e^{i\rho}u_-$, where $u_\pm=K_0(e^{\mp i\pi/4}r/L)$
+(reading: source definitions and domain theorem). The common factor
+$L^{-1}$ from the unitary change of units does not change the line.
+These solve $h(0)u_\pm=\pm iL^{-2}u_\pm$ and have equal norms by
+conjugation. With $C=\log(2L/\ell_0)-\gamma$ their trace pairs are
+$(C\pm i\pi/4,-1)$. For $z=e^{i\rho}\ne-1$ the ratio is
+$$
+ b=-C-\frac{i\pi}{4}\frac{1-z}{1+z}
+   =-C-\frac{\pi}{4}\tan(\rho/2),\qquad
+ \log(\kappa L)=-\frac{\pi}{4}\tan(\rho/2).
+$$
+At $z=-1$ the traces are $(i\pi/2,0)$, giving Friedrichs. In
+particular $\rho=0$ corresponds to $\kappa L=1$.
+
+**Dilation and time evolution.** For $\lambda>0$ the unitary
+$D_\lambda f(r)=\lambda f(\lambda r)$ preserves maximal-domain
+regularity and sends $(A,B)$ to $(\lambda(A+B\log\lambda),\lambda B)$.
+Its inverse gives equality of the corresponding domains. Thus
+$$
+ b'=b+\log\lambda,\qquad \ell'=\ell/\lambda,\qquad
+ h_{\ell/\lambda}D_\lambda=\lambda^2 D_\lambda h_\ell .
+$$
+The Friedrichs domain is invariant. Already before the limit, the
+momentum dilation $f(k)\mapsto\lambda^{-1}f(k/\lambda)$ sends
+$\chi_K$ to $\lambda^{-1}\chi_{\lambda K}$ and the coupling depends
+only on $K/\kappa$ at fixed $\alpha$. This gives the same intertwining
+with $(K,\kappa)$ replaced by $(\lambda K,\lambda\kappa)$. Holding
+$E_B$ fixed while varying $s$ instead requires
+$\kappa=\sqrt{2m|E_B|}/s$, changing the domain length.
+
+For fixed $s>0$, finite $T\ge0$ and fixed $\psi\in L^2(d^2x)$,
+put $\widetilde H_K=UH_KU^{-1}$. Then
+$$
+ \sup_{|t|\le T}\|
+ (e^{-it\widetilde H_K/s}-e^{-itH_\ell/s})\psi\|\longrightarrow0 .
+$$
+Indeed all spectra lie above or at $E_B$. At $z_0<E_B$ the positive
+resolvents converge in norm. On their common compact spectral interval
+$[0,(E_B-z_0)^{-1}]$, the functions
+$x\mapsto x\exp[-it(z_0+1/x)/s]$ extended by zero at $x=0$
+form a compact set in the uniform norm as $|t|\le T$ varies.
+Polynomial approximation and a finite net give uniform operator-norm
+convergence for these functions of the resolvents. Removing the
+resolvent factor on its dense limiting range costs at most the norm
+of the resolvent difference times the input norm. Unitarity gives the
+claim by density. The same proof by a finite net covers compact sets
+of states. Compare [PaperLib's uniform theorem](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/UniformTrotter.lean#L352-L366)
+(reading: statement and application of the resolvent change of point),
+using the singleton state and times $[-T/s,T/s]$ with the negative
+time argument for Schrödinger evolution. These are source comparisons.
+The operator identification and convergence here are written proofs,
+without an independent Lean build or transitive axiom audit.
+
+If $\psi_K\to\psi$ strongly, using $\psi_K$ on the cutoff side costs
+at most $\|\psi_K-\psi\|$ more. The flat $UO_K$ fails this hypothesis
+already at time zero. No joint $s\downarrow0$ limit follows. The
+[constructive lifting question](lipschitz-certificate-quantum-lift.md#constructive-lifting-the-conjecture-and-its-quantifiers)
+must specify how the contact datum is supplied or selected.
+
 #### The two orders of a decay-rate limit
 
 For an energy $M>0$, inverse-energy time $t>0$ and $0<\epsilon<1$,
@@ -1846,8 +2017,10 @@ single-channel edge in the limit of increasing delays. A finite
 positive margin alone leaves that edge open. The transfer-matching
 route to the exact edge still needs weight near that edge. The time-averaged
 stress trace has positive weight in an explicit finite window of order
-$\hbar c/r$ for every sufficiently small fixed $r$. The contact and decay-rate calculations leave
-the physical $SU(3)$ gap open.
+$\hbar c/r$ for every sufficiently small fixed $r$. The planar
+contact comparison now identifies the domain, its change under
+dilation and the fixed-action evolution limit. This one-particle
+result leaves action necessity and the physical $SU(3)$ gap open.
 The [strong-coupling KS theorem](strong-coupling-uniform-gap.md)
 supplies T2 at its existential threshold. The three-dimensional
 comparison retains its own scaling question without dimensional
