@@ -22,7 +22,10 @@ It removes the cutoff at fixed physical volume and extracts one
 infinite-volume subsequence for the whole hierarchy from each strictly
 increasing sequence of allowed volumes. A selected vacuum sector gives a
 Wightman theory with the field content and verification scope in §6.
-Uniqueness across limits and the physical mass gap remain open.
+Uniqueness across limits and the physical mass gap remain open. For a
+source on just one spatial slice, §4b gives two constructions and a
+sufficient bound on the change of a single transfer trace. That scalar
+estimate remains open on the Wilson history.
 
 T1 gives a unique physical vacuum and positive gap on each finite
 Kogut--Susskind (KS) lattice. T2 gives an existential volume-uniform
@@ -1159,6 +1162,406 @@ its exponential rate in the depth. As \(b\downarrow0\) the multiplier
 vanishes. This calculation tests the noise on an actual blocked loop; it
 provides no matching of that loop with a renormalized field word.
 
+\paragraph{A one-slice source from a thermal trace
+bound}\label{a-one-slice-source-from-a-thermal-trace-bound}
+
+On the scheduled pure \(SU(3)\) Wilson rows, a \textbf{single scalar
+estimate with no field insertions} suffices to produce a spatial-link
+function on one time slice with a fixed positive fraction of its
+variance in a fixed positive energy-difference band. The estimate
+concerns the change of the thermal trace when a fixed short length is
+added to the time circle, at unchanged spatial volume, cutoff and
+coupling. Its uniform lower bound is open. We give the threshold, the
+two candidate sources and a proof that at least one works under that
+bound. Both are allowed to depend on the whole spatial slice.
+
+Use the real gauge-invariant slice space with product probability Haar
+measure \(dx\), or its complexification. Normalize the Wilson transfer
+by its largest eigenvalue and write \(K_t\) for its \(t/a\) power at
+physical length \(t\), with \(a\) the fine spacing. Write \(K_t(x,y)\)
+for the kernel. Use real orthonormal eigenfunctions \(\phi_i\), with
+eigenvalues \(e^{-t k_i}\), \(k_i=E_i/(\hbar c)\ge0\), and vacuum energy
+zero. Put \[
+ L=R/2,\qquad Z(r)=\operatorname{Tr} K_r,\qquad
+ p_i=e^{-Rk_i}/Z(R).
+\] All kernel times are positive lattice multiples. The kernel is
+symmetric, strictly positive pointwise and positive as an operator.
+Compactness and positivity give a positive Perron vector. One may
+include null modes with \(k_i=\infty\) and zero positive-time
+multiplier. The trace calculations use at least two steps.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf\#page=266}{November
+construction, §§23.2--23.3, pp.~260--267} (reading: seam factorization,
+transfer kernel, trace and slab formulas).
+
+For a real slice function \(F\) define its weight in a set \(I\) of
+inverse lengths by \[
+ \mathcal M_R(F,I)=
+ \sum_{i,j:\,|k_i-k_j|\in I} p_j |\langle\phi_i,F\phi_j\rangle|^2 .
+\] Only positive-weight initial indices are used. A null outgoing mode
+counts at infinity. The total is \(\omega_R(F^2)\), where \(\omega_R\)
+is the original periodic Wilson law. Subtracting the mean changes only
+zero-difference terms. The target is \(\mathcal M_R(F,[k_0,k_1])
+\ge w>0\) for a centered unit-variance \(F\), with \(0<k_0<k_1<\infty\)
+independent of both regulators.
+
+\textbf{An unconditional starting signal.} Set \(b=a_{\rm ref}\) (one in
+reference units). Take a sufficiently fine fixed allowed grid, with
+lengths \(s,d,u>0\) on it satisfying \(s<d<d+u<b\). Use a bounded real
+matched stress-trace cylinder \(A(d)\) centered at depth \(d\), with its
+translated copy at \(d+u\), both strictly inside \((s,b)\). Fix its
+approximation level once and divide by a common constant so
+\(\|A\|_\infty\le1/2\). Let \[
+ P=A(d)-A(d+u),\qquad
+ D(x,y)=K_b(x,y)\,\mathbb E[P\mid x,y]_{[0,b]} .
+\] The expectation uses the Wilson slab with transverse endpoint links
+\(x,y\). In particular \(|D(x,y)|\le K_b(x,y)\) and
+\(\|D\|_{\rm op}\le1\) by pointwise domination. A fixed small spatial
+average of translates on that grid can be included in \(A\).
+
+There is an \(m>0\) such that, on the ordered tails, \[
+ B_0=D K_{L-b}/\sqrt{Z(R)},\qquad
+ \|B_0\|_{\rm HS}^2=\omega_R((\Theta P)P)\ge m .                 \tag{S1}
+\] Here HS is the Hilbert--Schmidt norm. The identity follows by
+composing slabs across the two site seams. To choose \(m\), first use
+the literal trace in the unselected hierarchy. The norm squared of its
+increment is the second difference at \(2d\) with step \(u\). In the
+selected vacuum the separated trace law above gives a nonconstant
+Laplace transform, so this second difference is strictly positive by the
+factor \((1-e^{-uk})^2\) on positive energies. The character readings
+are nonnegative and continuous, and the phase measure has full support,
+as in the stress-trace span argument above. Hence the unselected value
+\(g\) is positive too. Small spatial averaging preserves positivity by
+continuity. The separated limits and the replacement estimate in the
+two-seam proof cost at most \(g/4\) each on sufficiently late tails,
+choosing the grid and then the approximation level before the two
+limits. If the common divisor for \(A\) is \(C\), take \(m=g/(2C^2)\).
+Only the original rows use this matching argument.
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf\#page=340}{November
+construction, Lemma 33.1 and Proposition 92.1} (reading: bounded
+pullbacks, reflection covariance, cell error and trace asymptotic).
+
+\textbf{Sufficient trace estimate.} At each admitted \(R\) remove the
+cutoff first, then take the allowed volume subsequence of §6. It
+suffices that for one fixed \(\tau>0\), rounded up to lattice lengths
+\(\tau_N\), \[
+ \liminf_j\liminf_N
+ \frac{Z(R_j+\tau_N)}{Z(R_j)}>1-m/8 .                     \tag{S2}
+\] The energy zero in this formula matters. The numerator uses the
+\emph{same} transfer operator, with no change of bare coupling. In
+particular it is enough that the distributions \(p_i\) of total
+excitation energy are tight in the ordered limits. Indeed a tail of mass
+below \(m/32\) above a fixed \(k_*\) leaves a ratio at least
+\((1-m/32)e^{-\tau_N k_*}\). Neither concentration on the vacuum nor a
+lower spectral gap is assumed.
+
+To prove sufficiency first set \(k_*=(\log 2)/\tau\). By (S2),
+\(\sum_{k_i>k_*}p_i\le m/4\) eventually. For the corresponding
+projection \(Q\), Schatten Hölder gives \[
+ \|B_0 Q\|_{\rm HS}^2
+ \le \left(\sum_{k_i>k_*}p_i\right)^{1-2b/R}.
+\] Indeed \(R/b\) is an even integer. The cyclic integral for
+\(\operatorname{Tr}(D^*D)^{R/(2b)}\) is bounded by \(Z(R)\) by replacing
+every kernel by \(K_b\). Apply Hölder with exponents \(R/b\) and
+\(R/(L-b)\), using \(K_{L-b}Q\) for the second factor. For sufficiently
+large \(R\) this costs at most \(m/2\). Consequently \[
+\begin{aligned}
+ S&=K_{L+2b}/\sqrt{Z(R)},\qquad B=B_0K_{2b}=D K_{L+b}/\sqrt{Z(R)},\\
+ \|B\|_{\rm HS}^2&\ge\sigma:=(m/2)e^{-4bk_*}.
+\end{aligned}                                                    \tag{S3}
+\] In fact the lower bound on \(B\) alone suffices below. This permits a
+test on the part of the original signal that survives the extra time,
+even if the total trace test fails. Indeed
+\(\|B\|_{\rm HS}^2=\sum_i e^{-4bk_i}\|B_0\phi_i\|^2\). Since
+\(\|B_0\|_{\rm HS}^2\le1\), a positive lower bound \(\sigma\) implies at
+least \(\sigma/2\) of the squared norm of \(B_0\) on incoming
+\(k_i\le \log(2/\sigma)/(4b)\). Conversely any fixed positive amount on
+bounded incoming energies gives a positive lower bound on \(B\). This
+identifies exactly which part of (S1) could be lost.
+
+\textbf{Two kinds of slice function.} The auxiliary circle of length
+\(R'=R+4b\) has density normalized here by \(Z(R)\), so its mass is at
+most one. Write \[
+\begin{aligned}
+ h(x)&=\|S(x,\cdot)\|_2,& U_x&=S(x,\cdot)/h(x),\\
+ U_i(x)&=\langle\phi_i,U_x\rangle,&
+ W(x)&=\langle B(x,\cdot),U_x\rangle/h(x).
+\end{aligned}
+\] Strict positivity gives \(h>0\). Since \(|B|\le S\) pointwise,
+\(|W|\le1\). Indeed the auxiliary seam density is \(S(x,z)^2\) and the
+prediction from both seams is \(B(x,z)/S(x,z)\). Thus \(W\) predicts
+\(P\) from \(x\) alone on that circle. The other candidates are the
+components \(U_i\) of the normalized row of the transfer kernel. They
+satisfy \(\sum_i U_i(x)^2=1\). Every candidate is a gauge-invariant
+function of just \(x\). We will center and normalize the chosen one
+\textbf{on the original circle}.
+
+Set \(w_j=p_j e^{-4bk_j}\), \(\lambda_j=e^{-bk_j}\),
+\(\Psi_j=h U_j=\sqrt{w_j}\phi_j\), and define \[
+ \mathcal D=\sum_{i,j}\|(K_b-\lambda_j)U_i\Psi_j\|_2^2
+ =\sum_{i,j,l}w_j(\lambda_l-\lambda_j)^2
+                  |\langle\phi_l,U_i\phi_j\rangle|^2 .
+\] A large \(\mathcal D\) locates a slice excitation. A small
+\(\mathcal D\) forces \(W\) to retain the signal. The following bound
+quantifies the second assertion. Let \(G=B-WS\), with \(W\) acting on
+the first variable. For every \(J\ge1\), \[
+ \|G\|_{\rm HS}^2\le J^{-1}+J^2\sqrt{2\mathcal D}
+                  +2\sqrt3\,J\mathcal D^{1/4}.                \tag{S4}
+\] The left side is precisely the loss from dropping the second seam
+with the auxiliary normalization.
+
+\emph{Proof of (S4).} First, \(U_i\Psi_j=U_j\Psi_i\). Subtract the two
+expressions inside the norms defining \(\mathcal D\), interchange
+\(i,j\) and use the squared triangle inequality. This gives \[
+ \int h^2\operatorname{Var}_{U_i(x)^2}(\lambda_i)\,dx
+ =\tfrac12\sum_{i,j}\|(\lambda_i-\lambda_j)U_i\Psi_j\|^2
+ \le2\mathcal D .
+\] Here at each \(x\) the probabilities on the indices are \(U_i(x)^2\).
+Put \(f(v)=1/\max(v,J^{-1})\) and \(z(x)=\sum_i U_i(x)^2 f(\lambda_i)\).
+The function \(f\) is \(J^2\)-Lipschitz. Thus
+\(\|S f(K_b)-zS\|_{\rm HS}\le J^2\sqrt{2\mathcal D}\) by the pairwise
+formula for variance. Also \[
+ \|K_{L+b}/\sqrt{Z(R)}-S f(K_b)\|_{\rm HS}^2
+ =\sum_i p_i\lambda_i^2(1-\lambda_i f(\lambda_i))^2\le J^{-2}.
+\] In \(\|G\|_{\rm HS}^2=\langle G,B\rangle_{\rm HS}\) we may therefore
+replace \(B\) by \(D z S\) at the first two costs in (S4), since
+\(\|G\|_{\rm HS}\le\|B\|_{\rm HS}\le1\).
+
+Write \(c(x,y)=\langle U_x,U_y\rangle\in[0,1]\) and
+\(d\mu_t=K_t(x,y)h(x)h(y)\,dx\,dy\), of mass at most one by contraction.
+Expanding the two kernels and using Cauchy--Schwarz gives \[
+\begin{aligned}
+ \int c(1-c)\,d\mu_b
+ &=\sum_j w_j\lambda_j-
+   \sum_{i,j,l} w_j\lambda_l|\langle\phi_l,U_i\phi_j\rangle|^2\\
+ &\le\sqrt{\mathcal D}.
+\end{aligned}
+\] Indeed \(h(x)h(y)c(x,y)\) is the kernel of \(S^2\), and the extra
+\(c\) in the second integral inserts \(U_i\) at both ends and sums over
+\(i\). The sum of the weights without a multiplier is
+\(\sum_j w_j\le1\). Pointwise \(|G(x,\cdot)|\le2h(x)U_x\) and
+\(G(x,\cdot)\perp U_x\). The first fact bounds
+\(|\langle G(x,\cdot),U_y\rangle|\) by \(2h(x)c\), the second by
+\(2h(x)\sqrt{1-c^2}\). The smaller factor is bounded by
+\(2h(x)\sqrt{3c(1-c)}\), splitting at \(c=1/2\). Use \(|D|\le K_b\),
+\(z\le J\) and Cauchy--Schwarz against \(\mu_b\) to obtain the last term
+of (S4). \(\square\)
+
+\textbf{Selecting a band.} Take \(J=4/\sigma\) and choose \(\delta>0\)
+small enough that
+\(J^2\sqrt{2\delta}+2\sqrt3 J\delta^{1/4}\le\sigma/4\). Use
+\(\mathcal M'\) for the spectral sum with \(w_j\) in place of \(p_j\).
+For any band \(I\), \(\mathcal M'\le\mathcal M_R\) term by term.
+
+If \(\mathcal D\le\delta\), orthogonal projection and (S3)--(S4) give
+\(\int W^2h^2\,dx\ge\sigma/2\). This equals the mixed reading of
+\(W(0)P\) on the auxiliary circle with mass \(Z(R')/Z(R)\). Move the
+time difference by translation onto \(W(0)-W(-u)\). Reflect about \(s\)
+and apply Cauchy--Schwarz. The reflected norm of \(A(d)\) is at most
+one. With \(C_W\) the auxiliary two-time reading this yields \[
+ \sigma^2/4\le C_W(2s)-2C_W(2s+u)+C_W(2s+2u).
+\] Group swapped transfer indices with \(k=|k_i-k_j|>0\). Against the
+weight of the lower initial energy the multiplier is \[
+ (e^{-2sk}+e^{-(R'-2s-2u)k})(1-e^{-uk})^2 .
+\] Zero differences cancel. Null outgoing modes give zero at positive
+separation. For \(R'\ge4s+2u\), contributions below \(k_0\) and above
+\(k_1\) are at most \(2(uk_0)^2\) and \(2e^{-2sk_1}\), respectively.
+Choose their sum at most \(\sigma^2/8\). The multiplier is at most two,
+so \(\mathcal M'(W,[k_0,k_1])\ge\sigma^2/16\).
+
+If \(\mathcal D>\delta\), differences below \(k_0\) contribute at most
+\((bk_0)^2\) by the Lipschitz bound on \(e^{-bk}\). For a positive
+lattice length \(t\), put \(a_t=\sum_j w_j(1-e^{-t k_j})\le t/(4eb)\).
+The total outgoing cost satisfies \[
+ \sum_{i,j} \langle U_i\Psi_j,(1-K_t)U_i\Psi_j\rangle
+ =\sum_j w_j-\int c^2\,d\mu_t\le 2a_t .
+\] In fact \(c^2\ge 2c-1\), \(\int c\,d\mu_t=\sum_j w_j e^{-tk_j}\) and
+\(\mu_t(1)\le\|h\|^2=\sum_j w_j\). A difference above \(k_1\) requires
+an incoming or outgoing energy above \(\hbar c k_1\). Its contribution
+to \(\mathcal D\) is at most \(3a_t/(1-e^{-tk_1})\). Choose
+\(1/k_1\le t\le2/k_1\) by rounding up on sufficiently fine rows.
+Decrease \(k_0\) and increase \(k_1\) so that \[
+ (bk_0)^2+\frac{3}{2ebk_1(1-e^{-1})}\le\delta/2 .
+\] Then \(\sum_i\mathcal M'(U_i,[k_0,k_1])\ge\delta/2\). Since
+\(\sum_i\operatorname{Var}_{\omega_R}(U_i)\le1\), some nonconstant
+component has original band weight at least \(\delta/4\) times its
+original variance. One can choose it without a spectral projection onto
+the target band. For component \(i\) let \(\mathcal D_i\) denote its
+term in \(\mathcal D\). Put \[
+ C_i=\sum_j w_j\big[(1-e^{-tk_j})\|U_i\phi_j\|^2
+          +\langle U_i\phi_j,(1-K_t)U_i\phi_j\rangle\big].
+\] Take the first nonconstant component in a fixed enumeration for which
+\[
+ \mathcal D_i-\frac{C_i}{1-e^{-tk_1}}
+      -(bk_0)^2\operatorname{Var}_{\omega_R}(U_i)
+ \ge(\delta/4)\operatorname{Var}_{\omega_R}(U_i).
+\] The left side sums to at least \(\delta/2\), and each term is a lower
+bound for that component's band weight. Indeed the low-difference cost
+uses only off-diagonal entries, bounded in total by the original
+variance after centering. The two positive terms in \(C_i\) pay for the
+high differences as above.
+
+In the first case \(\operatorname{Var}_{\omega_R}(W)
+\le1\). In either case center the chosen scalar and divide by its
+original standard deviation. Its original weight between \(\hbar c k_0\)
+and \(\hbar c k_1\) is at least \(\min(\delta/4,\sigma^2/16)\). This
+completes the reduction.
+
+\textbf{A direct test for the original predictor.} There is a shorter
+argument if the trace can be controlled on the \emph{shorter} circle.
+Let \(V=\mathbb E_R[P\mid Y_0,Y_L]\), \(W_0=\mathbb E_R[P\mid Y_0]\).
+With the same Perron normalization, \[
+ \|V-W_0\|_2^2\le Z(R-2b)/Z(R)-1 .                           \tag{S5}
+\] Keep the seam law \(K_L(x,z)^2\,dx\,dz/Z(R)\). Independently of \(z\)
+given \(x\), draw the first slab by the ground-state transition
+\(K_b(x,y)\Omega(y)/\Omega(x)\), with \(\Omega>0\) the Perron vector,
+and use the usual conditional interior law. Compare the
+\href{constructive-qft-one-time.md\#3-arbitrary-time-refinement}{stationary
+ground-state construction} (reading: equation (8)). Relative to this
+comparison probability the periodic law on these variables has density
+\[
+ r(x,y,z)=\frac{K_{L-b}(y,z)\Omega(x)}{K_L(x,z)\Omega(y)} .
+\] It has conditional mean one at fixed \(x,z\). Its second moment is
+\(Z(R-2b)/Z(R)\), by integrating \(x\) using \(K_b\Omega=\Omega\), then
+integrating \(K_{L-b}(y,z)^2\). Subtract the comparison predictor of
+\(P\) given \(x\) from \(V\). The difference is the conditional average
+of \((r-1)P\) at fixed \(x,z\) in the comparison law. Jensen and
+\(|P|\le1\) give (S5), since \(W_0\) is the best slice approximation to
+\(V\). If the right side is at most \(m/2\), the reflected-difference
+argument applies immediately to \(W_0\) on the original circle. A small
+population at very high energies can make shortening costly even when
+(S2) holds.
+
+\textbf{How far the Wilson trace estimate goes.} There is also a test
+requiring only two ordinary periodic integrals. Put \[
+ \mathcal L_R=\log\frac{Z(R/2)}{\sqrt{Z(R)}}=
+ \log\frac{\operatorname{Tr}T^{R/(2a)}}{
+                (\operatorname{Tr}T^{R/a})^{1/2}},
+\] where \(T\) is the unnormalized one-step operator. All per-step
+constants cancel. This is \(\log\sum_i\sqrt{p_i}\). If
+\(\mathcal L_R\le C R\) with a fixed inverse length \(C\), the thermal
+tail above \(k_*>2C\) is at most
+\(e^{-Rk_*/2} Z(R/2)/Z(R)\le e^{-R(k_*/2-C)}\), giving (S2). With the
+Perron normalization available it suffices to bound the smaller log
+ratio on the right, since convexity of \(\log Z\) gives \[
+ 0\le\log\frac{Z(R)}{Z(R+\tau_N)}
+ \le\frac{2\tau_N}{R}
+     \log\frac{Z(R/2)}{Z(R)} .
+\] There is an elementary bound on \(\mathcal L_R\) on these same rows
+that cancels the leading Haar powers. It still costs the number of
+spatial sites. Put \(n=(R/a)^3\), let \(\beta\ge1\) be the bare Wilson
+coefficient and take the
+\href{dobrushin-uniqueness-wilson.md\#a-matched-upper-bound-for-a-local-plaquette}{one-link
+Haar constants} (reading: ball and integral bounds), denoted here by
+\(0<H\le1\le B_1\). For \(SU(3)\) the radius \(\beta^{-1/2}\) ball has
+measure at least \(H\beta^{-4}\) and one plaquette integral at coupling
+\(\beta\) is at most \(B_1\beta^{-4}\).
+
+Use plaquette cost \(1-\operatorname{Re}\operatorname{tr}(U_p)/3\) and
+write \(\rho\) for the largest eigenvalue of \(T\). Use \(M\) time steps
+with \(M\ge 3\) and the same spatial torus. A maximal tree leaves
+\(3Mn+1\) links. Restrict each remaining link to the ball. Each of the
+\(6Mn\) plaquettes costs at most \(8/\beta\), so \[
+ \operatorname{Tr}T^M\ge e^{-48Mn}(H\beta^{-4})^{3Mn+1},
+ \qquad \rho\ge e^{-48n}(H\beta^{-4})^{3n}.
+\] The second inequality takes the \(M\)th root at fixed operator before
+sending \(M\) to infinity. This is a norm estimate on each finite row.
+
+For an upper bound on a \(D\)-dimensional periodic box of \(V\) sites,
+all sides at least two, one can retain \((D-1)(V-1)\) plaquettes
+integrating to that many one-link factors. Start with zero in one
+dimension. For a side with \(l\) slices of \(v\) sites each, fix the
+nonwrapping links along this axis to the identity by an axial forest.
+Keep the \((D-1)(l-1)v\) plaquettes between successive slices before the
+wrap. At the wrap retain just the plaquettes along a spanning tree of
+the transverse graph. Keep the inductive transverse list on slice zero.
+Drop all other weights, which are at most one. Integrating the wrapping
+links from the tree leaves inwards gives \(v-1\) factors by Haar
+invariance. Then integrate the transverse links from the last slice down
+through slice one, each in a single remaining plaquette. The base slice
+gives \((D-2)(v-1)\) more factors, proving the count. It includes the
+two-step trace with distinct positive links around the time circle. Thus
+\[
+ Z(R/2)\le \operatorname{Tr}(T/\rho)^2
+ \le e^{96n}(B_1/H)^{6n}\beta^{12}.
+\] The first inequality uses \(R/(2a)\ge2\). With \(Z(R)\ge1\) the
+resulting upper bound on the log ratio diverges already at fixed \(R\).
+The
+\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf\#page=197}{November
+construction, end of §16.1, p.~197} (reading: partition bounds) factors
+out a trajectory-dependent scalar and bounds the remaining integral
+exponentially in the four-dimensional site count at the stopping level.
+Using that estimate here would require cancellation of the normalization
+against the Perron energy on the same spatial box and control of the
+remaining dependence on the time length. Its two absolute bounds do not
+give (S2).
+
+\textbf{Scope and controls.} In the
+\href{thermal-action-central-force.md\#the-four-dimensional-trace-test}{free
+Maxwell comparison} (reading: transverse modes with harmonic modes
+removed), the Gibbs mean of \(k\) at time length \(R\) on side \(R\) is
+\[
+ \frac{4\pi}{R}\sum_{\mathbf n\ne0}
+ \frac{|\mathbf n|}{e^{2\pi|\mathbf n|}-1}.
+\] The sum converges by exponential decay. Hence the lengthening ratio
+tends to one by \(1-e^{-x}\le x\) even though the gap tends to zero.
+Conversely a decoupled spectator can defeat (S2) with no change to any
+original reading. Give each spatial site an independent two-state
+transfer with eigenvalues \(1,e^{-a\nu}\) for fixed \(\nu>0\) in the
+symmetric and antisymmetric directions. Its entries are strictly
+positive. All original observables tensored with the identity keep their
+normalized readings and energy-difference weights, while the lengthening
+ratio acquires the factor \[
+ \left(\frac{1+e^{-(R+\tau_N)\nu}}{1+e^{-R\nu}}\right)^n
+ \longrightarrow0
+\] at fixed \(R\) under cutoff removal. This enlarged system is outside
+pure Wilson theory. It shows why convergence of the specified
+correlations alone cannot supply the trace estimate and why the test is
+only sufficient.
+
+\textbf{Spatial flow test.} On the same spatial slice take the Wilson
+flow of the spatial action alone, in lattice flow time \(t_f/a^2\) for a
+fixed \(t_f>0\). Center a spatially weighted sum of the flowed magnetic
+plaquettes. Consider first any fixed degree of the time Taylor expansion
+at zero. The
+\href{flow-conjugation-truncation.md\#finite-lattice-invariances}{flow
+vector field} (reading: definition) differentiates in each link and
+multiplies by a staple force. In a fixed Lie algebra basis,
+differentiating a link matrix or its adjoint inserts a constant
+generator. Each coefficient of the force is a finite sum of matrix
+polynomials on touching plaquettes. Thus each derivation increases
+support by at most one plaquette layer and degree by a bounded amount.
+The resulting gauge-invariant polynomials at any fixed order decompose
+into a fixed finite list of spin networks. The coefficients may grow as
+powers of \(t_f/a^2\). On the
+\href{dobrushin-uniqueness-wilson.md\#fixed-microscopic-wilson-words-on-a-slice}{source
+schedule for that list} (reading: variance and projection proof), every
+nonconstant truncation after variance normalization loses all bounded
+band weight. Its mixed reading with \(P\) tends to zero by the
+reflected-difference bound, first restricting to a compact band and then
+sending its endpoints to zero and infinity.
+
+In particular a centered unit trial retaining weight \(w\) in a fixed
+band must stay at least \(\sqrt w-o(1)\) in slice \(L^2\) from the
+entire span of those centered truncations. Apply the band restriction to
+the matrix entries weighted by \(\sqrt{p_j}\), a contraction by
+Parseval, and compare with the orthogonal projection onto that span,
+whose norm is at most one. This tests the approximation in the required
+normalization. A fixed Taylor order need not approximate the actual flow
+over this growing lattice time. The full spatial flow still needs a
+variance and a separated mixed reading in a common normalization. Its
+\href{finiteness-half-flowed-susceptibility.md\#equal-time-flow}{free-field
+variance} (reading: Gaussian calculation) does not give the interacting
+bounds.
+
+A probe from (S4) may vary with the row and has no established local
+continuum representative. The argument supplies no selected vacuum
+measure for it. The selected stress vector used in (S1) already exists
+independently. Neither result gives weight near the bottom of that
+sector or a lower bound common to a dense family. The next comparison on
+the Wilson rows is the increment of the Perron-subtracted log trace at
+one fixed short length in (S2). It avoids a trace comparison between
+separately tuned histories.
+
 \paragraph{A neutral source in the continuum
 limit}\label{a-neutral-source-in-the-continuum-limit}
 
@@ -1773,7 +2176,7 @@ energy gap \((\hbar c/a_k)\delta_{\rm W}(j,k)\).
 \textbf{T3.} For the chosen sequence and vacuum \(\omega\), does the
 ordered limit satisfy \[
 \lim_{j\to\infty}\lim_{k\to\infty}(\hbar c/a_k)\delta_{\rm W}(j,k)
- =\Delta_\omega,qquad
+ =\Delta_\omega,\qquad
 0<\frac{\Delta_\omega}{\hbar c\Lambda_{\rm lat}}<\infty?
 \]
 
@@ -1983,6 +2386,8 @@ Sénéor. \href{../docs/balaban/README.md}{Balaban source archive} and
 \href{https://doi.org/10.1007/BF02097397}{Magnen, Rivasseau and Sénéor}
 (reading: metadata for these results).
 
+\clearpage
+
 \subsection{7. The list}\label{the-list}
 
 \begin{longtable}[]{@{}
@@ -2032,6 +2437,8 @@ plus Lüscher's expansion \\
 T2\('\) is stronger than the gap control needed along a weak-coupling
 history. T3 requires physical spectral transfer in the order of limits
 used by T4. Uniqueness across the reconstructed limits is open.
+
+\clearpage
 
 \subsection{Existing estimates and examined
 routes}\label{existing-estimates-and-examined-routes}
@@ -2150,4 +2557,9 @@ its time increment is \(O_F(1/n)\) on the actual finite Wilson rows,
 uniformly on the admitted regulator tails. Improving this norm to a
 common exponential rate at sparse matched levels and depths would give
 the full physical lower bound. That infrared estimate remains open.
+
+The one-slice question is narrowed to the sufficient thermal trace test
+(S2), or the surviving signal in (S3). The Wilson tree estimate still
+depends on the number of spatial sites. The uniform one-slice
+construction and the physical gap remain open.
 \end{document}

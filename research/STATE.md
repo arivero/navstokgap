@@ -178,7 +178,12 @@ correlation of every such sum at fixed positive separation vanishes
 as the cutoff is removed at fixed period. All bounded thermal
 energy-difference weight and the projection of separated physical
 words onto that span vanish. In the selected vacuum a [time-averaged stress trace](../notes/mass-gap-obligations-lattice.md#a-physical-time-average-of-the-centered-stress-trace) retains over 99 percent of its normalized weight between $\hbar c/r$ and $24\hbar c/r$ at sufficiently small fixed $r$. Contraction common to a dense family and weight near the physical lower edge remain open.
-For fixed microscopic spin networks the box-variance bound extends to all signed sums; the spectral conclusion uses the corresponding source schedule. [Fixed-word bound](../notes/dobrushin-uniqueness-wilson.md#fixed-microscopic-wilson-words-on-a-slice) · [Sharp-slice spectral estimate](../notes/dobrushin-uniqueness-wilson.md#spectral-weight-of-a-sharp-slice-after-cutoff-removal).
+The [fixed-word bound](../notes/dobrushin-uniqueness-wilson.md#fixed-microscopic-wilson-words-on-a-slice)
+also rules out fixed Taylor orders of spatial flow on the corresponding schedules.
+For [one spatial slice](../notes/mass-gap-obligations-lattice.md#a-one-slice-source-from-a-thermal-trace-bound)
+(issue 18 narrowed), prove (S2) for the same Wilson transfer with its
+vacuum energy set to zero, or bound the retained signal (S3) directly.
+The conditional conclusion concerns finite-period energy differences.
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six
 Wilson Dirac flavours, full determinants and six fitted scheme masses,
