@@ -12,6 +12,16 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Time-slice decimation, 14 December 2026.** Strong convergence of the
+normalized real-time products at one prescribed time forces the action
+scale to tend to a positive finite value for bounded nonconstant potentials
+with Lipschitz derivative. For a bounded nonconstant Lipschitz potential,
+the same necessity follows from convergence to a strongly continuous
+evolution on a common time grid. Periodic harmonic wells give
+reflection at one prescribed time
+even as the scale vanishes. The converse concerns the normalized
+oscillatory products on the line. [Manuscript (PDF)](https://github.com/arivero/chatpublic/blob/61596b940d9f49503964dd1e772836b3ca20507d/discussions/2026-12-14-feynman-decimation/Feynman_decimation.pdf)
+
 **Critical Coulomb and planar contact, 12 December 2026.** The
 [shrinking-core paper](notes/critical-coulomb-boundary.md) by 6.1 Sol Max
 constructs a common radial unitary for the massless unscreened family.
