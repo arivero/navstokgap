@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which derivatives of a spectral weight survive the removal of the cutoff?</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Which derivatives of a spectral weight survive the removal of the
+cutoff?</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/derivatives-through-refinement.md">Markdown source</a></p><p><strong>Result, 22 December 2026.</strong> Claude Opus 5.6.
+Unreviewed. It answers <a
+href="https://github.com/arivero/navstokgap/issues/19">issue #19</a>, a
+question on §§5 and 6.3 of <a href="three-continuum-limits.html">the
+three continuum limits</a>.</p>
+<ul>
+<li>Convergence of a spectral weight carries over to its first
+derivative when the second derivatives are bounded uniformly in the
+cutoff. The error is at most <span
+class="math inline">\(2\sqrt{K\epsilon}\)</span>. A bound on first
+derivatives is insufficient, and two countermodels show it.</li>
+<li>A change of units passes the limit without any extra condition.</li>
+<li>For the Wilson action the change of the generator with the coupling
+is <strong>unbounded on every finite lattice</strong>. The criterion can
+therefore be used only in a relative form or for matrix elements. For
+the electric part of one link the relative form holds, with a constant
+that was at most <span class="math inline">\(1.16\)</span> for <span
+class="math inline">\(2\le\beta\le60\)</span>.</li>
+</ul>
+<p>This is support in the sense of the repository. The gauge goal stands
+where it was.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Statement</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Lemma of §2, operator bounds of §3,
+projections of §5</td>
+<td style="text-align: left;"><strong>Standard.</strong> Landau–Hadamard
+interpolation, Duhamel’s formula and Riesz projections, in the form the
+question needs.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Countermodels of §4</td>
+<td style="text-align: left;"><strong>Exercise.</strong> They fix the
+hypotheses.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Proposition 1 of §6, unbounded change with
+the coupling</td>
+<td style="text-align: left;"><strong>Short new argument, probably known
+to experts.</strong> It uses the positivity of the character expansion
+and the operator monotonicity of the logarithm. No search for an earlier
+version was made.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Relative bound of §6 for one link</td>
+<td style="text-align: left;"><strong>Proved at fixed coupling.</strong>
+The uniform constant is numerical.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setting-and-limit-order">1. Setting and limit order</h2>
+<p><span class="math inline">\(H_a(t)\ge0\)</span> is self-adjoint with
+vacuum <span class="math inline">\(\Omega_a(t)\)</span>, <span
+class="math inline">\(v_a(t)\perp\Omega_a(t)\)</span> is a unit vector,
+and <span class="math inline">\(f\in C_c^\infty((0,\infty))\)</span> is
+real. Put</p>
+<p><span class="math display">\[
+\Phi_a(t)=\langle v_a(t),f(H_a(t))v_a(t)\rangle=\int f\thinspace
+d\mu_{a,t} .
+\]</span></p>
+<p>At each fixed <span class="math inline">\(t\in[-h_0,h_0]\)</span> the
+cutoff is removed first, <span
+class="math inline">\(\Phi_a(t)\to\Phi(t)\)</span>. The question is
+whether <span
+class="math inline">\(\Phi_a&#39;(0)\to\Phi&#39;(0)\)</span>.</p>
+<p>Write <span
+class="math inline">\(H_a(t)=e^{\lambda(t)}(K_a(t)-\varepsilon_a(t))\)</span>
+with <span class="math inline">\(\lambda(0)=0\)</span>. Four effects
+contribute to <span class="math inline">\(\Phi_a&#39;(0)\)</span>: the
+motion of the source with its recentring, the units <span
+class="math inline">\(\dot\lambda\int xf&#39;\thinspace d\mu_a\)</span>,
+the vacuum energy <span class="math inline">\(-\dot\varepsilon_a\int
+f&#39;\thinspace d\mu_a\)</span>, and the generator <span
+class="math inline">\(K_a\)</span>. The functions <span
+class="math inline">\(xf&#39;\)</span> and <span
+class="math inline">\(f&#39;\)</span> are bounded and continuous, so the
+second and third terms converge whenever <span
+class="math inline">\(\mu_a\Rightarrow\mu\)</span> and <span
+class="math inline">\(\dot\lambda,\dot\varepsilon_a\)</span> converge.
+For the exact dilation family <span class="math inline">\(H=e^\lambda
+D\)</span> every derivative equals <span
+class="math inline">\(\int\bigl((x\partial_x)^kf\bigr)(e^\lambda
+x)\thinspace d\nu\)</span> and passes on weak convergence alone.</p>
+<h2 id="a-transfer-criterion">2. A transfer criterion</h2>
+<p><strong>Lemma.</strong> Let <span
+class="math inline">\(|\Phi_a&#39;&#39;|\le K\)</span> and <span
+class="math inline">\(|\Phi_a-\Phi|\le\epsilon_a\to0\)</span> on <span
+class="math inline">\([-h_0,h_0]\)</span>, uniformly in <span
+class="math inline">\(a\)</span>. Then <span
+class="math inline">\(\Phi\)</span> is differentiable, and for <span
+class="math inline">\(\epsilon_a\le Kh_0^2\)</span></p>
+<p><span class="math display">\[
+|\Phi_a&#39;(0)-\Phi&#39;(0)|\le2\sqrt{K\epsilon_a} .
+\]</span></p>
+<p><strong>Proof.</strong> If <span
+class="math inline">\(g&#39;\)</span> is <span
+class="math inline">\(2K\)</span>-Lipschitz, then <span
+class="math inline">\(2hg&#39;(0)=g(h)-g(-h)-\int_{-h}^h(g&#39;(s)-g&#39;(0))\thinspace
+ds\)</span>, so <span
+class="math inline">\(|g&#39;(0)|\le\sup|g|/h+Kh\)</span>. Applied to
+<span class="math inline">\(g=\Phi_a-\Phi_b\)</span> around each point
+this makes <span class="math inline">\(\Phi_a&#39;\)</span> uniformly
+Cauchy. Its limit is <span class="math inline">\(\Phi&#39;\)</span> and
+is <span class="math inline">\(K\)</span>-Lipschitz. Apply the bound to
+<span class="math inline">\(g=\Phi_a-\Phi\)</span> with <span
+class="math inline">\(h=\sqrt{\epsilon_a/K}\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<h2 id="operator-bounds-that-give-k">3. Operator bounds that give <span
+class="math inline">\(K\)</span></h2>
+<p>Let <span class="math inline">\(\|\dot K_a\|\le\beta_1\)</span>,
+<span class="math inline">\(\|\ddot K_a\|\le\beta_2\)</span>, <span
+class="math inline">\(\|\dot v_a\|\le n_1\)</span>, <span
+class="math inline">\(\|\ddot v_a\|\le n_2\)</span>, and <span
+class="math inline">\(m_k=\int|s|^k|\hat f(s)|\thinspace ds\)</span>
+with <span class="math inline">\(f(x)=\int\hat f(s)e^{isx}ds\)</span>.
+Duhamel’s formula gives <span
+class="math inline">\(\|\partial_tf(K)\|\le m_1\beta_1\)</span> and
+<span class="math inline">\(\|\partial_t^2f(K)\|\le
+m_2\beta_1^2+m_1\beta_2\)</span>, hence</p>
+<p><span class="math display">\[
+K\le2m_0(n_2+n_1^2)+4m_1n_1\beta_1+m_2\beta_1^2+m_1\beta_2 .
+\]</span></p>
+<p>Together with uniform convergence of <span
+class="math inline">\(\Phi_a\)</span> this is one computable sufficient
+test.</p>
+<h2 id="measures-that-converge-while-the-derivatives-do-not">4. Measures
+that converge while the derivatives do not</h2>
+<p><strong>Source.</strong> Take eigenvectors <span
+class="math inline">\(e_1,e_2\)</span> of a fixed generator with <span
+class="math inline">\(f(E_1)\ne f(E_2)\)</span>, and <span
+class="math inline">\(v_a(t)=\cos\theta_a\thinspace
+e_1+\sin\theta_a\thinspace e_2\)</span> with <span
+class="math inline">\(\theta_a=\theta_0+a\sin(t/a)\)</span>. The
+measures converge in total variation, uniformly in <span
+class="math inline">\(t\)</span>, to that of <span
+class="math inline">\(\theta_0\)</span>. Yet <span
+class="math inline">\(\Phi_a&#39;(0)=-\sin2\theta_0\thinspace(f(E_1)-f(E_2))\)</span>
+for every <span class="math inline">\(a\)</span>, while <span
+class="math inline">\(\Phi&#39;(0)=0\)</span>.</p>
+<p><strong>Generator.</strong> A one-dimensional excited sector with
+<span class="math inline">\(K_a(t)=E_0+a\sin(t/a)\)</span> has <span
+class="math inline">\(\Phi_a&#39;(0)=f&#39;(E_0)\)</span> for every
+<span class="math inline">\(a\)</span>, while the limit is constant.
+Here <span class="math inline">\(\beta_1=1\)</span> is bounded and <span
+class="math inline">\(\beta_2=1/a\)</span> is not.</p>
+<h2 id="an-isolated-level-or-cluster">5. An isolated level or
+cluster</h2>
+<p>Let <span class="math inline">\(P_a(t)\)</span> project on the part
+of the spectrum inside <span
+class="math inline">\([\alpha,\beta]\)</span>, with the rest at distance
+at least <span class="math inline">\(\delta\)</span>, uniformly in <span
+class="math inline">\(a\)</span> and <span
+class="math inline">\(t\)</span>. A rectangle at distance <span
+class="math inline">\(\delta/2\)</span> has length <span
+class="math inline">\(|\Gamma|=2(\beta-\alpha)+4\delta\)</span>, and</p>
+<p><span class="math display">\[
+\|\dot
+P_a\|\le\frac{|\Gamma|}{2\pi}\thinspace\frac{4\beta_1}{\delta^2},\qquad
+\|\ddot
+P_a\|\le\frac{|\Gamma|}{2\pi}\left(\frac{16\beta_1^2}{\delta^3}+\frac{4\beta_2}{\delta^2}\right)
+.
+\]</span></p>
+<p>If the weight <span class="math inline">\(\langle
+v_a,P_av_a\rangle\)</span> converges uniformly, the Lemma passes its
+derivative. For a simple level <span class="math inline">\(|\ddot
+E_a|\le\beta_2+2\beta_1^2/\delta\)</span>. The norms can be replaced by
+bounds on <span class="math inline">\(\dot K_a(z-K_a)^{-1}\)</span> that
+are uniform on <span class="math inline">\(\Gamma\)</span>.</p>
+<p><strong>A soft line whose weight vanishes.</strong> A line of weight
+<span class="math inline">\(w_a\to0\)</span> at energy <span
+class="math inline">\(E_a(t)\)</span> contributes <span
+class="math inline">\(w_af&#39;(E_a)\dot E_a\)</span> to <span
+class="math inline">\(\Phi_a&#39;\)</span>. This stays of order one if
+<span class="math inline">\(\dot E_a\sim1/w_a\)</span>. It contributes
+<span class="math inline">\(w_af&#39;&#39;(E_a)\dot
+E_a^2\sim1/w_a\)</span> to <span
+class="math inline">\(\Phi_a&#39;&#39;\)</span>, so the bound <span
+class="math inline">\(K\)</span> excludes it. A line that moves to zero
+energy leaves the support of <span class="math inline">\(f\)</span> and
+is invisible to the criterion.</p>
+<h2 id="the-coupling-derivative-on-the-wilson-lattice">6. The coupling
+derivative on the Wilson lattice</h2>
+<p>Take a finite lattice. Let <span class="math inline">\(\mathsf
+E_\beta\)</span> be the product over links of the convolutions with
+<span class="math inline">\(\exp[(\beta/3)\thinspace\mathrm{Re\thinspace
+tr}\thinspace U]\)</span>, and <span
+class="math inline">\(M_\beta\ge0\)</span> the magnetic part, a bounded
+multiplication operator. The transfer matrix in the ordering with the
+electric factors outside is <span class="math inline">\(T_\beta=\mathsf
+E_\beta^{1/2}e^{-M_\beta}\mathsf E_\beta^{1/2}\)</span>. On one link
+<span class="math inline">\(\mathsf E_\beta\)</span> has the eigenvalue
+<span class="math inline">\(c_r(\beta)\)</span> on the representation
+<span class="math inline">\(r=(p,q)\)</span>. Put <span
+class="math inline">\(|r|=p+q\)</span>.</p>
+<p><strong>Proposition 1.</strong> For every <span
+class="math inline">\(\beta&gt;0\)</span> and every <span
+class="math inline">\(r\)</span>,</p>
+<p><span class="math display">\[
+\beta\thinspace\partial_\beta\log c_r(\beta)\ge|r| .
+\]</span></p>
+<p>For <span class="math inline">\(\beta_1\ne\beta_2\)</span> the
+operator <span class="math inline">\(\log T_{\beta_1}-\log
+T_{\beta_2}\)</span> is unbounded.</p>
+<p><strong>Proof.</strong> Expand <span
+class="math inline">\(\exp[(\beta/6)(\chi_3+\chi_{\bar3})]\)</span>. The
+product <span class="math inline">\((\chi_3+\chi_{\bar3})^k\)</span>
+contains <span class="math inline">\(r\)</span> with a multiplicity
+<span class="math inline">\(m_k(r)\ge0\)</span>, which vanishes for
+<span class="math inline">\(k\lt|r|\)</span>, because one factor changes
+<span class="math inline">\(p+q\)</span> by at most one. Hence</p>
+<p><span class="math display">\[
+d_r\thinspace
+c_r(\beta)=\sum_{k\ge|r|}\frac{m_k(r)}{k!}\left(\frac\beta6\right)^k ,
+\]</span></p>
+<p>and the logarithmic derivative is an average of <span
+class="math inline">\(k\ge|r|\)</span>. For the second statement let
+<span class="math inline">\(m=\|M_\beta\|\)</span>. Then <span
+class="math inline">\(e^{-m}\mathsf E_\beta\le T_\beta\le\mathsf
+E_\beta\)</span>. The logarithm is operator monotone, so <span
+class="math inline">\(\log T_\beta-\log\mathsf E_\beta\)</span> is
+bounded. By the first statement <span class="math inline">\(\log
+c_r(\beta_1)-\log c_r(\beta_2)\)</span> grows at least like <span
+class="math inline">\(|r|\thinspace|\log(\beta_1/\beta_2)|\)</span>.
+<span class="math inline">\(\square\)</span></p>
+<p>The same holds on the gauge-invariant subspace, which contains the
+Wilson loops of every representation.</p>
+<p>So <span class="math inline">\(\beta_1=\infty\)</span> in the
+notation of §3 when the parameter is the coupling, before any limit is
+taken.</p>
+<p><strong>Proposition 2.</strong> Let <span
+class="math inline">\(\lambda_r=-\log(c_r/c_0)\)</span> be the electric
+energy of the link in lattice units. At each fixed <span
+class="math inline">\(\beta\)</span> the quotient <span
+class="math inline">\(|\beta\thinspace\partial_\beta\lambda_r|/\lambda_r\)</span>
+is bounded in <span class="math inline">\(r\ne0\)</span>, and it tends
+to zero for <span class="math inline">\(|r|\to\infty\)</span>.</p>
+<p><strong>Proof.</strong> The series gives <span
+class="math inline">\(d_rc_r(\beta)\le e^\beta\beta^{|r|}/|r|!\)</span>,
+since <span class="math inline">\(m_k(r)\le6^k\)</span>, and <span
+class="math inline">\(d_rc_r(\beta)\ge(\beta/6)^{|r|}/|r|!\)</span>.
+Thus <span class="math inline">\(\lambda_r\ge\log|r|!-O(|r|)\)</span>.
+The function <span class="math inline">\(\log c_r\)</span> is convex in
+<span class="math inline">\(\log\beta\)</span>, so its derivative is at
+most <span class="math inline">\(\log c_r(e\beta)-\log
+c_r(\beta)\le|r|(1+\log6)+e\beta\)</span>. This is of smaller order than
+<span class="math inline">\(\log|r|!\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>For fixed <span class="math inline">\(r\)</span> and <span
+class="math inline">\(\beta\to\infty\)</span> the energy scales as <span
+class="math inline">\(1/\beta\)</span> and the quotient tends to one. <a
+href="https://github.com/arivero/navstokgap/blob/main/scripts/one_link_coupling_derivative.py">The
+script</a> computes the coefficients by integration over the maximal
+torus. For <span class="math inline">\(2\le\beta\le60\)</span> and <span
+class="math inline">\(p,q\le8\)</span> the largest quotient is <span
+class="math inline">\(1.154\)</span>. The electric part therefore
+satisfies the relative version of §5, with a constant that stays of
+order one towards weak coupling.</p>
+<p><strong>The first missing estimate.</strong> The magnetic part and
+the vacuum energy are sums over the lattice. For one band-limited source
+next to the selected phase, the required input is a bound, uniform in
+the cutoff, on</p>
+<p><span class="math display">\[
+\big\|\mathbf 1_I(H_a)\thinspace\big(\dot H_a-\langle\Omega_a,\dot
+H_a\Omega_a\rangle\big)\thinspace v_a\big\|
+\]</span></p>
+<p>and on its second-order analogue. In pure gauge theory the coupling
+is traded for the unit of length. A change of the bare coupling along
+the matched history is then a change of units plus a remainder that
+should vanish with the cutoff. The estimate asks for exactly this
+remainder. <a
+href="https://github.com/arivero/navstokgap/issues/18">Issue #18</a>
+would supply the other ingredient, a source whose weight in the band
+stays positive.</p>
+<h2 id="checks">Checks</h2>
+<p><code>python3 scripts/one_link_coupling_derivative.py</code> runs in
+a few seconds and tests both propositions on 193 pairs of a
+representation and a coupling, together with the constants of §§2 and 4
+on explicit families.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
