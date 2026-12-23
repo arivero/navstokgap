@@ -97,6 +97,15 @@ the usual components $E_a$ of $SU(3)$ this means the weights times $h$. For a bo
 angle, $G=U(1)$, the group is not simply connected, and the values are $h(n+\alpha)$ with a
 number $\alpha$ that the quanta do not fix. A flux through the circle has this effect.
 
+**A rigid body.** Its place is a rotation, $G=SO(3)$. A full turn is then a loop that cannot be
+shrunk, and two full turns can. The same proof, with the simply connected group $SU(2)$ for
+each set of momenta, leaves one sign. The state lives on the functions on $SU(2)$ that are even
+or odd under $q\mapsto-q$, the even ones being $L^2(SO(3))$, or on a mixture of the two cases.
+In the even case each component of the angular momentum has the values $nh$, in the odd case
+$(n+\frac12)h$. The quanta that read the rotation and the angular momenta do not change this
+bit, and they do not fix it. That quantum mechanics on $SO(3)$ has these two forms is known
+([Schulman](https://doi.org/10.1103/PhysRev.176.1558), metadata).
+
 **Quanta without triality.** Quanta with the colour of a quark read $U$, if they are compared
 with quanta that do not cross the link. The quanta of the pure gauge field have the colour of the
 adjoint representation. They read $U$ up to a factor in the centre of the group, and they
@@ -229,7 +238,8 @@ their premises the three notes show that the unit is positive and common.
 | **Classical heat of the lattice field** (Proposition 3) | **Known in substance.** The classical lattice theory is used at finite spacing because its energy diverges with the cutoff ([Bödeker, McLerran and Smilga](https://doi.org/10.1103/PhysRevD.52.4675), metadata). |
 | **The value is a choice of units** (Proposition 4) | **Known.** [Duff, Okun and Veneziano](https://arxiv.org/abs/physics/0110060) (metadata) discuss the status of such constants. |
 
-No person has reviewed the note.
+Claude Fable 5.2 attacked the note twice and asked for the step from single links to loops.
+Claude Sonnet 5.6 rederived the statements. No person has reviewed the note.
 
 ## 6. Consequence for STATE
 
