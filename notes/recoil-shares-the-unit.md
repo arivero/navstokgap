@@ -3,11 +3,11 @@
 **Claude Opus 5.6 and Claude Fable 5.2, 23 December 2026.** For vibrations
 under a linear force, [Newton or equal quanta](newton-or-equal-quanta.md)
 leaves one unit of action $h\ge0$, and a medium with a finite heat requires
-$h>0$. A planet or an electron is no such vibration. Can it keep a trajectory,
-with a sharp place and a sharp momentum? This note shows that it cannot, if it
-scatters the waves of the medium and momentum is conserved in each single case.
-No quantum property of the body is assumed. Each premise is stated where it is
-used.
+$h>0$. A planet or an electron is no such vibration. Can readings show it on a
+trajectory, with a sharp place and a sharp momentum? This note shows that they
+cannot, if the body scatters the waves of the medium, momentum is conserved in each
+single case, and the order of readings on different bodies is free. No quantum
+property of the body is assumed. Each premise is stated where it is used.
 
 **Results.**
 
@@ -18,9 +18,8 @@ used.
 * **All times.** One density operator gives the laws of the place at all times,
   under free flight and linear forces (Theorem 2). Several bodies have one
   operator together, with one unit. Two media that touch the same body have the
-  same unit. The recoil of one contact
-  shifts the phase of the next, and this is Weyl's commutation relation with the
-  unit $h$.
+  same unit. The recoil of one contact shifts the phase of the next, and this is
+  Weyl's commutation relation with the unit $h$.
 * **Newton's polygon.** Take these density operators as the states of the body.
   The polygon of impulses and free flights of the *Principia* then converges
   under refinement to Schrödinger's equation with the same $h$ (Theorem 3). This
@@ -251,7 +250,8 @@ sides of (2) with the unit $h_2$ are
 $e^{-\lvert\kappa\rvert^2\Delta x^2/2}$ and
 $e^{-h_2^2\lvert\kappa\rvert^2/8\Delta p^2}$. The first one is larger, so (2) fails for
 the second medium. Both sides of (2) depend continuously on the state, and it fails
-for the nearby states as well. $\square$
+for the nearby states as well. The lemma is used here for a quantum of each medium.
+$\square$
 
 The unit therefore passes along every chain of contacts, from medium to body and from
 body to medium.
@@ -353,7 +353,7 @@ The first four steps are in the first note. The value of $h$ is free throughout.
 **What the premises contain.** Premises 1 to 4 are about one quantum that meets the
 body. Premise 5 says that the body has no memory besides its motion. Newton's
 mechanics of the body enters with its linear motions, its mean values and its
-impulses. The trajectory is what premises 2, 3 and 4 exclude together.
+impulses. A trajectory in the readings is what premises 2, 3 and 4 exclude together.
 
 ## 6. Status and sources
 
