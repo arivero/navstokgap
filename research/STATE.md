@@ -223,6 +223,9 @@ also rules out fixed Taylor orders of spatial flow on the corresponding schedule
 For [one spatial slice](../notes/mass-gap-obligations-lattice.md#a-one-slice-source-from-a-thermal-trace-bound)
 (issue 18 narrowed), prove (S2) for the same Wilson transfer with its
 vacuum energy set to zero, or bound the retained signal (S3) directly.
+By the proposition after (S6) it suffices to bound the trace ratio at one
+fixed period and to show that the mean plaquette on $n\times(2n)^3$ is
+at least the mean on $(2n)^4$ along the schedule. The sign is open.
 The conditional conclusion concerns finite-period energy differences.
 
 The 25 November matter assessments cover massive $SU(3)$ QCD with six

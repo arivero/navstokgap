@@ -1513,6 +1513,99 @@ require cancellation of the normalization against the Perron energy
 on the same spatial box and control of the remaining dependence on
 the time length. Its two absolute bounds do not give (S2).
 
+**The trace estimate from one period and a sign.** The bound on
+$\mathcal L_R$ at large periods follows from its value at one fixed
+period if a local expectation has a definite sign. Compare rows that
+have the same number of lattice sites. Let $2n=R/a$, and let $P_n(\beta)$
+and $P_{2n}(\beta)$ be the means of $\operatorname{Re}\operatorname{tr}(U_p)/3$
+over all plaquettes of the periodic lattices $n\times(2n)^3$ and
+$(2n)^4$ at the same bare coefficient. Write $\ell_n(\beta)$ for
+$\mathcal L_R$ on this row. Haar measure has total mass one, so
+$\partial_\beta\log\operatorname{Tr}T^M=-6M(2n)^3(1-P_M)$ and
+
+$$
+ \frac{d\ell_n}{d\beta}=48\thinspace n^4\thinspace [P_n(\beta)-P_{2n}(\beta)] .       \tag{S6}
+$$
+
+Suppose that the schedule contains, with a row of period $R\ge R_0$,
+the row with the same $2n$ and period $R_0$. This is so when periods and
+spacings run over powers of one ratio. If $\beta$ increases as $a$
+decreases along the schedule, the first row has a coefficient
+$\beta\le\beta_0$, where $\beta_0$ belongs to the second.
+
+*Proposition.* Fix one admitted period $R_0$. Assume
+
+1. $\limsup\mathcal L_{R_0}\le\Lambda_0<\infty$ when the cutoff is
+   removed at this one period.
+2. For every admitted $R\ge R_0$ and all sufficiently fine rows (S7) holds.
+
+$$
+ 48\thinspace n^4\int_{\beta}^{\beta_0}\big[P_{2n}(b)-P_n(b)\big]\thinspace db
+ \le c(R),\qquad c(R)/R\longrightarrow0 .                        \tag{S7}
+$$
+
+Then $\limsup_N\mathcal L_R\le\Lambda_0+c(R)$, and (S2) holds for every
+fixed $\tau>0$. The one-slice source exists with constants independent
+of both regulators. Assumption 2 holds with $c=0$ if $P_n\ge P_{2n}$ on
+the schedule.
+
+*Proof.* Integrate (S6) from $\beta$ to $\beta_0$ at fixed $n$. This
+gives $\ell_n(\beta)\le\ell_n(\beta_0)+c(R)$. As the cutoff is removed
+at fixed $R$ the number $n$ grows, and the row at $R_0$ with the same
+$n$ is late in its own schedule. Its value is at most $\Lambda_0+o(1)$.
+In the Perron normalization $Z(R)\ge1$, so
+$\log[Z(R/2)/Z(R)]\le\mathcal L_R$. The convexity bound above gives
+
+$$
+ \log\frac{Z(R)}{Z(R+\tau_N)}
+ \le\frac{2\tau_N}{R}\thinspace [\Lambda_0+c(R)+o(1)] ,
+$$
+
+which tends to zero when the cutoff is removed first and $R$ grows
+afterwards. $\square$
+
+*What the sign says.* With the levels $k_i(R)$ of the same box in the
+continuum and $\langle\cdot\rangle_t$ the Gibbs mean at time length $t$,
+
+$$
+ R\thinspace \frac{d\mathcal L_R}{dR}=-\frac R2\Big[
+ \big\langle\partial_R(Rk)\big\rangle_{R/2}
+ -\big\langle\partial_R(Rk)\big\rangle_{R}\Big] .
+$$
+
+The quantity $\partial_R(Rk)$ measures the departure of a level from the
+scaling $1/R$. It is the box form of the thermal stress trace, and
+$P_n\ge P_{2n}$ states that the interaction measure is nonnegative.
+There are four controls.
+
+* *Scale invariance.* For $k_i\propto1/R$, in particular for the free
+  Maxwell field without harmonic modes, $\mathcal L_R$ is constant and
+  assumption 2 holds with $c=0$.
+* *Free massive fields.* A boson mode with wave number $\mathbf q$
+  contributes $\tfrac12\log\coth(x/2)$ with
+  $x=\tfrac12\sqrt{m^2R^2+|2\pi\mathbf q|^2}$. This decreases with $R$
+  for every mode. A fermion mode contributes
+  $\log(1+e^{-x})-\tfrac12\log(1+e^{-2x})$, which also decreases.
+* *Strong coupling.* At fixed $n>2$ and small $\beta$ the first surface
+  that distinguishes the two lattices is a tube of $4n$ plaquettes
+  around the short circle. With the coefficient $u(\beta)$ of the
+  fundamental character it gives $\ell_n\simeq48n^3u^{4n}$ and
+  $P_n-P_{2n}\simeq4u^{4n-1}u'>0$.
+* *Reflection positivity alone does not suffice.* A pressure
+  proportional to $T^{4-\alpha}$ with $1\le\alpha<3$ would give
+  $\mathcal L_R\sim R^\alpha$. On boxes with one short side it is
+  compatible with convexity in every side and with the doubling
+  inequalities. The excluded behaviour is a growth of the number of
+  thermal degrees of freedom towards low temperature.
+
+[Precision lattice thermodynamics](https://arxiv.org/abs/1204.6184)
+(reading: Table 1) lists a positive interaction measure for $SU(3)$ at
+every temperature between $0.7$ and $1000$ times the critical one. This is
+numerical evidence for assumption 2 and proves nothing on the rows. The
+two assumptions replace a bound uniform in the period by a finite limit
+at one short period, where the running coupling is small, and by a
+one-sided bound on a local expectation.
+
 **Scope and controls.** In the [free Maxwell comparison](thermal-action-central-force.md#the-four-dimensional-trace-test)
 (reading: transverse modes with harmonic modes removed), the Gibbs
 mean of $k$ at time length $R$ on side $R$ is
