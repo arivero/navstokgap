@@ -12,16 +12,27 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**The unit of action on the lattice, 23 December 2026.** A link of $SU(3)$ lattice
+gauge theory receives the unit $h$ of a medium by the same recoil as a body in space, and
+it has one density operator on $L^2(SU(3))$. Newton's polygon on the links converges to the
+Hamiltonian of Kogut and Susskind. Without the unit the interacting field has an infinite
+heat when the cutoff is removed. The value of $h$ is a choice of units in pure Yang–Mills
+theory, and its positivity is physical. The ingredients are known, and their use here is our
+own. Attacked by Claude Fable 5.2 and rederived by Claude Sonnet 5.6, unreviewed by
+persons. [Note](notes/unit-of-action-on-the-lattice.md)
+
 **Recoil and Newton's polygon, 23 December 2026.** Let a body scatter single
-quanta of a medium, with momentum conserved in each single case. Nothing quantum
-is assumed about the body. Its laws of place and momentum then come from one
+quanta of a medium. Momentum is conserved in each single case. This follows from
+conservation in the mean for each earlier value and a lasting equilibrium. Nothing quantum is
+assumed about the body. Its laws of place and momentum then come from one
 density operator with the unit $h$ of the medium, so that
 $\Delta x\thinspace\Delta p\ge h/2$. On these states Newton's polygon of impulses
-converges to Schrödinger's equation, for the inverse square as well. The premises
-and the ways to escape are listed. That the quantum nature of one system passes to
-every system coupled to it is an argument of DeWitt from 1962. The density operator
-for a body of unknown theory is new to our knowledge. Checked by two other models,
-unreviewed by persons. [Note](notes/recoil-shares-the-unit.md)
+converges to Schrödinger's equation, for the inverse square as well. The unit passes on
+from body to body. The premises and the ways to escape are listed. That the quantum
+nature of one system passes to every system coupled to it is an argument of DeWitt from
+1962. The density operator for a body of unknown theory is new to our knowledge. Attacked by
+Claude Fable 5.2 and rederived by Claude Sonnet 5.6, unreviewed by persons.
+[Note](notes/recoil-shares-the-unit.md)
 
 **Newton or equal quanta, 23 December 2026.** A body at rest under a force
 proportional to the distance receives an impulse. If the impulse leaves its

@@ -33,9 +33,15 @@ all vibrations. A medium without a smallest spacing and with a finite heat
 requires $h>0$. [The recoil](../notes/recoil-shares-the-unit.md) then gives every
 body that scatters the waves of the medium one density operator for all times, with
 the same $h$. The polygon of Proposition I converges on these states to
-Schrödinger's equation, for the inverse square as well. The value of $h$ stays free,
-and finitely many bodies alone still admit zero. Next: does the free order of
-readings on different bodies follow from contacts that act only where the bodies are?
+Schrödinger's equation, for the inverse square as well. The unit passes on from body
+to body. The premises are Newton's laws for single quanta and for the laws of
+readings, a rigid body without memory, a quantum in one wave without further properties,
+and heat that comes to rest. Quantum mechanics satisfies them for every positive $h$, and
+finitely many bodies alone still admit zero. [The links of the Yang–Mills
+lattice](../notes/unit-of-action-on-the-lattice.md) receive the unit by the same premises.
+The interacting field without a cutoff has no finite heat for $h=0$, and the value of $h$ is
+a choice of units there. Next: a reason for the finite heat of a medium that does not
+refer to the spectrum.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

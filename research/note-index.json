@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-23",
-  "coverage": "100 maintained arguments; former notes, ideas and completed task/file names are canonical retrieval aliases. Short completed-work phrases and git history provide provenance. Proofs and source companions govern scientific scope.",
+  "coverage": "101 maintained arguments; former notes, ideas and completed task/file names are canonical retrieval aliases. Short completed-work phrases and git history provide provenance. Proofs and source companions govern scientific scope.",
   "priority_basis": "User independent retrieval analysis, 2026-10-01; not novelty or proof quality.",
   "notes": [
     {
@@ -6003,9 +6003,9 @@
     {
       "path": "notes/recoil-shares-the-unit.md",
       "title": "Every body that scatters quanta shares their unit of action",
-      "summary": "One quantum of a medium is scattered by a body of unknown theory with conservation of momentum in each single case. If the order of readings on different bodies is free, the laws of its place and momentum come from one density operator with the unit h of the medium, so Delta x Delta p is at least h/2. The recoil of one contact shifts the phase of the next, which is Weyl's relation and gives one operator for all times. Newton's polygon of impulses then converges to Schrodinger's equation with the same h.",
+      "summary": "One quantum of a medium is scattered by a body of unknown theory with conservation of momentum in each single case, which follows from conservation in the mean for each earlier value and a lasting equilibrium. The laws of place and momentum of the body then come from one density operator with the unit h of the medium. Contacts with any finite family of quantities closed under the Poisson bracket make them operators with the commutator ih times the bracket. The unit passes on from body to body, and Newton's polygon of impulses converges to Schrodinger's equation with the same h.",
       "thematic_area": "Newton/action",
-      "strongest_result": "Theorem 1: density operator for place and momentum from positive recoil kernels averaged over the momentum. Theorem 2: one density operator for all linear quantities, from contacts at several times and the condition of Kastler, Loupias and Miracle-Sole; detection of the quantum acts as rho to K rho K^dagger, and every state occurs. Theorem 3: reversible motions with Newton's impulses and flights are the factors of the Trotter product, which converges for the inverse square.",
+      "strongest_result": "Lemma 1: a conserved mean for each earlier value and a stationary mean square exclude violations in single cases. Theorem 1: density operator for place and momentum from positive recoil kernels averaged over the momentum. Theorem 2: contacts in every state give a unitary representation of the group of motions of a closed family, hence one density operator for all linear quantities; every state can be prepared. Corollaries: one unit for all media and from body to body. Theorem 3: reversible motions with Newton's impulses and flights are the factors of the Trotter product, which converges for the inverse square.",
       "status": "conditional",
       "proof_status": "written proofs under nine premises; internal model checks only",
       "retrieval_priority": 3,
@@ -6025,6 +6025,11 @@
           "type": "uses",
           "target": "notes/newton-insertion-action.md",
           "reason": "Uses Newton's polygon of impulses in Proposition I as the product of steps."
+        },
+        {
+          "type": "uses",
+          "target": "notes/shared-readiness-chsh.md",
+          "reason": "Two shared quanta violate the CHSH inequality, so no trajectories that act by contact give their laws."
         }
       ],
       "surprising": true,
@@ -6032,6 +6037,9 @@
       "keys": [
         "recoil",
         "conservation in each single case",
+        "conservation in the mean",
+        "lasting equilibrium",
+        "martingale",
         "scattering of one quantum",
         "affine probabilities",
         "positive kernel",
@@ -6040,9 +6048,12 @@
         "uncertainty of every body",
         "Weyl commutation relation",
         "contacts at several times",
-        "no record",
-        "Kastler Loupias Miracle-Sole",
-        "amenable average",
+        "closed family of quantities",
+        "Poisson bracket",
+        "Souriau quantum state",
+        "GNS construction",
+        "body to body",
+        "gravity as contact",
         "Newton polygon",
         "Proposition I",
         "Trotter product",
@@ -6058,9 +6069,67 @@
       ],
       "role": "result,live",
       "value": "open-mechanism,surprising-result",
-      "limitations": "The body must touch the medium, conserve momentum in single cases and keep no record of a contact, and readings on different bodies must be exchangeable in time. The results concern laws of readings; hidden trajectories of a guided body are compatible. Conservation on the average only, diffusion and an unread support are named escapes. The value of h stays free.",
-      "content_coverage": "Full read of the note at creation.",
+      "limitations": "The body must touch the medium, conserve momentum in single cases and leave no other trace of a contact, and what is done to one system must not change the readings on others. The results concern laws of readings; hidden trajectories of a guided body are compatible. Diffusion and an unread support are named escapes. The value of h stays free.",
+      "content_coverage": "Full read of the note at creation and revision.",
       "completed_work": "Positive unit carried from a medium to every body and force; Newton's polygon converges to Schrodinger's equation with that unit."
+    },
+    {
+      "path": "notes/unit-of-action-on-the-lattice.md",
+      "title": "The links of a gauge lattice share the unit of action",
+      "summary": "Quanta that read the place of a link and the flux at its two ends give it one density operator on L2(SU(3)) with the unit h of the medium, by Mackey's theorem. Newton's polygon on the links converges to the Kogut-Susskind Hamiltonian. In Newton's mechanics the electric field of the interacting lattice theory has the heat k_B/2 per degree of freedom at every coupling, so a finite heat without a cutoff excludes h=0. In pure Yang-Mills theory the value of h is a choice of units and its positivity is physical.",
+      "thematic_area": "Newton/action",
+      "strongest_result": "Theorem 1: one density operator on L2(G) for a link without charge of its own, flux in units of h. Theorem 2: impulses and flights that obey Newton's laws are the factors of the Trotter product with the Kogut-Susskind Hamiltonian. Proposition 3: classical electric energy D(d-1)N k_B T/2 at every coupling with Gauss's law. Proposition 4: h, g2, T -> lambda h, g2/lambda, lambda T changes no law of the links; no energy gap for h=0.",
+      "status": "conditional",
+      "proof_status": "written proofs under the premises of the recoil note; internal model checks only",
+      "retrieval_priority": 3,
+      "current_relevance": "Closes the question which bodies receive the unit for the links of the Yang-Mills lattice and fixes the role of the value of h.",
+      "relations": [
+        {
+          "type": "continues",
+          "target": "notes/recoil-shares-the-unit.md",
+          "reason": "Applies the theorem on closed families of quantities to a link."
+        },
+        {
+          "type": "continues",
+          "target": "notes/newton-or-equal-quanta.md",
+          "reason": "Extends the positivity of h by finite heat from free waves to the interacting field."
+        },
+        {
+          "type": "uses",
+          "target": "notes/three-continuum-limits.md",
+          "reason": "Uses the family with varying unit on a Wilson hierarchy, equations P7 and P8."
+        }
+      ],
+      "surprising": false,
+      "route_closure": false,
+      "keys": [
+        "link variable",
+        "compact group",
+        "SU(3)",
+        "electric flux",
+        "Kogut Susskind",
+        "Mackey imprimitivity",
+        "L2 of the group",
+        "triality",
+        "holonomic constraint",
+        "Newton polygon on a group",
+        "Trotter product",
+        "Rayleigh Jeans",
+        "equipartition at every coupling",
+        "Gauss law",
+        "classical lattice Yang-Mills heat",
+        "value of h",
+        "choice of units",
+        "g2 hbar",
+        "dimensional transmutation",
+        "running of the classical action scale",
+        "unit of action"
+      ],
+      "role": "result,live",
+      "value": "open-mechanism",
+      "limitations": "The premises on contacts are those of the recoil note. Quanta of adjoint colour read a link up to the centre, so the triality of the flux stays a classical label. That the theory with positive h has a finite heat without a cutoff belongs to the open existence problem. The mass gap stands where it was.",
+      "content_coverage": "Full read of the note at creation.",
+      "completed_work": "Unit of action for lattice links; positivity from finite heat of the interacting field; value of h a choice of units in pure Yang-Mills theory."
     }
   ]
 }

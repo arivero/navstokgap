@@ -53,8 +53,11 @@ For linear vibrations, seven stated premises [leave one common unit](notes/newto
 equal sharing of the energy for $h=0$, Planck's law and equal quanta for $h>0$.
 A medium without a smallest spacing and with a finite heat requires $h>0$.
 [The recoil of single quanta](notes/recoil-shares-the-unit.md) carries this unit to
-every body that scatters them, and Newton's polygon then converges to
-Schrödinger's equation. The value of $h$ stays free.
+every body that scatters them, and from there to every body that exchanges impulses
+with it. Under further stated premises Newton's polygon converges to Schrödinger's
+equation. [The links of a gauge lattice](notes/unit-of-action-on-the-lattice.md) receive the
+unit in the same way. The interacting field without a cutoff has no finite heat for $h=0$.
+The value of $h$ is a choice of units in pure Yang–Mills theory.
 No universal measured physical $\hbar$ has been derived from Newtonian completion.
 
 [Classical detector events](notes/local-detector-coincidences.md) preserve the

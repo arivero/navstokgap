@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The links of a gauge lattice share the unit of action</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>The links of a gauge lattice share the unit of action</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/unit-of-action-on-the-lattice.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 23 December 2026.</strong> The <a
+href="recoil-shares-the-unit.html">recoil of single quanta</a>, called
+the second note here, gives a body in space one density operator with
+the unit <span class="math inline">\(h\)</span> of the medium. The place
+of a link in Yang–Mills theory is an element <span
+class="math inline">\(U\)</span> of <span
+class="math inline">\(SU(3)\)</span>, and its momentum is the electric
+flux. Does the same argument reach it? What does heat say about the unit
+of the interacting field itself, and can pure Yang–Mills theory tell the
+value of the unit?</p>
+<p><strong>Results.</strong></p>
+<ul>
+<li><strong>A link.</strong> Quanta that read the place of a link and
+the flux at its two ends give it one density operator on <span
+class="math inline">\(L^2(SU(3))\)</span>, with the unit <span
+class="math inline">\(h\)</span> of the medium. The flux is counted in
+units of <span class="math inline">\(h\)</span>, because a full turn is
+the identity of <span class="math inline">\(SU(3)\)</span> (Theorem 1).
+With Gauss’s law the loops of the lattice have one density operator on
+the gauge invariant functions, with the same <span
+class="math inline">\(h\)</span> (corollary).</li>
+<li><strong>Newton’s polygon</strong> of impulses and free flights on
+the links converges to the motion with the Hamiltonian of Kogut and
+Susskind (Theorem 2).</li>
+<li><strong>Heat.</strong> Without the unit, the electric field of the
+interacting theory has the heat <span
+class="math inline">\(\frac12k_B\)</span> for each of its degrees of
+freedom, at every coupling. The heat of a volume then grows like <span
+class="math inline">\(a^{-3}\)</span> with the spacing <span
+class="math inline">\(a\)</span> of the lattice. A Yang–Mills field with
+a finite heat and no smallest spacing needs <span
+class="math inline">\(h&gt;0\)</span> (Proposition 3).</li>
+<li><strong>The value.</strong> In pure Yang–Mills theory the value of
+<span class="math inline">\(h\)</span> is a choice of units. That it is
+positive is physical: with <span class="math inline">\(h=0\)</span>
+there is neither a finite heat nor a length, and so no mass gap
+(Proposition 4).</li>
+</ul>
+<h2 id="a-link">1. A link</h2>
+<p>Let <span class="math inline">\(G=SU(3)\)</span>. The place of a link
+is <span class="math inline">\(U\in G\)</span>. A flux <span
+class="math inline">\(E\)</span> leaves its first end, and <span
+class="math inline">\(E&#39;=-U^{-1}EU\)</span> leaves the second one.
+Both are elements of the Lie algebra, and <span
+class="math inline">\(\xi\cdot E\)</span> is a component. In Newton’s
+mechanics <span class="math inline">\(\dot U=\frac1mEU\)</span> for free
+motion. Take</p>
+<p><span class="math display">\[
+\mathfrak l=\lbrace\mathrm{Re}\thinspace\mathrm{tr}(k^\dagger
+U)\rbrace\oplus\lbrace\xi\cdot E\rbrace\oplus\lbrace\xi&#39;\cdot
+E&#39;\rbrace,
+\qquad k\in M_3(\mathbb C),\quad\xi,\xi&#39;\in su(3).
+\]</span></p>
+<p>These quantities are closed under Newton’s bracket, so <a
+href="recoil-shares-the-unit.html#one-operator-for-all-times">Theorem
+2</a> of the second note applies to them. Its premises ask for contacts
+with each of them. A quantum reads the first kind when it passes a
+spring whose strength depends on the link. The recoil changes the flux.
+It reads the second kind when it stays at one end with the charge <span
+class="math inline">\(\xi\)</span>, whose energy contains the flux. The
+recoil turns the link, <span class="math inline">\(U\mapsto
+e^{-\xi}U\)</span>. In the lattice theory a quantum with colour is
+expected to do both when it crosses the link and returns after some
+time. Write <span class="math inline">\(\partial_\xi f(U)=\frac
+d{dt}f(e^{t\xi}U)\)</span> at <span
+class="math inline">\(t=0\)</span>.</p>
+<p><strong>Theorem 1.</strong> Let premises 3 to 6 of the second note
+hold for <span class="math inline">\(\mathfrak l\)</span>. Let the link
+carry no charge of its own, which means <span class="math inline">\(\hat
+E+U\hat E&#39;U^{-1}=0\)</span> for the operators, a further premise.
+Then the state of the link is exactly one density operator on <span
+class="math inline">\(L^2(G)\)</span>. The place acts by multiplication,
+and <span class="math inline">\(\xi\cdot E\)</span> is <span
+class="math inline">\(-ih\)</span> times the derivative along the turn
+by <span class="math inline">\(\xi\)</span>. For <span
+class="math inline">\(L\)</span> links the space is <span
+class="math inline">\(L^2(G^L)\)</span>, with the same <span
+class="math inline">\(h\)</span> for all.</p>
+<p><em>Proof.</em> The theorem gives operators <span
+class="math inline">\(\hat f\)</span> with <span
+class="math inline">\([\hat f,\hat g]=ih\thinspace\widehat{\lbrace
+f,g\rbrace}\)</span>. The quantities <span
+class="math inline">\(\mathrm{Re}\thinspace\mathrm{tr}(k^\dagger
+U)\)</span> commute. Their joint law is the law of the place, so it
+lives on <span class="math inline">\(G\subset M_3(\mathbb C)\)</span>.
+The turns at the two ends move it by <span
+class="math inline">\(U\mapsto gUg&#39;\)</span>. The group <span
+class="math inline">\(G\times G\)</span> is simply connected, so it is
+represented, and <span class="math inline">\(G\)</span> is one orbit.
+The theorem of imprimitivity of Mackey then gives the Hilbert space
+<span class="math inline">\(L^2(G)\otimes V\)</span> with</p>
+<p><span class="math display">\[
+\xi\cdot\hat E=-ih\thinspace\partial_\xi\otimes1+1\otimes\xi\cdot S,
+\]</span></p>
+<p>where <span class="math inline">\(S/h\)</span> represents the
+stabilizer of <span class="math inline">\(U=1\)</span>, which is <span
+class="math inline">\(G\)</span> again. Here <span
+class="math inline">\(S=\hat E+U\hat E&#39;U^{-1}\)</span>, because the
+parts with derivatives cancel. It is the charge that the link itself
+carries, and it vanishes. The functions of <span
+class="math inline">\(U\)</span> and the turns then generate all bounded
+operators on <span class="math inline">\(L^2(G)\)</span>. So the state
+is one density operator there, the partial trace over <span
+class="math inline">\(V\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>Corollary (loops).</strong> Let Gauss’s law hold at every
+site <span class="math inline">\(x\)</span> of a lattice. Then only
+gauge invariant quantities can be read, such as the traces of loops.
+Bring to every site a rigid body whose place is a frame <span
+class="math inline">\(g_x\in G\)</span> of the colours, without charge.
+Let the premises of Theorem 1 hold for the links as seen from these
+frames. The frames are heavy and have no property besides their place,
+so their charges are no further trace of a contact. Then the laws of the
+gauge invariant quantities of the lattice come from one density operator
+on the gauge invariant functions in <span
+class="math inline">\(L^2(G^L)\)</span>, with the unit <span
+class="math inline">\(h\)</span>. It is the only one that gives the mean
+values of all bounded invariant quantities.</p>
+<p><em>Proof.</em> By premise 3 the frames do not change the laws of the
+loops before they are touched. The places <span
+class="math inline">\(g_x^{-1}U_{xy}\thinspace g_y\)</span> and the
+components of the fluxes in the frames are gauge invariant, and they
+form the family <span class="math inline">\(\mathfrak l\)</span> of
+<span class="math inline">\(L\)</span> links. Theorem 1 gives one
+density operator <span class="math inline">\(\rho\)</span> on <span
+class="math inline">\(L^2(G^L)\)</span>. By Gauss’s law the fluxes that
+leave a site add up to the charge of the frame there, which is zero. So
+the turns of all links at one site leave the range of <span
+class="math inline">\(\rho\)</span> unchanged, and <span
+class="math inline">\(\rho\)</span> lives on the functions invariant
+under these turns. The group of the turns is compact. So the invariant
+operators contain all bounded operators on this subspace, and their laws
+determine <span class="math inline">\(\rho\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>Frames that carry a charge give the sectors with static charges in
+the same way. A frame may be made of heavy quarks with independent
+colours. That such bodies can be brought to the lattice is a premise on
+the probes, as the medium is for a body in space. In the pure theory,
+where no body carries triality, the frames fix the state up to the
+triality of the flux.</p>
+<p><strong>Units of flux.</strong> If <span
+class="math inline">\(e^{\xi}=1\)</span>, the contact with <span
+class="math inline">\(\xi\cdot E\)</span> turns the link once around and
+changes no motion. Theorem 1 represents the group itself, so <span
+class="math inline">\(e^{i\xi\cdot\hat E/h}=1\)</span>. So the values of
+<span class="math inline">\(\xi\cdot E\)</span> are integer multiples of
+<span class="math inline">\(2\pi h\)</span>. For the usual components
+<span class="math inline">\(E_a\)</span> of <span
+class="math inline">\(SU(3)\)</span> this means the weights times <span
+class="math inline">\(h\)</span>. For a body with one angle, <span
+class="math inline">\(G=U(1)\)</span>, the group is not simply
+connected, and the values are <span
+class="math inline">\(h(n+\alpha)\)</span> with a number <span
+class="math inline">\(\alpha\)</span> that the quanta do not fix. A flux
+through the circle has this effect.</p>
+<p><strong>Quanta without triality.</strong> Quanta with the colour of a
+quark read <span class="math inline">\(U\)</span>, if they are compared
+with quanta that do not cross the link. The quanta of the pure gauge
+field have the colour of the adjoint representation. They read <span
+class="math inline">\(U\)</span> up to a factor in the centre of the
+group, and they change the flux by weights of triality zero. The same
+proof gives one density operator for each triality of the flux, and the
+triality itself is a classical label.</p>
+<p><strong>A body held near the group.</strong> The second note alone
+gives the same motion as a limit. Take a body whose place is a matrix
+<span class="math inline">\(x\in M_3(\mathbb C)\)</span>, a space of 18
+dimensions, and let a strong spring draw it to the nearest point of
+<span class="math inline">\(G\)</span>. By the second note it has one
+density operator with the unit <span class="math inline">\(h\)</span>,
+and Newton’s polygon gives Schrödinger’s equation. For growing strength
+of the spring the motion of states in the ground state of the normal
+vibrations converges to that on <span
+class="math inline">\(L^2(G)\)</span>, with the energy <span
+class="math inline">\(E^2/2m\)</span> and an additional potential from
+the curvature (<a href="https://arxiv.org/abs/math-ph/9909007">Froese
+and Herbst</a>, Theorem 4.1 and the text after it, passages). This
+potential is constant here, since the isometries <span
+class="math inline">\(x\mapsto gxg&#39;\)</span> act transitively on
+<span class="math inline">\(G\)</span>.</p>
+<h2 id="newtons-polygon-on-the-links">2. Newton’s polygon on the
+links</h2>
+<p>Let the states of the links be the density operators on <span
+class="math inline">\(L^2(G^L)\)</span>. Let motions take states to
+states, respect mixtures, be reversible, and be divisible into equal
+parts. Two of Newton’s laws are asked.</p>
+<ul>
+<li>An impulse from the potential <span class="math inline">\(V\)</span>
+during <span class="math inline">\(\tau\)</span> leaves the law of the
+places unchanged in every state, and it changes the mean flux by <span
+class="math inline">\(-\tau\langle\partial_\xi V\rangle\)</span>.</li>
+<li>A free flight leaves the laws of all components of the flux at both
+ends unchanged in every state. The mean of a matrix element <span
+class="math inline">\(u\)</span> of <span
+class="math inline">\(U\)</span> changes at the rate <span
+class="math inline">\(\frac1m\sum_a\langle
+E_a\thinspace\partial_au\rangle\)</span>. The mean of a product is read
+from squares, <span class="math inline">\(\langle
+fg\rangle=\frac14\langle(f+g)^2\rangle-\frac14\langle(f-g)^2\rangle\)</span>,
+where <span class="math inline">\(f+g\)</span> and <span
+class="math inline">\(f-g\)</span> belong to <span
+class="math inline">\(\mathfrak l\)</span>.</li>
+</ul>
+<p><strong>Theorem 2.</strong> The impulse is <span
+class="math inline">\(e^{-i\tau V/h}\)</span>, and the flight is <span
+class="math inline">\(e^{-i\tau E^2/2mh}\)</span>, up to a phase. For
+every smooth <span class="math inline">\(V\)</span> on <span
+class="math inline">\(G^L\)</span> the polygon converges under
+refinement to <span class="math inline">\(e^{-iTH/h}\)</span> with <span
+class="math inline">\(H=E^2/2m+V\)</span>. For the plaquette energy
+<span class="math inline">\(V\)</span> this is the Hamiltonian of <a
+href="https://doi.org/10.1103/PhysRevD.11.395">Kogut and Susskind</a>
+(metadata).</p>
+<p><em>Proof.</em> The motions are unitary, as in Theorem 3 of the
+second note. An impulse commutes with all functions of the place, so it
+is <span class="math inline">\(e^{i\theta(U)}\)</span> with <span
+class="math inline">\(h\thinspace\partial_\xi\theta=-\tau\partial_\xi
+V\)</span>. A flight commutes with the turns at both ends. By the
+theorem of Peter and Weyl it multiplies each pair of irreducible spaces
+by a number <span class="math inline">\(e^{-i\tau\omega}\)</span>. The
+mean of a product read from squares belongs to <span
+class="math inline">\(\frac12(\hat f\hat g+\hat g\hat f)\)</span>. With
+<span class="math inline">\(\hat u\)</span> the rate is therefore the
+mean of <span class="math inline">\(\frac ih\left[\frac{E^2}{2m},\hat
+u\right]\)</span>, and <span
+class="math inline">\(h\omega-E^2/2m\)</span> commutes with all matrix
+elements and all turns. It is a constant. Since <span
+class="math inline">\(V\)</span> is bounded, Trotter’s formula applies.
+<span class="math inline">\(\square\)</span></p>
+<p>Turning all links at one site is a gauge transformation. Its
+generator is the sum of the fluxes that leave the site. For a gauge
+invariant <span class="math inline">\(V\)</span> the two motions commute
+with it, so Gauss’s law is kept at every step.</p>
+<h2 id="the-heat-of-the-interacting-field">3. The heat of the
+interacting field</h2>
+<p>Now the links themselves are the medium. Let a periodic lattice in
+<span class="math inline">\(d\ge2\)</span> dimensions have <span
+class="math inline">\(N\)</span> sites, the spacing <span
+class="math inline">\(a\)</span>, and a compact simple gauge group with
+an algebra of dimension <span class="math inline">\(D\)</span>. The
+energy is</p>
+<p><span class="math display">\[
+H=\frac{g^2c}{2a}\sum_{\text{links}}\lvert E\rvert^2+V(U),\qquad
+V\ge0,                                      \tag{1}
+\]</span></p>
+<p>and Gauss’s law holds at every site. For <span
+class="math inline">\(SU(3)\)</span> in space <span
+class="math inline">\(D=8\)</span> and <span
+class="math inline">\(d=3\)</span>.</p>
+<p><strong>Proposition 3.</strong> In Newton’s mechanics at the
+temperature <span class="math inline">\(\vartheta\)</span> the mean
+electric energy is <span class="math inline">\(\frac12D(d-1)N\thinspace
+k_B\vartheta\)</span> for every coupling <span
+class="math inline">\(g\)</span>. The energy and the heat of a volume
+are at least <span class="math inline">\(\frac12D(d-1)a^{-d}\)</span>
+times <span class="math inline">\(k_B\vartheta\)</span> and <span
+class="math inline">\(k_B\)</span>.</p>
+<p><em>Proof.</em> Gauss’s law is linear in <span
+class="math inline">\(E\)</span> for fixed <span
+class="math inline">\(U\)</span>. It gives <span
+class="math inline">\(DN\)</span> conditions, and they are independent
+for almost every <span class="math inline">\(U\)</span>, since almost no
+<span class="math inline">\(U\)</span> is invariant under a continuous
+group of gauge transformations. So for fixed <span
+class="math inline">\(U\)</span> the flux is distributed like <span
+class="math inline">\(e^{-g^2c\lvert E\rvert^2/2ak_B\vartheta}\)</span>
+on a linear space of dimension <span
+class="math inline">\(DNd-DN\)</span>, which gives the mean energy. The
+remaining weight of <span class="math inline">\(U\)</span> is <span
+class="math inline">\(e^{-V/k_B\vartheta}\)</span> times a function
+without <span class="math inline">\(\vartheta\)</span>. So <span
+class="math inline">\(\langle V\rangle\ge0\)</span> grows with <span
+class="math inline">\(\vartheta\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>For <span class="math inline">\(SU(3)\)</span> the heat of a volume
+is at least <span class="math inline">\(8k_B/a^3\)</span>. It exceeds
+every bound as <span class="math inline">\(a\to0\)</span>, however the
+coupling is changed on the way. Self-interaction gives no remedy,
+because it leaves the electric energy quadratic. <strong>So a Yang–Mills
+field without a smallest spacing and with a finite heat has <span
+class="math inline">\(h&gt;0\)</span>.</strong> This extends the third
+step of the <a href="newton-or-equal-quanta.html">first note</a> from
+free waves to the interacting field. That the theory with <span
+class="math inline">\(h&gt;0\)</span> has a finite heat in this limit
+belongs to the open existence problem.</p>
+<h2 id="the-value-of-the-unit">4. The value of the unit</h2>
+<p>By Theorem 1 <span class="math inline">\(E=h\hat E\)</span>, where
+<span class="math inline">\(\hat E\)</span> has the weights as values.
+For the plaquette energy (1) becomes</p>
+<p><span class="math display">\[
+H=\frac{hc}a\left[\frac\kappa2\sum\lvert\hat
+E\rvert^2+\frac2\kappa\sum_{\text{plaquettes}}\left(3-\mathrm{Re}\thinspace\mathrm{tr}\thinspace
+U_P\right)\right],
+\qquad\kappa=g^2h
+.                                                                              \tag{2}
+\]</span></p>
+<p><strong>Proposition 4.</strong> Replace <span
+class="math inline">\(h\)</span>, <span
+class="math inline">\(g^2\)</span> and the temperature by <span
+class="math inline">\(\lambda h\)</span>, <span
+class="math inline">\(g^2/\lambda\)</span> and <span
+class="math inline">\(\lambda\vartheta\)</span>. Then all laws for the
+places of the links at all times stay the same, and all energies, fluxes
+and actions are multiplied by <span
+class="math inline">\(\lambda\)</span>. For <span
+class="math inline">\(h=0\)</span> a continuum field has no length of
+its own, and hence no energy gap.</p>
+<p><em>Proof.</em> The motion <span
+class="math inline">\(e^{-iTH/h}\)</span> depends on <span
+class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(cT/a\)</span> only, and the state of heat on <span
+class="math inline">\(\kappa\)</span> and <span
+class="math inline">\(k_B\vartheta a/hc\)</span>. For <span
+class="math inline">\(h=0\)</span> let <span
+class="math inline">\(A(x)\)</span> be a classical field of finite
+energy <span class="math inline">\(\mathcal E\gt0\)</span>. The field
+<span class="math inline">\(\frac1sA\left(\frac xs\right)\)</span>
+solves the same equations and has the energy <span
+class="math inline">\(\mathcal E/s\)</span>. So the energies above the
+vacuum have the infimum zero. <span
+class="math inline">\(\square\)</span></p>
+<p>So nothing inside pure Yang–Mills theory shows the value of <span
+class="math inline">\(h\)</span>. It converts frequencies into energies.
+In the continuum limit <span class="math inline">\(\kappa\)</span>
+depends on the spacing and one length remains. All ratios of masses are
+then pure numbers, and a mass gap has the energy <span
+class="math inline">\(hc\)</span> times an inverse length. The <a
+href="three-continuum-limits.html#varying-plancks-constant-on-the-four-dimensional-wilson-theory">note
+on three limits</a> carries this out for a chosen Wilson hierarchy,
+equations (P7) and (P8).</p>
+<p>The unit appears in one more way. Classical Yang–Mills theory has the
+action <span class="math inline">\(1/g^2\)</span> as its only scale, and
+it is the same at all lengths. With <span
+class="math inline">\(h&gt;0\)</span> it changes with the length <span
+class="math inline">\(r\)</span> at which it is measured. For <span
+class="math inline">\(SU(3)\)</span> the leading order is (<a
+href="https://doi.org/10.1103/PhysRevLett.30.1343">Gross and
+Wilczek</a>, <a
+href="https://doi.org/10.1103/PhysRevLett.30.1346">Politzer</a>,
+metadata)</p>
+<p><span class="math display">\[
+\frac{d}{d\ln(1/r)}\thinspace\frac1{g^2(r)}=\frac{11}{8\pi^2}\thinspace
+h .                                                  \tag{3}
+\]</span></p>
+<p>So <span class="math inline">\(h\)</span> measures how fast the
+classical scale of action changes with the length, by <span
+class="math inline">\(11h/8\pi^2\)</span> for each factor <span
+class="math inline">\(e\)</span> to leading order. For <span
+class="math inline">\(h=0\)</span> the scale is constant, and the theory
+has no length of its own.</p>
+<p>A number for <span class="math inline">\(h\)</span> needs a second
+action to compare with, such as that of a standard body. Under their
+premises the three notes show that the unit is positive and common.</p>
+<h2 id="status-and-sources">5. Status and sources</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>One density operator for a link
+and for the loops</strong> (Theorem 1, corollary)</td>
+<td style="text-align: left;"><strong>Known ingredients, new
+use.</strong> Mackey’s theorem for <span
+class="math inline">\(L^2(G)\)</span> is textbook. Dressing links with
+frames at the sites is a standard device. The passage from single quanta
+to a representation of the group is that of the second note.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Newton’s polygon on the
+links</strong> (Theorem 2)</td>
+<td style="text-align: left;"><strong>Known limit</strong>, for the time
+step of the lattice Hamiltonian. The characterization of the two steps
+by Newton’s laws was not searched for.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Classical heat of the lattice
+field</strong> (Proposition 3)</td>
+<td style="text-align: left;"><strong>Known in substance.</strong> The
+classical lattice theory is used at finite spacing because its energy
+diverges with the cutoff (<a
+href="https://doi.org/10.1103/PhysRevD.52.4675">Bödeker, McLerran and
+Smilga</a>, metadata).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The value is a choice of
+units</strong> (Proposition 4)</td>
+<td style="text-align: left;"><strong>Known.</strong> <a
+href="https://arxiv.org/abs/physics/0110060">Duff, Okun and
+Veneziano</a> (metadata) discuss the status of such constants.</td>
+</tr>
+</tbody>
+</table>
+<p>No person has reviewed the note.</p>
+<h2 id="consequence-for-state">6. Consequence for STATE</h2>
+<p>The unit of action of a medium reaches the links and loops of the
+Yang–Mills lattice by the same premises as a body in space, with colour
+frames as probes. For the field itself a finite heat without a cutoff
+excludes <span class="math inline">\(h=0\)</span>. The value of <span
+class="math inline">\(h\)</span> carries no information inside pure
+Yang–Mills theory. On this route its positivity is all that can be asked
+about the unit.</p>
+<p><strong>Exit:</strong> reached for the question on the links and for
+the value. The mass gap itself stands where it was.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
