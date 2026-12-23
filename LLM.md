@@ -52,6 +52,9 @@ A common coefficient can still be zero or have arbitrary supplied magnitude.
 For linear vibrations, seven stated premises [leave one common unit](notes/newton-or-equal-quanta.md) $h\ge0$:
 equal sharing of the energy for $h=0$, Planck's law and equal quanta for $h>0$.
 A medium without a smallest spacing and with a finite heat requires $h>0$.
+[The recoil of single quanta](notes/recoil-shares-the-unit.md) carries this unit to
+every body that scatters them, and Newton's polygon then converges to
+Schrödinger's equation. The value of $h$ stays free.
 No universal measured physical $\hbar$ has been derived from Newtonian completion.
 
 [Classical detector events](notes/local-detector-coincidences.md) preserve the

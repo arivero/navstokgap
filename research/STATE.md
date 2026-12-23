@@ -26,14 +26,16 @@ principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
 
-For the force proportional to the distance the question is reduced to one
-thermodynamic premise. Under stated mechanical premises [an impulse on a body
-at rest](../notes/newton-or-equal-quanta.md) leaves one number $h\ge0$ open,
-common to all bodies and frequencies. For $h=0$ every vibration takes the energy
-$k_BT$, and for $h>0$ Planck's law and equal quanta follow. A medium without a
-smallest spacing and with a finite heat requires $h>0$. The quanta shared by
-several bodies then have Newton's vibrations as their amplitudes. Next: justify
-the slow change of the law of force that carries $h$ to the inverse square.
+A chain of stated premises names one: contact with a medium of finite heat, with
+conservation in each single case. [An impulse on a vibrating body at
+rest](../notes/newton-or-equal-quanta.md) leaves one number $h\ge0$ open, common to
+all vibrations. A medium without a smallest spacing and with a finite heat
+requires $h>0$. [The recoil](../notes/recoil-shares-the-unit.md) then gives every
+body that scatters the waves of the medium one density operator for all times, with
+the same $h$. The polygon of Proposition I converges on these states to
+Schrödinger's equation, for the inverse square as well. The value of $h$ stays free,
+and finitely many bodies alone still admit zero. Next: reduce the premise that the
+body distinguishes no more preparations of a quantum than springs and readings do.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

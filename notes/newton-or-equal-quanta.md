@@ -26,15 +26,20 @@ $$
 Slow changes of the force make $v$ proportional to the frequency,
 $v=h\omega$, and weak springs make $h$ common to all bodies (Proposition 3).
 The dynamics leaves one number $h\ge0$ open. A medium without a smallest
-spacing and with a finite heat requires $h>0$ (Corollary 4). Slow changes of
-the law of force carry the unit to the inverse square (section 6). For $h>0$ a
+spacing and with a finite heat requires $h>0$ (Corollary 4). The unit reaches
+the inverse square in two ways: by slow changes of the law of force, and for
+bodies that are themselves quanta of a medium (section 6). For $h>0$ a
 quantum shared by several bodies obeys quantum mechanics, with Newton's
-vibrations as its amplitudes (Proposition 6). With two suppositions on readings
-several quanta behave as bosons (Proposition 7). The value
-of $h$ stays free, and its identification with $\hbar$ is a separate step.
+vibrations as its amplitudes (Proposition 6). With three suppositions on readings
+several quanta obey the quantum mechanics of bosons (Propositions 7 and 8). The
+value of $h$ stays free, and its identification with $\hbar$ is a separate
+step.
 
-The linear force is the test case. What transfers to the inverse square rests
-on one further premise, stated in section 6.
+A [second note](recoil-shares-the-unit.md) extends the unit to every body that
+scatters the waves of the medium, under any force.
+
+The linear force is the test case. Section 6 states what transfers to the
+inverse square.
 
 ## 1. The energy of an impulse and Planck's law
 
@@ -163,9 +168,12 @@ rest rules out Newton's case.
    motion they would cause. Impulses on different bodies have independent
    effects. The total energy is conserved in each single case, and the energy
    of the spring is negligible.
-7. **Slow changes.** A slow change of the strength of the force conserves
-   $E/\omega$ in each single case. It takes the state after an impulse to the
-   state that belongs to the changed Newtonian motion.
+7. **Slow changes.** A slow change of the force conserves in each single case
+   the actions that it conserves in Newton's mechanics. When the strength of a
+   vibration changes, this is $E/\omega$, and the state after an impulse goes
+   over into the state of the changed Newtonian motion. When the law of a central
+   force changes, these are the angular momentum $L$ and the radial action $J_r$
+   that a reading of $E$ and $L$ gives.
 
 **Proposition 3.** Bodies of equal frequency have the same $v$. For all
 bodies and all frequencies $v=h\omega$ with one number $h\ge0$.
@@ -267,9 +275,11 @@ only density matrix with $\rho_{ii}=1$ is $E_i$. $\square$
 Amplitudes are thus no further assumption for one shared quantum. They are
 Newton's. The supposition on readings excludes theories in which the vibration
 continues undisturbed by the reading and guides the quantum. It decides the
-following case. Two half exchanges, $\phi=\pi/4$ each, move the quantum from the
-first body to the second with certainty. With a reading of the place between
-them it arrives with the probability one half.
+following case. Let a spring move a quantum from the first of two bodies towards
+the second through the angle $\phi$, so that it is found there with the
+probability $\sin^2\phi$. Two half exchanges, $\phi=\pi/4$ each, take it over with
+certainty. With a reading of the place between them it arrives with the
+probability one half.
 
 **Several quanta.** For two quanta in two bodies the states made by impulses
 give one quantum to each body with the probability
@@ -305,17 +315,49 @@ are always found in the same body, the effect of Hong, Ou and Mandel for light.
 Independent particles would separate in half of the cases.
 
 The states reached here are those with sharp occupation numbers, transformed by
-springs. States of several quanta with other amplitudes need further bodies and
-readings of some of them. We have not carried this out. Fermions have no
-Newtonian vibration, and nothing here produces them.
+springs. Other amplitudes need readings of some of the bodies.
+
+10. **Free order.** Operations on different bodies may be exchanged in time.
+
+**Proposition 8 (all states of the quanta).** With 8, 9 and 10 a reading of some
+bodies leaves the others in the state that quantum mechanics gives. Impulses,
+springs and readings of further bodies prepare every density matrix for $n$ quanta
+in $N$ bodies, with positive probability and to any accuracy.
+
+*Proof.* Let $\rho$ be the state of $N+M$ bodies. Read the last $M$ bodies with the
+result $m''$, transform the first $N$ by springs and read them. By 10 the first
+reading can be moved to the end, where both readings are one reading of all
+bodies. So the results have the probabilities
+
+$$
+ \operatorname{tr}\left(\rho\left(R^\dagger E_{m'}R\otimes E_{m''}\right)\right),
+$$
+
+and up to a factor the first $N$ bodies are in the state
+
+$$
+ \operatorname{tr}_M\left(\rho\left(1\otimes E_{m''}\right)\right) .
+$$
+
+Impulse states are projections. Springs, the states $E_m$ and this rule preserve
+positivity, so every state reached is a density matrix. All of them are reached
+by the scheme of [Fiurášek, Massar and Cerf](https://arxiv.org/abs/quant-ph/0304005)
+(abstract) for light. It uses springs, single quanta, readings and strong beams.
+The beams are here bodies with one strong impulse, and all statements are
+conditioned on the total number of quanta. $\square$
+
+For springs, changes of frequency and readings the quanta thus obey the quantum
+mechanics of free bosons. Forces between quanta are outside this statement.
+Fermions have no Newtonian vibration, and nothing here produces them.
 
 ## 6. The inverse-square force
 
-Slow changes also connect the two central forces of the *Principia*. Let the
-force pass slowly from the linear law to the inverse square $k/r^2$. In
-Newton's mechanics the angular momentum $L$ and the radial action
-$J_r=\frac1{2\pi}\oint p_r\thinspace dr$ are conserved. We extend premise 7
-and assume this in each single case.
+**By a slow change.** Slow changes connect the two central forces of the
+*Principia*. Let the force pass slowly from the linear law to the inverse square
+$k/r^2$. By premise 7 the angular momentum $L$ and the radial action
+$J_r=\frac1{2\pi}\oint p_r\thinspace dr$ are conserved in each single case. This use
+of the premise assumes that a single case has values of $L$ and $J_r$, which
+follow from a reading of $E$ and $L$ by Newton's relation.
 
 In its plane the vibration consists of two circular motions of opposite
 sense. Their amplitudes follow from those along two lines by a unitary change,
@@ -343,10 +385,41 @@ energy $U_0+U$ agrees with Newton's at high temperature up to terms that
 vanish. Since (1) gives $U=\theta-\frac v2+O(1/\theta)$, this requires
 $U_0=\frac v2$ along each line, an argument of Einstein and Stern. Assume also
 that the invariant $J_r$ of each single case is formed with the total energy,
-the zero-point energy included. Now $E/\omega=h(n_++n_-+1)$, so that $J_r=h(n_r+\frac12)$ and $\delta=\frac12$. No
-level diverges, and the lowest is $-2mk^2/h^2$. Then (5) is the spectrum of
-Schrödinger's equation for the attraction $-k/r$ in the plane, with $h$ in the
-place of $\hbar$.
+the zero-point energy included. Now $E/\omega=h(n_++n_-+1)$, so that
+$J_r=h(n_r+\frac12)$ and $\delta=\frac12$. No level diverges, and the lowest is
+$-2mk^2/h^2$. Then (5) is the spectrum of Schrödinger's equation for the
+attraction $-k/r$ in the plane, with $h$ in the place of $\hbar$.
+
+**For a body that is one quantum.** Let the bodies of section 5 form a lattice
+with the spacing $a$. Each is bound to its place $x$ with the frequency
+$\omega_0+\delta\omega(x)$ and joined to its neighbours by springs. Long waves then
+obey $\omega^2=\omega_0^2+c^2\lvert q\rvert^2$ with a speed $c$. The springs are weak if
+$a$ is large against $c/\omega_0$. Let also $\lvert\delta\omega\rvert$ be small against
+$\omega_0$, and let $V$ and the amplitudes vary little over the distance $a$. Then
+equation (4) becomes
+
+$$
+ ih\thinspace\dot z=\left(Mc^2+V(x)-\frac{h^2}{2M}\nabla^2\right)z,\qquad M=\frac{h\omega_0}{c^2},\qquad V=h\thinspace\delta\omega . \tag{6}
+$$
+
+By Proposition 6 one quantum in the lattice obeys this equation with Born's rule.
+The number of quanta is conserved, and the energy of the springs is the kinetic
+energy of the quantum. It moves like a body of the mass $M$ in the potential $V$,
+and its packets follow Newton's second law where the force varies little over
+them. For $V=-k/r$ in the plane the levels of (6) are (5) with $\delta=\frac12$ and
+$m=M$. In space they are $-Mk^2/2h^2n^2$ with $n=1,2,\ldots$ The conditions on $a$
+require $k$ to be small against $hc$, and the lattice gives these levels up to
+corrections of the orders $aMk/h^2$, $h/Mca$ and $k/hc$. This route uses neither
+slow changes nor an argument for the zero-point energy, and it agrees with the
+first one.
+
+The construction also closes. An impulse $p$ on the quantum is a short uniform
+gradient of the frequencies. It multiplies $z$ by $e^{ip\cdot x/h}$. For
+$V=\frac12M\omega^2x^2$ the energy then follows the law of Theorem 2 with the same
+$h$, above the zero-point energy $\frac12h\omega$ along each line. Bound bodies share
+the unit by Proposition 3. The hypothesis of field theory adds equation (6) for
+their free motion. The [second note](recoil-shares-the-unit.md) needs no such
+hypothesis.
 
 ## 7. What each premise does
 
@@ -357,8 +430,9 @@ place of $\hbar$.
 | Boltzmann's factor | Equal quanta |
 | Springs | $v$ is common to all bodies of one frequency. |
 | Slow changes | $v=h\omega$, and the levels (5) of the inverse square |
+| A body is one quantum of a medium | Schrödinger's equation (6) with a potential |
 | Finite heat of a medium without a smallest spacing | $h>0$ |
-| Two suppositions on readings | The quanta are bosons. |
+| Three suppositions on readings | The quanta are free bosons, with all their states. |
 
 Newton's mechanics satisfies premises 1–7 with $h=0$, and quantum mechanics
 satisfies them with every $h>0$. These premises therefore leave $h$ free.
@@ -392,11 +466,11 @@ multiples of the half period for the present force. See the
 | Result | Novelty judgment |
 |:--|:--|
 | **Planck's law from the uncertain energy of an impulse** (Theorem 1) | **Known relation, new origin to our knowledge.** Equation (2) is Planck's interpolation of October 1900 and Einstein's formula of 1909 ([Varró](https://arxiv.org/abs/quant-ph/0611023), passage). [Carati and Galgani](https://doi.org/10.1103/PhysRevE.61.4791) (abstract) derive it, with an analogue of Planck's formula, from classical dynamics. Here the term $v\sigma$ follows from the independence of perpendicular motions. |
-| **Equal quanta** (Theorem 2) | **Strongest candidate for a new result.** [Ehrenfest in 1911](https://doi.org/10.1002/andp.19113411106) (§§9 and 11, passages) and [Poincaré in 1912](https://doi.org/10.1051/jphystap:0191200200500) (§8, passage) proved that a finite heat needs a positive weight of the lowest state. Equal steps did not follow. Ehrenfest gives an example without them, and both obtain them from Planck's exact law. Here they follow from the composition of impulses. The mathematics is close to the classification of exponential families with quadratic variance ([Morris](https://doi.org/10.1214/aos/1176345690), metadata). A converse for mixtures of Poisson laws is due to [Ferrari, Letac and Tourneret](https://doi.org/10.1016/j.jmva.2006.03.005) (abstract). |
+| **Equal quanta** (Theorem 2) | **Strongest candidate for a new result.** [Ehrenfest in 1911](https://doi.org/10.1002/andp.19113411106) (§§9 and 11, passages) and [Poincaré in 1912](https://doi.org/10.1051/jphystap:0191200200500) (§8, passage) proved that a finite heat needs a positive weight of the lowest state. Equal steps did not follow, and Ehrenfest gives an example without them. He obtains them from an exact law, Planck's or Wien's, and Poincaré from Planck's. Here they follow from the composition of impulses. The mathematics is close to the classification of exponential families with quadratic variance ([Morris](https://doi.org/10.1214/aos/1176345690), metadata). A converse for mixtures of Poisson laws is due to [Ferrari, Letac and Tourneret](https://doi.org/10.1016/j.jmva.2006.03.005) (abstract). |
 | **One common unit** (Proposition 3) | **Known in substance.** Ehrenfest (1911, §5, passage) derives the dependence on $E/\omega$ from slow changes. The step across bodies by a weak spring is elementary. |
 | **A finite heat requires $h>0$** (Corollary 4) | **Known.** Ehrenfest and Poincaré need fewer premises for this part. |
-| **Amplitudes of shared quanta** (Propositions 5 to 7) | **Dynamics known, derivation new to our knowledge.** Weakly coupled classical vibrations reproduce the quantum amplitudes of one quantum ([Briggs and Eisfeld 2012](https://arxiv.org/abs/1104.4158) and [2013](https://arxiv.org/abs/1309.1746), passages). The probabilities from independent Poisson laws and the rule for the state after a reading were not found. Supposition 8 makes every state a signed mixture of those made by impulses, as in the theorem of [Sudarshan](https://doi.org/10.1103/PhysRevLett.10.277) (metadata). Further bodies and readings give all states in linear optics ([Fiurášek, Massar and Cerf](https://doi.org/10.1103/PhysRevA.68.042325), metadata). |
-| **The inverse square** (section 6) | **Known route.** Slow changes are the method of [Ehrenfest in 1916](https://doi.org/10.1002/andp.19163561905) (metadata), and the zero-point energy is that of [Einstein and Stern](https://doi.org/10.1002/andp.19133450309) (metadata). |
+| **Amplitudes of shared quanta** (Propositions 5 to 7) | **Dynamics known, derivation new to our knowledge.** Weakly coupled classical vibrations reproduce the quantum amplitudes of one quantum ([Briggs and Eisfeld 2012](https://arxiv.org/abs/1104.4158) and [2013](https://arxiv.org/abs/1309.1746), passages). The probabilities from independent Poisson laws and the rule for the state after a reading were not found. Supposition 8 makes every state a signed mixture of those made by impulses, as in the theorem of [Sudarshan](https://doi.org/10.1103/PhysRevLett.10.277) (metadata). Proposition 8 rests on a known result of linear optics. |
+| **The inverse square** (section 6) | **Known routes.** Equation (6) is the slow limit of the wave equation of a medium with a restoring force, with the relation of [de Broglie](https://doi.org/10.1051/anphys/192510030022) between mass and frequency (metadata). Slow changes are the method of [Ehrenfest in 1916](https://doi.org/10.1002/andp.19163561905) (metadata), and the zero-point energy is that of [Einstein and Stern](https://doi.org/10.1002/andp.19133450309) (metadata). |
 
 The probability of rest after an impulse is the factor of Mössbauer and Lamb for
 one oscillator ([Dietrich and Hirst](https://arxiv.org/abs/cond-mat/0401423),
@@ -423,7 +497,9 @@ left open: two vibrations of equal frequency cannot have different units.
 [Theorem U](necessity-unit-and-indeterminacy.md#a-normalized-radiation-action-unit)
 took the spectrum of radiation as given. Here the spectrum follows, and premises
 6 and 7 supply the step across fields that remained a conjecture there. Slow
-changes of the law of force carry the unit to the inverse square.
+changes of the law of force carry the unit to the inverse square, and so does
+the hypothesis that the body is one quantum of a medium.
 
-**Exit:** narrowed. The value of $h$, the general states of several quanta and
-the premise on slow changes for the inverse square remain open. The long-term goal stands where it was, with a smaller obligation.
+**Exit:** narrowed. The value of $h$ is open. Bodies under other forces are the
+subject of the [second note](recoil-shares-the-unit.md). The long-term goal
+stands where it was, with a smaller obligation.

@@ -12,10 +12,21 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Recoil and Newton's polygon, 23 December 2026.** Let a body scatter single
+quanta of a medium, with momentum conserved in each single case. Nothing quantum
+is assumed about the body. Its laws of place and momentum then come from one
+density operator with the unit $h$ of the medium, so that
+$\Delta x\thinspace\Delta p\ge h/2$. On these states Newton's polygon of impulses
+converges to Schrödinger's equation, for the inverse square as well. The premises
+and the ways to escape are listed. That the quantum nature of one system passes to
+every system coupled to it is an argument of DeWitt from 1962. The density operator
+for a body of unknown theory is new to our knowledge. Checked by two other models,
+unreviewed by persons. [Note](notes/recoil-shares-the-unit.md)
+
 **Newton or equal quanta, 23 December 2026.** A body at rest under a force
 proportional to the distance receives an impulse. If the impulse leaves its
 energy uncertain, the composition of motions and the laws of heat give Planck's
-law and equal quanta, with one unit of action for all bodies. A medium without a
+law and equal quanta, with one unit of action for all vibrations. A medium without a
 smallest spacing and with a finite heat requires this case. The need for a
 positive weight of rest is known since Ehrenfest and Poincaré. The derivation of
 equal steps is new to our knowledge. Checked by two other models, unreviewed by
