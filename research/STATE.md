@@ -42,8 +42,12 @@ lattice](../notes/unit-of-action-on-the-lattice.md) receive the unit by the same
 The interacting field without a cutoff has no finite heat for $h=0$, and the value of $h$ is
 a choice of units there. The premise on the medium can be replaced. [One body that is black in
 the light and dark in the dark](../notes/black-in-the-light.md) excludes $h=0$ at one frequency,
-which closes the escapes of Jeans and of a medium of particles. Next: a premise without heat.
-Does the finite light of one bound body in the dark exclude $h=0$ at the temperature zero?
+which closes the escapes of Jeans and of a medium of particles. A premise without heat exists as
+well. [Two bodies that differ in mass alone](../notes/the-heavier-body-gives-more-light.md) give
+equal light for $h=0$ when their parts come together. More light from the heavier one excludes
+$h=0$ at the temperature zero. Next: heat still enters at two places, Boltzmann's factor in the
+first note and the lasting equilibrium of Lemma 1 in the second. Can bodies that return to their
+lowest state in the dark replace the second?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

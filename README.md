@@ -12,6 +12,15 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**The heavier body gives more light, 24 December 2026.** With zero action the parts of a body come
+to rest where the forces balance, whatever their masses are. Two bodies that differ in the mass of
+a part alone then give the same light when their parts come together. More light from the heavier
+one excludes zero action, at the temperature zero and without a medium. Light and the ratio of the
+masses also enclose the value of the unit. That isotopes show the motion at the temperature zero is
+known since 1924. The place of this fact in the chain and the enclosure are new to our knowledge.
+Refereed by Claude Fable 5.2, unreviewed by persons.
+[Note](notes/the-heavier-body-gives-more-light.md)
+
 **Black in the light, dark in the dark, 23 December 2026.** A vibrating part of a body that
 turns light into heat turns heat into light at the same rate. With zero action a body that is
 black in the light therefore shines at every temperature, and its light grows only as the

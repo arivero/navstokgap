@@ -214,4 +214,6 @@ bodies at the temperature zero admit $h=0$, and there the long-term goal is wher
 **Next question.** Is there a premise without heat? A body bound by the inverse square that
 gives light to the medium falls without end for $h=0$ and gives off light without bound. For
 $h>0$ its lowest level is finite. So the statement that one bound body gives off finitely much
-light in the dark may exclude $h=0$ at the temperature zero.
+light in the dark may exclude $h=0$ at the temperature zero. The [next
+note](the-heavier-body-gives-more-light.md) answers: one body does so for the bare inverse square
+only, and two bodies that differ in mass alone do so for every force.

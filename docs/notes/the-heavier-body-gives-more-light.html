@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The heavier body gives more light: a positive unit without heat</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>The heavier body gives more light: a positive unit without heat</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/the-heavier-body-gives-more-light.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> The chain from
+Newton’s premises to quantum mechanics leaves one number <span
+class="math inline">\(h\ge0\)</span> free. So far a premise on heat made
+it positive, either <a href="newton-or-equal-quanta.html">the finite
+heat of a medium</a> or <a href="black-in-the-light.html">one body that
+is black in the light and dark in the dark</a>. STATE asked for a
+premise without heat: does the finite light of one bound body in the
+dark exclude <span class="math inline">\(h=0\)</span>?</p>
+<p><strong>Result.</strong> One body does not suffice, and two do. For
+<span class="math inline">\(h=0\)</span> the parts of a body come to
+rest where the forces balance, and this place does not depend on the
+masses. So two bodies that differ in the mass of a part alone give the
+same light when their parts come together. <strong>If the heavier one
+gives more light, then <span
+class="math inline">\(h&gt;0\)</span></strong> (Theorem 1), in the
+bodies or in a medium that shakes them in the dark. The argument needs
+no temperature and no colour, and nothing of the medium but that it
+carries the light away. If the colours are known that the two bodies
+take up from weak light, the light also encloses the value of <span
+class="math inline">\(h\)</span> from both sides (Theorem 2).</p>
+<p>That isotopes show the motion which remains at the temperature zero
+is known since 1924. The new part is the place of this fact in the
+chain, the two-sided bound and its form in terms of light alone.</p>
+<h2 id="bodies-that-differ-in-mass-alone">1. Bodies that differ in mass
+alone</h2>
+<p>A body consists of parts with the masses <span
+class="math inline">\(m_i\)</span> at the places <span
+class="math inline">\(x_i\)</span>. Their forces come from an energy
+<span class="math inline">\(V(x_1,\ldots,x_N)\)</span>, which is zero
+when the parts are far apart. For a given <span
+class="math inline">\(h\)</span> let <span
+class="math inline">\(E_0\)</span> be the lowest energy of the body. The
+unit <span class="math inline">\(h\)</span> is the one of the first two
+notes, with <span class="math inline">\([x,p]=ih\)</span>. By the <a
+href="recoil-shares-the-unit.html">second note</a> the lowest energy
+is</p>
+<p><span class="math display">\[
+E_0=\inf V\quad(h=0),\qquad
+E_0=\inf_\psi\Big[\sum_i\lambda_i\thinspace t_i(\psi)+\langle
+V\rangle_\psi\Big],\quad
+\lambda_i=\frac{h^2}{m_i}\quad(h&gt;0),                                                      \tag{1}
+\]</span></p>
+<p>with <span
+class="math inline">\(t_i(\psi)=\frac12\int\lvert\nabla_i\psi\rvert^2\)</span>
+and normalized <span class="math inline">\(\psi\)</span>. For <span
+class="math inline">\(h=0\)</span> the motion adds a positive energy
+that vanishes at rest.</p>
+<p>Three premises concern two bodies <span
+class="math inline">\(A\)</span> and <span
+class="math inline">\(B\)</span>.</p>
+<ul>
+<li><strong>1. Equal forces.</strong> <span
+class="math inline">\(A\)</span> and <span
+class="math inline">\(B\)</span> have the same <span
+class="math inline">\(V\)</span>. Their masses may differ. They admit
+the same states: if equal parts must be symmetric or antisymmetric under
+exchange, the rule is the same for both.</li>
+<li><strong>2. Light until rest.</strong> The parts of a body start at
+rest far from each other. The body gives light as long as its energy can
+fall, and in the dark it receives nothing. The light that it gives in
+all is then <span class="math inline">\(L=-E_0\)</span>, apart from the
+recoil of the whole body.</li>
+<li><strong>3. One unit.</strong> Both bodies have the same <span
+class="math inline">\(h\)</span>, by Theorem 3 and the chain of contacts
+in the <a href="recoil-shares-the-unit.html#the-chain">second
+note</a>.</li>
+</ul>
+<p>Premise 1 is the distinction between the force on a part and the
+quantity of its matter. It holds for parts whose charges are equal and
+whose masses differ. Premise 2 describes a body whose every motion gives
+light. For <span class="math inline">\(h&gt;0\)</span> every state above
+the lowest gives light in the end, and states that light cannot leave
+are excluded.</p>
+<p><strong>Theorem 1.</strong> Let no part of <span
+class="math inline">\(A\)</span> be heavier than the same part of <span
+class="math inline">\(B\)</span>, and let one part be lighter.</p>
+<ol type="1">
+<li>If <span class="math inline">\(h=0\)</span>, then <span
+class="math inline">\(L_A=L_B\)</span>.</li>
+<li>If <span class="math inline">\(h&gt;0\)</span> and both bodies are
+bound in a lowest state, then <span
+class="math inline">\(L_B&gt;L_A\)</span>.</li>
+<li>Let <span class="math inline">\(T_i\)</span> be the mean energy of
+motion of part <span class="math inline">\(i\)</span> in the lowest
+state. Then</li>
+</ol>
+<p><span class="math display">\[
+\sum_i\Big(1-\frac{m_i^A}{m_i^B}\Big)T_i^A\ \le\ L_B-L_A\ \le\
+\sum_i\Big(\frac{m_i^B}{m_i^A}-1\Big)T_i^B .                 \tag{2}
+\]</span></p>
+<p><em>Proof.</em> The first statement is (1) for <span
+class="math inline">\(h=0\)</span>. Let <span
+class="math inline">\(\psi_A,\psi_B\)</span> be the lowest states, so
+<span class="math inline">\(T_i=\lambda_it_i\)</span>. Use <span
+class="math inline">\(\psi_B\)</span> as a trial for <span
+class="math inline">\(A\)</span>. This changes the energy by <span
+class="math inline">\(\sum_i(\lambda_i^A-\lambda_i^B)\thinspace
+t_i(\psi_B)=\sum_i(m_i^B/m_i^A-1)T_i^B\)</span>, and the result is at
+least <span class="math inline">\(E_0^A\)</span>. Since <span
+class="math inline">\(L_B-L_A=E_0^A-E_0^B\)</span>, this is the right
+side of (2). The trial <span class="math inline">\(\psi_A\)</span> for
+<span class="math inline">\(B\)</span> gives the left side. It is
+positive, because a normalized state of a bound body depends on the
+place of every part. For a body that floats freely the trials are taken
+at rest as a whole, and <span class="math inline">\(T_i\)</span> belongs
+to the total momentum zero. <span
+class="math inline">\(\square\)</span></p>
+<p>If the lighter body does not bind and the heavier one does, this
+alone excludes <span class="math inline">\(h=0\)</span>, and only the
+right side of (2) applies. The step from different light to <span
+class="math inline">\(h&gt;0\)</span> does not need the rule on equal
+parts.</p>
+<p>So a difference of the light proves <span
+class="math inline">\(h&gt;0\)</span>, and by (2) it measures the motion
+that remains in the dark. Two atoms of heavy hydrogen give <span
+class="math inline">\(1.7\)</span> percent more light when they join
+than two atoms of ordinary hydrogen (<a
+href="https://doi.org/10.1063/1.3120443">Liu et al. 2009</a> and <a
+href="https://doi.org/10.1063/1.3374426">2010</a>, abstracts). Here the
+parts are the atoms, and <span class="math inline">\(V\)</span> is the
+energy between them. It is the same for both up to the small recoil of
+the nuclei inside the atoms.</p>
+<h2 id="the-size-of-the-unit-from-light-alone">2. The size of the unit
+from light alone</h2>
+<p>Take the simplest body, one part of mass <span
+class="math inline">\(m\)</span> in the force of a fixed body, with any
+<span class="math inline">\(V(x)\)</span>. In its lowest state the body
+takes up weak light of the frequencies <span
+class="math inline">\(\omega_n=(E_n-E_0)/h\)</span>. For light that
+shakes the part along the axis <span class="math inline">\(c\)</span>,
+with waves long against the body, the strength is proportional to <span
+class="math inline">\(\omega_n\lvert\langle
+n|x_c|0\rangle\rvert^2\)</span>. Let <span
+class="math inline">\(\omega_c\)</span> be the mean of the frequencies
+with these weights. It is the mean colour that the body takes up from
+light with equal energy in every interval of frequency. Let <span
+class="math inline">\(\bar\omega\)</span> be the sum of the three
+numbers <span class="math inline">\(\omega_c\)</span>.</p>
+<p><strong>Lemma.</strong> <span
+class="math inline">\(T=\frac14h\bar\omega\)</span>.</p>
+<p><em>Proof.</em> The equation of motion <span
+class="math inline">\(p_c=m\dot x_c\)</span> gives <span
+class="math inline">\(\langle
+p_c^2\rangle=m^2\sum_n\omega_n^2\lvert\langle
+n|x_c|0\rangle\rvert^2\)</span>. The commutator of <span
+class="math inline">\(x_c\)</span> and <span
+class="math inline">\(p_c\)</span> gives <span
+class="math inline">\(\sum_n\omega_n\lvert\langle
+n|x_c|0\rangle\rvert^2=h/2m\)</span>. The quotient of the two sums is
+<span class="math inline">\(\omega_c\)</span>, so <span
+class="math inline">\(\langle p_c^2\rangle/2m=\frac14h\omega_c\)</span>.
+<span class="math inline">\(\square\)</span></p>
+<p><strong>Theorem 2.</strong> Let <span class="math inline">\(m_A\lt
+m_B\)</span> in the same force. Then</p>
+<p><span class="math display">\[
+\frac{4\thinspace(L_B-L_A)}{(m_B/m_A-1)\thinspace\bar\omega_B}\ \le\ h\
+\le\
+\frac{4\thinspace(L_B-L_A)}{(1-m_A/m_B)\thinspace\bar\omega_A}
+.                                          \tag{3}
+\]</span></p>
+<p><em>Proof.</em> Insert the lemma in (2). <span
+class="math inline">\(\square\)</span></p>
+<p>Both ends contain light and a ratio of masses, and nothing on the
+force. For nearly equal masses they meet. For a force proportional to
+the distance they are <span class="math inline">\(2h/(1+r)\)</span> and
+<span class="math inline">\(2hr/(1+r)\)</span> with <span
+class="math inline">\(r^2=m_B/m_A\)</span>. If the second body moves as
+well, with the total mass <span class="math inline">\(M\)</span>, the
+lemma has the factor <span class="math inline">\(1-m/M\)</span>.</p>
+<p><strong>The inverse square.</strong> If the parts attract by <span
+class="math inline">\(-k/r\)</span> without a smallest distance, one
+body is enough. For <span class="math inline">\(h=0\)</span> it gives
+light without bound. For <span class="math inline">\(h&gt;0\)</span> and
+the reduced mass <span class="math inline">\(\mu\)</span> the light is
+<span class="math inline">\(L=\mu k^2/2h^2\)</span>. So finite light
+gives</p>
+<p><span class="math display">\[
+h=k\sqrt{\frac{\mu}{2L}}
+.                                                              \tag{4}
+\]</span></p>
+<p>This is Bohr’s value. He argued <a
+href="https://doi.org/10.1080/14786441308634955">in 1913</a> that charge
+and mass alone determine no size of the atom and that a new quantity is
+needed.</p>
+<h2 id="why-one-body-is-not-enough">3. Why one body is not enough</h2>
+<p>Let the attraction <span class="math inline">\(-k/r\)</span> stop at
+the distance <span class="math inline">\(a\)</span>, where the parts
+touch. For <span class="math inline">\(h=0\)</span> the body gives the
+finite light <span class="math inline">\(k/a\)</span>. Any <span
+class="math inline">\(V\)</span> that is bounded below does the same.
+The finite light of one body therefore proves a length or a unit of
+action, and leaves open which. Theorem 1 decides, because a length in
+<span class="math inline">\(V\)</span> does not know the masses. With
+(4) there is a second sign: for the inverse square the light grows in
+proportion to the mass.</p>
+<p><strong>Escapes.</strong></p>
+<ul>
+<li><em>Forces that know the mass.</em> If the mass of a part changes
+<span class="math inline">\(V\)</span>, premise 1 fails. It can be
+tested at rest. For <span class="math inline">\(h=0\)</span> the force
+needed to hold the parts at given places is the same for <span
+class="math inline">\(A\)</span> and <span
+class="math inline">\(B\)</span>. Isotopes also differ slightly in the
+size and the magnetism of the nucleus. The attraction by gravity depends
+on the masses and is far too weak.</li>
+<li><em>Motions without light.</em> For <span
+class="math inline">\(h=0\)</span> an extended charge can move for ever
+without giving light (<a
+href="https://doi.org/10.1103/PhysRev.135.B281">Goedecke 1964</a>,
+metadata), and so can many parts in a steady current. A body in such a
+motion keeps energy, against premise 2. The kept energy would have to be
+the same for every way in which the parts come together, since otherwise
+a kind of body has no definite <span
+class="math inline">\(L\)</span>.</li>
+<li><em>Other places of rest.</em> For <span
+class="math inline">\(h=0\)</span> the parts may stop in a balance that
+is not the lowest. The set of these places is the same for <span
+class="math inline">\(A\)</span> and <span
+class="math inline">\(B\)</span>. Compare the largest light.</li>
+<li><em>Light in the dark.</em> A medium that shakes the parts at the
+temperature zero keeps them moving for <span
+class="math inline">\(h=0\)</span> in the laws of the body, as in <a
+href="sed-closure-under-recording.html">stochastic electrodynamics</a>.
+The unit then sits in the motion of the medium at rest. Such a medium
+violates premise 1 of the first note, and the chain does not apply to
+it. The difference of the light then proves a unit of action in the body
+or in the dark, and does not say in which.</li>
+</ul>
+<h2 id="newtons-text">4. Newton’s text</h2>
+<p>Query 31 of the <em>Opticks</em> (<a
+href="https://www.gutenberg.org/ebooks/33504">1730</a>, passage) has the
+heat of parts that come together: “And when Water and Oil of Vitriol
+poured successively into the same Vessel grow very hot in the mixing,
+does not this Heat argue a great Motion in the Parts of the Liquors? And
+does not this Motion argue, that the Parts of the two Liquors in mixing
+coalesce with Violence, and by consequence rush towards one another with
+an accelerated Motion?” The quantity of this heat is a measure of the
+forces. Newton did not ask whether it depends on the quantity of matter
+in the parts. By Theorem 1 this is the question that decides between his
+mechanics and a positive unit.</p>
+<h2 id="status-and-sources">5. Status and sources</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>For <span
+class="math inline">\(h=0\)</span> equilibrium does not depend on the
+masses</strong></td>
+<td style="text-align: left;"><strong>Known.</strong> The chemical
+separation of isotopes was discussed on this basis by <a
+href="https://doi.org/10.1080/14786440708635937">Lindemann 1919</a>
+(metadata) and later by <a
+href="https://doi.org/10.1063/1.1746492">Bigeleisen and Mayer 1947</a>
+(abstract). A <a
+href="balaban-newton-time-blocking.html#isotope-exchange-as-a-test-of-central-forces">thermal
+version for helium</a> is in this repository.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Isotopes show the motion at the
+temperature zero</strong></td>
+<td style="text-align: left;"><strong>Known</strong> since <a
+href="https://doi.org/10.1038/113423a0">Mulliken 1924</a> (metadata),
+from the bands of boron monoxide.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The bound (2), the lemma and
+(4)</strong></td>
+<td style="text-align: left;"><strong>Textbook ingredients.</strong> (2)
+is the concavity of the lowest energy in <span
+class="math inline">\(1/m\)</span>, with <span
+class="math inline">\(T_i=-m_i\thinspace\partial E_0/\partial
+m_i\)</span> after Hellmann and Feynman. The lemma is the first moment
+of the oscillator strengths. (4) is Bohr’s atom.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Theorem 1 as the premise that
+selects <span class="math inline">\(h&gt;0\)</span>, and the enclosure
+(3) of <span class="math inline">\(h\)</span> by light and a ratio of
+masses</strong></td>
+<td style="text-align: left;"><strong>New here to our
+knowledge</strong>, as a place in the chain. That equilibrium effects of
+isotopes vanish in Newton’s mechanics is standard in the chemistry of
+isotopes, and Lindemann used isotopes in 1919 to test the energy at
+rest. No systematic search.</td>
+</tr>
+</tbody>
+</table>
+<p>Claude Fable 5.2 refereed the note by hand. It confirmed both
+theorems, added the condition on equal parts, corrected the escape
+through a medium that shakes the bodies in the dark, and found the
+second place where heat enters the chain. No person has reviewed the
+note.</p>
+<h2 id="consequence-for-state">6. Consequence for STATE</h2>
+<p>STATE asked whether the finite light of one bound body in the dark
+excludes <span class="math inline">\(h=0\)</span> at the temperature
+zero. It does so for the inverse square without a smallest distance, and
+in no other case by itself. Two bodies that differ in mass alone exclude
+<span class="math inline">\(h=0\)</span> for every force. The chain can
+take <span class="math inline">\(h&gt;0\)</span> from them.</p>
+<p><strong>Exit:</strong> reached for this question. The premise on heat
+that makes <span class="math inline">\(h\)</span> positive is replaced
+by a premise on light at rest. The value of <span
+class="math inline">\(h\)</span> stays free, and (3) shows which
+measurement fixes it.</p>
+<p><strong>Next question.</strong> Heat still enters the chain at two
+places. One is Boltzmann’s factor, which gives equal quanta in Theorem 2
+of the <a href="newton-or-equal-quanta.html">first note</a> and carries
+its Propositions 5 to 8. The other is the lasting equilibrium of Lemma 1
+in the <a href="recoil-shares-the-unit.html">second note</a>. For the
+second place: let every body in the dark return to its lowest state
+after a contact, and let momentum be conserved in the mean for each
+value read before. Does this force conservation in each single case?</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

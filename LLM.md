@@ -53,7 +53,8 @@ For linear vibrations, seven stated premises [leave one common unit](notes/newto
 equal sharing of the energy for $h=0$, Planck's law and equal quanta for $h>0$.
 A medium without a smallest spacing and with a finite heat requires $h>0$, and so does
 [one body that is black in the light and dark in the dark](notes/black-in-the-light.md), without
-a premise on the medium.
+a premise on the medium. Without heat, [two bodies that differ in mass
+alone](notes/the-heavier-body-gives-more-light.md) require $h>0$ if the heavier one gives more light.
 [The recoil of single quanta](notes/recoil-shares-the-unit.md) carries this unit to
 every body that scatters them, and from there to every body that exchanges impulses
 with it. Under further stated premises Newton's polygon converges to Schrödinger's
