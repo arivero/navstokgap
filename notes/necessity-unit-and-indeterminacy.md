@@ -88,7 +88,8 @@ premise changes the conclusion. Finite energy alone does not identify a
 unique occupation law or its constant across distinct fields.
 
 Cross-field universality under mutual equilibrium remains a conjectural
-physical step. Einstein's solid-vibration use of Planck's constant
+physical step in general. For linear vibrations it follows from weak springs
+and slow changes in [Newton or equal quanta](newton-or-equal-quanta.md#3-the-number-is-common). Einstein's solid-vibration use of Planck's constant
 [1907](https://doi.org/10.1002/andp.19063270110) (metadata) is a historical
 application, not a proof for every wave field. Deterministic PDE existence,
 a thermal state and a quantum continuum limit are different constructions.

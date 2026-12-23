@@ -1995,6 +1995,132 @@ stopping level. Using that estimate here would require cancellation of
 the normalization against the Perron energy on the same spatial box and
 control of the remaining dependence on the time length. Its two absolute
 bounds do not give (S2).</p>
+<p><strong>The trace estimate from one period and a sign.</strong> The
+bound on <span class="math inline">\(\mathcal L_R\)</span> at large
+periods follows from its value at one fixed period if a local
+expectation has a definite sign. Compare rows that have the same number
+of lattice sites. Let <span class="math inline">\(2n=R/a\)</span>, and
+let <span class="math inline">\(P_n(\beta)\)</span> and <span
+class="math inline">\(P_{2n}(\beta)\)</span> be the means of <span
+class="math inline">\(\operatorname{Re}\operatorname{tr}(U_p)/3\)</span>
+over all plaquettes of the periodic lattices <span
+class="math inline">\(n\times(2n)^3\)</span> and <span
+class="math inline">\((2n)^4\)</span> at the same bare coefficient.
+Write <span class="math inline">\(\ell_n(\beta)\)</span> for <span
+class="math inline">\(\mathcal L_R\)</span> on this row. Haar measure
+has total mass one, so <span
+class="math inline">\(\partial_\beta\log\operatorname{Tr}T^M=-6M(2n)^3(1-P_M)\)</span>
+and</p>
+<p><span class="math display">\[
+\frac{d\ell_n}{d\beta}=48\thinspace n^4\thinspace
+[P_n(\beta)-P_{2n}(\beta)] .       \tag{S6}
+\]</span></p>
+<p>Suppose that the schedule contains, with a row of period <span
+class="math inline">\(R\ge R_0\)</span>, the row with the same <span
+class="math inline">\(2n\)</span> and period <span
+class="math inline">\(R_0\)</span>. This is so when periods and spacings
+run over powers of one ratio. If <span
+class="math inline">\(\beta\)</span> increases as <span
+class="math inline">\(a\)</span> decreases along the schedule, the first
+row has a coefficient <span
+class="math inline">\(\beta\le\beta_0\)</span>, where <span
+class="math inline">\(\beta_0\)</span> belongs to the second.</p>
+<p><em>Proposition.</em> Fix one admitted period <span
+class="math inline">\(R_0\)</span>. Assume</p>
+<ol type="1">
+<li><span class="math inline">\(\limsup\mathcal
+L_{R_0}\le\Lambda_0&lt;\infty\)</span> when the cutoff is removed at
+this one period.</li>
+<li>For every admitted <span class="math inline">\(R\ge R_0\)</span> and
+all sufficiently fine rows (S7) holds.</li>
+</ol>
+<p><span class="math display">\[
+48\thinspace
+n^4\int_{\beta}^{\beta_0}\big[P_{2n}(b)-P_n(b)\big]\thinspace db
+\le c(R),\qquad c(R)/R\longrightarrow0 .                        \tag{S7}
+\]</span></p>
+<p>Then <span class="math inline">\(\limsup_N\mathcal
+L_R\le\Lambda_0+c(R)\)</span>, and (S2) holds for every fixed <span
+class="math inline">\(\tau&gt;0\)</span>. The one-slice source exists
+with constants independent of both regulators. Assumption 2 holds with
+<span class="math inline">\(c=0\)</span> if <span
+class="math inline">\(P_n\ge P_{2n}\)</span> on the schedule.</p>
+<p><em>Proof.</em> Integrate (S6) from <span
+class="math inline">\(\beta\)</span> to <span
+class="math inline">\(\beta_0\)</span> at fixed <span
+class="math inline">\(n\)</span>. This gives <span
+class="math inline">\(\ell_n(\beta)\le\ell_n(\beta_0)+c(R)\)</span>. As
+the cutoff is removed at fixed <span class="math inline">\(R\)</span>
+the number <span class="math inline">\(n\)</span> grows, and the row at
+<span class="math inline">\(R_0\)</span> with the same <span
+class="math inline">\(n\)</span> is late in its own schedule. Its value
+is at most <span class="math inline">\(\Lambda_0+o(1)\)</span>. In the
+Perron normalization <span class="math inline">\(Z(R)\ge1\)</span>, so
+<span class="math inline">\(\log[Z(R/2)/Z(R)]\le\mathcal L_R\)</span>.
+The convexity bound above gives</p>
+<p><span class="math display">\[
+\log\frac{Z(R)}{Z(R+\tau_N)}
+\le\frac{2\tau_N}{R}\thinspace [\Lambda_0+c(R)+o(1)] ,
+\]</span></p>
+<p>which tends to zero when the cutoff is removed first and <span
+class="math inline">\(R\)</span> grows afterwards. <span
+class="math inline">\(\square\)</span></p>
+<p><em>What the sign says.</em> With the levels <span
+class="math inline">\(k_i(R)\)</span> of the same box in the continuum
+and <span class="math inline">\(\langle\cdot\rangle_t\)</span> the Gibbs
+mean at time length <span class="math inline">\(t\)</span>,</p>
+<p><span class="math display">\[
+R\thinspace \frac{d\mathcal L_R}{dR}=-\frac R2\Big[
+\big\langle\partial_R(Rk)\big\rangle_{R/2}
+-\big\langle\partial_R(Rk)\big\rangle_{R}\Big] .
+\]</span></p>
+<p>The quantity <span class="math inline">\(\partial_R(Rk)\)</span>
+measures the departure of a level from the scaling <span
+class="math inline">\(1/R\)</span>. It is the box form of the thermal
+stress trace, and <span class="math inline">\(P_n\ge P_{2n}\)</span>
+states that the interaction measure is nonnegative. There are four
+controls.</p>
+<ul>
+<li><em>Scale invariance.</em> For <span
+class="math inline">\(k_i\propto1/R\)</span>, in particular for the free
+Maxwell field without harmonic modes, <span
+class="math inline">\(\mathcal L_R\)</span> is constant and assumption 2
+holds with <span class="math inline">\(c=0\)</span>.</li>
+<li><em>Free massive fields.</em> A boson mode with wave number <span
+class="math inline">\(\mathbf q\)</span> contributes <span
+class="math inline">\(\tfrac12\log\coth(x/2)\)</span> with <span
+class="math inline">\(x=\tfrac12\sqrt{m^2R^2+|2\pi\mathbf
+q|^2}\)</span>. This decreases with <span
+class="math inline">\(R\)</span> for every mode. A fermion mode
+contributes <span
+class="math inline">\(\log(1+e^{-x})-\tfrac12\log(1+e^{-2x})\)</span>,
+which also decreases.</li>
+<li><em>Strong coupling.</em> At fixed <span
+class="math inline">\(n&gt;2\)</span> and small <span
+class="math inline">\(\beta\)</span> the first surface that
+distinguishes the two lattices is a tube of <span
+class="math inline">\(4n\)</span> plaquettes around the short circle.
+With the coefficient <span class="math inline">\(u(\beta)\)</span> of
+the fundamental character it gives <span
+class="math inline">\(\ell_n\simeq48n^3u^{4n}\)</span> and <span
+class="math inline">\(P_n-P_{2n}\simeq4u^{4n-1}u&#39;&gt;0\)</span>.</li>
+<li><em>Reflection positivity alone does not suffice.</em> A pressure
+proportional to <span class="math inline">\(T^{4-\alpha}\)</span> with
+<span class="math inline">\(1\le\alpha&lt;3\)</span> would give <span
+class="math inline">\(\mathcal L_R\sim R^\alpha\)</span>. On boxes with
+one short side it is compatible with convexity in every side and with
+the doubling inequalities. The excluded behaviour is a growth of the
+number of thermal degrees of freedom towards low temperature.</li>
+</ul>
+<p><a href="https://arxiv.org/abs/1204.6184">Precision lattice
+thermodynamics</a> (reading: Table 1) lists a positive interaction
+measure for <span class="math inline">\(SU(3)\)</span> at every
+temperature between <span class="math inline">\(0.7\)</span> and <span
+class="math inline">\(1000\)</span> times the critical one. This is
+numerical evidence for assumption 2 and proves nothing on the rows. The
+two assumptions replace a bound uniform in the period by a finite limit
+at one short period, where the running coupling is small, and by a
+one-sided bound on a local expectation.</p>
 <p><strong>Scope and controls.</strong> In the <a
 href="thermal-action-central-force.html#the-four-dimensional-trace-test">free
 Maxwell comparison</a> (reading: transverse modes with harmonic modes

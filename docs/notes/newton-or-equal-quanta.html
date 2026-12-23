@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newton or equal quanta: an impulse under the linear central force</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Newton or equal quanta: an impulse under the linear central force</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/newton-or-equal-quanta.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 23 December 2026.</strong> Newton’s orbits
+admit zero action when their time steps are refined. What in the
+dynamics could ask for a positive unit of action, the same for all
+bodies? This note answers for the central force proportional to the
+distance (<em>Principia</em>, Book I, Proposition X). It assumes neither
+amplitudes nor a value of <span
+class="math inline">\(\hbar\)</span>.</p>
+<p><strong>Result.</strong> A body rests at the centre and receives an
+impulse <span class="math inline">\(p\)</span>. We leave open whether
+the impulse determines the energy <span
+class="math inline">\(E\)</span>. The composition of motions and the
+equivalence of all directions leave one number <span
+class="math inline">\(v\ge0\)</span> in the first two moments:</p>
+<p><span class="math display">\[
+\langle E\rangle=\frac{p^2}{2m},\qquad
+\langle E^2\rangle-\langle E\rangle^2=v\thinspace\frac{p^2}{2m} .
+\]</span></p>
+<ul>
+<li><strong>Certain energy, <span
+class="math inline">\(v=0\)</span>.</strong> This is Newton’s mechanics.
+Every vibration in equilibrium has the mean energy <span
+class="math inline">\(\theta\)</span>, the temperature in units of
+energy.</li>
+<li><strong>Uncertain energy, <span
+class="math inline">\(v&gt;0\)</span>.</strong> Then Planck’s law
+follows with the quantum <span class="math inline">\(v\)</span> (Theorem
+1). With the full factor of Boltzmann the energy consists of equal
+quanta (Theorem 2).</li>
+</ul>
+<p>Slow changes of the force make <span class="math inline">\(v\)</span>
+proportional to the frequency, <span
+class="math inline">\(v=h\omega\)</span>, and weak springs make <span
+class="math inline">\(h\)</span> common to all bodies (Proposition 3).
+The dynamics leaves one number <span
+class="math inline">\(h\ge0\)</span> open. A medium without a smallest
+spacing and with a finite heat requires <span
+class="math inline">\(h&gt;0\)</span> (Corollary 4). Slow changes of the
+law of force carry the unit to the inverse square (section 6). For <span
+class="math inline">\(h&gt;0\)</span> a quantum shared by several bodies
+obeys quantum mechanics, with Newton’s vibrations as its amplitudes
+(Proposition 6). With two suppositions on readings several quanta behave
+as bosons (Proposition 7). The value of <span
+class="math inline">\(h\)</span> stays free, and its identification with
+<span class="math inline">\(\hbar\)</span> is a separate step.</p>
+<p>The linear force is the test case. What transfers to the inverse
+square rests on one further premise, stated in section 6.</p>
+<h2 id="the-energy-of-an-impulse-and-plancks-law">1. The energy of an
+impulse and Planck’s law</h2>
+<p>Let the force towards the centre be <span
+class="math inline">\(m\omega^2\)</span> times the distance. We use
+these premises.</p>
+<ol type="1">
+<li><strong>Rest.</strong> The state of rest at the centre has the
+lowest energy, and this energy is certain. We count energy from it.</li>
+<li><strong>Directions.</strong> The law of the energy received at rest
+from an impulse depends on the size of the impulse only.</li>
+<li><strong>Composition.</strong> Motions along perpendicular lines are
+independent, and their energies add. An impulse along one line leaves
+the body at rest along the other. Several impulses along one line, at
+different times, act like the single impulse that causes the same
+vibration in Newton’s mechanics.</li>
+<li><strong>Strong impulses.</strong> For <span
+class="math inline">\(p\to\infty\)</span> the ratio of the energy to
+<span class="math inline">\(p^2/2m\)</span> tends to one in
+probability.</li>
+<li><strong>Heat.</strong> Many weak random impulses at random times
+take the body from rest through states of equilibrium, and the
+temperature grows without bound. Let <span
+class="math inline">\(U\)</span> be the mean energy of the motion along
+one line at <span class="math inline">\(\beta=1/\theta\)</span>. Its
+fluctuations obey Einstein’s relation <span
+class="math inline">\(\langle E^2\rangle-\langle
+E\rangle^2=-dU/d\beta\)</span>.</li>
+</ol>
+<p><strong>Theorem 1 (Planck’s law).</strong> Let the variance of the
+energy of an impulse be finite. Premises 1–4 give the two moments above
+with one number <span class="math inline">\(v\ge0\)</span>. With premise
+5</p>
+<p><span class="math display">\[
+U=\frac{v}{e^{v/\theta}-1}\quad(v&gt;0),\qquad U=\theta\quad(v=0).
+\tag{1}
+\]</span></p>
+<p><em>Proof.</em> Put <span class="math inline">\(s=p^2/2m\)</span>.
+Let the impulse have the perpendicular components <span
+class="math inline">\(p_1,p_2\)</span>, and <span
+class="math inline">\(s_i=p_i^2/2m\)</span>. By premise 2 the law of the
+energy belongs to <span class="math inline">\(s=s_1+s_2\)</span>. By
+premise 3 the energy is the sum of two independent parts with the laws
+that belong to <span class="math inline">\(s_1\)</span> and <span
+class="math inline">\(s_2\)</span>. So mean and variance are additive
+functions of <span class="math inline">\(s\)</span>. They are
+nonnegative and hence proportional to <span
+class="math inline">\(s\)</span>. By the law of large numbers and
+premise 4 the mean is <span class="math inline">\(s\)</span>. Call the
+variance <span class="math inline">\(vs\)</span>.</p>
+<p>By premise 3 many impulses along one line act like one. By the
+central limit theorem the position and the momentum of the resulting
+Newtonian vibration are Gaussian, independent and of equal weight. So
+its energy <span class="math inline">\(s\)</span> has an exponential law
+with some mean <span class="math inline">\(\sigma\)</span>. Then <span
+class="math inline">\(U=\sigma\)</span>, and the variance of <span
+class="math inline">\(E\)</span> is the mean of <span
+class="math inline">\(vs\)</span> plus the variance of <span
+class="math inline">\(s\)</span>:</p>
+<p><span class="math display">\[
+-\frac{d\sigma}{d\beta}=v\sigma+\sigma^2 . \tag{2}
+\]</span></p>
+<p>The solution with <span
+class="math inline">\(\sigma\to\infty\)</span> for <span
+class="math inline">\(\beta\to0\)</span> is (1). <span
+class="math inline">\(\square\)</span></p>
+<p>The first step is the argument of Herschel and Maxwell for the
+velocities of a gas, applied to the energy of an impulse. Equation (2)
+is Einstein’s formula of 1909 for the fluctuations of radiation. The
+term <span class="math inline">\(\sigma^2\)</span> comes from the random
+impulses and is Newton’s. The term <span
+class="math inline">\(v\sigma\)</span> is the uncertainty of the energy
+of one impulse.</p>
+<h2 id="equal-quanta">2. Equal quanta</h2>
+<p>An impulse can be divided among perpendicular directions without end.
+This determines the form of the whole law.</p>
+<p><strong>Lemma.</strong> Premises 1–4 give for every <span
+class="math inline">\(\lambda\ge0\)</span></p>
+<p><span class="math display">\[
+\langle e^{-\lambda E}\rangle=e^{-s\psi(\lambda)},\qquad
+\psi(\lambda)=b\lambda+\int_{(0,\infty)}\left(1-e^{-\lambda
+e}\right)\Pi(de), \tag{3}
+\]</span></p>
+<p>with <span class="math inline">\(b\ge0\)</span>, a measure <span
+class="math inline">\(\Pi\ge0\)</span> and <span
+class="math inline">\(\psi&#39;(0)=1\)</span>.</p>
+<p><em>Proof.</em> By the proof above <span
+class="math inline">\(g(s)=\langle e^{-\lambda E}\rangle\)</span> obeys
+<span class="math inline">\(g(s_1+s_2)=g(s_1)g(s_2)\)</span> with <span
+class="math inline">\(0\lt g\le1\)</span>, so <span
+class="math inline">\(g(s)=e^{-s\psi(\lambda)}\)</span>. The law of
+<span class="math inline">\(E\)</span> is infinitely divisible on <span
+class="math inline">\([0,\infty)\)</span>. The theorem of Lévy and
+Khinchin gives (3), and premise 4 gives <span
+class="math inline">\(\psi&#39;(0)=1\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>The energy is thus a certain part <span
+class="math inline">\(bs\)</span> and a sum of independent jumps. We now
+use more than Einstein’s relation.</p>
+<ul>
+<li><strong>Boltzmann’s factor (premise 5’).</strong> In equilibrium the
+energy of the motion along one line has the law <span
+class="math inline">\(Z(\beta)^{-1}e^{-\beta E}\thinspace
+w(dE)\)</span>, with a measure <span class="math inline">\(w\)</span>
+that does not depend on <span class="math inline">\(\beta\)</span>.</li>
+</ul>
+<p><strong>Theorem 2 (Newton or equal quanta).</strong> With premises 5
+and 5’ there are two cases. Either <span
+class="math inline">\(v=0\)</span> and <span
+class="math inline">\(E=p^2/2m\)</span> with certainty. Or <span
+class="math inline">\(v&gt;0\)</span> and <span
+class="math inline">\(E=nv\)</span> with the probability</p>
+<p><span class="math display">\[
+e^{-a}\frac{a^n}{n!},\qquad a=\frac{p^2}{2mv},\qquad n=0,1,2,\ldots
+\]</span></p>
+<p><em>Proof.</em> The random impulses of premise 5 and (3) give</p>
+<p><span class="math display">\[
+\langle e^{-\lambda
+E}\rangle=\int_0^\infty\frac{e^{-s/\sigma}}{\sigma}\thinspace
+e^{-s\psi(\lambda)}\thinspace
+ds=\frac1{1+\sigma\psi(\lambda)}=\frac{Z(\beta+\lambda)}{Z(\beta)} .
+\]</span></p>
+<p>With <span class="math inline">\(y=1/Z\)</span> this is <span
+class="math inline">\(y(\beta+\lambda)=y(\beta)(1+\sigma\psi(\lambda))\)</span>.
+The derivative at <span class="math inline">\(\lambda=0\)</span> is
+<span class="math inline">\(y&#39;(\beta)=\sigma y(\beta)\)</span>.
+Hence <span
+class="math inline">\(y(\beta+\lambda)-y(\beta)=y&#39;(\beta)\psi(\lambda)\)</span>,
+and</p>
+<p><span class="math display">\[
+y&#39;(\beta+\lambda)=y&#39;(\beta)\thinspace\psi&#39;(\lambda) .
+\]</span></p>
+<p>This holds for all <span class="math inline">\(\beta&gt;0\)</span>,
+since <span class="math inline">\(\sigma\)</span> falls from infinity to
+zero while <span class="math inline">\(\beta\)</span> runs from zero to
+infinity. Two steps in succession give <span
+class="math inline">\(\psi&#39;(\lambda+\lambda&#39;)=\psi&#39;(\lambda)\psi&#39;(\lambda&#39;)\)</span>.
+By (3) <span class="math inline">\(\psi&#39;\)</span> is positive and
+does not increase. So <span
+class="math inline">\(\psi&#39;(\lambda)=e^{-\epsilon\lambda}\)</span>
+with <span class="math inline">\(\epsilon\ge0\)</span>, and <span
+class="math inline">\(\psi(\lambda)=(1-e^{-\epsilon\lambda})/\epsilon\)</span>.
+This belongs to jumps of the one size <span
+class="math inline">\(\epsilon\)</span> at the rate <span
+class="math inline">\(1/\epsilon\)</span>. The variance is <span
+class="math inline">\(\epsilon s\)</span>, so <span
+class="math inline">\(\epsilon=v\)</span>. For <span
+class="math inline">\(\epsilon=0\)</span> one has <span
+class="math inline">\(\psi(\lambda)=\lambda\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>Newton’s value</strong> is the law of large numbers for many
+quanta. The relative spread of the energy after an impulse is <span
+class="math inline">\(\sqrt{v/s}\)</span>.</p>
+<p><strong>Rest after an impulse.</strong> The body is still at rest
+with the probability <span class="math inline">\(e^{-p^2/2mv}\)</span>.
+It is zero for Newton. A single struck body that is found at rest rules
+out Newton’s case.</p>
+<h2 id="the-number-is-common">3. The number is common</h2>
+<ol start="6" type="1">
+<li><strong>Springs.</strong> A weak spring between two bodies of equal
+frequency passes the motion from one to the other, as Newton’s equations
+say. The state that results from impulses on bodies at rest depends only
+on the Newtonian motion they would cause. Impulses on different bodies
+have independent effects. The total energy is conserved in each single
+case, and the energy of the spring is negligible.</li>
+<li><strong>Slow changes.</strong> A slow change of the strength of the
+force conserves <span class="math inline">\(E/\omega\)</span> in each
+single case. It takes the state after an impulse to the state that
+belongs to the changed Newtonian motion.</li>
+</ol>
+<p><strong>Proposition 3.</strong> Bodies of equal frequency have the
+same <span class="math inline">\(v\)</span>. For all bodies and all
+frequencies <span class="math inline">\(v=h\omega\)</span> with one
+number <span class="math inline">\(h\ge0\)</span>.</p>
+<p><em>Proof.</em> Strike the first of two bodies and leave the second
+at rest. After the time of one exchange the first is at rest, and the
+second moves as after an impulse with the same Newtonian energy <span
+class="math inline">\(s\)</span>. The law of the total energy is
+unchanged. So both bodies have the same variance <span
+class="math inline">\(vs\)</span>. In a slow change <span
+class="math inline">\(s/\omega\)</span> and <span
+class="math inline">\(E/\omega\)</span> are conserved, and <span
+class="math inline">\(v/\omega\)</span> with them. <span
+class="math inline">\(\square\)</span></p>
+<p>The unit of action enters here, because slow changes conserve <span
+class="math inline">\(E/\omega\)</span>. If the energy of an impulse is
+uncertain for one body at one frequency, <span
+class="math inline">\(h\)</span> is positive for all.</p>
+<h2 id="a-medium-with-finite-heat-makes-it-positive">4. A medium with
+finite heat makes it positive</h2>
+<p>Newton supplies the medium. Heat is a “vibrating motion” of the parts
+of bodies (<a
+href="https://www.gutenberg.org/ebooks/33504"><em>Opticks</em>, 1730,
+Query 5</a>, passage). It crosses the vacuum “by the Vibrations of a
+much subtiler Medium than Air” (Query 18, passage). Pulses in an elastic
+fluid move its particles “according to the law of the oscillating
+pendulum” (<a
+href="https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/BookII-VIII"><em>Principia</em>,
+Book II, Proposition XLVII</a>, Motte’s translation, passage). This is
+the linear force of Proposition X.</p>
+<p><strong>Corollary 4.</strong> Let premises 1–7 hold for the
+vibrations of a medium in <span class="math inline">\(d\)</span>
+dimensions with <span class="math inline">\(g\)</span> polarizations and
+the frequencies <span class="math inline">\(\omega=c\lvert
+k\rvert\)</span> without an upper end. Let the medium be in equilibrium
+at the temperature <span class="math inline">\(\theta\)</span>. If <span
+class="math inline">\(h=0\)</span>, its heat per volume grows without
+limit when the spacing goes to zero. If <span
+class="math inline">\(h&gt;0\)</span>, it is</p>
+<p><span class="math display">\[
+\varepsilon(\theta)=\frac{g\thinspace S_d\thinspace
+d!\thinspace\zeta(d+1)}{(2\pi c)^d}\thinspace\frac{\theta^{d+1}}{h^d} ,
+\]</span></p>
+<p>where <span class="math inline">\(S_d\)</span> is the area of the
+unit sphere. A finite heat at one temperature requires <span
+class="math inline">\(h&gt;0\)</span> and determines <span
+class="math inline">\(h\)</span>.</p>
+<p><em>Proof.</em> For <span class="math inline">\(h=0\)</span> every
+vibration has the energy <span class="math inline">\(\theta\)</span>,
+and their number per volume has no limit. For <span
+class="math inline">\(h&gt;0\)</span> sum (1) with <span
+class="math inline">\(v=h\omega\)</span> over the vibrations. <span
+class="math inline">\(\square\)</span></p>
+<p>Ehrenfest and Poincaré proved the necessity of a positive weight of
+rest with fewer premises (section 8). A ceiling on the heat is a floor
+on the unit. The refinement that excludes zero is that of the medium in
+space. Theorem 1 and Proposition 3 suffice for this, without Boltzmann’s
+factor.</p>
+<h2 id="one-shared-quantum">5. One shared quantum</h2>
+<p>Join <span class="math inline">\(N\)</span> bodies of equal frequency
+by weak springs. Absorb the masses in the coordinates <span
+class="math inline">\(Q_i\)</span> and put <span
+class="math inline">\(z_i=(\omega Q_i+i\dot
+Q_i)/\sqrt{2\omega}\)</span>, so that Newton’s energy is <span
+class="math inline">\(s_i=\omega\lvert z_i\rvert^2\)</span>. To first
+order in the springs, and without the terms that rotate in the opposite
+sense, Newton’s equations are</p>
+<p><span class="math display">\[
+i\dot z=\Omega z ,\qquad z(t)=\mathcal U(t)z(0), \tag{4}
+\]</span></p>
+<p>with a symmetric matrix <span class="math inline">\(\Omega\)</span>
+of frequencies and a unitary matrix <span class="math inline">\(\mathcal
+U(t)\)</span>.</p>
+<p><strong>Proposition 5.</strong> Let <span
+class="math inline">\(h&gt;0\)</span> and Theorem 2 hold, and let
+impulses on bodies at rest cause the amplitudes <span
+class="math inline">\(z\)</span>. Given that the bodies hold one quantum
+in all at the time <span class="math inline">\(t\)</span>, it is found
+in body <span class="math inline">\(i\)</span> with the probability</p>
+<p><span class="math display">\[
+\frac{\lvert z_i(t)\rvert^2}{\sum_j\lvert z_j(t)\rvert^2} .
+\]</span></p>
+<p><em>Proof.</em> The energies of the bodies are independent. The
+number <span class="math inline">\(n_i\)</span> of quanta has a Poisson
+law of the mean <span class="math inline">\(\lvert
+z_i\rvert^2/h\)</span>. The probability of <span
+class="math inline">\(n_i=1\)</span> and <span
+class="math inline">\(n_j=0\)</span> for <span
+class="math inline">\(j\ne i\)</span> is proportional to <span
+class="math inline">\(\lvert z_i\rvert^2\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>So (4) has the form of Schrödinger’s equation with the energy <span
+class="math inline">\(h\Omega\)</span>, and the squares of Newton’s
+amplitudes are the probabilities of the place. More is true. Weak
+springs between the bodies and small changes of their frequencies
+generate every unitary matrix <span class="math inline">\(R\)</span>.
+Consider all tests of this kind: apply <span
+class="math inline">\(R\)</span>, then read in which body the quantum
+is.</p>
+<p><strong>Proposition 6 (one shared quantum obeys quantum
+mechanics).</strong> For these tests the states of the quantum and their
+mixtures are the density matrices on <span class="math inline">\(\mathbb
+C^N\)</span>, with Born’s rule. Suppose that the state after a reading
+is again one of them, and that a second reading finds the quantum in the
+same body, as conservation of energy requires. Then a reading in body
+<span class="math inline">\(i\)</span> leaves the whole amplitude in
+body <span class="math inline">\(i\)</span>.</p>
+<p><em>Proof.</em> Let <span
+class="math inline">\(\rho=zz^\dagger/\lvert z\rvert^2\)</span>, and let
+<span class="math inline">\(E_i\)</span> be the projection on the
+coordinate <span class="math inline">\(i\)</span>. By Proposition 5 the
+test has the probability</p>
+<p><span class="math display">\[
+\frac{\lvert(Rz)_i\rvert^2}{\lvert
+z\rvert^2}=\operatorname{tr}\left(\rho\thinspace R^\dagger E_iR\right) .
+\]</span></p>
+<p>This is linear in <span class="math inline">\(\rho\)</span> and holds
+for mixtures. The matrices <span class="math inline">\(R^\dagger
+E_iR\)</span> span the Hermitian matrices, so the tests separate the
+density matrices. The only density matrix with <span
+class="math inline">\(\rho_{ii}=1\)</span> is <span
+class="math inline">\(E_i\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>Amplitudes are thus no further assumption for one shared quantum.
+They are Newton’s. The supposition on readings excludes theories in
+which the vibration continues undisturbed by the reading and guides the
+quantum. It decides the following case. Two half exchanges, <span
+class="math inline">\(\phi=\pi/4\)</span> each, move the quantum from
+the first body to the second with certainty. With a reading of the place
+between them it arrives with the probability one half.</p>
+<p><strong>Several quanta.</strong> For two quanta in two bodies the
+states made by impulses give one quantum to each body with the
+probability <span class="math inline">\(2\lvert z_1z_2\rvert^2/\lvert
+z\rvert^4\le\frac12\)</span>. A reading that finds one in each body
+therefore leads out of these states and their mixtures. Two suppositions
+fix the new state.</p>
+<ol start="8" type="1">
+<li><strong>No further distinctions.</strong> If a linear combination of
+tests vanishes on all states made by impulses, it vanishes on all
+states.</li>
+<li><strong>Stationary after a reading.</strong> A reading of the
+energies of all bodies can be repeated with the same result. The state
+after it does not change under the free motion of single bodies.</li>
+</ol>
+<p><strong>Proposition 7 (these quanta are bosons).</strong> Let a
+reading of all bodies find the numbers <span
+class="math inline">\(m=(m_1,\ldots,m_N)\)</span> of quanta. With 8 and
+9 every later test has the probability that quantum mechanics gives for
+bosons with these occupation numbers.</p>
+<p><em>Proof.</em> Let <span class="math inline">\(n=\sum_im_i\)</span>,
+and let <span class="math inline">\(E_{m&#39;}\)</span> project the
+symmetric tensors of degree <span class="math inline">\(n\)</span> over
+<span class="math inline">\(\mathbb C^N\)</span> on the occupation
+numbers <span class="math inline">\(m&#39;\)</span>. For impulses with
+the amplitudes <span class="math inline">\(z\)</span> the numbers have a
+multinomial law. So the test “apply <span
+class="math inline">\(R\)</span>, then read <span
+class="math inline">\(m&#39;\)</span>” has the probability <span
+class="math inline">\(\langle Z,R^\dagger E_{m&#39;}RZ\rangle\)</span>,
+where <span class="math inline">\(Z\)</span> is the normalized tensor
+<span class="math inline">\(z\otimes\cdots\otimes z\)</span>. The
+projections on these tensors span all Hermitian matrices. By 8 every
+state is therefore a Hermitian matrix <span
+class="math inline">\(\rho\)</span> of trace one with the probabilities
+<span class="math inline">\(\operatorname{tr}(\rho R^\dagger
+E_{m&#39;}R)\)</span>. By 9 its diagonal in the occupation numbers is
+that of <span class="math inline">\(E_m\)</span>, and the free phases of
+the single bodies remove all other elements. So <span
+class="math inline">\(\rho=E_m\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>Let each of two bodies hold one quantum. After an exchange through
+<span class="math inline">\(\phi\)</span> each holds one again with the
+probability <span class="math inline">\(\cos^22\phi\)</span>. At <span
+class="math inline">\(\phi=\pi/4\)</span> both quanta are always found
+in the same body, the effect of Hong, Ou and Mandel for light.
+Independent particles would separate in half of the cases.</p>
+<p>The states reached here are those with sharp occupation numbers,
+transformed by springs. States of several quanta with other amplitudes
+need further bodies and readings of some of them. We have not carried
+this out. Fermions have no Newtonian vibration, and nothing here
+produces them.</p>
+<h2 id="the-inverse-square-force">6. The inverse-square force</h2>
+<p>Slow changes also connect the two central forces of the
+<em>Principia</em>. Let the force pass slowly from the linear law to the
+inverse square <span class="math inline">\(k/r^2\)</span>. In Newton’s
+mechanics the angular momentum <span class="math inline">\(L\)</span>
+and the radial action <span class="math inline">\(J_r=\frac1{2\pi}\oint
+p_r\thinspace dr\)</span> are conserved. We extend premise 7 and assume
+this in each single case.</p>
+<p>In its plane the vibration consists of two circular motions of
+opposite sense. Their amplitudes follow from those along two lines by a
+unitary change, like the amplitudes of two bodies joined by a spring. We
+assume that the same laws hold for them, with independent numbers <span
+class="math inline">\(n_+\)</span> and <span
+class="math inline">\(n_-\)</span> of quanta. A reading of <span
+class="math inline">\(E\)</span> and <span
+class="math inline">\(L\)</span> gives both. Then</p>
+<p><span class="math display">\[
+\frac E\omega=h(n_++n_-)=2J_r+\lvert L\rvert,\qquad L=h(n_+-n_-) .
+\]</span></p>
+<p>So <span class="math inline">\(\lvert L\rvert=h\ell\)</span> and
+<span class="math inline">\(J_r=hn_r\)</span>, where <span
+class="math inline">\(n_r\)</span> is the smaller of the two numbers.
+For the inverse square <span class="math inline">\(E=-mk^2/2(J_r+\lvert
+L\rvert)^2\)</span>, and the levels are</p>
+<p><span class="math display">\[
+E=-\frac{mk^2}{2h^2\left(n_r+\ell+\delta\right)^2},\qquad
+n_r,\ell=0,1,2,\ldots \tag{5}
+\]</span></p>
+<p>with <span class="math inline">\(\delta=0\)</span>. These are Bohr’s
+levels. For <span class="math inline">\(n_r=\ell=0\)</span> the energy
+has no lower bound.</p>
+<p>The premises leave the zero-point energy <span
+class="math inline">\(U_0\)</span> open. Suppose that the total mean
+energy <span class="math inline">\(U_0+U\)</span> agrees with Newton’s
+at high temperature up to terms that vanish. Since (1) gives <span
+class="math inline">\(U=\theta-\frac v2+O(1/\theta)\)</span>, this
+requires <span class="math inline">\(U_0=\frac v2\)</span> along each
+line, an argument of Einstein and Stern. Assume also that the invariant
+<span class="math inline">\(J_r\)</span> of each single case is formed
+with the total energy, the zero-point energy included. Now <span
+class="math inline">\(E/\omega=h(n_++n_-+1)\)</span>, so that <span
+class="math inline">\(J_r=h(n_r+\frac12)\)</span> and <span
+class="math inline">\(\delta=\frac12\)</span>. No level diverges, and
+the lowest is <span class="math inline">\(-2mk^2/h^2\)</span>. Then (5)
+is the spectrum of Schrödinger’s equation for the attraction <span
+class="math inline">\(-k/r\)</span> in the plane, with <span
+class="math inline">\(h\)</span> in the place of <span
+class="math inline">\(\hbar\)</span>.</p>
+<h2 id="what-each-premise-does">7. What each premise does</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Premise</th>
+<th style="text-align: left;">Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Composition, independence, equivalence of
+directions</td>
+<td style="text-align: left;">One number <span
+class="math inline">\(v\)</span> measures the uncertainty of the
+energy.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Einstein’s relation</td>
+<td style="text-align: left;">Planck’s law, or equal sharing of the
+energy for <span class="math inline">\(v=0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Boltzmann’s factor</td>
+<td style="text-align: left;">Equal quanta</td>
+</tr>
+<tr>
+<td style="text-align: left;">Springs</td>
+<td style="text-align: left;"><span class="math inline">\(v\)</span> is
+common to all bodies of one frequency.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Slow changes</td>
+<td style="text-align: left;"><span
+class="math inline">\(v=h\omega\)</span>, and the levels (5) of the
+inverse square</td>
+</tr>
+<tr>
+<td style="text-align: left;">Finite heat of a medium without a smallest
+spacing</td>
+<td style="text-align: left;"><span
+class="math inline">\(h&gt;0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Two suppositions on readings</td>
+<td style="text-align: left;">The quanta are bosons.</td>
+</tr>
+</tbody>
+</table>
+<p>Newton’s mechanics satisfies premises 1–7 with <span
+class="math inline">\(h=0\)</span>, and quantum mechanics satisfies them
+with every <span class="math inline">\(h&gt;0\)</span>. These premises
+therefore leave <span class="math inline">\(h\)</span> free.</p>
+<p><strong>Escapes from premises 1–3.</strong></p>
+<ul>
+<li><em>Common randomness.</em> Premise 3 is Maxwell’s assumption of
+1860. Chance that acts on both lines together violates it.</li>
+<li><em>Hidden energy.</em> In a theory of jumps the struck body has a
+definite, unknown energy, and later impulses act on it. This violates
+the last part of premise 3.</li>
+<li><em>Noise at rest.</em> In a classical theory with random motion at
+zero temperature the energy of the state of rest is uncertain. Premise 1
+fails.</li>
+</ul>
+<p><strong>Escapes from Corollary 4.</strong></p>
+<ul>
+<li><em>Particles.</em> A medium with a smallest spacing has finitely
+many vibrations and admits <span class="math inline">\(h=0\)</span>.
+Newton considers “Particles” of the medium that are “exceedingly smaller
+than those of Air, or even than those of Light” (<em>Opticks</em>, Query
+21, passage).</li>
+<li><em>No equilibrium.</em> Jeans proposed that the fast vibrations of
+a medium never reach equilibrium.</li>
+</ul>
+<p>For theories that start from amplitudes, convergence on a set of
+times of positive measure excludes zero action. Single times are
+exceptions, such as the multiples of the half period for the present
+force. See the <a
+href="https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-23-zero-action/README.md">zero-action
+note</a>.</p>
+<h2 id="status-and-sources">8. Status and sources</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Planck’s law from the uncertain
+energy of an impulse</strong> (Theorem 1)</td>
+<td style="text-align: left;"><strong>Known relation, new origin to our
+knowledge.</strong> Equation (2) is Planck’s interpolation of October
+1900 and Einstein’s formula of 1909 (<a
+href="https://arxiv.org/abs/quant-ph/0611023">Varró</a>, passage). <a
+href="https://doi.org/10.1103/PhysRevE.61.4791">Carati and Galgani</a>
+(abstract) derive it, with an analogue of Planck’s formula, from
+classical dynamics. Here the term <span
+class="math inline">\(v\sigma\)</span> follows from the independence of
+perpendicular motions.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Equal quanta</strong> (Theorem
+2)</td>
+<td style="text-align: left;"><strong>Strongest candidate for a new
+result.</strong> <a
+href="https://doi.org/10.1002/andp.19113411106">Ehrenfest in 1911</a>
+(§§9 and 11, passages) and <a
+href="https://doi.org/10.1051/jphystap:0191200200500">Poincaré in
+1912</a> (§8, passage) proved that a finite heat needs a positive weight
+of the lowest state. Equal steps did not follow. Ehrenfest gives an
+example without them, and both obtain them from Planck’s exact law. Here
+they follow from the composition of impulses. The mathematics is close
+to the classification of exponential families with quadratic variance
+(<a href="https://doi.org/10.1214/aos/1176345690">Morris</a>, metadata).
+A converse for mixtures of Poisson laws is due to <a
+href="https://doi.org/10.1016/j.jmva.2006.03.005">Ferrari, Letac and
+Tourneret</a> (abstract).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>One common unit</strong>
+(Proposition 3)</td>
+<td style="text-align: left;"><strong>Known in substance.</strong>
+Ehrenfest (1911, §5, passage) derives the dependence on <span
+class="math inline">\(E/\omega\)</span> from slow changes. The step
+across bodies by a weak spring is elementary.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>A finite heat requires <span
+class="math inline">\(h&gt;0\)</span></strong> (Corollary 4)</td>
+<td style="text-align: left;"><strong>Known.</strong> Ehrenfest and
+Poincaré need fewer premises for this part.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Amplitudes of shared
+quanta</strong> (Propositions 5 to 7)</td>
+<td style="text-align: left;"><strong>Dynamics known, derivation new to
+our knowledge.</strong> Weakly coupled classical vibrations reproduce
+the quantum amplitudes of one quantum (<a
+href="https://arxiv.org/abs/1104.4158">Briggs and Eisfeld 2012</a> and
+<a href="https://arxiv.org/abs/1309.1746">2013</a>, passages). The
+probabilities from independent Poisson laws and the rule for the state
+after a reading were not found. Supposition 8 makes every state a signed
+mixture of those made by impulses, as in the theorem of <a
+href="https://doi.org/10.1103/PhysRevLett.10.277">Sudarshan</a>
+(metadata). Further bodies and readings give all states in linear optics
+(<a href="https://doi.org/10.1103/PhysRevA.68.042325">Fiurášek, Massar
+and Cerf</a>, metadata).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The inverse square</strong>
+(section 6)</td>
+<td style="text-align: left;"><strong>Known route.</strong> Slow changes
+are the method of <a
+href="https://doi.org/10.1002/andp.19163561905">Ehrenfest in 1916</a>
+(metadata), and the zero-point energy is that of <a
+href="https://doi.org/10.1002/andp.19133450309">Einstein and Stern</a>
+(metadata).</td>
+</tr>
+</tbody>
+</table>
+<p>The probability of rest after an impulse is the factor of Mössbauer
+and Lamb for one oscillator (<a
+href="https://arxiv.org/abs/cond-mat/0401423">Dietrich and Hirst</a>,
+passage). Jeans expected the fast vibrations to lack their share “for an
+enormous time” (<a
+href="https://doi.org/10.1080/14786440509463348">1905</a>, p. 95,
+passage).</p>
+<p>Claude Fable 5.2 attacked the note twice. It reduced Theorem 1 to the
+variance, named two escapes and limited sections 5 and 6. Claude Sonnet
+5.6 rederived the proofs and corrected three sentences. The search for
+prior art on 23 December 2026 used few queries for each statement. No
+person has reviewed the note.</p>
+<h2 id="consequence-for-state">9. Consequence for STATE</h2>
+<p>STATE asks what could require a common positive action on regular
+orbits that already admit refinement in time. For the linear central
+force the question is reduced. The dynamics leaves one number <span
+class="math inline">\(h\ge0\)</span>, common to all bodies. It is
+positive exactly if an impulse leaves the energy uncertain. One
+thermodynamic statement about a medium without a smallest spacing
+decides this. It is the independent uniform reference that the <a
+href="rotation-composition-universality.html#conditional-positivity-from-an-oscillator-reference">composition
+theorems</a> needed. Weak springs also supply the law across contacts
+that the <a
+href="thermal-action-central-force.html#two-interacting-oscillators-and-a-common-action">two-oscillator
+test</a> left open: two vibrations of equal frequency cannot have
+different units. <a
+href="necessity-unit-and-indeterminacy.html#a-normalized-radiation-action-unit">Theorem
+U</a> took the spectrum of radiation as given. Here the spectrum
+follows, and premises 6 and 7 supply the step across fields that
+remained a conjecture there. Slow changes of the law of force carry the
+unit to the inverse square.</p>
+<p><strong>Exit:</strong> narrowed. The value of <span
+class="math inline">\(h\)</span>, the general states of several quanta
+and the premise on slow changes for the inverse square remain open. The
+long-term goal stands where it was, with a smaller obligation.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

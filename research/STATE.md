@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-12. New research is mathematical physics. The
+Updated 2026-12-23. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -25,6 +25,15 @@ Does the central-force argument in the *Principia* require a physical
 principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
+
+For the force proportional to the distance the question is reduced to one
+thermodynamic premise. Under stated mechanical premises [an impulse on a body
+at rest](../notes/newton-or-equal-quanta.md) leaves one number $h\ge0$ open,
+common to all bodies and frequencies. For $h=0$ every vibration takes the energy
+$k_BT$, and for $h>0$ Planck's law and equal quanta follow. A medium without a
+smallest spacing and with a finite heat requires $h>0$. The quanta shared by
+several bodies then have Newton's vibrations as their amplitudes. Next: justify
+the slow change of the law of force that carries $h$ to the inverse square.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for
@@ -106,7 +115,8 @@ The [Jacobi comparison](../notes/newton-neighbouring-motions.md#what-the-jacobi-
 leaves a launch-normalization premise open. In the
 [two-body test](../notes/thermal-action-central-force.md#two-interacting-oscillators-and-a-common-action),
 equilibrium and cyclic work allow unequal actions with the specified
-exchange. A [spring endpoint test](../notes/rotation-composition-universality.md#a-spring-tested-only-at-the-last-vertex)
+exchange. A weak spring at equal frequency
+[excludes them](../notes/newton-or-equal-quanta.md#3-the-number-is-common). A [spring endpoint test](../notes/rotation-composition-universality.md#a-spring-tested-only-at-the-last-vertex)
 now equates the constants from final momenta alone on a sharp short
 interval. [Independent edge clocks](../notes/rotation-composition-universality.md#one-terminal-test-on-a-network-with-independent-spring-clocks)
 admit a network bound. Growing graphs still require cumulative defect

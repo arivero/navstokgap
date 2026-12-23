@@ -49,6 +49,9 @@ alone supplies neither quantum states nor quantum instruments.
 and [classical noise composition](notes/composition-universality.md) retain
 distinct physical premises.
 A common coefficient can still be zero or have arbitrary supplied magnitude.
+For linear vibrations, seven stated premises leave [one common $h\ge0$](notes/newton-or-equal-quanta.md):
+equal sharing of the energy for $h=0$, Planck's law and equal quanta for $h>0$.
+A medium without a smallest spacing and with a finite heat requires $h>0$.
 No universal measured physical $\hbar$ has been derived from Newtonian completion.
 
 [Classical detector events](notes/local-detector-coincidences.md) preserve the

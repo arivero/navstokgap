@@ -722,9 +722,11 @@ response. If one physically requires the two bodies to have the
 same $B$ at the same $\theta,\theta/2$ and matched $\omega$,
 strict monotonicity of (6) in $a$ forces equality. A shared ceiling
 $B\le b<\log2$ at those temperatures yields the lower bound (7)
-for each matching action. A law identifying these responses across
-contacts, or an independent reason to impose the reciprocal force
-premise on every relevant pair, remains open.
+for each matching action. A weak spring at equal frequency supplies a law
+that identifies the responses across contacts, under the premises of
+[Newton or equal quanta](newton-or-equal-quanta.md#3-the-number-is-common).
+An independent reason to impose the reciprocal force premise on every
+relevant pair remains open.
 
 ### What Kirchhoff and the mixing papers assume
 

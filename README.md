@@ -12,6 +12,15 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Newton or equal quanta, 23 December 2026.** A body at rest under a force
+proportional to the distance receives an impulse. If the impulse leaves its
+energy uncertain, the composition of motions and the laws of heat give Planck's
+law and equal quanta, with one unit of action for all bodies. A medium without a
+smallest spacing and with a finite heat requires this case. The need for a
+positive weight of rest is known since Ehrenfest and Poincaré. The derivation of
+equal steps is new to our knowledge. Checked by two other models, unreviewed by
+persons. [Note](notes/newton-or-equal-quanta.md)
+
 **Time-slice decimation, 14 December 2026.** Strong convergence of the
 normalized real-time products at one prescribed time forces the action
 scale to tend to a positive finite value for bounded nonconstant potentials
