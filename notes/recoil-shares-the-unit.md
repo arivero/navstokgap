@@ -37,9 +37,9 @@ Let $h>0$, and take one quantum in a homogeneous medium without a smallest
 spacing. Its running waves $k\in\mathbb R^d\setminus\lbrace0\rbrace$ can be told apart. Its
 states on finitely many waves are the density matrices, for all tests made of
 springs and readings. [Proposition 6](newton-or-equal-quanta.md#5-one-shared-quantum)
-of the first note proves this for vibrations of equal frequency. We assume it also
-for waves of different frequencies, which are coupled by springs that vary at the
-difference of the frequencies. The body touches the medium for a short time. The
+of the first note proves this for vibrations of equal frequency. We assume it, and
+Propositions 7 and 8 for two quanta, also for waves of different frequencies, which
+are coupled by springs that vary at the difference of the frequencies. The body touches the medium for a short time. The
 contact is uniform in space, and the agent that makes it may change the energy of
 the quantum. We use four premises.
 
@@ -54,14 +54,33 @@ the quantum. We use four premises.
    momentum of the body. So if the quantum passes from $k$ to $k'$, the momentum
    of the body afterwards has the former law $\pi(p)\thinspace dp$, shifted by $h(k-k')$.
 3. **Free order.** The law of a reading on the quantum does not depend on what is
-   read on the body afterwards.
-4. **No further distinctions.** The body does not distinguish preparations of the
-   quantum that springs and readings do not distinguish.
+   read on the body afterwards. The laws of all readings on the quantum and the body
+   do not depend on what is read on a second quantum that never touches the body.
+4. **Amplitudes suffice.** Take any preparation of the quantum whose density matrix is
+   the projection on amplitudes $a$, made by impulses or left by a reading on another
+   quantum. The laws of all readings on it and on the body depend on $a$ only.
 
 The factor in premise 1 is what homogeneity gives for linear waves. In premise 2,
 a running wave with the action $J$ carries the momentum $Jk$ in Newton's mechanics
 of the medium, and one quantum has $J=h$. Einstein obtained the momentum of the
 quanta in 1917 from Planck's law and the motion of a gas in radiation.
+
+**Lemma.** By premises 3 and 4 the laws of all readings on the quantum and the body
+are affine functions of the density matrix of the arriving quantum.
+
+*Proof.* Let one density matrix be a finite mixture of definite amplitudes in two ways.
+Take a second quantum that shares a state with the first, such that the first alone
+has this density matrix. [Proposition 8](newton-or-equal-quanta.md#5-one-shared-quantum)
+of the first note provides the state, with the suppositions 8 to 10 made there. A
+reading on the second quantum leaves the first in the state that quantum mechanics
+gives. Two suitable tests of the second quantum, made before the contact, prepare the
+two mixtures
+([Schrödinger](https://doi.org/10.1017/S0305004100019137),
+[Hughston, Jozsa and Wootters](https://doi.org/10.1016/0375-9601%2893%2990880-9),
+metadata). By premise 4 the law for each part depends on its amplitudes only, and by
+premise 3 the averages for the two tests are equal. So the laws depend on the density
+matrix only. For mixtures they are averages, hence the dependence is affine.
+$\square$
 
 **Theorem 1.** Premises 1–4 give a density operator $\rho$ on
 $L^2(\mathbb R^d)$ in which $x$ has the law $\mu$ and $-ih\nabla$ has the law
@@ -76,7 +95,7 @@ there is such a wave $k_0$ for every $Q$.
 
 Let the quantum arrive with the amplitudes $a_k$ on finitely many of these waves.
 After the contact read whether it is in the wave $k_0$, and read the momentum $p$
-of the body. By premise 4 the probability density of the two results is an affine
+of the body. By the lemma the probability density of the two results is an affine
 function of the density matrix of the quantum. So it is
 $\sum\bar a_ka_l\thinspace M_p(k,l)$. It is never negative, hence $M_p$ is a positive
 matrix. Premise 2 gives its diagonal, $M_p(k,k)=\lvert S_k\rvert^2\pi(p-hk)$. By
@@ -134,6 +153,10 @@ without a density the right side is the overlap of $\pi$ with its shift.
 for every $\kappa\ne0$, since the overlap vanishes. A body in Newton's mechanics is
 pushed continuously by the mean recoil. Premise 2 asks for the recoil of single
 quanta. Without quanta, for $h=0$, relation (2) is empty and trajectories return.
+
+The theorem concerns the laws of readings. A theory that guides the body as well as
+the quantum, along trajectories that no reading reveals, satisfies every premise, and
+its readings obey Theorem 1.
 
 ## 2. One operator for all times
 
@@ -305,7 +328,8 @@ The first four steps are in the first note. The value of $h$ is free throughout.
 * **A guided quantum.** Suppose the quantum has an actual wave $k$ at every moment,
   while its amplitudes run on and guide it. The recoil is then $h(k-k')$ in each
   case, the interference is complete, and the body may have a trajectory. Such a
-  body distinguishes preparations with the same density matrix, against premise 4.
+  body distinguishes mixtures with the same density matrix. With a second quantum the
+  order of readings on different bodies would then matter, against premise 3.
 * **Conservation on the average.** Bohr, Kramers and Slater proposed in 1924 that
   single processes conserve energy and momentum only statistically. Premise 2
   fails.
@@ -327,19 +351,19 @@ The first four steps are in the first note. The value of $h$ is free throughout.
   argument.
 
 **What the premises contain.** Premises 1 to 4 are about one quantum that meets the
-body, and premise 5 says that the body has no memory besides its motion. Newton's
+body. Premise 5 says that the body has no memory besides its motion. Newton's
 mechanics of the body enters with its linear motions, its mean values and its
-impulses. The trajectory is what premises 2 and 4 exclude together.
+impulses. The trajectory is what premises 2, 3 and 4 exclude together.
 
 ## 6. Status and sources
 
 | Result | Novelty judgment |
 |:--|:--|
 | **Heisenberg's relation with the same unit** | **Known as an argument.** [DeWitt in 1962](https://doi.org/10.1063/1.1724265) (abstract) obtains it for every system coupled to an apparatus that obeys it, and concludes that the quantization of one system implies that of all. [Albers, Kiefer and Reginatto](https://arxiv.org/abs/0802.1978) (passage) reproduce the argument and deny that it proves quantization. The recoil itself is the argument of [Heisenberg](https://doi.org/10.1007/BF01397280) (metadata) and Bohr. Inequality (2) for a body of unknown theory was not found. For a quantum slit it follows from [Tanimura](https://arxiv.org/abs/quant-ph/0703118) (passage). |
-| **One density operator for place and momentum** (Theorem 1) | **Candidate for a new result.** Not found. Premise 4 is a case of the mixture equivalence principle of [Fedida and Kent](https://arxiv.org/abs/2412.12288) (abstract). |
+| **One density operator for place and momentum** (Theorem 1) | **Candidate for a new result.** Not found. The lemma follows the argument of [Gisin](https://doi.org/10.1016/0375-9601%2890%2990786-N) and of [Simon, Bužek and Gisin](https://doi.org/10.1103/PhysRevLett.87.170405) (metadata) that distant readings force linear laws. [Fedida and Kent](https://arxiv.org/abs/2412.12288) (abstract) formulate the property as a mixture equivalence principle. |
 | **Weyl's relation from the recoil, one operator for all times** (Theorem 2) | **Strongest candidate for a new result.** DeWitt defines commutators by the effects of two quantities on each other, and $\sigma$ plays this part here. The nearest structural theorem is that of [Barnum and Wilce](https://arxiv.org/abs/1202.4513) (passage): one quantum bit and local tomography force matrix algebras in finite dimension, without a unit $h$. The positivity condition is due to [Kastler](https://doi.org/10.1007/BF01649588) and to [Loupias and Miracle-Sole](https://doi.org/10.1007/BF01773339) (metadata). For a quantum body the change $K\rho K^\dagger$ is standard. |
 | **One unit for all media** | **Known conclusion, own argument.** A single value of Planck's constant follows from algebraic requirements ([Sahoo](https://arxiv.org/abs/quant-ph/0301044), passage) and from space-time symmetries ([Fischbach, Greene and Hughes](https://doi.org/10.1103/PhysRevLett.66.256), abstract). The argument by preparation of a body was not searched for. |
-| **Newton's polygon** (Theorem 3) | **Known ingredients.** The theorems are those of [Kadison](https://doi.org/10.1016/0040-9383(65)90075-3), [Trotter](https://doi.org/10.1090/S0002-9939-1959-0108732-6) and [Kato](https://doi.org/10.1090/S0002-9947-1951-0041010-X) (metadata). [Bondar et al.](https://arxiv.org/abs/1105.4014) (passage) derive the Hamiltonian from the laws for mean values and the commutation relation. [Blanes, Casas and Murua](https://arxiv.org/abs/2401.01722) (passage) name Proposition I as perhaps the oldest source of the splitting method. |
+| **Newton's polygon** (Theorem 3) | **Known ingredients.** The theorems are those of [Kadison](https://doi.org/10.1016/0040-9383%2865%2990075-3), [Trotter](https://doi.org/10.1090/S0002-9939-1959-0108732-6) and [Kato](https://doi.org/10.1090/S0002-9947-1951-0041010-X) (metadata). [Bondar et al.](https://arxiv.org/abs/1105.4014) (passage) derive the Hamiltonian from the laws for mean values and the commutation relation. [Blanes, Casas and Murua](https://arxiv.org/abs/2401.01722) (passage) name Proposition I as perhaps the oldest source of the splitting method. |
 
 On the other side, a classical partner excludes reversible coupling with an effect on
 itself ([Galley, Giacomini and Selby](https://arxiv.org/abs/2301.10261), passage).
@@ -362,6 +386,6 @@ case. It applies to the inverse square and to every orbit of a body that scatter
 the waves of the medium.
 
 **Exit:** narrowed. Zero action is excluded for every orbit of a body that touches such
-a medium, under premises 1 to 9. Three things stay open: the value of $h$, a proof of
-premise 4 from less, and bodies that touch no medium. Newton's mechanics of finitely
-many bodies alone still admits zero.
+a medium, under premises 1 to 9. Three things stay open: the value of $h$, a mechanical
+reason for the free order of readings, and bodies that touch no medium. Newton's
+mechanics of finitely many bodies alone still admits zero.

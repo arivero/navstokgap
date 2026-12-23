@@ -34,8 +34,8 @@ requires $h>0$. [The recoil](../notes/recoil-shares-the-unit.md) then gives ever
 body that scatters the waves of the medium one density operator for all times, with
 the same $h$. The polygon of Proposition I converges on these states to
 Schrödinger's equation, for the inverse square as well. The value of $h$ stays free,
-and finitely many bodies alone still admit zero. Next: reduce the premise that the
-body distinguishes no more preparations of a quantum than springs and readings do.
+and finitely many bodies alone still admit zero. Next: does the free order of
+readings on different bodies follow from contacts that act only where the bodies are?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for
