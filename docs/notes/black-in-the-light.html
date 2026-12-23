@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black in the light, dark in the dark: one body that excludes zero action</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Black in the light, dark in the dark: one body that excludes zero
+action</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/black-in-the-light.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 23 December 2026.</strong> The <a
+href="newton-or-equal-quanta.html">first note</a> on impulses leaves one
+number <span class="math inline">\(h\ge0\)</span> for all vibrations.
+There a medium without a smallest spacing and with a finite heat makes
+it positive. Two escapes were left. A medium of particles has a finite
+heat for <span class="math inline">\(h=0\)</span>, and Jeans proposed a
+medium whose fast vibrations never reach equilibrium. This note closes
+both.</p>
+<p><strong>Result.</strong> A part of a body that turns light into heat
+turns heat into light at the same rate. For <span
+class="math inline">\(h=0\)</span> a body that is black in the light
+therefore shines in every colour that it takes up, at every temperature,
+and its light grows only as the temperature does. Red-hot coal is four
+times as warm as coal in a cellar, and it is far more than four times as
+bright. <strong>Under premises A and B below one such body, at one
+frequency, requires <span class="math inline">\(h&gt;0\)</span></strong>
+(Theorem 1). The argument does not use the state of the medium, the
+number of its vibrations or a spectrum.</p>
+<p>Lorentz used the darkness of warm silver against the law of Jeans in
+1908. The new part is the derivation from the premises on impulses and
+its place in the chain. The ingredients are in Newton: the law of
+cooling of 1701 for a single vibrating part, and Queries 5, 6 and 8 of
+the <em>Opticks</em>.</p>
+<h2 id="one-rate-for-both-directions">1. One rate for both
+directions</h2>
+<p>We use the premises and the temperature <span
+class="math inline">\(\theta\)</span>, in units of energy, of the <a
+href="newton-or-equal-quanta.html#the-energy-of-an-impulse-and-plancks-law">first
+note</a>. For a vibration of frequency <span
+class="math inline">\(\omega\)</span> in equilibrium at <span
+class="math inline">\(\theta\)</span> its Theorem 1 gives the mean
+energy</p>
+<p><span class="math display">\[
+U(\theta)=\theta\quad(h=0),\qquad
+U(\theta)=\frac{h\omega}{e^{h\omega/\theta}-1}\quad(h&gt;0). \tag{1}
+\]</span></p>
+<p>Two premises concern the body and the light.</p>
+<ul>
+<li><strong>A. Vibrating parts.</strong> The body exchanges light of the
+frequency <span class="math inline">\(\omega\)</span> through parts that
+vibrate with this frequency under a force proportional to the
+distance.</li>
+<li><strong>B. Cooling.</strong> The rest of the body is in equilibrium
+at <span class="math inline">\(\theta\)</span>. Alone with it, a part
+loses the excess of its mean energy over <span
+class="math inline">\(U\)</span> at a fixed rate <span
+class="math inline">\(\kappa\)</span>, and it makes up a deficit at the
+same rate. Alone with the light, it approaches in the same way, at a
+rate <span class="math inline">\(\gamma\)</span>, the mean energy <span
+class="math inline">\(\varepsilon\)</span> of the vibrations of the
+light at this frequency. The two contacts act independently. The light
+may be in any state. In the dark <span
+class="math inline">\(\varepsilon=0\)</span>.</li>
+</ul>
+<p>B is Newton’s law of cooling for one vibrating part. For <span
+class="math inline">\(h=0\)</span> it follows from Newton’s mechanics.
+Let the motions of the body to which the part is coupled be in
+equilibrium at <span class="math inline">\(\theta\)</span>, and let the
+coupling be weak and linear in the displacement of the part. One
+function, the spectrum of the force at <span
+class="math inline">\(\omega\)</span>, then fixes how this force shakes
+the part and how its reaction damps it. The part gains at the rate <span
+class="math inline">\(\kappa\theta\)</span> and loses at the rate <span
+class="math inline">\(\kappa E\)</span>, by the relation of <a
+href="https://doi.org/10.1103/PhysRev.83.34">Callen and Welton</a>
+(metadata) in its classical form. Whether other fast parts, not coupled
+to this one, hold their share does not matter. For <span
+class="math inline">\(h&gt;0\)</span> the first note gives B for weak
+springs between vibrations of equal frequency (premises 5 and 6 there),
+and B is a premise otherwise. The case <span
+class="math inline">\(h&gt;0\)</span> is needed only for the bound (3)
+and for the corollary.</p>
+<p>The mean energy <span class="math inline">\(E\)</span> of the part
+obeys</p>
+<p><span class="math display">\[
+\frac{dE}{dt}=\gamma(\varepsilon-E)+\kappa(U-E) . \tag{2}
+\]</span></p>
+<p><strong>Lemma.</strong> In the steady state the body takes up from
+the light the heat <span
+class="math inline">\(\Gamma\varepsilon\)</span> in unit time through
+this part, and gives it <span class="math inline">\(\Gamma U\)</span>,
+with one number</p>
+<p><span class="math display">\[
+\Gamma=\frac{\gamma\kappa}{\gamma+\kappa} .
+\]</span></p>
+<p><em>Proof.</em> The steady state is <span
+class="math inline">\(E=(\gamma\varepsilon+\kappa
+U)/(\gamma+\kappa)\)</span>. The heat that passes to the rest of the
+body in unit time is <span
+class="math inline">\(\kappa(E-U)=\Gamma(\varepsilon-U)\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>Call the body black at <span class="math inline">\(\omega\)</span> if
+some of its parts have <span class="math inline">\(\Gamma&gt;0\)</span>
+for light of every strength, also for light that is weaker than the
+body’s own. The light that it sends out in the dark and the light that
+it takes up at the energy <span
+class="math inline">\(\varepsilon\)</span> are in the ratio <span
+class="math inline">\(U:\varepsilon\)</span>. The rates and the number
+of parts cancel. This is Kirchhoff’s law for one frequency. The body is
+in equilibrium, and nothing is asked of the light.</p>
+<h2 id="the-theorem">2. The theorem</h2>
+<p><strong>Theorem 1.</strong> Let a body be black at one frequency,
+with the same <span class="math inline">\(\Gamma\)</span> at the
+temperatures <span class="math inline">\(\theta_1\lt\theta_2\)</span>.
+Let the light that it sends out in the dark at this frequency grow by
+the factor <span class="math inline">\(R\)</span> from <span
+class="math inline">\(\theta_1\)</span> to <span
+class="math inline">\(\theta_2\)</span>. For <span
+class="math inline">\(h=0\)</span> this factor is <span
+class="math inline">\(\theta_2/\theta_1\)</span>. If <span
+class="math inline">\(R\gt\theta_2/\theta_1\)</span>, then <span
+class="math inline">\(h&gt;0\)</span> and</p>
+<p><span class="math display">\[
+h\omega\ge\frac{\theta_1\theta_2}{\theta_2-\theta_1}\thinspace\ln\frac{R\thinspace\theta_1}{\theta_2}
+. \tag{3}
+\]</span></p>
+<p><em>Proof.</em> By the lemma <span
+class="math inline">\(R=U(\theta_2)/U(\theta_1)\)</span>. For <span
+class="math inline">\(h=0\)</span> this is <span
+class="math inline">\(\theta_2/\theta_1\)</span>. For <span
+class="math inline">\(h&gt;0\)</span> put <span
+class="math inline">\(a=h\omega/\theta_1\)</span> and <span
+class="math inline">\(b=h\omega/\theta_2\)</span>, so <span
+class="math inline">\(a&gt;b\)</span> and</p>
+<p><span class="math display">\[
+R=\frac{e^a-1}{e^b-1}=e^{a-b}\thinspace\frac{1-e^{-a}}{1-e^{-b}}\le
+e^{a-b}\thinspace\frac ab ,
+\]</span></p>
+<p>because <span class="math inline">\((1-e^{-x})/x\)</span> falls with
+<span class="math inline">\(x\)</span>. Take the logarithm and insert
+<span class="math inline">\(a/b=\theta_2/\theta_1\)</span> and <span
+class="math inline">\(a-b=h\omega(1/\theta_1-1/\theta_2)\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>There is a version for one temperature. If the body sends out in the
+dark the fraction <span class="math inline">\(\delta\lt1\)</span> of the
+light that it takes up at <span
+class="math inline">\(\varepsilon=\theta\)</span>, then <span
+class="math inline">\(U=\delta\theta\)</span> and <span
+class="math inline">\(h\omega=y\theta\)</span> with <span
+class="math inline">\(y/(e^y-1)=\delta\)</span>.</p>
+<p><strong>Corollary (a certain degree).</strong> For <span
+class="math inline">\(h=0\)</span> the energy <span
+class="math inline">\(U\)</span> reaches a given value <span
+class="math inline">\(u\)</span> at <span
+class="math inline">\(\theta=u\)</span> for every colour at once. For
+<span class="math inline">\(h&gt;0\)</span> it reaches it at the
+temperature</p>
+<p><span class="math display">\[
+\theta_c=\frac{h\omega}{\ln(1+h\omega/u)} .
+\]</span></p>
+<p>It is the same for all black bodies and rises with the frequency: red
+comes before yellow.</p>
+<p><em>Proof.</em> Solve (1) for <span
+class="math inline">\(\theta\)</span>. With <span
+class="math inline">\(x=h\omega/u\)</span> the temperature is <span
+class="math inline">\(u\thinspace x/\ln(1+x)\)</span>, which rises with
+<span class="math inline">\(x\)</span>. The number <span
+class="math inline">\(h\)</span> is common to all bodies by Proposition
+3 of the first note. <span class="math inline">\(\square\)</span></p>
+<p><strong>How far <span class="math inline">\(h=0\)</span> is from what
+we see.</strong> With the numbers of today the surface of the Sun, at
+<span class="math inline">\(5800\)</span> K, has in the green <span
+class="math inline">\(U=0.05\thinspace\theta\)</span>, the temperature
+of <span class="math inline">\(290\)</span> K in units of energy. So for
+<span class="math inline">\(h=0\)</span> a piece of coal in a cellar
+would shine in the green as brightly as an equal piece of the Sun’s
+surface is seen to shine.</p>
+<h2 id="the-escapes-of-the-first-note">3. The escapes of the first
+note</h2>
+<ul>
+<li><strong>Jeans.</strong> He let the fast vibrations of the medium lag
+behind. In (2) the medium enters through <span
+class="math inline">\(\varepsilon\)</span> alone, and the light that the
+body sends out in the dark, <span class="math inline">\(\Gamma
+U\)</span>, does not depend on it. The delay can be moved into the body,
+with a small <span class="math inline">\(\kappa\)</span> for its fast
+parts. Then <span class="math inline">\(\Gamma\le\kappa\)</span> is
+small too, and the body takes up as little of the light as it sends out,
+in the ratio <span class="math inline">\(\varepsilon:U\)</span>. A body
+that visibly takes up light has no small <span
+class="math inline">\(\Gamma\)</span>. <strong>The number that would
+keep the heat from the light is the one that turns the light into
+heat.</strong></li>
+<li><strong>Jeans, with strong light.</strong> The exchange of a fast
+part with slow heat can be extremely slow at small swings and fast at
+large ones, as for a bond that softens (<a
+href="https://doi.org/10.1038/311444a0">Benettin, Galgani and
+Giorgilli</a>, metadata, on an idea of Boltzmann). Such a body is black
+in strong light and dark in the dark with <span
+class="math inline">\(h=0\)</span>. In weak light it is not black.
+Daylight, taken from all directions, is weak light here. The Sun has the
+angular radius <span class="math inline">\(16&#39;\)</span>, so the
+ground receives at most the fraction <span class="math inline">\(\sin^2
+16&#39;=2\times10^{-5}\)</span> of the light at the Sun’s surface. For
+<span class="math inline">\(h=0\)</span> this is also its ratio in the
+green to the glow of the coal, by section 2. Coal is black in
+daylight.</li>
+<li><strong>Particles.</strong> A medium with a smallest spacing has
+finitely many vibrations and a finite heat for <span
+class="math inline">\(h=0\)</span>. The theorem counts no vibrations.
+One frequency that reaches the body is enough.</li>
+</ul>
+<p>By Proposition 3 of the first note the positive <span
+class="math inline">\(h\)</span> passes from this part to all
+vibrations, those of the medium included. If the medium comes to
+equilibrium its heat is finite, by Corollary 4 there. That was a premise
+and is now a consequence.</p>
+<p><strong>Escapes that remain.</strong></p>
+<ul>
+<li><em>A sink.</em> Suppose the part passes its energy to something
+that takes it up and returns nothing. This violates premise B. Such a
+body does not grow warm in the light.</li>
+<li><em>Changing blackness.</em> If <span
+class="math inline">\(\kappa\)</span> rises with the temperature, the
+light grows faster than the temperature for <span
+class="math inline">\(h=0\)</span> as well. The theorem asks for the
+same <span class="math inline">\(\Gamma\)</span>, so for a body that is
+black at both temperatures alike.</li>
+<li><em>Light without vibrations.</em> Newton also asks whether the rays
+are “very small Bodies emitted from shining Substances”
+(<em>Opticks</em>, Query 29, passage). Premise A does not hold for
+them.</li>
+<li><em>Impulses.</em> The escapes from premises 1 to 3 of the first
+note remain, with those from premises 6 and 7.</li>
+<li><em>No heat.</em> At the temperature zero the lemma compares
+nothing, and <span class="math inline">\(h=0\)</span> is admitted.</li>
+</ul>
+<h2 id="newtons-queries">4. Newton’s Queries</h2>
+<p>Three ingredients are in the <em>Opticks</em> (<a
+href="https://www.gutenberg.org/ebooks/33504">1730</a>, passages).</p>
+<ul>
+<li>Query 5 has the exchange: “Do not Bodies and Light act mutually upon
+one another; that is to say, Bodies upon Light in emitting, reflecting,
+refracting and inflecting it, and Light upon Bodies for heating them,
+and putting their parts into a vibrating motion wherein heat
+consists?”</li>
+<li>Query 6 has the black body: the light “enters the Bodies, and is
+often reflected and refracted within them, until it be stifled and
+lost”.</li>
+<li>Query 8 has the threshold and the cause: “Do not all fix’d Bodies,
+when heated beyond a certain degree, emit Light and shine; and is not
+this Emission perform’d by the vibrating motions of their parts?”</li>
+</ul>
+<p>By the corollary the degree at which the light reaches a given
+strength is common to all black bodies, for <span
+class="math inline">\(h=0\)</span> as for <span
+class="math inline">\(h&gt;0\)</span>. The two cases differ in the order
+of the colours and in the growth of the light beyond this degree. The
+paper of 1701 with the law of cooling has a scale of heat. It puts the
+faintest glow in the dark at <span class="math inline">\(114\)</span>
+and red-hot iron at <span class="math inline">\(192\)</span>, where the
+heat of the human body is <span class="math inline">\(12\)</span> (<a
+href="https://doi.org/10.1007/BF00357652">Ruffner 1963</a>, p. 149,
+passage). Counted from the zero of the expansion of air, about <span
+class="math inline">\(91\)</span> of these degrees below ice, the
+temperature grows by the factor <span
+class="math inline">\(1.4\)</span>. The idea of this zero is Amontons’s,
+of 1702, and its value is later. On Newton’s numbers, for <span
+class="math inline">\(h=0\)</span> red-hot iron would be, at one colour,
+<span class="math inline">\(1.4\)</span> times as bright as the faintest
+glow. Newton asks whether fire is “a Body heated so hot as to emit Light
+copiously” (Query 9, passage).</p>
+<p>These are readings of the text with a later theorem. Newton drew no
+such conclusion.</p>
+<h2 id="status-and-sources">5. Status and sources</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>One rate for both
+directions</strong> (Lemma)</td>
+<td style="text-align: left;"><strong>Known in substance.</strong> It is
+Kirchhoff’s law of 1860, which he proved in equilibrium, in the form of
+the balance for Planck’s resonators. The form for a body in equilibrium
+and light in any state is elementary.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Darkness against equal shares of
+heat</strong></td>
+<td style="text-align: left;"><strong>Known.</strong> Lorentz wrote to
+Wien on 6 June 1908 that by the law of Jeans a bar of silver would be
+visible in the dark at room temperature. To Zeeman he wrote that the
+road of Jeans conflicts “with phenomena that are very well known and
+simple” (<a href="https://doi.org/10.1007/s00407-012-0107-8">Kox
+2013</a>, pp. 158–159, passage). Lummer and Pringsheim published a
+critique of the law of Jeans in 1908 (metadata).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Theorem 1 as the premise that
+selects <span class="math inline">\(h&gt;0\)</span></strong></td>
+<td style="text-align: left;"><strong>New here to our
+knowledge.</strong> Elementary. It replaces the finite heat of a medium
+by a property of one body at one frequency.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The law of cooling and Queries 5,
+6 and 8 as its ingredients</strong></td>
+<td style="text-align: left;"><strong>New as a reading, to our
+knowledge.</strong> Few queries were used in the search.</td>
+</tr>
+</tbody>
+</table>
+<p>Claude Fable 5.2 refereed the note by hand. It replaced the
+derivation of premise B for <span class="math inline">\(h=0\)</span>,
+found the escape with strong light and proposed the next question.
+Claude Sonnet 5.6 rederived the proofs and the numbers, compared the
+quotations with their sources and corrected four sentences. No person
+has reviewed the note.</p>
+<h2 id="consequence-for-state">6. Consequence for STATE</h2>
+<p>STATE asked for the escape of Jeans, a medium whose fast vibrations
+never reach equilibrium. It is closed, and the escape through a medium
+of particles with it. The chain of the <a
+href="recoil-shares-the-unit.html#the-chain">second note</a> can take
+<span class="math inline">\(h&gt;0\)</span> from a body that is black in
+the light and dark in the dark, instead of from the finite heat of the
+medium. The other premises stay, and the value of <span
+class="math inline">\(h\)</span> stays free.</p>
+<p><strong>Exit:</strong> reached for this question. An obligation of
+the chain is reduced to a smaller one, from a premise on a medium to a
+property of one body. The argument needs heat. Finitely many bodies at
+the temperature zero admit <span class="math inline">\(h=0\)</span>, and
+there the long-term goal is where it was.</p>
+<p><strong>Next question.</strong> Is there a premise without heat? A
+body bound by the inverse square that gives light to the medium falls
+without end for <span class="math inline">\(h=0\)</span> and gives off
+light without bound. For <span class="math inline">\(h&gt;0\)</span> its
+lowest level is finite. So the statement that one bound body gives off
+finitely much light in the dark may exclude <span
+class="math inline">\(h=0\)</span> at the temperature zero.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

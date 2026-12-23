@@ -402,6 +402,7 @@ Here the unit comes from the medium, and one value serves for all bodies.
 | Impulses on vibrations | composition of motions, laws of heat | one number $h\ge0$ |
 | Springs and slow changes | Newton's conserved actions | $h$ is common to all vibrations |
 | Heat of a medium | no smallest spacing, finite heat | $h>0$ |
+| or heat of one body | [black in the light, dark in the dark](black-in-the-light.md) | $h>0$ |
 | One quantum | conservation in the mean for each earlier value, lasting equilibrium | quantum mechanics of the quantum |
 | Contacts with a body | the same, no influence without contact, no other trace | one density operator for the laws of the body, same $h$ |
 | Contacts between bodies | the same premises | same $h$ for every body in the chain |

@@ -12,6 +12,17 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Black in the light, dark in the dark, 23 December 2026.** A vibrating part of a body that
+turns light into heat turns heat into light at the same rate. With zero action a body that is
+black in the light therefore shines at every temperature, and its light grows only as the
+temperature does. One body that is black in daylight and dark in a cellar excludes zero action.
+This needs no premise on the medium and closes the escape of Jeans, whose fast vibrations never
+reach equilibrium. Lorentz used the darkness of warm silver in 1908. The place of the argument
+in the chain is new to our knowledge, and its ingredients are in Newton's law of cooling and in
+Queries 5, 6 and 8. Attacked by Claude Fable 5.2 and rederived by Claude Sonnet 5.6, unreviewed
+by persons.
+[Note](notes/black-in-the-light.md)
+
 **The unit of action on the lattice, 23 December 2026.** A link of $SU(3)$ lattice
 gauge theory receives the unit $h$ of a medium by the same recoil as a body in space, and
 it has one density operator on $L^2(SU(3))$. Newton's polygon on the links converges to the

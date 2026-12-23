@@ -26,7 +26,8 @@ $$
 Slow changes of the force make $v$ proportional to the frequency,
 $v=h\omega$, and weak springs make $h$ common to all bodies (Proposition 3).
 The dynamics leaves one number $h\ge0$ open. A medium without a smallest
-spacing and with a finite heat requires $h>0$ (Corollary 4). The unit reaches
+spacing and with a finite heat requires $h>0$ (Corollary 4), and so does [one body that is
+black in the light and dark in the dark](black-in-the-light.md). The unit reaches
 the inverse square in two ways: by slow changes of the law of force, and for
 bodies that are themselves quanta of a medium (section 6). For $h>0$ a
 quantum shared by several bodies obeys quantum mechanics, with Newton's
@@ -466,6 +467,9 @@ satisfies them with every $h>0$. These premises therefore leave $h$ free.
   reach equilibrium. A thermometer can then grow warm through the slow ones. The heat
   that the medium takes up depends on the time allowed, and there is no law of heat for a
   given temperature. Premise 5 fails for the fast vibrations.
+
+One body that is black in the light and dark in the dark [closes both
+escapes](black-in-the-light.md). It requires $h>0$ without a premise on the medium.
 
 For theories that start from amplitudes, convergence on a set of times of
 positive measure excludes zero action. Single times are exceptions, such as the
