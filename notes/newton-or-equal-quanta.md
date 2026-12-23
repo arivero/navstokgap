@@ -215,6 +215,15 @@ requires $h>0$ and determines $h$.
 per volume has no limit. For $h>0$ sum (1) with $v=h\omega$ over the
 vibrations. $\square$
 
+**A thermometer in the vacuum.** The premise of a finite heat has a form that does not
+mention the spectrum. Newton's Query 18 begins with two thermometers that are carried into a
+warm place. The one "*in vacuo* will grow warm as much, and almost as soon as the
+Thermometer which is not *in vacuo*" (passage). So the medium alone brings a body to the
+temperature of the place. For $h=0$ a medium without a smallest spacing takes up every finite
+amount of heat at the temperature zero. In equilibrium with it a thermometer in a closed
+vessel would stay cold. **That a body can be warm at rest with the medium is the premise, and
+it gives $h>0$.**
+
 Ehrenfest and Poincaré proved the necessity of a positive weight of rest with
 fewer premises (section 8). A ceiling on the heat is a floor on the unit. The refinement that excludes
 zero is that of the medium in space. Theorem 1 and Proposition 3 suffice for
@@ -454,7 +463,9 @@ satisfies them with every $h>0$. These premises therefore leave $h$ free.
   "exceedingly smaller than those of Air, or even than those of Light"
   (*Opticks*, Query 21, passage).
 * *No equilibrium.* Jeans proposed that the fast vibrations of a medium never
-  reach equilibrium.
+  reach equilibrium. A thermometer can then grow warm through the slow ones. The heat
+  that the medium takes up depends on the time allowed, and there is no law of heat for a
+  given temperature. Premise 5 fails for the fast vibrations.
 
 For theories that start from amplitudes, convergence on a set of times of
 positive measure excludes zero action. Single times are exceptions, such as the

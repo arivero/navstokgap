@@ -40,8 +40,9 @@ and heat that comes to rest. Quantum mechanics satisfies them for every positive
 finitely many bodies alone still admit zero. [The links of the Yang–Mills
 lattice](../notes/unit-of-action-on-the-lattice.md) receive the unit by the same premises.
 The interacting field without a cutoff has no finite heat for $h=0$, and the value of $h$ is
-a choice of units there. Next: a reason for the finite heat of a medium that does not
-refer to the spectrum.
+a choice of units there. Newton's Query 18 contains the premise on heat in a form without
+the spectrum: a thermometer in the vacuum grows as warm as another one. Next: the escape of
+Jeans, a medium whose fast vibrations never reach equilibrium.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for
