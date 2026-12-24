@@ -58,7 +58,10 @@ Schrödinger's equation for both? [A finite division of
 time](../notes/how-much-action-in-one-step.md) also tells a positive unit from zero. The polygon
 keeps the areas at every step. For $h>0$ each step is also the motion of an energy, unique in the
 right range if the step carries less than one quantum. For $h=0$ the pushed pendulum is the motion
-of none. Next: is there a reason for an energy at a finite step that does not suppose the unit?
+of none. [A reason that supposes no unit](../notes/a-step-that-can-be-divided.md) is that a step can be
+divided into equal parts that change little. For points this fails when the paths through a point of
+rest cross at an angle, and for amplitudes it always holds. Next: why should a force act by pushes?
+The least parts of light, each scattered in one act, are the candidate.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

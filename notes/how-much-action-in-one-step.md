@@ -123,7 +123,8 @@ position, of a degree between $2$ and $970$, or a trigonometric polynomial, they
 at an angle for every short enough step, under the conditions of a [thesis of
 2026](https://doi.org/10.5821/dissertation-2117-471662) (abstract read). The pendulum with
 pushes at equal intervals is named there. So its step is the motion of no energy,
-however short it is. A push proportional to the distance is an exception, because the step is then linear.
+however short it is. A push $-kx$ proportional to the distance is an
+exception for $k\tau^2\lt4$, because the step is then the motion of a quadratic energy.
 
 This says nothing against other conserved quantities. For short steps most paths of the pendulum
 stay on closed curves, and the energy stays bounded for ever. For $h=0$ the step also moves
@@ -168,5 +169,6 @@ inequality of the quoted work. Claude Opus 5.6 redid the proof by hand. No perso
 the note.
 
 **Open.** The principle that every finite division of time is itself a motion with an energy holds
-for each $h\gt0$ and fails for $h=0$. Is there a reason for it that does not suppose the unit? That a
-closed body cannot push itself gives none, because the pushes come from outside.
+for each $h\gt0$ and fails for $h=0$. A reason that does not suppose the unit is that a step can be
+divided: [the next note](a-step-that-can-be-divided.md). That a closed body cannot push itself gives
+none, because the pushes come from outside.

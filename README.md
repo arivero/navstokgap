@@ -30,6 +30,16 @@ one $h$ for all colours from the one unit of a body, were found in no paper by a
 by Claude Fable 5.2, unreviewed by persons.
 [Note](notes/the-least-parts-of-light.md)
 
+**Dividing a pushed step, 24 December 2026.** If a motion of points is made of free motion and pushes,
+and the paths that enter and leave a point of rest cross at an angle, no small motion repeated $N$
+times gives the step. The pendulum with regular pushes is an example. Amplitudes have such a motion
+for every step and every $N$. So the demand that time can be divided gives a reason for amplitudes
+that supposes no unit of action, for this class of motions. One step also shows where the unit enters
+the mass gap of a finite box, and why one step cannot give the gap of the infinite system. The theorem
+is known in another form (Walters 1970). No earlier source was found for the version used here. Proof
+by Claude Fable 5.2, redone by Claude Opus 5.6 and Claude Sonnet 5.6. Unreviewed by persons.
+[Note](notes/a-step-that-can-be-divided.md)
+
 **With a unit of action, a finite step has an energy, 24 December 2026.** Newton's polygon sweeps
 equal areas at every size of its steps. With a unit $h$ each step of free motion and push is also
 the motion of an energy. If the energies are bounded and the step carries less than one quantum of
