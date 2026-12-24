@@ -12,6 +12,15 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**The chain without heat, 24 December 2026.** The chain from Newton's premises to quantum mechanics
+needs no premise on heat or temperature. A closed body of finite energy cannot push itself again and
+again, so momentum conserved in the mean is conserved in each single case. Quanta of different
+sizes would give one body different units of action, so they have one size. Two bodies that differ
+in mass alone make the unit positive. The first step is Einstein's objection of 1924 in substance.
+One size of quanta from the recoil is a candidate for a new result, found in no paper by a short
+search. Refereed by Claude Fable 5.2, unreviewed by persons.
+[Note](notes/the-chain-without-heat.md)
+
 **The heavier body gives more light, 24 December 2026.** With zero action the parts of a body come
 to rest where the forces balance, whatever their masses are. Two bodies that differ in the mass of
 a part alone then give the same light when their parts come together. More light from the heavier

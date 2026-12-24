@@ -185,4 +185,5 @@ equal quanta in Theorem 2 of the [first note](newton-or-equal-quanta.md) and car
 Propositions 5 to 8. The other is the lasting equilibrium of Lemma 1 in the [second
 note](recoil-shares-the-unit.md). For the second place: let every body in the dark return to its
 lowest state after a contact, and let momentum be conserved in the mean for each value read before.
-Does this force conservation in each single case?
+Does this force conservation in each single case? The [next note](the-chain-without-heat.md)
+removes heat from both places.

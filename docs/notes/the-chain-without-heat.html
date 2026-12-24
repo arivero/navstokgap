@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The chain without heat</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>The chain without heat</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/the-chain-without-heat.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> The chain from
+Newton’s premises to quantum mechanics used heat at two places. <a
+href="newton-or-equal-quanta.html">Newton or equal quanta</a> takes the
+equal size of the quanta from Boltzmann’s factor. <a
+href="recoil-shares-the-unit.html">Every body that scatters quanta</a>
+takes conservation in each single case from a lasting equilibrium. STATE
+asked whether bodies in the dark can replace the second. A closed body
+of finite energy does so, and the recoil replaces the first.</p>
+<p><strong>Result.</strong></p>
+<ul>
+<li><strong>Single cases.</strong> A closed body with a finite energy
+cannot push itself again and again. So a contact that can be repeated
+without end, and that conserves momentum in the mean for each value read
+before, conserves it in each single case (Theorem 1).</li>
+<li><strong>Equal quanta.</strong> Without heat the first note leaves a
+law of sizes for the quanta of a vibration, and possibly a certain part
+of the energy beside them. A body that scatters the waves gets its own
+unit from the quanta of each size, and it can have one unit only. So the
+quanta have one size and there is no certain part, or there are no
+quanta (Theorem 2).</li>
+</ul>
+<p>The light of <a href="the-heavier-body-gives-more-light.html">two
+bodies that differ in mass alone</a> excludes the case without quanta.
+<strong>The whole chain then holds without a premise on heat or
+temperature.</strong> The value of <span
+class="math inline">\(h\)</span> stays free.</p>
+<h2 id="a-closed-body-does-not-push-itself">1. A closed body does not
+push itself</h2>
+<p>Newton concludes from his first law that two bodies attract each
+other equally. If one were attracted more, the two bodies with an
+obstacle between them would “go forward <em>in infinitum</em> with a
+motion perpetually accelerated; which is absurd and contrary to the
+first Law” (<a
+href="https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/Axioms,_or_Laws_of_Motion"><em>Principia</em>,
+scholium to the laws</a>, Motte’s translation, passage). The argument
+also works for means.</p>
+<p>Let a closed body of the mass <span class="math inline">\(M\)</span>
+contain a medium, the scattering body and the agent of the contacts. Let
+<span class="math inline">\(P_0,P_1,P_2,\ldots\)</span> be its whole
+momentum, read after successive contacts.</p>
+<ul>
+<li><strong>Means.</strong> For each value of <span
+class="math inline">\(P_n\)</span> read before, the mean of <span
+class="math inline">\(P_{n+1}\)</span> is <span
+class="math inline">\(P_n\)</span>.</li>
+<li><strong>Finite energy.</strong> The mean energy of the closed body
+does not grow. With the momentum <span class="math inline">\(P\)</span>
+its energy is at least <span class="math inline">\(E_0+\lvert
+P\rvert^2/2M\)</span>.</li>
+</ul>
+<p>The second premise is Newton’s mechanics of a body that moves as a
+whole, with a lowest energy <span class="math inline">\(E_0\)</span> of
+its interior.</p>
+<p><strong>Theorem 1.</strong> Let <span class="math inline">\(\langle
+E\rangle\)</span> be the mean energy at the beginning. Then the sum over
+all contacts obeys</p>
+<p><span class="math display">\[
+\sum_{n\ge0}\big\langle\lvert
+P_{n+1}-P_n\rvert^2\big\rangle\le2M\big(\langle E\rangle-E_0\big)
+.                                 \tag{1}
+\]</span></p>
+<p><em>Proof.</em> By the premise on means <span
+class="math inline">\(\langle P_n\cdot(P_{n+1}-P_n)\rangle=0\)</span>.
+So the mean square of <span class="math inline">\(P_{n+1}\)</span>
+exceeds that of <span class="math inline">\(P_n\)</span> by <span
+class="math inline">\(\langle\lvert P_{n+1}-P_n\rvert^2\rangle\)</span>.
+The first <span class="math inline">\(N\)</span> terms of the sum are
+therefore at most <span class="math inline">\(\langle\lvert
+P_N\rvert^2\rangle\)</span>. The premise on the energy bounds this by
+the right side. <span class="math inline">\(\square\)</span></p>
+<p><strong>Corollary (single cases).</strong> Let one kind of contact
+change the whole momentum by the mean square <span
+class="math inline">\(v\)</span> whenever it occurs. Then it occurs at
+most <span class="math inline">\(2M(\langle E\rangle-E_0)/v\)</span>
+times on the average. A contact that can be repeated without end in a
+closed body of finite energy has <span
+class="math inline">\(v=0\)</span>. It conserves the momentum in each
+single case. The law of the change is taken to be the same at every
+repetition, as premise 2 of the second note asks.</p>
+<p>During the contact only the quantum and the body change their
+momenta, so their sum is conserved in each single case. Mirrors and
+springs are further contacts in the same sum. One quantum between ideal
+mirrors that strikes the body again and again is such a contact. An
+elastic contact keeps the quantum, and the contacts from <span
+class="math inline">\(k\)</span> to <span
+class="math inline">\(k&#39;\)</span> and from <span
+class="math inline">\(k&#39;\)</span> to <span
+class="math inline">\(k\)</span> follow each other at a finite energy.
+After <span class="math inline">\(N\)</span> repetitions (1) already
+gives <span class="math inline">\(v\le2M(\langle
+E\rangle-E_0)/N\)</span>. No temperature enters, and one quantum in the
+dark suffices. A lasting equilibrium is the special case in which every
+term of (1) vanishes at once (<a
+href="recoil-shares-the-unit.html#one-quantum-meets-a-body">Lemma 1</a>
+of the second note). The corollary covers every contact of one wave
+there. For Theorem 2 of that note it gives the shift of the momentum,
+and the shift of the other linear quantities remains its premise 5.</p>
+<p><strong>The energy.</strong> Let the mean of the energy after each
+contact, for all values read before, be the value read last. An energy
+with a lower bound then converges with probability one, by Doob’s
+theorem on martingales. A step with a fixed law that recurs without end
+has to vanish then. So such a contact conserves the energy in each
+single case. The same holds for a spring that is run again and again.
+This derives the conservation in single cases that premise 6 of the
+first note demands of springs.</p>
+<h2 id="one-size-of-quanta">2. One size of quanta</h2>
+<p><strong>What the first note gives without heat.</strong> Its premises
+1 to 4 concern impulses on vibrations at rest. By its <a
+href="newton-or-equal-quanta.html#equal-quanta">Lemma</a> the energy
+after an impulse is a certain part and a sum of independent jumps.
+Springs carry this law from one vibration to another of the same
+frequency, and slow changes conserve <span
+class="math inline">\(E/\omega\)</span> (premises 6 and 7). So there is
+one law for all vibrations in terms of the action <span
+class="math inline">\(J=E/\omega\)</span>. An impulse with the Newtonian
+action <span class="math inline">\(j\)</span> gives</p>
+<p><span class="math display">\[
+\langle e^{-\mu J}\rangle=e^{-j\Psi(\mu)},\qquad
+\Psi(\mu)=b\mu+\int_{(0,\infty)}\left(1-e^{-\mu\eta}\right)N(d\eta),\qquad
+b+\int\eta\thinspace N(d\eta)=1
+.                                                          \tag{2}
+\]</span></p>
+<p>The action contains the certain part <span
+class="math inline">\(bj\)</span>, and jumps of the sizes <span
+class="math inline">\(\eta\)</span> at the rates <span
+class="math inline">\(j\thinspace N(d\eta)\)</span>. Newton’s mechanics
+is <span class="math inline">\(b=1\)</span> and <span
+class="math inline">\(N=0\)</span>. Quantum mechanics is <span
+class="math inline">\(b=0\)</span> with the one size <span
+class="math inline">\(h\)</span>. Boltzmann’s factor excluded all other
+cases.</p>
+<p><strong>One quantum of a given size.</strong> Let weak impulses cause
+amplitudes <span class="math inline">\(z_i\)</span> in several
+vibrations, with the actions <span class="math inline">\(\lvert
+z_i\rvert^2\)</span>. Take the cases in which a reading finds an action
+near <span class="math inline">\(\eta\)</span> in one of them. Here
+<span class="math inline">\(\eta\)</span> is a size that occurs in <span
+class="math inline">\(N\)</span>, and two smaller jumps imitate it with
+a probability of the order <span class="math inline">\(\lvert
+z\rvert^4\)</span> only. For <span class="math inline">\(z\to0\)</span>
+the action is one jump, and it is found in the vibration <span
+class="math inline">\(i\)</span> with the probability <span
+class="math inline">\(\lvert z_i\rvert^2/\sum_j\lvert
+z_j\rvert^2\)</span>. So <a
+href="newton-or-equal-quanta.html#one-shared-quantum">Propositions 5 to
+8</a> of the first note hold for the quanta of each size. A running wave
+with the action <span class="math inline">\(J\)</span> has the momentum
+<span class="math inline">\(Jk\)</span> in Newton’s mechanics of the
+medium. A quantum of the size <span class="math inline">\(\eta\)</span>
+in the wave <span class="math inline">\(k\)</span> therefore has the
+momentum <span class="math inline">\(\eta k\)</span>.</p>
+<p><strong>Theorem 2 (Newton or equal quanta, without heat).</strong>
+Let a body scatter the waves of the medium. Let premises 1 to 6 of the
+second note hold for the quanta of every size, with <span
+class="math inline">\(\eta\)</span> in place of <span
+class="math inline">\(h\)</span>. Let the certain part be read as finely
+as in Newton’s mechanics of the medium, with the momentum conserved in
+each single case. Then <span class="math inline">\(b=1\)</span> and
+there are no quanta, or <span class="math inline">\(b=0\)</span> and all
+quanta have one size.</p>
+<p><em>Proof.</em> <em>Two sizes.</em> All sizes follow the same
+amplitudes, so a wave that is scattered is scattered for quanta of every
+size. Suppose that quanta occur near <span
+class="math inline">\(\eta_1\)</span> and near <span
+class="math inline">\(\eta_2\gt\eta_1\)</span>. They act on the body
+like the quanta of two media with these units. The <a
+href="recoil-shares-the-unit.html#one-operator-for-all-times">corollary
+on media</a> of the second note excludes this. Its proof is continuous
+in the units and leaves room for small intervals around <span
+class="math inline">\(\eta_1\)</span> and <span
+class="math inline">\(\eta_2\)</span>. If <span
+class="math inline">\(N\)</span> is infinite near zero, the argument
+applies to the small sizes as well and excludes them. So <span
+class="math inline">\(N\)</span> is concentrated at one size <span
+class="math inline">\(h\)</span>, or <span
+class="math inline">\(N=0\)</span>.</p>
+<p><em>A certain part beside quanta.</em> Suppose that <span
+class="math inline">\(b\gt0\)</span> and that there are quanta of the
+size <span class="math inline">\(h\)</span>. By Theorem 1 of the second
+note the laws of the place and the momentum of the body come from a
+density operator with the unit <span class="math inline">\(h\)</span>.
+This holds after every contact and for every result of a reading on the
+medium. Let waves arrive with the amplitudes <span
+class="math inline">\(\zeta a_k\)</span> on finitely many waves <span
+class="math inline">\(k\)</span>, and let a contact pass them into one
+wave <span class="math inline">\(k_0\)</span>. If the body is at <span
+class="math inline">\(x\)</span>, the amplitude found there is</p>
+<p><span class="math display">\[
+\zeta A(x),\qquad A(x)=\sum_kS_k\thinspace a_k\thinspace
+e^{i(k-k_0)\cdot x} .
+\]</span></p>
+<p>For <span class="math inline">\(\zeta\to0\)</span> the probability of
+a quantum tends to zero. The reading finds the certain action <span
+class="math inline">\(b\lvert\zeta A(x)\rvert^2\)</span>, which tells
+<span class="math inline">\(\lvert A(x)\rvert^2\)</span>. The momentum
+of the medium changes by an amount of the order <span
+class="math inline">\(\zeta^2\)</span>, and in each single case the
+momentum of the body changes by the opposite amount. So a few contacts
+of this kind locate the body along one line within a set of the total
+length <span class="math inline">\(\delta\)</span>, as small as we like,
+with a probability as near to one as we like. In the limit they leave
+the law <span class="math inline">\(\pi\)</span> of its momentum along
+this line unchanged.</p>
+<p>A density operator whose place lies in a set of the length <span
+class="math inline">\(\delta\)</span> gives an interval <span
+class="math inline">\(K\)</span> of the momentum at most the probability
+<span class="math inline">\(\delta\lvert K\rvert/2\pi h\)</span>. This
+is the trace of the product of the two projections. The mean over the
+results gives <span class="math inline">\(\pi(K)\le\delta\lvert
+K\rvert/2\pi h\)</span> for every <span
+class="math inline">\(\delta\)</span>. So <span
+class="math inline">\(\pi(K)=0\)</span> for every interval, and this is
+absurd. <span class="math inline">\(\square\)</span></p>
+<p>In the second case (2) gives the number of quanta a Poisson law with
+the mean <span class="math inline">\(j/h\)</span>. This is Theorem 2 of
+the first note. Its Theorem 1, Planck’s law, is then a consequence of
+Boltzmann’s principle, and no longer a premise of the chain.</p>
+<h2 id="the-chain">3. The chain</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">Premise</th>
+<th style="text-align: left;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Impulses on vibrations</td>
+<td style="text-align: left;">composition of motions (first note, 1 to
+4)</td>
+<td style="text-align: left;">a certain part and independent jumps</td>
+</tr>
+<tr>
+<td style="text-align: left;">Springs and slow changes</td>
+<td style="text-align: left;">Newton’s conserved actions (first note, 6
+and 7)</td>
+<td style="text-align: left;">one law of the jumps for all
+vibrations</td>
+</tr>
+<tr>
+<td style="text-align: left;">Closed bodies</td>
+<td style="text-align: left;">conservation in the mean for each earlier
+value, finite energy, the same contact recurs without end</td>
+<td style="text-align: left;">conservation in each single case</td>
+</tr>
+<tr>
+<td style="text-align: left;">Contacts with a body</td>
+<td style="text-align: left;">no influence without contact, no other
+trace, for quanta of every size (second note, 1 to 6); exact reading of
+a certain part</td>
+<td style="text-align: left;">one size <span
+class="math inline">\(h\ge0\)</span> of the quanta, one density operator
+for the body</td>
+</tr>
+<tr>
+<td style="text-align: left;">Light of two bodies</td>
+<td style="text-align: left;"><a
+href="the-heavier-body-gives-more-light.html">they differ in mass alone,
+and the heavier gives more light</a></td>
+<td style="text-align: left;"><span
+class="math inline">\(h\gt0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Contacts between bodies</td>
+<td style="text-align: left;">the same premises</td>
+<td style="text-align: left;">same <span
+class="math inline">\(h\)</span> for every body in the chain</td>
+</tr>
+<tr>
+<td style="text-align: left;">Newton’s polygon</td>
+<td style="text-align: left;">states are the density operators,
+reversible motion</td>
+<td style="text-align: left;">Schrödinger’s equation, same <span
+class="math inline">\(h\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The premises no longer contain Einstein’s relation, Boltzmann’s
+factor, the finite heat of a medium, a black body or an equilibrium.
+Quantum mechanics satisfies the remaining ones for every <span
+class="math inline">\(h\gt0\)</span>. Newton’s mechanics satisfies all
+but the light of two bodies.</p>
+<h2 id="escapes">4. Escapes</h2>
+<ul>
+<li><strong>No lowest energy.</strong> A body whose interior gives
+energy without end can push itself without end. For <span
+class="math inline">\(h=0\)</span> the bare inverse square is such an
+interior.</li>
+<li><strong>A mean over all cases only.</strong> Let the momentum after
+each contact be <span class="math inline">\(P_0\)</span> and a fresh
+random part. The mean over all cases is conserved, and the mean for each
+value read before is not. The sum (1) can then diverge while the energy
+stays finite. A body that is noisy at rest is of this kind.</li>
+<li><strong>The theory of 1924.</strong> Bohr, Kramers and Slater let
+single processes conserve energy and momentum in the mean only. In the
+dark the processes of their theory end after finitely many steps, so
+Theorem 1 does not reach it there. It violates conservation for springs
+in each single case. With lasting radiation it violates the bound on the
+energy, and this was Einstein’s objection.</li>
+<li><strong>Quanta that are used up.</strong> If a contact can end the
+quantum, it need not recur.</li>
+<li><strong>A certain part with a limit of reading.</strong> If no
+reading of the medium is finer than a quantum, a certain part beside
+quanta is not excluded.</li>
+<li><strong>Sizes that share no body.</strong> Theorem 2 compares two
+sizes on one body. If the quanta of one size pass through every body,
+nothing compares them. In (2) all sizes of one vibration have the same
+amplitudes, so this requires a change of premise 1 of the second
+note.</li>
+<li><strong>A common cause.</strong> The jumps are independent because
+motions along perpendicular lines are independent (first note, premise
+3). Chance that acts on both lines together escapes the chain at its
+first step.</li>
+</ul>
+<h2 id="status-and-sources">5. Status and sources</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Theorem 1</strong></td>
+<td style="text-align: left;"><strong>Known in substance.</strong>
+Einstein wrote to Ehrenfest on 31 May 1924: “A box with reflecting walls
+containing radiation, in empty space that is free of radiation, would
+have to carry out an ever increasing Brownian motion” (<a
+href="https://doi.org/10.2307/27757302">Klein 1970</a>, p. 33, passage,
+his translation). <a
+href="https://doi.org/10.1007/BF01504820">Schrödinger</a> calculated the
+growth (passage, in Italian translation). The inequality is the
+orthogonality of the steps of a martingale. The step from the mean to
+the single case was not found as a theorem.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>A certain part beside quanta
+contradicts the recoil</strong></td>
+<td style="text-align: left;"><strong>Known as an argument</strong>,
+from <a href="https://doi.org/10.1063/1.1724265">DeWitt 1962</a>
+(abstract) and <a href="https://doi.org/10.1007/BF00715241">Eppley and
+Hannah</a> (metadata) for a classical field that touches a quantum body.
+The proof here is short and has weaker premises.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Theorem 2</strong></td>
+<td style="text-align: left;"><strong>Candidate for a new
+result.</strong> A short search found no argument from the recoil for
+one size of the quanta of a vibration. That two systems need the same
+constant is known (<a
+href="https://doi.org/10.1103/PhysRevLett.66.256">Fischbach, Greene and
+Hughes</a>, abstract; <a
+href="https://arxiv.org/abs/quant-ph/0301044">Sahoo</a>, passage; <a
+href="https://doi.org/10.1007/BF00675201">Battaglia</a>, metadata). <a
+href="https://arxiv.org/abs/quant-ph/9503023">Diósi</a> (passage) finds
+that a coupling of two units makes the motion irreversible.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The chain without
+heat</strong></td>
+<td style="text-align: left;">A composition of these notes.</td>
+</tr>
+</tbody>
+</table>
+<p>Claude Fable 5.2 refereed the note by hand. It confirmed both
+theorems, added the conditions on the repeated contact and on the
+certain part, and corrected the escapes. It noticed that the paragraph
+on the energy also covers springs. Claude Opus 5.6 searched the
+literature with a few queries. No person has reviewed the note.</p>
+<h2 id="consequence-for-state">6. Consequence for STATE</h2>
+<p>STATE asked whether bodies that return to their lowest state in the
+dark can replace the lasting equilibrium. A closed body with a finite
+energy replaces it. The recoil replaces Boltzmann’s factor, if the
+premises on contacts hold for quanta of every size. So heat is no
+premise of the chain.</p>
+<p><strong>Exit:</strong> reached for this question. The value of <span
+class="math inline">\(h\)</span> stays free.</p>
+<p><strong>Next question.</strong> The first step rests on Maxwell’s
+assumption of 1860, that motions along perpendicular lines are
+independent. It carries the jumps of (2). Can the contact with a body
+replace it as well?</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

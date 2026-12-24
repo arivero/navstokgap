@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-23. New research is mathematical physics. The
+Updated 2026-12-24. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -36,7 +36,7 @@ the same $h$. The polygon of Proposition I converges on these states to
 Schrödinger's equation, for the inverse square as well. The unit passes on from body
 to body. The premises are Newton's laws for single quanta and for the laws of
 readings, a rigid body without memory, a quantum in one wave without further properties,
-and heat that comes to rest. Quantum mechanics satisfies them for every positive $h$, and
+and closed bodies of finite energy. Quantum mechanics satisfies them for every positive $h$, and
 finitely many bodies alone still admit zero. [The links of the Yang–Mills
 lattice](../notes/unit-of-action-on-the-lattice.md) receive the unit by the same premises.
 The interacting field without a cutoff has no finite heat for $h=0$, and the value of $h$ is
@@ -45,9 +45,11 @@ the light and dark in the dark](../notes/black-in-the-light.md) excludes $h=0$ a
 which closes the escapes of Jeans and of a medium of particles. A premise without heat exists as
 well. [Two bodies that differ in mass alone](../notes/the-heavier-body-gives-more-light.md) give
 equal light for $h=0$ when their parts come together. More light from the heavier one excludes
-$h=0$ at the temperature zero. Next: heat still enters at two places, Boltzmann's factor in the
-first note and the lasting equilibrium of Lemma 1 in the second. Can bodies that return to their
-lowest state in the dark replace the second?
+$h=0$ at the temperature zero. [The chain needs no heat](../notes/the-chain-without-heat.md) at
+its other steps either. A closed body of finite energy conserves momentum in each single case, and
+the recoil gives all quanta one size in place of Boltzmann's factor. Next: the first step rests on
+Maxwell's assumption that motions along perpendicular lines are independent. Can the contact with a
+body replace it?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

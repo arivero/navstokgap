@@ -89,7 +89,8 @@ depends on the angle of the wheel alone, so the wheel exchanges no momentum. The
 same for the energy of medium, body and agent together. The lemma reaches the states that earlier
 readings select from the equilibrium with positive probability. For states prepared by springs
 or impulses we ask that the contact acts by the same law. Einstein and Schrödinger used the
-contrapositive in 1924 (section 6).
+contrapositive in 1924 (section 6). A [later note](the-chain-without-heat.md) replaces the
+equilibrium by a closed body of finite energy, without heat.
 
 **Lemma 2 (mixtures).** By premises 3 and 4 the laws of all readings on the quantum and
 the body are affine functions of the density matrix of the arriving quantum.
@@ -404,7 +405,7 @@ Here the unit comes from the medium, and one value serves for all bodies.
 | Heat of a medium | no smallest spacing, finite heat | $h>0$ |
 | or heat of one body | [black in the light, dark in the dark](black-in-the-light.md) | $h>0$ |
 | or light of two bodies | [they differ in mass alone, and the heavier gives more light](the-heavier-body-gives-more-light.md) | $h>0$ |
-| One quantum | conservation in the mean for each earlier value, lasting equilibrium | quantum mechanics of the quantum |
+| One quantum | conservation in the mean for each earlier value, lasting equilibrium or [a closed body of finite energy](the-chain-without-heat.md) | quantum mechanics of the quantum |
 | Contacts with a body | the same, no influence without contact, no other trace | one density operator for the laws of the body, same $h$ |
 | Contacts between bodies | the same premises | same $h$ for every body in the chain |
 | Newton's polygon | states are the density operators, reversible motion | Schrödinger's equation, same $h$ |

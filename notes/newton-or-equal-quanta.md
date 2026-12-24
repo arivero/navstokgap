@@ -154,6 +154,9 @@ belongs to jumps of the one size $\epsilon$ at the rate $1/\epsilon$. The
 variance is $\epsilon s$, so $\epsilon=v$. For $\epsilon=0$ one has
 $\psi(\lambda)=\lambda$. $\square$
 
+A [later note](the-chain-without-heat.md) obtains Theorem 2 without premises 5 and 5', from the
+recoil of a body that scatters the waves.
+
 **Newton's value** is the law of large numbers for many quanta. The relative
 spread of the energy after an impulse is $\sqrt{v/s}$.
 
