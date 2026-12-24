@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dividing a pushed step: a theorem on points, and a reason for amplitudes</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Dividing a pushed step: a theorem on points, and a reason for
+amplitudes</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md">Markdown source</a></p><p><strong>Claude Fable 5.2 and Claude Opus 5.6, 24 December
+2026.</strong> Newton’s polygon joins free motion and pushes at equal
+intervals (<em>Principia</em>, Book I, Proposition I). <a
+href="how-much-action-in-one-step.html">An earlier note</a> shows that
+with a unit of action such a step is the motion of an energy, and that
+without a unit it is the motion of none. The unit was supposed there.
+This note asks for a reason that does not suppose it.</p>
+<p><strong>Premise D.</strong> What happens in the time <span
+class="math inline">\(\tau\)</span> happens in <span
+class="math inline">\(N\)</span> equal parts, and each part changes
+little when <span class="math inline">\(N\)</span> is large.</p>
+<p><strong>Result.</strong></p>
+<ul>
+<li><strong>Points violate the premise.</strong> A step made of a free
+motion and a push is not the <span class="math inline">\(N\)</span>-th
+power of any small motion of points if the paths that enter and leave a
+point of rest cross at an angle (Theorem 1). The pendulum with pushes is
+an example. <a href="newton-polygon-cannot-be-halved.html">Newton’s own
+polygon</a> violates the premise for a simpler reason, at every interval
+and for every power of the distance except the first.</li>
+<li><strong>Amplitudes always obey it.</strong> Every step has a root of
+every order, and the root of high order is close to rest (Proposition
+2).</li>
+<li><strong>No unit is supposed.</strong> The step then has a frequency.
+The unit of the <a href="newton-or-equal-quanta.html">first note</a>
+turns the frequency into an energy.</li>
+<li><strong>One step and the gap.</strong> In a finite box one Euclidean
+step has a unique vacuum and a gap for every <span
+class="math inline">\(h\gt0\)</span>. No property of a single step gives
+the gap of the infinite system (section 4).</li>
+<li><strong>A gap needs time that can be divided.</strong> An infinite
+system whose real time runs in equal steps has no gap at any <span
+class="math inline">\(h\)</span>, unless every motion repeats after
+<span class="math inline">\(N\)</span> steps (Theorem 4). So pushes at
+regular times can describe a part of a world with a gap, and never the
+whole.</li>
+</ul>
+<p>So for pushes with such a crossing, a motion that can be divided
+without end is no motion of points. The premise says nothing against
+continuous forces.</p>
+<h2 id="points">1. Points</h2>
+<p><strong>Theorem 1.</strong> Let <span
+class="math inline">\(S\)</span> be a diffeomorphism of a surface
+(invertible, smooth to first order in both directions) with a saddle
+point of rest <span class="math inline">\(p\)</span> (a hyperbolic fixed
+point). Let the curve that leaves <span class="math inline">\(p\)</span>
+and the curve that enters <span class="math inline">\(p\)</span> cross
+at an angle at a point <span class="math inline">\(q\ne p\)</span>. Then
+there are a ball <span class="math inline">\(D\)</span> around <span
+class="math inline">\(p\)</span> and a number <span
+class="math inline">\(\varepsilon\gt0\)</span> with this property: no
+map <span class="math inline">\(R\)</span> that moves every point of
+<span class="math inline">\(D\)</span> by less than <span
+class="math inline">\(\varepsilon\)</span> has a power <span
+class="math inline">\(R^N=S\)</span>, for any <span
+class="math inline">\(N\ge1\)</span>.</p>
+<p><em>Proof.</em> <span class="math inline">\(R^N=S\)</span> gives
+<span class="math inline">\(RS=R^{N+1}=SR\)</span>. So <span
+class="math inline">\(R\)</span> commutes with <span
+class="math inline">\(S\)</span> and with its inverse.</p>
+<p>Take the points whose whole backward orbit under <span
+class="math inline">\(S\)</span> stays within <span
+class="math inline">\(\delta\)</span> of <span
+class="math inline">\(p\)</span>. For small <span
+class="math inline">\(\delta\)</span>, say <span
+class="math inline">\(\delta\le\delta_0\)</span>, they lie on one smooth
+arc <span class="math inline">\(\Gamma_-\)</span> through <span
+class="math inline">\(p\)</span>. The same holds for forward orbits and
+an arc <span class="math inline">\(\Gamma_+\)</span>. This is the
+theorem of the stable manifold. Let <span
+class="math inline">\(D\)</span> be the closed ball of radius <span
+class="math inline">\(\delta_0/2\)</span> around <span
+class="math inline">\(p\)</span>, and let <span
+class="math inline">\(\varepsilon\le\delta_0/2\)</span>.</p>
+<p>The point <span class="math inline">\(q\)</span> leaves <span
+class="math inline">\(p\)</span>, so for some <span
+class="math inline">\(n\)</span> the point <span
+class="math inline">\(y=S^{-n}q\)</span> and its backward orbit lie in
+<span class="math inline">\(D\)</span>. The backward orbit of <span
+class="math inline">\(Ry\)</span> consists of the points <span
+class="math inline">\(S^{-k}Ry=R\thinspace S^{-k}y\)</span>. They lie
+within <span
+class="math inline">\(\varepsilon+\delta_0/2\le\delta_0\)</span> of
+<span class="math inline">\(p\)</span>. So <span
+class="math inline">\(Ry\)</span> lies on <span
+class="math inline">\(\Gamma_-\)</span>. In the same way <span
+class="math inline">\(Ry&#39;\)</span> lies on <span
+class="math inline">\(\Gamma_+\)</span>, where <span
+class="math inline">\(y&#39;=S^mq\)</span> for some <span
+class="math inline">\(m\)</span>.</p>
+<p>Therefore <span class="math inline">\(Rq=S^nRy\)</span> lies on the
+arc <span class="math inline">\(S^n\Gamma_-\)</span>, and <span
+class="math inline">\(Rq=S^{-m}Ry&#39;\)</span> lies on the arc <span
+class="math inline">\(S^{-m}\Gamma_+\)</span>. Both arcs contain <span
+class="math inline">\(q\)</span> and cross there at an angle, so near
+<span class="math inline">\(q\)</span> they meet nowhere else. By
+continuity of <span class="math inline">\(S^n\)</span> the point <span
+class="math inline">\(Rq\)</span> is as close to <span
+class="math inline">\(q\)</span> as we like if <span
+class="math inline">\(\varepsilon\)</span> is small. Hence <span
+class="math inline">\(Rq=q\)</span>, and <span
+class="math inline">\(Sq=R^Nq=q\)</span>. But the points <span
+class="math inline">\(S^kq\)</span> approach <span
+class="math inline">\(p\ne q\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>The root <span class="math inline">\(R\)</span> need not be
+continuous, nor keep areas, nor belong to a family of roots. It is only
+asked to move the points near one point of rest by little.</p>
+<p><strong>Corollary.</strong> Let the <span
+class="math inline">\(N\)</span> equal parts of a step <span
+class="math inline">\(S\)</span> of this kind move the points of the
+ball <span class="math inline">\(D\)</span> by at most <span
+class="math inline">\(C/N\)</span>. Then <span
+class="math inline">\(N\)</span> is bounded. For the pendulum with
+pushes at equal intervals the crossing is proved for every strength of
+the push (<a
+href="https://www.jstage.jst.go.jp/article/forma/36/1/36_15/_article/-char/en">2021</a>,
+Theorem 1.1, statement read, proof not checked), and for short intervals
+by <a href="https://doi.org/10.1007/s002200050553">Gelfreich</a>
+(corollary to the main theorem, preprint read).</p>
+<p><strong>What the premise does not exclude.</strong></p>
+<ul>
+<li>A motion with a conserved energy on a line has all its roots, the
+motions during <span class="math inline">\(\tau/N\)</span>. Continuous
+forces are of this kind, and so is a push <span
+class="math inline">\(-kx\)</span> proportional to the distance as long
+as <span class="math inline">\(k\tau^2\lt4\)</span>. A stronger
+attraction of this kind already has no square root.</li>
+<li>A single root that is not small can exist: <span
+class="math inline">\(S=R^2\)</span> with <span
+class="math inline">\(R\)</span> a pushed step.</li>
+<li>The bound has to hold at every point of <span
+class="math inline">\(D\)</span>. That almost every point moves by
+little is too weak a premise. Some maps with such crossings lie in a
+flow whose motions are defined only up to sets of measure zero
+(literature of Bernoulli flows, from records only).</li>
+<li>Probabilities can fail as well. The exchange of two states is a step
+of a chain and has no root of order two.</li>
+<li>Pushes at random times are divisible for points. If the pushes come
+at a constant rate and the body moves by a fixed law between them, the
+probabilities at later times form a continuous family, and every part of
+a stretch of time is a motion of the same kind. The theorem needs pushes
+at regular times.</li>
+</ul>
+<h2 id="amplitudes">2. Amplitudes</h2>
+<p><strong>Proposition 2.</strong> (a) Every unitary step <span
+class="math inline">\(U\)</span> has for every <span
+class="math inline">\(N\)</span> a unitary root <span
+class="math inline">\(V\)</span>, <span
+class="math inline">\(V^N=U\)</span>, with <span
+class="math inline">\(\lVert V-1\rVert\le2\sin\frac\pi{2N}\)</span>. (b)
+If the roots form a family with <span
+class="math inline">\(V_sV_t=V_{s+t}\)</span> and <span
+class="math inline">\(V_\tau=U\)</span>, and <span
+class="math inline">\(V_t\psi\to\psi\)</span> for <span
+class="math inline">\(t\to0\)</span>, then <span
+class="math inline">\(V_t=e^{-itG}\)</span> with one self-adjoint <span
+class="math inline">\(G\)</span>.</p>
+<p><em>Proof.</em> (a) Write the phases of <span
+class="math inline">\(U\)</span> as <span
+class="math inline">\(e^{-i\theta}\)</span> with <span
+class="math inline">\(-\pi\lt\theta\le\pi\)</span>, and give <span
+class="math inline">\(V\)</span> the phases <span
+class="math inline">\(e^{-i\theta/N}\)</span> (spectral theorem). Then
+<span class="math inline">\(\lvert
+e^{-i\theta/N}-1\rvert=2\sin\frac{\lvert\theta\rvert}{2N}\)</span>. (b)
+is the theorem of Stone. <span
+class="math inline">\(\square\)</span></p>
+<p>So a push of any strength can be divided. <span
+class="math inline">\(G\)</span> is a frequency, fixed level by level up
+to multiples of the rate <span class="math inline">\(1/\tau\)</span> of
+the steps. If the step carries less than half a quantum of action, the
+root in (a) belongs to the one energy of <a
+href="how-much-action-in-one-step.html#the-energy-of-a-step">Theorem 1
+of the earlier note</a>.</p>
+<p>For <span class="math inline">\(h=0\)</span> the step also moves
+densities in the space of positions and momenta in a linear way, and (a)
+gives roots there. A root that keeps densities positive is again a map
+of points, up to sets of measure zero (Ionescu Tulcea, quoted in <a
+href="https://arxiv.org/abs/2512.19893">2512.19893</a>, p. 5). If this
+map is continuous, Theorem 1 excludes it when it moves the points by
+little. What remains for <span class="math inline">\(h=0\)</span> are
+roots that turn densities negative, that are defined only almost
+everywhere, or that move points far.</p>
+<h2 id="what-this-adds-to-the-chain">3. What this adds to the chain</h2>
+<p><a href="the-chain-without-heat.html">The chain of notes</a> finds
+one unit <span class="math inline">\(h\ge0\)</span> common to all bodies
+and needs an observation to exclude zero. Here a premise about time does
+it for one class of motions. If bodies are moved by pushes with such a
+crossing, and if every stretch of time can be divided into equal parts
+that change little, then points have to be given up. Positive densities
+carried by a continuous motion have to be given up as well. A reason for
+regular pushes is still missing. The least parts of light, each
+scattered in one act, do not supply it, because they arrive at random
+times.</p>
+<p><strong>How large must the unit be?</strong> The energy that a pushed
+step of points lacks shows as a leak. In each step a small area <span
+class="math inline">\(\Phi\)</span> of positions and momenta crosses the
+curves that would be closed for a conserved energy. Quantum motion
+through such a leak is suppressed for <span
+class="math inline">\(h\gg\Phi\)</span> and follows the points for <span
+class="math inline">\(h\ll\Phi\)</span>, with one universal curve in
+<span class="math inline">\(\Phi/h\)</span> (<a
+href="https://arxiv.org/abs/1206.3118">1206.3118</a>, abstract read). An
+experiment with caesium atoms in a pulsed standing wave, a pendulum with
+regular pushes, found the same (<a
+href="https://arxiv.org/abs/quant-ph/9902025">quant-ph/9902025</a>,
+abstract read). For fine steps the area between the crossing curves
+falls like <span class="math inline">\(e^{-c/\tau}\)</span> (from
+memory). So a very small unit is enough. With an area <span
+class="math inline">\(A_0\)</span> of the size of the motion, every
+<span class="math inline">\(h\gt0\)</span> hides the leak as soon as
+<span class="math inline">\(\tau\)</span> is shorter than about <span
+class="math inline">\(c/\ln(A_0/h)\)</span>. For <span
+class="math inline">\(h=0\)</span> no step is fine enough.</p>
+<h2 id="one-step-and-the-gap">4. One step and the gap</h2>
+<p>On a lattice the energy of a gauge field is read from one Euclidean
+step <span class="math inline">\(T\)</span> with the kernel <span
+class="math inline">\(e^{-S/h}\)</span>, where <span
+class="math inline">\(S\)</span> is the action between two neighbouring
+times.</p>
+<p><strong>Proposition 3 (known).</strong> Let <span
+class="math inline">\(T\)</span> be a positive self-adjoint operator on
+a compact space of fields with a continuous kernel.</p>
+<ol type="1">
+<li>If no state is sent to zero, <span
+class="math inline">\(T=e^{-aH}\)</span> for exactly one self-adjoint
+<span class="math inline">\(H\)</span>.</li>
+<li>If the kernel is strictly positive, the largest eigenvalue <span
+class="math inline">\(\lambda_0\)</span> is simple. The gap <span
+class="math inline">\(\frac1a\log\frac{\lambda_0}{\lambda_1}\)</span> is
+positive and is read from one step.</li>
+</ol>
+<p><em>Proof.</em> (1) A positive number has one real logarithm. (2) Let
+<span class="math inline">\(T\psi=\lambda_0\psi\)</span> with real <span
+class="math inline">\(\psi\)</span>. Then <span
+class="math inline">\(\langle\lvert\psi\rvert,T\lvert\psi\rvert\rangle\ge\lambda_0\lVert\psi\rVert^2\)</span>,
+so <span class="math inline">\(\lvert\psi\rvert\)</span> belongs to
+<span class="math inline">\(\lambda_0\)</span> too, and it is positive
+everywhere because <span class="math inline">\(T\)</span> makes it so.
+The same holds for <span
+class="math inline">\(\lvert\psi\rvert-\psi\)</span> unless it vanishes.
+So <span class="math inline">\(\psi\)</span> has one sign, and two
+orthogonal functions cannot both have one sign. <span
+class="math inline">\(T\)</span> is compact, so <span
+class="math inline">\(\lambda_1\lt\lambda_0\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<ul>
+<li><strong>Where the unit enters.</strong> The kernel is strictly
+positive for every <span class="math inline">\(h\gt0\)</span>, whatever
+the action. For <span class="math inline">\(h\to0\)</span> only the
+least action counts. If a symmetry exchanges two minima of the action,
+each becomes a vacuum of its own, and <span
+class="math inline">\(\lambda_1/\lambda_0\)</span> tends to one like
+<span class="math inline">\(e^{-c/h}\)</span>.</li>
+<li><strong>Two kinds of gap.</strong> At a single harmonic minimum
+<span class="math inline">\(\lambda_1/\lambda_0=e^{-a\omega}\)</span> at
+every <span class="math inline">\(h\)</span>. The step gives the
+frequency <span class="math inline">\(\omega\)</span>, and the unit
+makes an energy of it. For the pure gauge field the frequency itself is
+expected to come from the unit, as <span
+class="math inline">\(\frac1ae^{-c/g^2h}\)</span>, which is smaller than
+every power of <span class="math inline">\(h\)</span>. Without a unit <a
+href="unit-of-action-on-the-lattice.html">that field has no length of
+its own</a> and waves of every small energy.</li>
+<li><strong>What one step cannot give.</strong> The massless free field
+between fixed walls at the distance <span
+class="math inline">\(L\)</span> has <span
+class="math inline">\(h\gt0\)</span>, a positive step with a strictly
+positive kernel, and the gap <span class="math inline">\(\pi/L\)</span>.
+So these properties of one step give no gap for the infinite
+system.</li>
+<li><strong>What one box could give.</strong> For the pure gauge field a
+<a
+href="https://github.com/arivero/ym-gap/blob/main/notes/box-purity.md">working
+derivation</a> turns one number into a gap for the infinite system. In a
+single box of fixed physical length <span
+class="math inline">\(T\)</span> the two opposite time slices have to
+depend on each other little enough, by a measured deficit of at most
+<span class="math inline">\(\frac1{20}\)</span>. Then every phase has a
+gap of at least <span class="math inline">\(1/(5T)\)</span>. The deficit
+is not known at any physical size.</li>
+<li><strong>Real time.</strong> A unitary step fixes each energy up to
+multiples of <span class="math inline">\(h/\tau\)</span>. A gap can be
+read from one such step only if the whole range of energies lies below
+<span class="math inline">\(h/\tau\)</span>. The next section shows that
+this never happens in an infinite system.</li>
+</ul>
+<h2 id="a-real-step-of-an-infinite-system">5. A real step of an infinite
+system</h2>
+<p>What happens at two distant places adds its energies, and so
+multiplies its phases. On a circle this leaves no room for a gap.</p>
+<p><strong>Theorem 4.</strong> Let <span
+class="math inline">\(U\)</span> be the unitary step of an infinite
+system, and let <span class="math inline">\(V_x\)</span> be the shifts
+in space, which commute with <span class="math inline">\(U\)</span>. Let
+<span class="math inline">\(\Omega\)</span> be a vacuum with these
+properties.</p>
+<ol type="1">
+<li><span class="math inline">\(U\Omega=V_x\Omega=\Omega\)</span>, and
+<span
+class="math inline">\(\langle\psi,V_x\varphi\rangle\to\langle\psi,\Omega\rangle\langle\Omega,\varphi\rangle\)</span>
+for <span class="math inline">\(\lvert x\rvert\to\infty\)</span>.</li>
+<li>The observables form a norm-closed algebra <span
+class="math inline">\(\mathcal A\)</span> that contains the adjoint of
+each element. <span class="math inline">\(U\mathcal AU^{-1}=\mathcal
+A\)</span> and <span class="math inline">\(V_x\mathcal
+AV_x^{-1}=\mathcal A\)</span>, and the states <span
+class="math inline">\(A\Omega\)</span> with <span
+class="math inline">\(A\in\mathcal A\)</span> are dense.</li>
+<li>Observables far apart commute: <span
+class="math inline">\(\lVert[A,V_xBV_x^{-1}]\rVert\to0\)</span> for all
+<span class="math inline">\(A,B\in\mathcal A\)</span>.</li>
+</ol>
+<p>Then the phases of <span class="math inline">\(U\)</span> (its
+spectrum) form a closed subgroup of the circle. Either every phase
+occurs, or <span class="math inline">\(U^N=1\)</span> for some <span
+class="math inline">\(N\)</span>.</p>
+<p><em>Proof.</em> Let <span class="math inline">\(\lambda\)</span> and
+<span class="math inline">\(\mu\)</span> be phases of <span
+class="math inline">\(U\)</span>, with small closed arcs <span
+class="math inline">\(I\)</span> and <span
+class="math inline">\(J\)</span> around them. Take a smooth function
+<span class="math inline">\(f\)</span> on the circle that vanishes
+outside <span class="math inline">\(I\)</span>, with <span
+class="math inline">\(f(\lambda)\ne0\)</span> and the Fourier
+coefficients <span class="math inline">\(f_k\)</span>. For <span
+class="math inline">\(A\in\mathcal A\)</span> put <span
+class="math inline">\(A_f=\sum_kf_kU^kAU^{-k}\in\mathcal A\)</span>.
+Then <span class="math inline">\(A_f\Omega=f(U)A\Omega\)</span>. Since
+<span class="math inline">\(f(U)\ne0\)</span> and the states <span
+class="math inline">\(A\Omega\)</span> are dense, <span
+class="math inline">\(A_f\Omega\ne0\)</span> for some <span
+class="math inline">\(A\)</span>. In the same way choose <span
+class="math inline">\(g\)</span> for <span
+class="math inline">\(J\)</span> and <span
+class="math inline">\(B\)</span> with <span
+class="math inline">\(B_g\Omega\ne0\)</span>.</p>
+<p>Let the smooth function <span class="math inline">\(e\)</span> vanish
+on the arc <span class="math inline">\(IJ\)</span> of all products. Then
+<span class="math inline">\(e(U)A_fg(U)=0\)</span>. It is the sum of
+<span class="math inline">\(e_mf_kg_l\thinspace
+U^{m+k}AU^{l-k}\)</span>, and the coefficient of each <span
+class="math inline">\(U^pAU^q\)</span> is a Fourier coefficient of the
+function <span class="math inline">\(\sum e_mf_kg_l\thinspace
+a^{m+k}b^{l-k}=e(a)f(a/b)g(b)\)</span>, which vanishes for all phases
+<span class="math inline">\(a,b\)</span>. So all phases in <span
+class="math inline">\(\psi_x=A_fV_xB_g\Omega=A_fV_xg(U)B\Omega\)</span>
+lie in <span class="math inline">\(IJ\)</span>.</p>
+<p>Write <span class="math inline">\(B_x=V_xB_gV_x^{-1}\)</span>.
+Property 3 and then property 1 give <span
+class="math inline">\(\lVert\psi_x\rVert^2=\langle\Omega,B_x^\ast
+A_f^\ast A_fB_x\Omega\rangle\to\lVert A_f\Omega\rVert^2\lVert
+B_g\Omega\rVert^2\gt0\)</span>. So every arc around <span
+class="math inline">\(\lambda\mu\)</span> contains phases of <span
+class="math inline">\(U\)</span>, and <span
+class="math inline">\(\lambda\mu\)</span> is one of them.</p>
+<p>The powers of a phase <span class="math inline">\(\lambda\)</span>
+come back to <span class="math inline">\(1\)</span> as closely as we
+like. So <span class="math inline">\(\lambda^{n-1}\)</span> comes as
+close to <span class="math inline">\(\lambda^{-1}\)</span>, which is
+therefore a phase of <span class="math inline">\(U\)</span> too. A
+closed subgroup of the circle is the circle or consists of the <span
+class="math inline">\(N\)</span>-th roots of one. In the second case
+<span class="math inline">\(U^N\)</span> has only the phase <span
+class="math inline">\(1\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>Corollary.</strong> The phase of the vacuum is separated from
+the others by a gap only if <span
+class="math inline">\(U^N=1\)</span>.</p>
+<p>For fermions the commutators in property 3 become graded, and the
+proof is the same. The invariance of <span
+class="math inline">\(\mathcal A\)</span> under <span
+class="math inline">\(U\)</span> is needed. The step that multiplies
+every state orthogonal to <span class="math inline">\(\Omega\)</span> by
+one phase <span class="math inline">\(e^{i\theta}\)</span> has a gap and
+no period if <span class="math inline">\(\theta/2\pi\)</span> is
+irrational. It does not map observables of one place to observables near
+it.</p>
+<ul>
+<li><strong>What is left of a mass.</strong> The theorem concerns the
+spectrum of the step. With equal real steps a single particle can still
+have a smallest phase, and correlations in space can still fall
+exponentially. But several particles together reach the phase of the
+vacuum. No lowest energy protects it.</li>
+<li><strong>Continuous time.</strong> Let <span
+class="math inline">\(U(t)=e^{-iHt/\hbar}\)</span> move the observables
+continuously in norm. The same proof shows that sums of energies are
+energies. On a line such a set can have a gap if no energy is negative.
+If <span class="math inline">\(E\gt0\)</span> and <span
+class="math inline">\(-F\lt0\)</span> both occur, whole numbers <span
+class="math inline">\(n,m\ge1\)</span> bring <span
+class="math inline">\(nE-mF\)</span> as close to zero as we like. Then
+<span class="math inline">\((n-1)E-mF\)</span> comes close to <span
+class="math inline">\(-E\)</span>, and the set is again a group.</li>
+<li><strong>Euclidean steps.</strong> For a step with <span
+class="math inline">\(0\lt T\le1\)</span> and <span
+class="math inline">\(T\Omega=\Omega\)</span> the energy <span
+class="math inline">\(-\frac\hbar\tau\log T\)</span> is never negative,
+and <span class="math inline">\(T^{it/\tau}\)</span> is a motion in
+continuous real time. A lattice with steps in imaginary time therefore
+allows a gap.</li>
+<li><strong>Small roots.</strong> Proposition 2 gives a root of <span
+class="math inline">\(U\)</span> that is close to rest. In an infinite
+system such a root mixes distant places. If it had the three properties,
+its phases would form a group inside an arc of less than <span
+class="math inline">\(120^\circ\)</span> on each side. Then the root and
+<span class="math inline">\(U\)</span> itself would be the
+identity.</li>
+<li><strong>Short steps.</strong> In a lattice system with local forces
+a regular drive of frequency <span class="math inline">\(\omega\)</span>
+is absorbed at a rate of at most <span
+class="math inline">\(Ce^{-\kappa\omega}\)</span> (<a
+href="https://arxiv.org/abs/1507.01474">1507.01474</a>, eq. 3, read). So
+short steps can pass for continuous time during a very long but finite
+time.</li>
+<li><strong>For the premise.</strong> Newton lets the number of his
+triangles grow without end. A world with a gap and a step without period
+needs this limit. The pushes of the sections before then belong to a
+part of the world under a regular drive, and the reason for amplitudes
+holds for such parts. For the whole the unit enters through the gap,
+because the classical gauge field has no length of its own.</li>
+</ul>
+<h2 id="status">6. Status</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Theorem 1</td>
+<td style="text-align: left;"><strong>Known in another form.</strong>
+What commutes with an expansive map and moves every point by little is
+the identity (<a href="https://doi.org/10.1007/BF01695774">Walters
+1970</a>, record only; proved again in <a
+href="https://arxiv.org/abs/1605.06864">1605.06864</a>, Lemma 3.1,
+read). Open dense sets of maps have no roots at all (<a
+href="https://doi.org/10.24033/asens.1576">Palis and Yoccoz 1989</a>,
+Theorem 3). <strong>No earlier source found</strong> for roots that are
+small near one point of rest, or for the pendulum with pushes (arXiv,
+Crossref, OpenAlex, web).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Proposition 2</td>
+<td style="text-align: left;"><strong>Standard</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Divisible steps as a reason for
+amplitudes</td>
+<td style="text-align: left;"><strong>Close to known arguments.</strong>
+<a
+href="https://www.scottaaronson.com/democritus/lec9.html">Aaronson</a>
+asks that what takes one second should also exist for half a second, and
+<a href="https://arxiv.org/abs/2108.05715">2108.05715</a> asks for all
+roots. Both start from amplitudes and conclude that they are complex. <a
+href="https://arxiv.org/abs/quant-ph/0101012">Hardy</a> (Axiom 5)
+excludes a finite classical system because it has no continuous paths,
+which positions and momenta have. No source was found that argues from
+the missing root of a given step.</td>
+</tr>
+<tr>
+<td style="text-align: left;">The size of the unit, section 3</td>
+<td style="text-align: left;"><strong>Known</strong> in quantum chaos
+for leaky barriers. The estimate for <span
+class="math inline">\(\tau\)</span> combines it with the splitting of
+the curves and was not looked for.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Section 4</td>
+<td style="text-align: left;"><strong>Known</strong>, with short
+proofs</td>
+</tr>
+<tr>
+<td style="text-align: left;">Theorem 4</td>
+<td style="text-align: left;"><strong>Application of a known
+argument.</strong> For gapped spin systems in continuous time the
+energies add by the same proof (<a
+href="https://arxiv.org/abs/1412.2970">1412.2970</a>, Proposition 5.3,
+read), which follows quantum field theory. For discrete time two
+consequences are known: the energy of one step cannot add over distant
+parts, because it is bounded (<a
+href="https://arxiv.org/abs/1405.1548">1405.1548</a>, p. 162, read), and
+the phases of a driven system fill the circle densely, argued by
+counting states (<a
+href="https://arxiv.org/abs/2610.28336">2610.28336</a>, p. 1, read). A
+<a href="https://arxiv.org/abs/1904.13318">review</a> asks when a
+cellular automaton has a ground state (section on open problems, read).
+The same conclusion, a closed group, is known for the modular spectrum
+of a clustering state of an asymptotically abelian algebra (<a
+href="https://doi.org/10.1007/BF01645629">Størmer 1972</a>, abstract
+seen through a search). <strong>No earlier source found</strong> for the
+statement that the phases of a time step form a closed group, so that a
+gap makes the step periodic (about 30 searches).</td>
+</tr>
+</tbody>
+</table>
+<p>Claude Fable 5.2 found Theorem 1 and wrote the first version. Claude
+Opus 5.6 checked the proofs by hand, found Theorem 4, wrote this text
+and, in separate readings, searched the literature. Claude Sonnet 5.6
+redid the proofs, tightened the assumptions of Theorem 4 and corrected
+several side remarks. No person has reviewed the note.</p>
+<p><strong>Open.</strong></p>
+<ol type="1">
+<li>Why should a force act by pushes at regular times? Single quanta
+that arrive at random do not suffice (section 1). A clock that belongs
+to the law of the whole world is excluded by Theorem 4 if there is a gap
+and the step has no period. What remains is a regular drive of a part by
+the rest.</li>
+<li>Do the paths of the polygon for the inverse square cross in this
+way? It has two degrees of freedom and no point of rest. The premise
+itself is settled for it by a simpler path: <a
+href="newton-polygon-cannot-be-halved.html">Newton’s polygon cannot be
+halved</a>, because its step exchanges the two sides of a
+rectangle.</li>
+<li>Is the unique energy of a step a smooth function of position and
+momentum once <span class="math inline">\(h\)</span> exceeds the leak?
+The quoted work shows it for the spreading of waves. A theorem on the
+energy itself is missing.</li>
+</ol>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

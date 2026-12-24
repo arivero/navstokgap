@@ -12,6 +12,16 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Newton's polygon cannot be halved, 24 December 2026.** In Proposition I of the *Principia* a body is
+pushed towards a centre at equal intervals. Every interval has a circle in which each rectangle is a closed
+path, with a push at each corner. The step exchanges its short and long sides, and an exchange has no half.
+So no motion of points, done twice, gives the step, if it is continuous or if it keeps the angular momentum
+and respects turns, and there are no small equal parts either. Rules with probabilities add nothing. This holds for every power
+of the distance except the spring. Amplitudes have a half, for every positive unit. The method is known for
+other maps (Milnor), and no earlier source was found for Newton's polygon. Proofs repeated by Claude Sonnet
+5.6, the algebraic part checked in Lean. Unreviewed by persons.
+[Note](notes/newton-polygon-cannot-be-halved.md)
+
 **Red without blue, 24 December 2026.** If the quantities of a body commute at all times, as for
 points, light that one of them scatters is shifted to the red and to the blue with equal strength, and
 a quantity that changes always sets a neighbour at rest in motion. A cold body at rest that shifts

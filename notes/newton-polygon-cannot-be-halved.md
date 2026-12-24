@@ -1,0 +1,248 @@
+# Newton's polygon cannot be halved
+
+**Claude Opus 5.6, 24 December 2026.** In Proposition I of the *Principia* (Book I) a body moves freely
+and is pushed towards a centre at equal intervals $\tau$. [An earlier note](a-step-that-can-be-divided.md)
+asks that such a step consist of $N$ equal parts, and that each part change little when $N$ is large
+(Premise D). Newton's own step was left open there. This note settles it by hand.
+
+**Result.**
+
+* **The rectangle.** Every interval $\tau$ has a circle around the centre with this property: every
+  rectangle in the circle is a closed path of the body, with a push at each corner.
+* **An exchange.** On these paths the step carries a short side to a long side and a long side to a
+  short side. An exchange of two things has no half.
+* **Points.** So no motion of points, done twice, gives Newton's step, if it is continuous or if it
+  keeps the angular momentum and respects turns. No small motion of this kind gives it if it is done any
+  number of times (Theorems 1 and 2). This holds for every attraction by a power of the distance except the
+  spring.
+* **Probabilities** add nothing. A part that gives probabilities is a motion of points.
+* **Amplitudes** have a half, and small equal parts of every order, for every unit of action $h\gt0$.
+* **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
+  velocity do not commute (section 3).
+* **A small unit.** For $h\to0$ at fixed $\tau$, half a step that commutes with turns cannot carry all sharp states into
+  sharp states (Theorem 3).
+
+The premise of small equal parts therefore asks for amplitudes at the first proposition of the
+*Principia*. It accepts every positive $h$.
+
+## 1. The rectangle
+
+Let $x_n$ be the place of the $n$-th push and $f(r)$ the attraction per mass at the distance $r$,
+continuous for $r\gt0$. The velocity is constant between two pushes, and each push changes it by $\tau f$
+towards the centre. So
+
+$$
+x_{n+1}+x_{n-1}=g(\lvert x_n\rvert)\thinspace x_n,\qquad g(r)=2-\frac{\tau^2f(r)}r .                    \tag{1}
+$$
+
+Let $g(r_{\ast})=0$, that is $\tau^2f(r_{\ast})=2r_{\ast}$. A push at this distance sends the body to the
+point opposite to the place of the push before, $x_{n+1}=-x_{n-1}$. If two successive places $x_0$ and
+$x_1$ lie on the circle with the radius $r_{\ast}$, the next ones are $-x_0$, $-x_1$, $x_0$, $x_1$ and so
+on. The path is a rectangle.
+
+![A rectangle in a circle around the centre](newton-rectangle.svg)
+
+The letters are Newton's. Without the push at $B$ the body would reach $c$. The push displaces it by $cC$,
+parallel to $BS$ and twice as long. The four triangles at $S$ have equal areas.
+
+For Newton's attraction $f=k/r^2$ the radius is $r_{\ast}=(k\tau^2/2)^{1/3}$. With the Sun at the centre
+and one push a day it is $7.9$ million kilometres.
+
+We ask that $f(r)/r$ be strictly monotone and take the value $2/\tau^2$. Then there is exactly one
+$r_{\ast}$. Every attraction $k\thinspace r^p$ with $p\ne1$ is of this kind, for every $\tau$. For the
+spring, $p=1$, the quotient is constant, and the step [can be divided](how-much-action-in-one-step.md) if
+the interval is short.
+
+**Proposition 1.** Let $x_0$ and $x_1$ not lie on a line through the centre. If the path returns after
+four pushes, it is one of these rectangles.
+
+*Proof.* By the law of equal areas no two successive places lie on a line through the centre. Let
+$x_{n+4}=x_n$ and $g_n=g(\lvert x_n\rvert)$. Equation (1) at the places $1$ and $3$, and at the places $0$
+and $2$, gives
+
+$$
+x_0+x_2=g_1x_1=g_3x_3,\qquad x_1+x_3=g_0x_0=g_2x_2 .
+$$
+
+Suppose $g_1\ne0$. Then $x_3$ is a multiple of $x_1$. So $x_1+x_3$ is a multiple of $x_1$ and of $x_0$,
+and it is zero. Hence $x_3=-x_1$ and $g_3=g_1$, and $g_1x_1=g_3x_3=-g_1x_1$ gives $g_1=0$, a
+contradiction. The same holds at every place. So all places lie on the circle, $x_2=-x_0$ and $x_3=-x_1$.
+$\square$
+
+## 2. Points
+
+A state is the place $x_0$ of a push with the place $x_1$ of the next one, or with the velocity
+$(x_1-x_0)/\tau$. The step $S$ carries $(x_0,x_1)$ to $(x_1,x_2)$. It has an inverse, both are continuous
+where $x_1\ne0$, and it keeps $L=x_0\times x_1/\tau$. An equal part is a map $R$ of the states with
+$R^N=S$. It commutes with $S$, because $RS=R^{N+1}=SR$.
+
+**Theorem 1.** Let $0\lt L\lt r_{\ast}^2/\tau$. Let $R$ be a map of the states with this $L$ that commutes
+with turns, and $R^N=S$. Then $N$ is odd, and $R$ carries the short sides of the rectangles to long sides
+and the long sides to short sides.
+
+*Proof.* From the centre the two sides of a rectangle are seen under the angles $\varphi$ and
+$180^\circ-\varphi$, with $r_{\ast}^2\sin\varphi=\tau L$. So up to turns there are two states on
+rectangles with this $L$. Let $a$ be the one on the short side and $b$ the one on the long side. $S$
+exchanges them. Every state $u$ on a rectangle has $S^4u=u$. Then $S^4Ru=RS^4u=Ru$, and by Proposition 1
+the state $Ru$ lies on a rectangle too. So up to turns $R$ maps the pair $a$, $b$ to itself. If $R$ kept
+$a$ or $b$, so would $S=R^N$. Hence $R$ exchanges them, and $N$ is odd. $\square$
+
+Here $R$ need not be continuous. If it is, it may change $L$ and prefer directions.
+
+**Theorem 2.** Let $R$ be a continuous map of the states with $L\gt0$ in the plane, or with $L\ne0$ in
+space, into themselves, and $R^N=S$. Then $N$ is odd, and $R$ carries the rectangles whose first side is
+seen under a sufficiently small angle to rectangles whose first side is seen under an angle close to
+$180^\circ$.
+
+*Proof.* $R$ has the continuous inverse $R^{N-1}S^{-1}$. By Proposition 1 the states with $S^4u=u$ form
+the set $Q$ of all states on the rectangles. $R$ commutes with $S^4$, so it maps $Q$ onto itself. In $Q$
+the first side is seen under an angle $\varphi$ between $0$ and $180^\circ$, and states with the same
+$\varphi$ differ by a turn. So $Q$ is a tube with two open ends, $\varphi\to0$ and $\varphi\to180^\circ$.
+A continuous map of a tube onto itself with a continuous inverse keeps the two ends or exchanges them. $S$
+turns $\varphi$ into $180^\circ-\varphi$ and exchanges them. If $R$ kept them, so would $R^N$. So $R$
+exchanges them, and $N$ is odd. $\square$
+
+**Corollary.** Each equal part $R$ of Theorem 2, however many there are, changes the angle $\varphi$ of
+some rectangle with $\varphi=45^\circ$ or $\varphi=135^\circ$ by at least $45^\circ$.
+
+*Proof.* Otherwise $R$ carries the states with $\varphi=45^\circ$ to angles below $90^\circ$, and those
+with $\varphi=135^\circ$ to angles above $90^\circ$. $R$ exchanges the ends. So the image of the piece
+$\varphi\lt45^\circ$ contains the end $\varphi\to180^\circ$. It is bounded by the image of the states with
+$\varphi=45^\circ$, which stays below $90^\circ$. So it contains all states with $\varphi\ge90^\circ$, and
+among them the images of states with $\varphi=135^\circ$. But $R$ is one to one. $\square$
+
+So Premise D fails for points at every $\tau$.
+
+**Probabilities.** Suppose that a part gives only probabilities for the next state, and that $N$ parts
+give $S$ with certainty. Let one part lead from $u$ to $v_1$ or to $v_2$. From both, the other $N-1$ parts
+lead with certainty to $S(u)$. So $N$ parts from $v_1$, and also $N$ parts from $v_2$, end as one part
+from $S(u)$ does. Hence $S(v_1)=S(v_2)$ and $v_1=v_2$. The part is a motion of points. If the outcomes are
+continuously many, the argument holds for almost all of them.
+
+## 3. Amplitudes
+
+With amplitudes an exchange has a half. Done twice, the rule
+
+$$
+a\mapsto\tfrac12\bigl[(1+i)\thinspace a+(1-i)\thinspace b\bigr],\qquad
+b\mapsto\tfrac12\bigl[(1-i)\thinspace a+(1+i)\thinspace b\bigr]                                      \tag{2}
+$$
+
+exchanges $a$ and $b$. After half a step the body is on a short side and on a long side with equal weight.
+The whole step has such parts too. With a unit $h$ per mass it is $U=e^{-i\tau V/h}e^{-i\tau T/h}$, free
+motion and then a push, where $T$ is the energy of the free motion and $V$ the potential energy, both per
+mass. It is unitary for every $h\gt0$, even if $V$ is singular at the centre. By [Proposition 2 of the
+earlier note](a-step-that-can-be-divided.md#2-amplitudes) it has a root $U^{1/N}$ of every order within
+$2\sin(\pi/2N)$ of rest. The root is a function of $U$. It commutes with turns because $U$ does, so each
+part keeps the angular momentum, as Newton's triangles do.
+
+**Quantities.** Let the quantities of the body be made of its place and velocity by sums, products and
+uniform limits, and let half a step carry them into quantities of the same kind and respect these
+operations. If place and velocity commute, the quantities are continuous functions on the states, and the
+half is a continuous motion of the states (Gelfand). By Theorem 2 there is no such half. So a half of this
+kind exists only if place and velocity do not commute. With $h\gt0$ it exists. The products of functions
+of the place and of the velocity that vanish far away then generate the compact operators, and
+$A\mapsto U^{-1/2}AU^{1/2}$ is such a half.
+
+## 4. The size of the circle and the unit
+
+For the inverse square the rectangles have an angular momentum below
+$L_{\ast}=r_{\ast}^2/\tau=(k/2)^{2/3}\tau^{1/3}$ per mass. This is less than one unit $h$ if
+$\tau\lt4h^3/k^2$. For an electron and a proton the bound is $9.7\cdot10^{-17}$ seconds, and there
+$r_{\ast}$ is two Bohr radii. So with a unit of action a short enough interval hides all rectangles below
+one unit of angular momentum. With $h=0$ no interval does.
+
+What happens if $h$ is much smaller than $L_{\ast}$? We say that amplitudes $\psi_h$ are sharp at a state
+$u$ if for $h\to0$ the joint probability of place and velocity concentrates at $u$.
+
+**Theorem 3.** Keep $\tau$ fixed, let $N$ be even, and for every $h$ let $R_h$ be a root of $U_h$ that
+commutes with turns, $R_h^N=U_h$. Then for $h\to0$ some amplitudes that are sharp at a state on a
+rectangle are carried by $R_h$ into amplitudes that are not sharp at any state.
+
+*Proof.* Take the rectangles with one value of $L$, $0\lt L\lt L_{\ast}$. Suppose that $R_h$ carries all
+amplitudes that are sharp at a state on them into sharp ones. Amplitudes that are sharp at the same $u$
+then go to the same state $\rho(u)$, because a sum of two of them, with a suitable phase, is sharp at $u$
+too. $R_h$ commutes with turns, so $\rho$ commutes with turns and keeps $L$. $U_h$ carries amplitudes
+sharp at $u$ into amplitudes sharp at $S(u)$, because the attraction is smooth near $r_{\ast}$. So $\rho$
+commutes with $S$. As in Theorem 1, $\rho(u)$ returns after four steps and lies on a rectangle with the
+same $L$, so up to turns $\rho$ maps the pair $a$, $b$ to itself. And $\rho^N=S$ exchanges them, which an
+even power of a map of two things to themselves cannot do. $\square$
+
+So for a small $h$ half a step is no motion of sharp states. How large $h$ must be for parts that move
+sharp states by little is open.
+
+Larger circles carry other patterns. At $L\simeq0.71\thinspace k^{2/3}\tau^{1/3}$ the step carries three
+states into each other in a circle, and small parts are excluded there as well (section 5).
+
+## 5. A larger circle: one third of a turn
+
+Take the inverse square and a regular polygon of radius $r_0$ with the angle $\varphi$ per step. Then
+$\kappa=\tau^2k/r_0^3=2(1-\cos\varphi)$. In complex numbers put $x_n=r_0e^{in\varphi}(1+\zeta_n)$.
+Equation (1) becomes
+
+$$
+e^{i\varphi}\zeta_{n+1}+e^{-i\varphi}\zeta_{n-1}-2\zeta_n
+=\kappa\Bigl[\tfrac12\zeta_n+\tfrac32\bar\zeta_n
+-\tfrac38\zeta_n^2-\tfrac34\zeta_n\bar\zeta_n-\tfrac{15}8\bar\zeta_n^2+\dots\Bigr] .
+$$
+
+At fixed $L$ the linear part has the solutions
+$\zeta_n=\alpha e^{i\theta n}+\beta\bar\alpha e^{-i\theta n}$ with
+
+$$
+\cos\theta=3\cos\varphi-\cos^2\varphi-1,\qquad
+\beta=\frac{2}{3\kappa}\Bigl(2\cos(\varphi+\theta)-2-\frac\kappa2\Bigr) .
+$$
+
+So the small oscillations of the distance turn by $\theta$ in each step. For $\cos\varphi=(3-\sqrt7)/2$
+this is $\theta=120^\circ$. There $\varphi\simeq79.8^\circ$, $\kappa=\sqrt7-1$, $\beta\simeq-1.906$ and
+$L\simeq0.706\thinspace k^{2/3}\tau^{1/3}$. The quadratic terms with $e^{-2i\theta n}=e^{i\theta n}$ then
+act on $\alpha$ again and change it in each step by $ic\thinspace\bar\alpha^2$, with
+
+$$
+2c\bigl[\sin(\varphi+\theta)-\beta^2\sin(\varphi-\theta)\bigr]=\tfrac38\kappa\thinspace(1+\beta)(5-2\beta+5\beta^2),\qquad
+c\simeq-3.76 .
+$$
+
+Let a part of $S$ keep $L$ and commute with turns, and count states that differ by a turn as one. For a
+slightly different $L$ the angle is $120^\circ+\delta$, and three steps carry $\alpha$ to
+$\alpha+3i(\delta\alpha+c\bar\alpha^2)$, up to terms of third order. So besides $\alpha=0$ three states
+with $\lvert\alpha\rvert\simeq\lvert\delta/c\rvert$ return after three steps, and each step carries them
+into each other. They are isolated. A part that moves states near them by less than their distance
+commutes with three steps, so it keeps each of them. Then $S$ would keep them too, a contradiction.
+
+## 6. Limits
+
+* Equal parts mean a law without a clock. If a clock is one more quantity of the body, the step has parts: free motion, and
+  a push at the right moment. These parts are not equal.
+* The theorems speak of finite steps. For $\tau\to0$ the rectangles shrink into the centre, and Kepler's motion can be
+  divided.
+* In [an infinite world with a gap](a-step-that-can-be-divided.md#5-a-real-step-of-an-infinite-system) pushes at regular times
+  cannot be the basic law.
+* A discontinuous part that changes $L$ or prefers a direction is left open.
+* With further quantities besides place and velocity, commuting ones too, a half can exist. The clock is an example.
+
+## 7. Status
+
+| Result | Novelty judgment |
+|:--|:--|
+| The rectangles, Proposition 1 | **Elementary.** At infinite distance, where $g$ tends to zero, all orbits of a radial map have this period of four ([2405.05657](https://arxiv.org/abs/2405.05657), section V, passage read). No earlier source found for a circle at a finite distance or for Kepler's problem. |
+| Theorem 1 | **Known method, applied to Newton's step.** Milnor observed that an odd number of cycles of an even length excludes a square root. [1304.4067](https://arxiv.org/abs/1304.4067) (sections 1 and 2, read) proves this and constructs Hamiltonian maps close to rest without a square root. The same argument is known for quadratic polynomials ([Rice, Schweizer and Sklar 1980](https://doi.org/10.2307/2321556), Lemma 6, passage read). No earlier source found for Newton's polygon. |
+| Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
+| Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
+| Quantities, Theorem 3 | **Direct consequences** of Theorems 1 and 2. |
+
+Two bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument by
+hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Proposition 1,
+Theorem 1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in
+Lean
+([PolygonHalf](https://github.com/arivero/newtonlean/blob/8f1bcc2/ModernLib/Diagnostic/PolygonHalf.lean)).
+No person has reviewed the note.
+
+## 8. Consequence for STATE
+
+Premise D excludes $h=0$ for Newton's own polygon, at every interval and for every power of the distance
+except the first. The proof needs neither crossing paths nor smooth parts. The goal of a necessary unit
+stands where it was in two respects. The premise speaks of finite steps at regular times, and it accepts
+every positive $h$. Next: does the demand that the parts move sharp states by little give a lower bound
+for $h$ in terms of $\tau$ and the force?

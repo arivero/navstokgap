@@ -60,7 +60,11 @@ keeps the areas at every step. For $h>0$ each step is also the motion of an ener
 right range if the step carries less than one quantum. For $h=0$ the pushed pendulum is the motion
 of none. [A reason that supposes no unit](../notes/a-step-that-can-be-divided.md) is that a step can be
 divided into equal parts that change little. For points this fails when the paths through a point of
-rest cross at an angle, and for amplitudes it always holds. The pushes have to come at regular
+rest cross at an angle, and for amplitudes it always holds. [Newton's own
+polygon](../notes/newton-polygon-cannot-be-halved.md) fails for a simpler reason, at every interval and
+for every power of the distance except the first: its step exchanges the two sides of a rectangle, and an
+exchange has a half only with amplitudes. Next: do parts that move sharp states by little need a unit of the
+order of $(k^2\tau)^{1/3}$, for the force $k/r^2$ per mass and the interval $\tau$? The pushes have to come at regular
 times. Pushes at random times, as by single quanta, are divisible for points too. A second theorem
 in the same note (section 5) excludes regular pushes as the basic law of an infinite world with a
 gap: a real step has phases that form a group on the circle, so its vacuum has no gap unless the

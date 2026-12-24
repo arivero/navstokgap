@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red without blue: a body that moves and gives nothing excludes zero action</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Red without blue: a body that moves and gives nothing excludes zero
+action</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/red-without-blue.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> The chain from
+Newton’s premises to quantum mechanics leaves one number <span
+class="math inline">\(h\ge0\)</span> open. The reasons for <span
+class="math inline">\(h\gt0\)</span> found so far use <a
+href="newton-or-equal-quanta.html">the finite heat of a medium</a>, <a
+href="black-in-the-light.html">the light of a warm body</a>, <a
+href="the-heavier-body-gives-more-light.html">two bodies of different
+mass</a> or <a href="a-step-that-can-be-divided.html">a step of
+time</a>. This note gives a reason that uses one quantity of one body,
+and nothing about its forces.</p>
+<p><strong>Result.</strong></p>
+<ul>
+<li><strong>Points give what they take.</strong> If the quantities of a
+body commute at all times, as positions and momenta of points do, its
+motion gives energy to a neighbour at rest at every frequency at which
+it moves. Weak light that is scattered by one real quantity of the body
+is shifted to the red and to the blue with equal strength (Theorem
+1).</li>
+<li><strong>One observation makes the unit positive.</strong> Let a cold
+body rest as a whole and not turn. If it shifts light to the red and
+never to the blue, its quantities do not commute, or the dark around it
+is itself in motion with a strength <span
+class="math inline">\(h\gt0\)</span>.</li>
+<li><strong>The size of the unit.</strong> It is the ratio of two
+numbers that can be measured without it, the strength of the red line
+and the response to a small force (section 2).</li>
+<li><strong>One unit for all.</strong> Bodies that act on each other by
+one energy have the same <span class="math inline">\(h\)</span>. A body
+of points cannot obey Newton’s third law with a body for which <span
+class="math inline">\(h\gt0\)</span> (Theorem 2).</li>
+<li><strong>The gap.</strong> An infinite world with a local and
+clustering vacuum, in which all quantities commute, has no gap, unless
+its whole motion repeats itself (Theorem 3).</li>
+</ul>
+<h2 id="giving-and-taking">1. Giving and taking</h2>
+<p>Let a body be in a stationary state, and let <span
+class="math inline">\(x\)</span> be a real quantity of the body whose
+mean is zero. Put <span class="math inline">\(C(t)=\langle
+x(t)x(0)\rangle\)</span> and <span class="math inline">\(S(\omega)=\int
+e^{i\omega t}C(t)\thinspace dt\ge0\)</span>. The product is written in
+this order because <span class="math inline">\(x(t)\)</span> and <span
+class="math inline">\(x(0)\)</span> may not commute. Two weak probes
+show what <span class="math inline">\(S\)</span> means.</p>
+<ul>
+<li><strong>A neighbour at rest.</strong> A vibration of mass <span
+class="math inline">\(M\)</span> and frequency <span
+class="math inline">\(\nu\)</span> is at rest and feels the force <span
+class="math inline">\(gx(t)\)</span>. After a long time <span
+class="math inline">\(t\)</span> it has the energy</li>
+</ul>
+<p><span class="math display">\[
+E=\frac{g^2}{2M}\Big\langle\int_0^tx(s&#39;)e^{-i\nu
+s&#39;}ds&#39;\int_0^tx(s)e^{i\nu s}ds\Big\rangle
+\simeq\frac{g^2t}{2M}\thinspace S(-\nu)
+.                                                    \tag{1}
+\]</span></p>
+<ul>
+<li><strong>Weak light.</strong> Light of frequency <span
+class="math inline">\(\Omega\)</span> is scattered in proportion to
+<span class="math inline">\(x\)</span>. The strength of the red line at
+<span class="math inline">\(\Omega-\nu\)</span> is proportional to <span
+class="math inline">\(S(\nu)\)</span>, and that of the blue line at
+<span class="math inline">\(\Omega+\nu\)</span> to <span
+class="math inline">\(S(-\nu)\)</span>, with the same factor apart from
+the slow change of the scattering with the frequency.</li>
+</ul>
+<p>Both hold to the lowest order in the coupling, for points and for
+every <span class="math inline">\(h\gt0\)</span>. For points (1) is the
+solution of <span class="math inline">\(\ddot q+\nu^2q=gx/M\)</span>
+from rest. For <span class="math inline">\(h\gt0\)</span> the lowering
+operator <span class="math inline">\(b\)</span> of the vibration obeys
+<span class="math inline">\(\dot b=-i\nu b+igx/\sqrt{2M\nu h}\)</span>.
+The energy <span class="math inline">\(h\nu\langle b^\dagger
+b\rangle\)</span> from the lowest state is again (1), and <span
+class="math inline">\(h\)</span> drops out. The lines follow from the
+first order of the scattering in the same way.</p>
+<p><strong>Theorem 1.</strong> Let the real quantity <span
+class="math inline">\(x(t)\)</span> commute with <span
+class="math inline">\(x(0)\)</span> for all <span
+class="math inline">\(t\)</span>. Then <span
+class="math inline">\(S(-\nu)=S(\nu)\)</span> for every <span
+class="math inline">\(\nu\)</span>. The red and the blue line have the
+same strength. If every neighbour that feels <span
+class="math inline">\(x\)</span> stays at rest, at all frequencies, then
+<span class="math inline">\(x\)</span> does not change in time.</p>
+<p><em>Proof.</em> In a stationary state <span
+class="math inline">\(C(-t)=\langle x(-t)x(0)\rangle=\langle
+x(0)x(t)\rangle\)</span>. If the two factors commute, this is <span
+class="math inline">\(C(t)\)</span>, and <span
+class="math inline">\(S\)</span> is even. If <span
+class="math inline">\(S\)</span> vanishes at all negative frequencies,
+it then vanishes at all positive ones. Only the frequency zero remains,
+so <span class="math inline">\(C(t)=C(0)\)</span> and <span
+class="math inline">\(\langle(x(t)-x(0))^2\rangle=2C(0)-C(t)-C(-t)=0\)</span>.
+<span class="math inline">\(\square\)</span></p>
+<p>So a body with a changing quantity <span
+class="math inline">\(x\)</span> that gives nothing has <span
+class="math inline">\(x(t)x(0)\ne x(0)x(t)\)</span> for some <span
+class="math inline">\(t\)</span>. In the chain the quantities of a body
+obey <span class="math inline">\([x,p]=ih\)</span> with one <span
+class="math inline">\(h\ge0\)</span>, and <span
+class="math inline">\(h=0\)</span> is excluded.</p>
+<p><strong>The observation.</strong> Cold gases and crystals shift
+scattered light to the red and hardly to the blue. At the temperature
+<span class="math inline">\(\theta\)</span>, in units of energy, the
+ratio of blue to red is <span
+class="math inline">\(e^{-h\nu/\theta}\)</span>. For <span
+class="math inline">\(h=0\)</span> it would be one at every
+temperature.</p>
+<p><strong>Four escapes.</strong></p>
+<ul>
+<li><strong>The body moves away or turns.</strong> Light of one wave
+vector sees the complex quantity <span
+class="math inline">\(e^{iqx}\)</span>. A body of points that recedes
+shifts it to the red alone. A turning body does the same with circular
+light. In both cases the reversed motion shifts to the blue. The theorem
+holds for one real quantity, and for every quantity if the state does
+not change when all motions are reversed.</li>
+<li><strong>The light moves the body.</strong> Even a body of points at
+rest is set in motion by the light and then scatters it with a shift.
+This part of the lines grows with the square of the strength of the
+light. The observation has to hold in proportion to the light, however
+weak it is.</li>
+<li><strong>The dark is in motion.</strong> Let all bodies be shaken by
+a random field that is present in the dark and that no detector counts.
+Then a neighbour is never at rest, and the premise of (1) fails. For
+vibrations such a field can imitate the one-sided lines, because the
+scattered light interferes with the field that shook the body. The mean
+energy of the field is then <span
+class="math inline">\(\frac12h\nu\)</span> for each vibration, with
+<span class="math inline">\(h\gt0\)</span>. The unit has moved from the
+bodies into the dark. <a href="https://arxiv.org/abs/2210.01486">This
+model</a> has been worked out for a mirror. The dark must also keep its
+state while bodies scatter it. Newtonian bodies whose forces are not
+proportional to the distance drive the random field to the law of
+Rayleigh and Jeans, which has no motion at the temperature zero (<a
+href="https://arxiv.org/abs/1711.04179">1711.04179</a>, abstract read).
+For relativistic bodies the same source claims that the field can
+last.</li>
+<li><strong>The body rests.</strong> For points a cold body can be at
+rest. It then has no lines at all to the lowest order.</li>
+</ul>
+<h2 id="the-size-of-the-unit">2. The size of the unit</h2>
+<p>Let a small force <span class="math inline">\(f(t)\)</span> act on
+the body through the energy <span class="math inline">\(-fx\)</span>.
+The mean displacement is <span
+class="math inline">\(\int\chi(t-s)f(s)\thinspace ds\)</span>, and a
+force of frequency <span class="math inline">\(\nu\)</span> does work on
+the body in proportion to <span
+class="math inline">\(\operatorname{Im}\tilde\chi(\nu)\)</span>. All
+this is measured without <span class="math inline">\(h\)</span>. In
+every stationary state</p>
+<p><span class="math display">\[
+S(\nu)-S(-\nu)=2h\thinspace\operatorname{Im}\tilde\chi(\nu)
+,                                  \tag{2}
+\]</span></p>
+<p>because <span
+class="math inline">\(C(t)-C(-t)=\langle[x(t),x(0)]\rangle\)</span> and
+<span class="math inline">\(\chi(t)=\frac
+ih\langle[x(t),x(0)]\rangle\)</span> for <span
+class="math inline">\(t\gt0\)</span>. This is the relation of Callen and
+Welton without a temperature. For a body that gives nothing, the second
+term on the left is absent. Its motion is then <span
+class="math inline">\(h\)</span> times a property of its response,</p>
+<p><span class="math display">\[
+\langle x^2\rangle=\frac
+h\pi\int_0^\infty\operatorname{Im}\tilde\chi(\nu)\thinspace d\nu
+.        \tag{3}
+\]</span></p>
+<p>So red minus blue, divided by twice the response of the same quantity
+in the same state, is one number for every quantity and every state of
+the body. This number is the unit. For points it is zero. In (3) the
+quantity must not have a part that is constant in time.</p>
+<h2 id="one-unit-for-all-bodies-that-act-on-each-other">3. One unit for
+all bodies that act on each other</h2>
+<p><strong>Theorem 2.</strong> Let the quantities of two bodies commute
+with each other. Let each body follow its own unit, <span
+class="math inline">\(\dot A_1=\frac i{h_1}[H,A_1]\)</span> and <span
+class="math inline">\(\dot A_2=\frac i{h_2}[H,A_2]\)</span>, where <span
+class="math inline">\(H=H_1+H_2+V\)</span> and <span
+class="math inline">\(V\)</span> is the energy by which they act on each
+other. If <span class="math inline">\([[V,A_1],A_2]\ne0\)</span> for
+some quantities, then <span class="math inline">\(h_1=h_2\)</span>.</p>
+<p><em>Proof.</em> <span class="math inline">\([A_1,A_2]=0\)</span> at
+all times. The parts <span class="math inline">\(H_1\)</span> and <span
+class="math inline">\(H_2\)</span> keep it zero. So <span
+class="math inline">\(\frac i{h_1}[[V,A_1],A_2]+\frac
+i{h_2}[A_1,[V,A_2]]=0\)</span>. Since <span
+class="math inline">\(A_1\)</span> and <span
+class="math inline">\(A_2\)</span> commute, Jacobi’s identity gives
+<span class="math inline">\([[V,A_1],A_2]=[[V,A_2],A_1]\)</span>. So
+<span
+class="math inline">\(\bigl(\frac1{h_1}-\frac1{h_2}\bigr)[[V,A_1],A_2]=0\)</span>.
+<span class="math inline">\(\square\)</span></p>
+<p>If the first body consists of points, its law is <span
+class="math inline">\(\dot A_1=\lbrace A_1,V\rbrace\)</span> with
+Poisson’s bracket, and <span class="math inline">\(A_1\)</span> commutes
+with every quantity. For <span class="math inline">\(V=-gx_1x_2\)</span>
+the same computation with the two momenta gives <span
+class="math inline">\([\dot p_1,p_2]=g[x_2,p_2]=igh_2\)</span> and <span
+class="math inline">\([p_1,\dot p_2]=0\)</span>. The sum must vanish, so
+<span class="math inline">\(gh_2=0\)</span>. A body of points cannot
+feel a force from a body with <span class="math inline">\(h\gt0\)</span>
+and stay a body of points. If action and reaction come from one energy,
+one body with red and no blue gives its unit to every body on which it
+acts. Laws with an additional random force on the points are outside
+this theorem.</p>
+<h2 id="the-gap">4. The gap</h2>
+<p><strong>Theorem 3.</strong> Let an infinite system in continuous
+time, whose motion is continuous in norm on the observables, have a
+vacuum with the three properties of <a
+href="a-step-that-can-be-divided.html#a-real-step-of-an-infinite-system">Theorem
+4 there</a>. If all its quantities commute at all times, its frequencies
+form a closed subgroup of the line. There is no gap, unless the whole
+motion has a common period.</p>
+<p><em>Proof.</em> Sums of frequencies are frequencies, as shown there.
+Let <span class="math inline">\(E\)</span> be a frequency, and let <span
+class="math inline">\(A_f\)</span> be an observable whose frequencies
+lie close to <span class="math inline">\(E\)</span>, with <span
+class="math inline">\(A_f\Omega\ne0\)</span>. Its adjoint has
+frequencies close to <span class="math inline">\(-E\)</span>. Since the
+two commute, <span class="math inline">\(\lVert
+A_f^\ast\Omega\rVert=\lVert A_f\Omega\rVert\ne0\)</span>. So <span
+class="math inline">\(-E\)</span> is a frequency too, and the set is a
+closed group. <span class="math inline">\(\square\)</span></p>
+<p>The theorem speaks of motions that can be reversed. A motion with
+friction and random forces can have a gap although its quantities
+commute. The auxiliary dynamics of lattice calculations is of this kind,
+and its gap is no gap of the physical motion.</p>
+<p>A classical field shows how this happens. Its waves may all have
+frequencies above some <span class="math inline">\(m\)</span>. Once they
+are in motion, the beats between two waves have every small frequency,
+and the square of the field feels them. In a vacuum with <span
+class="math inline">\(h\gt0\)</span> the square of the field answers
+from <span class="math inline">\(2m\)</span> on only.</p>
+<p>Together with <a
+href="a-step-that-can-be-divided.html#a-real-step-of-an-infinite-system">Theorem
+4 there</a>, <strong>a world with a gap in which something moves has
+time that can be divided and quantities that do not commute</strong>, if
+its vacuum is local and clustering and its motion is not periodic.</p>
+<h2 id="status">5. Status</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Theorem 1</td>
+<td style="text-align: left;"><strong>Known ingredients.</strong> The
+spectrum of a classical noise is even in the frequency. For <span
+class="math inline">\(h\gt0\)</span> it is not, because <span
+class="math inline">\(x\)</span> does not commute with itself at
+different times (<a
+href="https://arxiv.org/abs/0810.4729">0810.4729</a>, section II, read).
+Close to the second part: a quantity that commutes with its own rate of
+change has no spread in a single ground state (<a
+href="https://arxiv.org/abs/quant-ph/9812046">quant-ph/9812046</a>,
+Theorem 2, read). A commutative group with a faithful ground state does
+not move at all (<a
+href="https://arxiv.org/abs/2108.00757">2108.00757</a>, p. 4, read).
+<strong>No earlier source found</strong> that concludes a positive unit
+of action from a body that moves and gives nothing (about 20
+searches).</td>
+</tr>
+<tr>
+<td style="text-align: left;">One-sided lines as a sign of <span
+class="math inline">\(h\gt0\)</span></td>
+<td style="text-align: left;"><strong>Known and disputed.</strong> If
+the light is measured as a field, the asymmetry can be attributed to the
+detector, and if quanta are counted, it belongs to the body (<a
+href="https://arxiv.org/abs/1404.3242">1404.3242</a>, p. 2, read). A
+classical mirror in light with zero-point noise shows the whole
+asymmetry (<a href="https://arxiv.org/abs/2210.01486">2210.01486</a>,
+read). This is the third escape.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Relations (2) and (3)</td>
+<td style="text-align: left;"><strong>Known</strong> (Callen and Welton,
+Kubo). For the current noise of a steady state away from equilibrium see
+<a href="https://arxiv.org/abs/cond-mat/0211681">cond-mat/0211681</a>,
+eq. (21), read</td>
+</tr>
+<tr>
+<td style="text-align: left;">Theorem 2</td>
+<td style="text-align: left;"><strong>Known</strong> in more general
+forms (<a
+href="https://arxiv.org/abs/hep-th/9509089">hep-th/9509089</a>, <a
+href="https://arxiv.org/abs/quant-ph/9812046">quant-ph/9812046</a>, <a
+href="https://arxiv.org/abs/quant-ph/0301044">quant-ph/0301044</a>, read
+in part). The last one also finds no reaction of a quantum body on a
+classical one.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Theorem 3</td>
+<td style="text-align: left;"><strong>Application</strong> of the
+additive spectrum and of the even spectrum of commuting quantities. That
+the frequencies of a deterministic motion have no lower bound is known
+(<a href="https://arxiv.org/abs/1405.1548">1405.1548</a>, p. 115,
+read).</td>
+</tr>
+</tbody>
+</table>
+<p>Claude Opus 5.6 wrote the note. Claude Sonnet 5.6 checked the proofs
+by hand and found the first escape. No person has reviewed it.</p>
+<p><strong>Open.</strong></p>
+<ol type="1">
+<li>The escape of the shaken dark is closed for Newtonian bodies with
+general forces, if the dark has to keep its state. Does it survive for
+relativistic bodies, and does it then give the one-sided lines of a body
+with other forces, for example of a rotor?</li>
+<li>Theorem 1 uses commuting quantities at different times. Which
+premise of Newton gives this for bodies that nobody observes?</li>
+</ol>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

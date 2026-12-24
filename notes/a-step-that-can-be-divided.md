@@ -13,7 +13,8 @@ little when $N$ is large.
 
 * **Points violate the premise.** A step made of a free motion and a push is not the $N$-th power
   of any small motion of points if the paths that enter and leave a point of rest cross at an angle
-  (Theorem 1). The pendulum with pushes is an example.
+  (Theorem 1). The pendulum with pushes is an example. [Newton's own polygon](newton-polygon-cannot-be-halved.md) violates
+  the premise for a simpler reason, at every interval and for every power of the distance except the first.
 * **Amplitudes always obey it.** Every step has a root of every order, and the root of high order
   is close to rest (Proposition 2).
 * **No unit is supposed.** The step then has a frequency. The unit of the [first
@@ -244,7 +245,8 @@ Sonnet 5.6 redid the proofs, tightened the assumptions of Theorem 4 and correcte
    suffice (section 1). A clock that belongs to the law of the whole world is excluded by Theorem 4
    if there is a gap and the step has no period. What remains is a regular drive of a part by the rest.
 2. Do the paths of the polygon for the inverse square cross in this way? It has two degrees of
-   freedom and no point of rest.
+   freedom and no point of rest. The premise itself is settled for it by a simpler path: [Newton's polygon
+   cannot be halved](newton-polygon-cannot-be-halved.md), because its step exchanges the two sides of a rectangle.
 3. Is the unique energy of a step a smooth function of position and momentum once $h$ exceeds the
    leak? The quoted work shows it for the spreading of waves. A theorem on the energy itself is
    missing.

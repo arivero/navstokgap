@@ -34,6 +34,7 @@ OUT_NOTES = DOCS / "notes"
 OUT_SOURCES = DOCS / "sources"
 REPO = "https://github.com/arivero/navstokgap"
 BLOB = f"{REPO}/blob/main"
+RAW = REPO.replace("github.com", "raw.githubusercontent.com") + "/main"
 SITE_URL = "https://arivero.github.io/navstokgap/"
 
 # Retired process pages route to their maintained scientific/navigation owner.
@@ -1312,6 +1313,9 @@ def rewrite_links(md, slug_set, note_prefix=""):
         # GitHub retains a heading's initial section number; Pandoc's default
         # HTML identifier drops it. Preserve external/source fragments above.
         note_frag = re.sub(r"^#\d+-", "#", frag)
+        if target.endswith((".svg", ".png")):
+            path = target[3:] if target.startswith("../") else f"notes/{target}"
+            return f"]({RAW}/{path})"
         if target.startswith("../"):
             rel = target[3:]
             if rel.startswith("notes/"):
