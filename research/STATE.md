@@ -63,8 +63,9 @@ divided into equal parts that change little. For points this fails when the path
 rest cross at an angle, and for amplitudes it always holds. [Newton's own
 polygon](../notes/newton-polygon-cannot-be-halved.md) fails for a simpler reason, at every interval and
 for every power of the distance except the first: its step exchanges the two sides of a rectangle, and an
-exchange has a half only with amplitudes. Next: do parts that move sharp states by little need a unit of the
-order of $(k^2\tau)^{1/3}$, for the force $k/r^2$ per mass and the interval $\tau$? Pushes at random times, as
+exchange has a half only with amplitudes. Unitary parts that commute with turns and carry
+sharp states into sharp ones, with a bounded growth of the spread, need a unit $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the
+interval $\tau$ (Theorem 4 there). Next: calculate $c$, and find a premise that fixes the interval. Pushes at random times, as
 by single quanta, are divisible for points too, but they conserve no energy that holds a body of points.
 With amplitudes they conserve one, and the third law for each push makes the unit common (section 6 of the
 note on the polygon). The premise of divisible time has a second use. [On a lattice it forces mirror
@@ -77,7 +78,8 @@ moves and gives nothing](../notes/red-without-blue.md) needs no step of time. If
 at all times, it shifts light to the red and to the blue alike. One-sided lines give $h>0$, in the body
 or in a dark that is itself in motion, and a gap above a vacuum in which something moves does the same.
 A random field in the dark that imitates such lines for vibrations does not last among Newtonian bodies
-with general forces. Next: does this escape survive for relativistic bodies?
+with general forces. For relativistic charges with Coulomb
+forces the escape is open, and simulations of hydrogen disagree.
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

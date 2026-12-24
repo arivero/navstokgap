@@ -23,11 +23,12 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
   amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit
   (section 6).
-* **A small unit.** For $h\to0$ at fixed $\tau$, half a step that commutes with turns cannot carry all sharp states into
-  sharp states (Theorem 3).
+* **How small can the unit be?** Let the parts be unitary, commute with turns, move sharp states by little and enlarge
+  their spread by at most a factor $1+\kappa/N$. Then $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive number $c$ that depends on $\kappa$ (Theorems 3 and 4).
 
 The premise of small equal parts therefore asks for amplitudes at the first proposition of the
-*Principia*. It accepts every positive $h$.
+*Principia*. As a statement on amplitudes alone it accepts every positive $h$. If the parts have to be
+motions of sharp states, it gives a positive lower bound.
 
 ## 1. The rectangle
 
@@ -120,18 +121,19 @@ So Premise D fails for points at every $\tau$.
 **No energy.** The step is therefore the motion during $\tau$ of no energy that respects turns. The motion
 during $\tau/2$ would be a half that keeps $L$ and commutes with turns.
 
-**Almost all states.** A part that is defined for almost all states only does not escape. Fix $L$ and count
-states that differ by a turn as one. The states then form a surface. Let $R$ be defined for almost all points of
-this surface, let it map sets of measure zero to and from such sets, and let $R^N=S$ hold almost everywhere.
-Take the inverse square and a rectangle with $\cos\varphi\gt\frac13$. The derivative of two steps at $a$ has the
-determinant one and the trace $2-36\cos^2\varphi\lt-2$, so small deviations grow. Hence $a$ has a neighbourhood
-in which no other state stays for ever, before and after, and $b$ lies outside. Choose $\delta$ and $\varepsilon$ so
-that the points within $\delta+\varepsilon$ of $a$ lie in it. Let $V_n$ be the set of states that stay within
-$\delta$ of $a$ during $n$ double steps, before and after. It has a positive measure. Suppose that $R$ moves almost
-all states of the neighbourhood by less than $\varepsilon$. It commutes with the steps, so it maps almost all states
-of $V_n$ into $V_{n-m}$, with a number $m$ that depends on $\delta$ and $\varepsilon$ only. After $N$ parts almost all of
-them are still within $\delta$ of $a$ if $n\ge mN$. But $S$ has carried them close to $b$. So each part, whatever $N$
-is, moves a set of positive measure by at least $\varepsilon$.
+**Almost all states.** A part that is defined for almost all states only does not escape. Fix $L$ and
+count states that differ by a turn as one. The states then form a surface. Let $R$ be defined for almost
+all points of this surface, let it map sets of measure zero to and from such sets, and let $R^N=S$ hold
+almost everywhere. Take the inverse square and a rectangle with $\cos\varphi\gt\frac13$. The derivative of
+two steps at $a$ has the determinant one and the trace $2-36\cos^2\varphi\lt-2$, so small deviations grow.
+Hence $a$ has a neighbourhood in which no other state stays for ever, before and after, and $b$ lies
+outside. Choose $\delta$ and $\varepsilon$ so that the points within $\delta+\varepsilon$ of $a$ lie in
+it. Let $V_n$ be the set of states that stay within $\delta$ of $a$ during $n$ double steps, before and
+after. It has a positive measure. Suppose that $R$ moves almost all states of the neighbourhood by less
+than $\varepsilon$. It commutes with the steps, so it maps almost all states of $V_n$ into $V_{n-m}$, with
+a number $m$ that depends on $\delta$ and $\varepsilon$ only. After $N$ parts almost all of them are still
+within $\delta$ of $a$ if $n\ge mN$. But $S$ has carried them close to $b$. So each part, whatever $N$ is,
+moves a set of positive measure by at least $\varepsilon$.
 
 **Probabilities.** Suppose that a part gives only probabilities for the next state, and that $N$ parts
 give $S$ with certainty. Let one part lead from $u$ to $v_1$ or to $v_2$. From both, the other $N-1$ parts
@@ -188,8 +190,61 @@ commutes with $S$. As in Theorem 1, $\rho(u)$ returns after four steps and lies 
 same $L$, so up to turns $\rho$ maps the pair $a$, $b$ to itself. And $\rho^N=S$ exchanges them, which an
 even power of a map of two things to themselves cannot do. $\square$
 
-So for a small $h$ half a step is no motion of sharp states. How large $h$ must be for parts that move
-sharp states by little is open.
+So for a small $h$ half a step is no motion of sharp states. This gives a lower bound for the unit.
+Measure places in units of $r_{\ast}$ and velocities in units of $r_{\ast}/\tau$. Call an amplitude
+$\delta$-sharp at a state $u$ if a joint reading of place and velocity finds the body within the distance
+$\delta$ of $u$ with a probability of at least $1-\delta$. (The joint reading uses packets with the area
+$h$ of place and velocity.)
+
+A motion under a smooth force enlarges distances between states during $\tau/N$ at most by a factor
+$1+\kappa/N$. For small $h$ one expects that it carries $\delta$-sharp amplitudes into
+$(1+\kappa/N)\delta$-sharp ones, with a slightly larger $\kappa$, if $\delta\ge(h/L_{\ast})^{1/4}$,
+because the error of the classical picture in one part is of the order of $h/N\delta^2$. We ask the same
+of the parts.
+
+**Theorem 4.** Let the attraction be $k/r^2$. For every $\kappa$ and every $\delta_1\gt0$ there is a
+number $c\gt0$ with this property. Let the step consist of $N$ equal unitary parts that commute with
+turns, with any $N$. Let each part carry every amplitude that is $\delta$-sharp at a state $u$ into one
+that is $(1+\kappa/N)\delta$-sharp at a state nearer than $\frac12$ to $u$, for all $u$ within $\delta_1$
+of a rectangle and all $\delta$ between $(h/L_{\ast})^{1/4}$ and $\delta_1$. Then
+
+$$
+h\ge c\thinspace(k^2\tau)^{1/3} .                                                                              \tag{3}
+$$
+
+The number $c$ depends on $\kappa$ and $\delta_1$ alone, and not on $N$, $k$ or $\tau$.
+
+*Proof.* In the units above everything depends on $h/L_{\ast}$ only. Suppose that there is no such $c$.
+Then there are parts $R$ with these properties, with some $N$, for a sequence $h/L_{\ast}\to0$. Let $a$ be
+a state on the short side of a rectangle with $L=\frac12L_{\ast}$, and let $\psi$ be sharp at $a$, that is
+$\delta$-sharp with $\delta\to0$ slowly.
+
+The amplitudes $U^i\psi$ are sharp at $S^i(a)$, because the attraction is smooth near $r_{\ast}$. After
+$j\le N$ parts they are still sharp, since $(1+\kappa/N)^j\le e^\kappa$. Let $R^jU^i\psi$ be sharp at
+$u_j^i$. For $j=0$ this is $S^i(a)$. We show that $u_j^i$ stays close to $S^i(a)$, up to a turn that
+depends on $j$, uniformly in $j\le N$.
+
+Let this hold for $j$. A part moves each state by less than $\frac12$. So the place $x+v$ of the next
+push, for the state $u_{j+1}^i=(x,v)$, stays at a distance of more than $1-\frac{\sqrt2}2-\frac1{100}$
+from the centre, and there the attraction is smooth. Since
+$R^{j+1}U^{i+1}\psi=U\thinspace R^{j+1}U^i\psi$, the state $u_{j+1}^{i+1}$ is close to $S(u_{j+1}^i)$. The
+amplitudes $\psi$ and $U^4\psi$ are both sharp at $a$, and so is their sum with a suitable phase. We
+follow the sum like the other amplitudes. By the same count it is still sharp after $j+1$ parts. So
+$u_{j+1}^4$ is close to $u_{j+1}^0$, with an error that does not grow with $j$. The state $u_{j+1}^0$ thus
+returns after four steps, up to an error that goes to zero. The parts keep the distribution of $L$, so its
+$L$ is close to $\frac12L_{\ast}$. By Proposition 1 it is close to a rectangle with this $L$, that is to
+$a$ or to $b$, up to a turn. On the two sides the speeds are $2\sin15^\circ$ and $2\cos15^\circ$. They
+differ by $\sqrt2$, more than a part can move. So $u_{j+1}^0$ is close to $a$, up to a turn, and the other
+states follow.
+
+For $j=N$ the amplitude $R^N\psi=U\psi$ would be sharp close to $a$, up to a turn. But it is sharp at
+$S(a)$, which is $b$ up to a turn. $\square$
+
+The proof gives no value for $c$, and a direct estimate along the same lines would give a very small one.
+The bound shows that the unit cannot be small at will. For an electron and a proton (3) says that $\tau$
+is at most $2.4\cdot10^{-17}/c^3$ seconds. For the Earth and the Sun the same bound is
+$3\cdot10^{-217}/c^3$ seconds. So one finite step for bodies of every mass in the same attraction, with
+one unit of action $mh$, does not agree with parts of this kind.
 
 Larger circles carry other patterns. At $L\simeq0.71\thinspace k^{2/3}\tau^{1/3}$ the step carries three
 states into each other in a circle, and small parts are excluded there as well (section 5).
@@ -242,9 +297,9 @@ them, and let place and velocity be the only quantities. The pushes can come in 
 | at random, at a finite rate | no energy that holds a body (Proposition 2) | an energy is conserved exactly |
 | at definite places | possible, if each push depends on the velocity | possible |
 
-**Proposition 2.** Let the pushes come at random and without memory, at a rate that is bounded along every flight,
-and let $V$ be continuous. If $E=\frac12v^2+V(x)$ keeps its value in every case, then $V$ is constant along each free
-flight. In a lasting equilibrium with a finite mean of $E^2$ the same holds for
+**Proposition 2.** Let the pushes come at random and without memory, at a rate that is bounded along every
+flight, and let $V$ be continuous. If $E=\frac12v^2+V(x)$ keeps its value in every case, then $V$ is
+constant along each free flight. In a lasting equilibrium with a finite mean of $E^2$ the same holds for
 the flights that occur, if only the mean of $E$ is conserved for every state.
 
 *Proof.* With a positive probability no push comes for some time. The velocity is then constant, so $V$ is
@@ -262,21 +317,22 @@ gets a push at right angles to them (Book I, Proposition XCIV). The square of th
 direction changes by a fixed amount, so the push depends on the velocity. Elastic walls are of this kind
 too.
 
-**Amplitudes.** Let $V(x)=\sum_k\nu_ke^{ikx}$ with a finite sum of $\lvert\nu_k\rvert$. The wave
-$e^{ikx}$ changes the velocity by $hk$, whatever the velocity is. Schrödinger's motion is the sum over all
-histories of free flights and such pushes at random times, where a push has the amplitude $-i\nu_k/h$ per
-unit of time. This is known (Maslov and Chebotarev, after [Combe and others
+**Amplitudes.** Let $V(x)=\sum_k\nu_ke^{ikx}$ with a finite sum of $\lvert\nu_k\rvert$. The wave $e^{ikx}$
+changes the velocity by $hk$, whatever the velocity is. Schrödinger's motion is the sum over all histories
+of free flights and such pushes at random times, where a push has the amplitude $-i\nu_k/h$ per unit of
+time. This is known (Maslov and Chebotarev, after [Combe and others
 1982](http://www.numdam.org/item/RCP25_1982__30__134_0/), pp. 138 and 144, read). The pushes are finite,
 their rate is finite, and $\frac12v^2+V$ is conserved exactly. Each push is $h$ times a wave number of the
 force, so $h=0$ allows none.
 
-**One unit.** Let two bodies with the masses $m_1$, $m_2$ and the units $h_1$, $h_2$ per mass act on each other by
-$V(x_1-x_2)$. The wave $e^{ik(x_1-x_2)}$ changes their velocities by $h_1k$ and $-h_2k$. By the third law the two
-pushes are opposite, so $m_1h_1=m_2h_2$. All bodies that act on each other share the unit of action $mh$. ([The
-recoil note](recoil-shares-the-unit.md) derives this without a law of motion for the bodies.)
+**One unit.** Let two bodies with the masses $m_1$, $m_2$ and the units $h_1$, $h_2$ per mass act on each
+other by $V(x_1-x_2)$. The wave $e^{ik(x_1-x_2)}$ changes their velocities by $h_1k$ and $-h_2k$. By the
+third law the two pushes are opposite, so $m_1h_1=m_2h_2$. All bodies that act on each other share the
+unit of action $mh$. ([The recoil note](recoil-shares-the-unit.md) derives this without a law of motion
+for the bodies.)
 
-So a force by single pushes that come at random goes together with a conserved energy that holds the body only if
-there are amplitudes and a positive unit.
+So a force by single pushes that come at random goes together with a conserved energy that holds the body
+only if there are amplitudes and a positive unit.
 
 ## 7. Limits
 
@@ -298,11 +354,11 @@ there are amplitudes and a positive unit.
 | Theorem 1 | **Known method, applied to Newton's step.** Milnor observed that an odd number of cycles of an even length excludes a square root. [1304.4067](https://arxiv.org/abs/1304.4067) (sections 1 and 2, read) proves this and constructs Hamiltonian maps close to rest without a square root. The same argument is known for quadratic polynomials ([Rice, Schweizer and Sklar 1980](https://doi.org/10.2307/2321556), Lemma 6, passage read). No earlier source found for Newton's polygon. |
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
-| Quantities, Theorem 3 | **Direct consequences** of Theorems 1 and 2. |
+| Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with standard semiclassical tools. No earlier source is known to us, and none was searched for (3). |
 | Pushes at other times | **Elementary, with known parts.** The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
-Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument by
-hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Proposition 1,
+Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument
+by hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Proposition 1,
 Theorem 1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in
 Lean
 ([PolygonHalf](https://github.com/arivero/newtonlean/blob/8f1bcc2/ModernLib/Diagnostic/PolygonHalf.lean)).
@@ -312,7 +368,8 @@ No person has reviewed the note.
 
 Premise D excludes $h=0$ for Newton's own polygon, at every interval and for every power of the distance
 except the first. The proof needs neither crossing paths nor smooth parts. Pushes at random times fail for
-points as well, because they conserve no energy that holds a body. The goal of a necessary unit stands
-where it was in two respects. The premise speaks of a force by finite pushes, and it accepts every
-positive $h$. Next: does the demand that the parts move sharp states by little give a lower bound for $h$
-in terms of $\tau$ and the force?
+points as well, because they conserve no energy that holds a body. If the parts carry sharp states into
+sharp states with a bounded growth of the spread, the unit has the lower bound (3). The goal of a
+necessary unit stands where it was in one respect. The premise speaks of a force by finite pushes at equal
+intervals, and the bound (3) goes to zero with the interval. Next: calculate $c$, and find a premise that
+fixes the interval.

@@ -78,8 +78,16 @@ $h=0$ it would be one at every temperature.
   the dark. [This model](https://arxiv.org/abs/2210.01486) has been worked out for a mirror. The dark must also keep
   its state while bodies scatter it. Newtonian bodies whose forces are not proportional to the distance
   drive the random field to the law of Rayleigh and Jeans, which has no motion at the temperature zero
-  ([1711.04179](https://arxiv.org/abs/1711.04179), abstract read). For relativistic bodies the same
-  source claims that the field can last.
+  ([1711.04179](https://arxiv.org/abs/1711.04179), abstract read). For relativistic
+  bodies the question is open where the forces are those of Coulomb. A charge in a given multiply periodic force field
+  has an equilibrium with the light of Rayleigh and Jeans, below a cutoff in frequency
+  ([1983](https://doi.org/10.1103/PhysRevD.27.1254), [1984](https://doi.org/10.1103/PhysRevD.29.2240),
+  [1986](https://doi.org/10.1103/PhysRevD.33.421), abstracts read). The Coulomb force is excluded there. For it the
+  claim that the random field lasts rests on an argument from dimensions ([0909.0936](https://arxiv.org/abs/0909.0936),
+  p. 9, read). A proof is missing ([1901.05310](https://arxiv.org/abs/1901.05310), p. 25, read). Simulations of
+  hydrogen in this field disagree. In [1502.06856](https://arxiv.org/abs/1502.06856) and
+  [1506.06787](https://arxiv.org/abs/1506.06787) the atom is ionised in every run (abstracts read), and in
+  [2610.22393](https://arxiv.org/abs/2610.22393) it is not (read).
 * **The body rests.** For points a cold body can be at rest. It then has no lines at all to the lowest
   order.
 
@@ -162,8 +170,8 @@ No person has reviewed it.
 
 **Open.**
 
-1. The escape of the shaken dark is closed for Newtonian bodies with general forces, if the dark has to
-   keep its state. Does it survive for relativistic bodies, and does it then give the one-sided lines of
-   a body with other forces, for example of a rotor?
+1. The escape of the shaken dark is closed for Newtonian bodies with general forces, if the dark has to keep its
+   state. For relativistic charges with Coulomb forces it is open, and the simulations disagree. If it survives, does it
+   give the one-sided lines of a body with other forces, for example of a rotor?
 2. Theorem 1 uses commuting quantities at different times. Which premise of Newton gives this for
    bodies that nobody observes?

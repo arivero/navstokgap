@@ -171,6 +171,10 @@ Its time is continuous. A pairing field of fixed length couples to the mirrors, 
 Whether it does so at the couplings of nature is the subject of [another set of
 notes](https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-freezing-pairing-field).
 
+The statement on any two of three is one on free fermions. With interactions that make the mirrors heavy the
+light fermions can have all three properties together. The gauge charges then have to be free of anomalies,
+because a symmetry that acts at each node by itself has none.
+
 One premise thus has two consequences. If a step of time can be divided, Newton's polygon needs
 amplitudes. If space is also a lattice, the fermions of one hand need heavy mirrors.
 
