@@ -35,10 +35,13 @@ and the paths that enter and leave a point of rest cross at an angle, no small m
 times gives the step. The pendulum with regular pushes is an example. Amplitudes have such a motion
 for every step and every $N$. So the demand that time can be divided gives a reason for amplitudes
 that supposes no unit of action, for this class of motions. Pushes at random times are divisible for
-points as well, so a reason for regular pushes is missing. One step also shows where the unit enters
-the mass gap of a finite box, and why one step cannot give the gap of the infinite system. The theorem
-is known in another form (Walters 1970). No earlier source was found for the version used here. Proof
-by Claude Fable 5.2, redone by Claude Opus 5.6 and Claude Sonnet 5.6. Unreviewed by persons.
+points as well, so a reason for regular pushes is missing. A second theorem limits the argument. An
+infinite system whose real time runs in equal steps has no mass gap, unless every motion repeats after
+$N$ steps, because the phases of distant excitations multiply and fill the circle. So a world with a
+gap needs time that can be divided without end, and regular pushes can only describe a part of it. The
+first theorem is known in another form (Walters 1970), and the second applies a known argument on
+additive energies. No earlier source was found for the versions used here. Proofs by Claude Fable 5.2
+and Claude Opus 5.6, redone by Claude Sonnet 5.6. Unreviewed by persons.
 [Note](notes/a-step-that-can-be-divided.md)
 
 **With a unit of action, a finite step has an energy, 24 December 2026.** Newton's polygon sweeps

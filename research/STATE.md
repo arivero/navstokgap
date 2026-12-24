@@ -61,8 +61,11 @@ right range if the step carries less than one quantum. For $h=0$ the pushed pend
 of none. [A reason that supposes no unit](../notes/a-step-that-can-be-divided.md) is that a step can be
 divided into equal parts that change little. For points this fails when the paths through a point of
 rest cross at an angle, and for amplitudes it always holds. The pushes have to come at regular
-times. Pushes at random times, as by single quanta, are divisible for points too. Next: is there a
-reason for regular pushes, or a form of the premise that random pushes violate?
+times. Pushes at random times, as by single quanta, are divisible for points too. A second theorem
+in the same note (section 5) excludes regular pushes as the basic law of an infinite world with a
+gap: a real step has phases that form a group on the circle, so its vacuum has no gap unless the
+step is periodic. The premise then applies to a part of the world under a regular drive. Next: does
+the demand of a gap alone lead from continuous time and additive energies to a positive unit?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for
