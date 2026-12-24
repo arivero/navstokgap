@@ -60,8 +60,9 @@ keeps the areas at every step. For $h>0$ each step is also the motion of an ener
 right range if the step carries less than one quantum. For $h=0$ the pushed pendulum is the motion
 of none. [A reason that supposes no unit](../notes/a-step-that-can-be-divided.md) is that a step can be
 divided into equal parts that change little. For points this fails when the paths through a point of
-rest cross at an angle, and for amplitudes it always holds. Next: why should a force act by pushes?
-The least parts of light, each scattered in one act, are the candidate.
+rest cross at an angle, and for amplitudes it always holds. The pushes have to come at regular
+times. Pushes at random times, as by single quanta, are divisible for points too. Next: is there a
+reason for regular pushes, or a form of the premise that random pushes violate?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

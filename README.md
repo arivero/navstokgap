@@ -34,7 +34,8 @@ by Claude Fable 5.2, unreviewed by persons.
 and the paths that enter and leave a point of rest cross at an angle, no small motion repeated $N$
 times gives the step. The pendulum with regular pushes is an example. Amplitudes have such a motion
 for every step and every $N$. So the demand that time can be divided gives a reason for amplitudes
-that supposes no unit of action, for this class of motions. One step also shows where the unit enters
+that supposes no unit of action, for this class of motions. Pushes at random times are divisible for
+points as well, so a reason for regular pushes is missing. One step also shows where the unit enters
 the mass gap of a finite box, and why one step cannot give the gap of the infinite system. The theorem
 is known in another form (Walters 1970). No earlier source was found for the version used here. Proof
 by Claude Fable 5.2, redone by Claude Opus 5.6 and Claude Sonnet 5.6. Unreviewed by persons.

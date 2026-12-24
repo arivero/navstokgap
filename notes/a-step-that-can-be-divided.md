@@ -69,6 +69,10 @@ Theorem 1.1, statement read, proof not checked), and for short intervals by
   measure zero (literature of Bernoulli flows, from records only).
 * Probabilities can fail as well. The exchange of two states is a step of a chain and has no root
   of order two.
+* Pushes at random times are divisible for points. If the pushes come at a constant rate and the
+  body moves by a fixed law between them, the probabilities at later times form a continuous family,
+  and every part of a stretch of time is a motion of the same kind. The theorem needs pushes at
+  regular times.
 
 ## 2. Amplitudes
 
@@ -98,8 +102,9 @@ points far.
 needs an observation to exclude zero. Here a premise about time does it for one class of motions. If
 bodies are moved by pushes with such a crossing, and if every stretch of time can be divided into
 equal parts that change little, then points have to be given up. Positive densities carried by a
-continuous motion have to be given up as well. A reason for the pushes is still missing. The least
-parts of light, each scattered in one act, are the candidate that the chain offers.
+continuous motion have to be given up as well. A reason for
+regular pushes is still missing. The least parts of light, each scattered in one act, do not supply
+it, because they arrive at random times.
 
 ## 4. One step and the gap
 
@@ -149,7 +154,9 @@ proofs and corrected several side remarks. No person has reviewed the note.
 
 **Open.**
 
-1. Why should a force act by pushes? The single quanta of the earlier notes are the candidate.
+1. Why should a force act by pushes at regular times? Single quanta that arrive at random do not
+   suffice (section 1). A clock would have to belong to the law of motion, as in a lattice with a
+   finite step of time.
 2. Do the paths of the polygon for the inverse square cross in this way? It has two degrees of
    freedom and no point of rest.
 3. How large must $h$ be? For points the step follows a conserved energy up to an error
