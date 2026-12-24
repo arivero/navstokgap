@@ -135,6 +135,10 @@ an observable whose frequencies lie close to $E$, with $A_f\Omega\ne0$. Its adjo
 to $-E$. Since the two commute, $\lVert A_f^\ast\Omega\rVert=\lVert A_f\Omega\rVert\ne0$. So $-E$ is a frequency
 too, and the set is a closed group. $\square$
 
+The theorem speaks of motions that can be reversed. A motion with friction and random forces can have a
+gap although its quantities commute. The auxiliary dynamics of lattice calculations is of this kind, and
+its gap is no gap of the physical motion.
+
 A classical field shows how this happens. Its waves may all have frequencies above some $m$. Once
 they are in motion, the beats between two waves have every small frequency, and the square of the
 field feels them. In a vacuum with $h\gt0$ the square of the field answers from $2m$ on only.
