@@ -51,9 +51,10 @@ the recoil gives all quanta one size in place of Boltzmann's factor. A
 [shorter chain](../notes/the-least-parts-of-light.md) starts from light that is found in whole parts,
 the first definition of the *Opticks*. It needs no impulse on a vibration and no independence of
 motions, and gives $E=h\omega$ with one $h$ for all light that a body scatters. The dynamics forces
-one common unit, and one observation makes it positive. Next: bodies that only scatter light attract in
-the dark by the light that passes between them. Does the chain give the law of this force, with $h$ and
-the scattering strengths alone?
+one common unit, and one observation makes it positive. [Two bodies that only scatter
+waves](../notes/the-force-in-the-dark.md) attract in the dark by a force proportional to $h$, given by
+their scattering lengths. Next: does this force follow for two bodies that move, as a term of
+Schrödinger's equation for both?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

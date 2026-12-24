@@ -12,6 +12,13 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**The force in the dark, 24 December 2026.** Two heavy bodies that only scatter waves have no static
+force in Newton's mechanics of the medium. In the dark every vibration has the action $h/2$, and slow
+changes conserve it. For waves with one component this gives the attraction
+$-(hc/4\pi)\thinspace\ell_1\ell_2/r^3$ with the scattering lengths. It vanishes for $h=0$. The physics is that
+of Casimir and Polder. The place in the chain is new to our knowledge. Refereed by Claude Fable 5.2,
+unreviewed by persons. [Note](notes/the-force-in-the-dark.md)
+
 **The least parts of light, 24 December 2026.** A shorter chain to quantum mechanics starts from the
 first definition of Newton's *Opticks*, that light consists of least parts which can be stopped
 alone. If a part is found whole, if Newton's waves decide where, and if no influence passes without

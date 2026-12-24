@@ -193,4 +193,4 @@ square already for $h=0$, because the flux through all spheres is the same. Bodi
 light have no such force. In the dark they still attract by the light that passes between them, with an
 energy proportional to $h$ ([Casimir and Polder 1948](https://doi.org/10.1103/PhysRev.73.360),
 metadata). Do the premises of this note give the law of this force, with $h$ and the scattering
-strengths alone?
+strengths alone? The [next note](the-force-in-the-dark.md) gives it for waves with one component.
