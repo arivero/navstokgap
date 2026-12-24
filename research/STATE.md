@@ -64,9 +64,11 @@ rest cross at an angle, and for amplitudes it always holds. [Newton's own
 polygon](../notes/newton-polygon-cannot-be-halved.md) fails for a simpler reason, at every interval and
 for every power of the distance except the first: its step exchanges the two sides of a rectangle, and an
 exchange has a half only with amplitudes. Next: do parts that move sharp states by little need a unit of the
-order of $(k^2\tau)^{1/3}$, for the force $k/r^2$ per mass and the interval $\tau$? The pushes have to come at regular
-times. Pushes at random times, as by single quanta, are divisible for points too. A second theorem
-in the same note (section 5) excludes regular pushes as the basic law of an infinite world with a
+order of $(k^2\tau)^{1/3}$, for the force $k/r^2$ per mass and the interval $\tau$? Pushes at random times, as
+by single quanta, are divisible for points too, but they conserve no energy that holds a body of points.
+With amplitudes they conserve one, and the third law for each push makes the unit common (section 6 of the
+note on the polygon). A second theorem in the note on divided steps (section 5) excludes regular pushes as
+the basic law of an infinite world with a
 gap: a real step has phases that form a group on the circle, so its vacuum has no gap unless the
 step is periodic. The premise then applies to a part of the world under a regular drive. [A body that
 moves and gives nothing](../notes/red-without-blue.md) needs no step of time. If its quantities commute

@@ -17,7 +17,8 @@ pushed towards a centre at equal intervals. Every interval has a circle in which
 path, with a push at each corner. The step exchanges its short and long sides, and an exchange has no half.
 So no motion of points, done twice, gives the step, if it is continuous or if it keeps the angular momentum
 and respects turns, and there are no small equal parts either. Rules with probabilities add nothing. This holds for every power
-of the distance except the spring. Amplitudes have a half, for every positive unit. The method is known for
+of the distance except the spring. Amplitudes have a half, for every positive unit. Pushes
+that come at random, as by single quanta, conserve no energy that holds a body of points, and with amplitudes they conserve one. The method is known for
 other maps (Milnor), and no earlier source was found for Newton's polygon. Proofs repeated by Claude Sonnet
 5.6, the algebraic part checked in Lean. Unreviewed by persons.
 [Note](notes/newton-polygon-cannot-be-halved.md)

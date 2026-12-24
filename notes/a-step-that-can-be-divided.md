@@ -77,9 +77,12 @@ no other state nearby returns after two steps. This needs no crossing of paths.
   Continuous forces are of this kind, and so is a push $-kx$ proportional to the distance as long as
   $k\tau^2\lt4$. A stronger attraction of this kind already has no square root.
 * A single root that is not small can exist: $S=R^2$ with $R$ a pushed step.
-* The bound has to hold at every point of $D$. That almost every point moves by little is too weak a
-  premise. Some maps with such crossings lie in a flow whose motions are defined only up to sets of
-  measure zero (literature of Bernoulli flows, from records only).
+* That most points, outside a set of small measure, move by little is too weak a premise. Some maps with
+  such crossings lie in a flow whose motions are defined only up to sets of measure zero (literature of
+  Bernoulli flows, from records only). A bound for almost all points near the whole path of $q$ is
+  enough. The points that stay close to this path during $n$ steps, before and after, have a positive
+  measure and lie close to $q$, and a part maps almost all of them into points that stay close during
+  $n-m$ steps, with a fixed $m$. For large $n$ they are still close to $q$ after $N$ parts, and $S$ has moved them to $Sq$.
 * Probabilities can fail as well. The exchange of two states is a step of a chain and has no root
   of order two.
 * Pushes at random times are divisible for points. If the pushes come at a constant rate and the
@@ -105,9 +108,8 @@ note](how-much-action-in-one-step.md#2-the-energy-of-a-step).
 For $h=0$ the step also moves densities in the space of positions and momenta in a linear way, and
 (a) gives roots there. A root that keeps densities positive is again a map of points, up to sets of
 measure zero (Ionescu Tulcea, quoted in [2512.19893](https://arxiv.org/abs/2512.19893), p. 5).
-If this map is continuous, Theorem 1 excludes it when it moves the points by little. What remains for
-$h=0$ are roots that turn densities negative, that are defined only almost everywhere, or that move
-points far.
+Theorem 1 excludes it when it moves the points by little, also if it is defined almost everywhere only
+(section 1). What remains for $h=0$ are roots that turn densities negative or that move points far.
 
 ## 3. What this adds to the chain
 
@@ -253,6 +255,8 @@ Sonnet 5.6 redid the proofs, tightened the assumptions of Theorem 4 and correcte
 1. Why should a force act by pushes at regular times? Single quanta that arrive at random do not
    suffice (section 1). A clock that belongs to the law of the whole world is excluded by Theorem 4
    if there is a gap and the step has no period. What remains is a regular drive of a part by the rest.
+   If the pushes come at random, points conserve [no energy that holds a
+   body](newton-polygon-cannot-be-halved.md#6-pushes-at-other-times).
 2. Do the paths of the polygon for the inverse square cross in this way? It has two degrees of
    freedom and no point of rest. The premise itself is settled for it by a simpler path: [Newton's polygon
    cannot be halved](newton-polygon-cannot-be-halved.md), because its step exchanges the two sides of a rectangle.

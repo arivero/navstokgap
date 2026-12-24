@@ -20,6 +20,9 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
   is then the motion of an energy. For points it is the motion of no energy that respects turns.
 * **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
   velocity do not commute (section 3).
+* **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
+  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit
+  (section 6).
 * **A small unit.** For $h\to0$ at fixed $\tau$, half a step that commutes with turns cannot carry all sharp states into
   sharp states (Theorem 3).
 
@@ -116,6 +119,19 @@ So Premise D fails for points at every $\tau$.
 
 **No energy.** The step is therefore the motion during $\tau$ of no energy that respects turns. The motion
 during $\tau/2$ would be a half that keeps $L$ and commutes with turns.
+
+**Almost all states.** A part that is defined for almost all states only does not escape. Fix $L$ and count
+states that differ by a turn as one. The states then form a surface. Let $R$ be defined for almost all points of
+this surface, let it map sets of measure zero to and from such sets, and let $R^N=S$ hold almost everywhere.
+Take the inverse square and a rectangle with $\cos\varphi\gt\frac13$. The derivative of two steps at $a$ has the
+determinant one and the trace $2-36\cos^2\varphi\lt-2$, so small deviations grow. Hence $a$ has a neighbourhood
+in which no other state stays for ever, before and after, and $b$ lies outside. Choose $\delta$ and $\varepsilon$ so
+that the points within $\delta+\varepsilon$ of $a$ lie in it. Let $V_n$ be the set of states that stay within
+$\delta$ of $a$ during $n$ double steps, before and after. It has a positive measure. Suppose that $R$ moves almost
+all states of the neighbourhood by less than $\varepsilon$. It commutes with the steps, so it maps almost all states
+of $V_n$ into $V_{n-m}$, with a number $m$ that depends on $\delta$ and $\varepsilon$ only. After $N$ parts almost all of
+them are still within $\delta$ of $a$ if $n\ge mN$. But $S$ has carried them close to $b$. So each part, whatever $N$
+is, moves a set of positive measure by at least $\varepsilon$.
 
 **Probabilities.** Suppose that a part gives only probabilities for the next state, and that $N$ parts
 give $S$ with certainty. Let one part lead from $u$ to $v_1$ or to $v_2$. From both, the other $N-1$ parts
@@ -215,7 +231,55 @@ with $\lvert\alpha\rvert\simeq\lvert\delta/c\rvert$ return after three steps, an
 into each other. They are isolated. A part that moves states near them by less than their distance
 commutes with three steps, so it keeps each of them. Then $S$ would keep them too, a contradiction.
 
-## 6. Limits
+## 6. Pushes at other times
+
+Newton's pushes come at equal intervals. Let a force act by single finite pushes with free motion between
+them, and let place and velocity be the only quantities. The pushes can come in three ways.
+
+| The pushes come | For points | With amplitudes |
+|:--|:--|:--|
+| at equal intervals | no half, and no central energy whose motion is the step (section 2) | equal parts of every order, and an energy |
+| at random, at a finite rate | no energy that holds a body (Proposition 2) | an energy is conserved exactly |
+| at definite places | possible, if each push depends on the velocity | possible |
+
+**Proposition 2.** Let the pushes come at random and without memory, at a rate that is bounded along every flight,
+and let $V$ be continuous. If $E=\frac12v^2+V(x)$ keeps its value in every case, then $V$ is constant along each free
+flight. In a lasting equilibrium with a finite mean of $E^2$ the same holds for
+the flights that occur, if only the mean of $E$ is conserved for every state.
+
+*Proof.* With a positive probability no push comes for some time. The velocity is then constant, so $V$ is
+constant along the flight. In the second case the mean of $(E_t-E_0)^2$ equals the change of the mean of
+$E^2$, because the mean of $E_t$ for a given first state is $E_0$. In equilibrium this change is zero, so
+$E$ keeps its value in almost every case. $\square$
+
+If the mean push is that of the force $-\nabla V$, the mean of $E$ grows, by half the mean square of the
+pushes per unit of time. Poincaré objected to Lesage's theory of gravity that random impacts of this kind
+would heat the Earth ([*Science and Method*](https://www.gutenberg.org/ebooks/39713), "The Theory of
+Lesage", read).
+
+Pushes at definite places are Newton's too. A body that crosses a thin space between two parallel planes
+gets a push at right angles to them (Book I, Proposition XCIV). The square of the velocity in this
+direction changes by a fixed amount, so the push depends on the velocity. Elastic walls are of this kind
+too.
+
+**Amplitudes.** Let $V(x)=\sum_k\nu_ke^{ikx}$ with a finite sum of $\lvert\nu_k\rvert$. The wave
+$e^{ikx}$ changes the velocity by $hk$, whatever the velocity is. Schrödinger's motion is the sum over all
+histories of free flights and such pushes at random times, where a push has the amplitude $-i\nu_k/h$ per
+unit of time. This is known (Maslov and Chebotarev, after [Combe and others
+1982](http://www.numdam.org/item/RCP25_1982__30__134_0/), pp. 138 and 144, read). The pushes are finite,
+their rate is finite, and $\frac12v^2+V$ is conserved exactly. Each push is $h$ times a wave number of the
+force, so $h=0$ allows none.
+
+**One unit.** Let two bodies with the masses $m_1$, $m_2$ and the units $h_1$, $h_2$ per mass act on each other by
+$V(x_1-x_2)$. The wave $e^{ik(x_1-x_2)}$ changes their velocities by $h_1k$ and $-h_2k$. By the third law the two
+pushes are opposite, so $m_1h_1=m_2h_2$. All bodies that act on each other share the unit of action $mh$. ([The
+recoil note](recoil-shares-the-unit.md) derives this without a law of motion for the bodies.)
+
+So a force by single pushes that come at random goes together with a conserved energy that holds the body only if
+there are amplitudes and a positive unit.
+
+## 7. Limits
+
 
 * Equal parts mean a law without a clock. If a clock is one more quantity of the body, the step has parts: free motion, and
   a push at the right moment. These parts are not equal.
@@ -226,7 +290,7 @@ commutes with three steps, so it keeps each of them. Then $S$ would keep them to
 * A discontinuous part that changes $L$ or prefers a direction is left open.
 * With further quantities besides place and velocity, commuting ones too, a half can exist. The clock is an example.
 
-## 7. Status
+## 8. Status
 
 | Result | Novelty judgment |
 |:--|:--|
@@ -235,18 +299,20 @@ commutes with three steps, so it keeps each of them. Then $S$ would keep them to
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
 | Quantities, Theorem 3 | **Direct consequences** of Theorems 1 and 2. |
+| Pushes at other times | **Elementary, with known parts.** The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
-Two bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument by
+Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument by
 hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Proposition 1,
 Theorem 1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in
 Lean
 ([PolygonHalf](https://github.com/arivero/newtonlean/blob/8f1bcc2/ModernLib/Diagnostic/PolygonHalf.lean)).
 No person has reviewed the note.
 
-## 8. Consequence for STATE
+## 9. Consequence for STATE
 
 Premise D excludes $h=0$ for Newton's own polygon, at every interval and for every power of the distance
-except the first. The proof needs neither crossing paths nor smooth parts. The goal of a necessary unit
-stands where it was in two respects. The premise speaks of finite steps at regular times, and it accepts
-every positive $h$. Next: does the demand that the parts move sharp states by little give a lower bound
-for $h$ in terms of $\tau$ and the force?
+except the first. The proof needs neither crossing paths nor smooth parts. Pushes at random times fail for
+points as well, because they conserve no energy that holds a body. The goal of a necessary unit stands
+where it was in two respects. The premise speaks of a force by finite pushes, and it accepts every
+positive $h$. Next: does the demand that the parts move sharp states by little give a lower bound for $h$
+in terms of $\tau$ and the force?
