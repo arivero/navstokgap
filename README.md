@@ -12,6 +12,17 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**The least parts of light, 24 December 2026.** A shorter chain to quantum mechanics starts from the
+first definition of Newton's *Opticks*, that light consists of least parts which can be stopped
+alone. If a part is found whole, if Newton's waves decide where, and if no influence passes without
+contact, the squares of the amplitudes are the probabilities. A recoiling body of unknown place then
+makes all later laws linear. Every body that scatters light has one density operator, with one unit
+for all colours, $E=h\omega$. The dynamics forces a common unit, and one observation makes it
+positive. The squares and the linearity are known conclusions. The route through one recoiling body, and
+one $h$ for all colours from the one unit of a body, were found in no paper by a short search. Refereed
+by Claude Fable 5.2, unreviewed by persons.
+[Note](notes/the-least-parts-of-light.md)
+
 **The chain without heat, 24 December 2026.** The chain from Newton's premises to quantum mechanics
 needs no premise on heat or temperature. A closed body of finite energy cannot push itself again and
 again, so momentum conserved in the mean is conserved in each single case. Quanta of different

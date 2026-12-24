@@ -208,4 +208,5 @@ chain.
 
 **Next question.** The first step rests on Maxwell's assumption of 1860, that motions along
 perpendicular lines are independent. It carries the jumps of (2). Can the contact with a body
-replace it as well?
+replace it as well? The [next note](the-least-parts-of-light.md) does so for light that is found in
+whole parts.

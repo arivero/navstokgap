@@ -55,7 +55,8 @@ A medium without a smallest spacing and with a finite heat requires $h>0$, and s
 [one body that is black in the light and dark in the dark](notes/black-in-the-light.md), without
 a premise on the medium. Without heat, [two bodies that differ in mass
 alone](notes/the-heavier-body-gives-more-light.md) require $h>0$ if the heavier one gives more light.
-[The whole chain](notes/the-chain-without-heat.md) then holds without a premise on heat.
+[The whole chain](notes/the-chain-without-heat.md) then holds without a premise on heat. A shorter
+one starts from [the least parts of light](notes/the-least-parts-of-light.md).
 [The recoil of single quanta](notes/recoil-shares-the-unit.md) carries this unit to
 every body that scatters them, and from there to every body that exchanges impulses
 with it. Under further stated premises Newton's polygon converges to Schrödinger's

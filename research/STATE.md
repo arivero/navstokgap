@@ -47,9 +47,13 @@ well. [Two bodies that differ in mass alone](../notes/the-heavier-body-gives-mor
 equal light for $h=0$ when their parts come together. More light from the heavier one excludes
 $h=0$ at the temperature zero. [The chain needs no heat](../notes/the-chain-without-heat.md) at
 its other steps either. A closed body of finite energy conserves momentum in each single case, and
-the recoil gives all quanta one size in place of Boltzmann's factor. Next: the first step rests on
-Maxwell's assumption that motions along perpendicular lines are independent. Can the contact with a
-body replace it?
+the recoil gives all quanta one size in place of Boltzmann's factor. A
+[shorter chain](../notes/the-least-parts-of-light.md) starts from light that is found in whole parts,
+the first definition of the *Opticks*. It needs no impulse on a vibration and no independence of
+motions, and gives $E=h\omega$ with one $h$ for all light that a body scatters. The dynamics forces
+one common unit, and one observation makes it positive. Next: bodies that only scatter light attract in
+the dark by the light that passes between them. Does the chain give the law of this force, with $h$ and
+the scattering strengths alone?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

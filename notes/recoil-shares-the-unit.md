@@ -110,7 +110,7 @@ two mixtures
 metadata). The law for each part depends on its amplitudes only, and by
 premise 3 the averages for the two tests are equal. So the laws depend on the density
 matrix only. For mixtures they are averages, hence the dependence is affine.
-$\square$
+$\square$ A [later note](the-least-parts-of-light.md) proves the lemma without a second quantum.
 
 **Theorem 1.** Premises 1–4 give a density operator $\rho$ on
 $L^2(\mathbb R^d)$ in which $x$ has the law $\mu$ and $-ih\nabla$ has the law
