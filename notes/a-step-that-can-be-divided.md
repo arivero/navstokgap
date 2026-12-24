@@ -106,6 +106,17 @@ continuous motion have to be given up as well. A reason for
 regular pushes is still missing. The least parts of light, each scattered in one act, do not supply
 it, because they arrive at random times.
 
+**How large must the unit be?** The energy that a pushed step of points lacks shows as a leak. In
+each step a small area $\Phi$ of positions and momenta crosses the curves that would be closed for a
+conserved energy. Quantum motion through such a leak is suppressed for $h\gg\Phi$ and follows the
+points for $h\ll\Phi$, with one universal curve in $\Phi/h$
+([1206.3118](https://arxiv.org/abs/1206.3118), abstract read). An experiment with caesium atoms in a
+pulsed standing wave, a pendulum with regular pushes, found the same
+([quant-ph/9902025](https://arxiv.org/abs/quant-ph/9902025), abstract read). For fine steps the area
+between the crossing curves falls like $e^{-c/\tau}$ (from memory). So a very small unit is enough.
+With an area $A_0$ of the size of the motion, every $h\gt0$ hides the leak as soon as $\tau$ is
+shorter than about $c/\ln(A_0/h)$. For $h=0$ no step is fine enough.
+
 ## 4. One step and the gap
 
 On a lattice the energy of a gauge field is read from one Euclidean step $T$ with the kernel
@@ -135,6 +146,11 @@ orthogonal functions cannot both have one sign. $T$ is compact, so $\lambda_1\lt
 * **What one step cannot give.** The massless free field between fixed walls at the distance $L$ has
   $h\gt0$, a positive step with a strictly positive kernel, and the gap $\pi/L$. So these properties
   of one step give no gap for the infinite system.
+* **What one box could give.** For the pure gauge field a [working
+  derivation](https://github.com/arivero/ym-gap/blob/main/notes/box-purity.md) turns one number into a
+  gap for the infinite system. In a single box of fixed physical length $T$ the two opposite time
+  slices have to depend on each other little enough, by a measured deficit of at most $\frac1{20}$.
+  Then every phase has a gap of at least $1/(5T)$. The deficit is not known at any physical size.
 * **Real time.** A unitary step fixes each energy up to multiples of $h/\tau$. A gap can be read from
   one such step only if the whole range of energies lies below $h/\tau$. The positive Euclidean step
   has no such limit.
@@ -146,6 +162,7 @@ orthogonal functions cannot both have one sign. $T$ is compact, so $\lambda_1\lt
 | Theorem 1 | **Known in another form.** What commutes with an expansive map and moves every point by little is the identity ([Walters 1970](https://doi.org/10.1007/BF01695774), record only; proved again in [1605.06864](https://arxiv.org/abs/1605.06864), Lemma 3.1, read). Open dense sets of maps have no roots at all ([Palis and Yoccoz 1989](https://doi.org/10.24033/asens.1576), Theorem 3). **No earlier source found** for roots that are small near one point of rest, or for the pendulum with pushes (arXiv, Crossref, OpenAlex, web). |
 | Proposition 2 | **Standard** |
 | Divisible steps as a reason for amplitudes | **Close to known arguments.** [Aaronson](https://www.scottaaronson.com/democritus/lec9.html) asks that what takes one second should also exist for half a second, and [2108.05715](https://arxiv.org/abs/2108.05715) asks for all roots. Both start from amplitudes and conclude that they are complex. [Hardy](https://arxiv.org/abs/quant-ph/0101012) (Axiom 5) excludes a finite classical system because it has no continuous paths, which positions and momenta have. No source was found that argues from the missing root of a given step. |
+| The size of the unit, section 3 | **Known** in quantum chaos for leaky barriers. The estimate for $\tau$ combines it with the splitting of the curves and was not looked for. |
 | Section 4 | **Known**, with short proofs |
 
 Claude Fable 5.2 found Theorem 1 and wrote the first version. Claude Opus 5.6 checked the proofs by
@@ -159,6 +176,6 @@ proofs and corrected several side remarks. No person has reviewed the note.
    finite step of time.
 2. Do the paths of the polygon for the inverse square cross in this way? It has two degrees of
    freedom and no point of rest.
-3. How large must $h$ be? For points the step follows a conserved energy up to an error
-   $e^{-c/\tau}$ (from memory). A unit that is larger than the areas between the crossing curves
-   should hide the difference.
+3. Is the unique energy of a step a smooth function of position and momentum once $h$ exceeds the
+   leak? The quoted work shows it for the spreading of waves. A theorem on the energy itself is
+   missing.
