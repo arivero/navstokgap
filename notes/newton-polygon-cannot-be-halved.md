@@ -240,11 +240,22 @@ states follow.
 For $j=N$ the amplitude $R^N\psi=U\psi$ would be sharp close to $a$, up to a turn. But it is sharp at
 $S(a)$, which is $b$ up to a turn. $\square$
 
+The proof uses three standard facts. $U$ carries sharp amplitudes along $S$ where the attraction is
+smooth. A sum of two amplitudes that are sharp at distant states is not sharp. And $L$ is sharp if place
+and velocity are. The power in (3) is fixed by dimensions. What the theorem adds is that $c$ is positive
+and serves every $N$. The assumption on the parts carries the weight. It asks of them what ordinary
+motions do. Since it is empty for $h\gt\delta_1^4L_{\ast}$, the number $c$ is at most
+$0.63\thinspace\delta_1^4$.
+
 The proof gives no value for $c$, and a direct estimate along the same lines would give a very small one.
-The bound shows that the unit cannot be small at will. For an electron and a proton (3) says that $\tau$
-is at most $2.4\cdot10^{-17}/c^3$ seconds. For the Earth and the Sun the same bound is
-$3\cdot10^{-217}/c^3$ seconds. So one finite step for bodies of every mass in the same attraction, with
-one unit of action $mh$, does not agree with parts of this kind.
+[A calculation in one
+example](https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-divisible-time#how-small-can-the-unit-be)
+shows the size. The best of all halves brings a round packet on the short side into one packet with the
+probability $0.92$ for $h=0.25	hinspace L_{st}$, $0.71$ for $0.1	hinspace L_{st}$ and $0.5$ for
+$0.05	hinspace L_{st}$. For an electron and a proton (3) says that $\tau$ is at most
+$2.4\cdot10^{-17}/c^3$ seconds. For the Earth and the Sun the same bound is $3\cdot10^{-217}/c^3$ seconds.
+So one finite step for bodies of every mass in the same attraction, with one unit of action $mh$, does not
+agree with parts of this kind.
 
 Larger circles carry other patterns. At $L\simeq0.71\thinspace k^{2/3}\tau^{1/3}$ the step carries three
 states into each other in a circle, and small parts are excluded there as well (section 5).
@@ -358,9 +369,9 @@ only if there are amplitudes and a positive unit.
 | Pushes at other times | **Elementary, with known parts.** The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
 Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument
-by hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Proposition 1,
-Theorem 1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in
-Lean
+by hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Claude Fable 5.2
+found no flaw in Theorem 4 and pointed out that its assumption carries the content. Proposition 1, Theorem
+1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in Lean
 ([PolygonHalf](https://github.com/arivero/newtonlean/blob/8f1bcc2/ModernLib/Diagnostic/PolygonHalf.lean)).
 No person has reviewed the note.
 
