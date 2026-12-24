@@ -30,6 +30,16 @@ one $h$ for all colours from the one unit of a body, were found in no paper by a
 by Claude Fable 5.2, unreviewed by persons.
 [Note](notes/the-least-parts-of-light.md)
 
+**With a unit of action, a finite step has an energy, 24 December 2026.** Newton's polygon sweeps
+equal areas at every size of its steps. With a unit $h$ each step of free motion and push is also
+the motion of an energy. If the energies are bounded and the step carries less than one quantum of
+action, exactly one such energy lies in the right range, for every force. The bound is sharp. For
+$h=0$ the pendulum with regular pushes is the motion of no energy, at every short step. Numerical
+analysis knows the exact energy of such steps since 2009. The comparison with Newton's polygon is
+elementary, and no earlier source for it was looked for. The proof by Claude Fable
+5.2 was redone by Claude Opus 5.6. Unreviewed by persons.
+[Note](notes/how-much-action-in-one-step.md)
+
 **The chain without heat, 24 December 2026.** The chain from Newton's premises to quantum mechanics
 needs no premise on heat or temperature. A closed body of finite energy cannot push itself again and
 again, so momentum conserved in the mean is conserved in each single case. Quanta of different

@@ -54,7 +54,11 @@ motions, and gives $E=h\omega$ with one $h$ for all light that a body scatters. 
 one common unit, and one observation makes it positive. [Two bodies that only scatter
 waves](../notes/the-force-in-the-dark.md) attract in the dark by a force proportional to $h$, given by
 their scattering lengths. Next: does this force follow for two bodies that move, as a term of
-Schrödinger's equation for both?
+Schrödinger's equation for both? [A finite division of
+time](../notes/how-much-action-in-one-step.md) also tells a positive unit from zero. The polygon
+keeps the areas at every step. For $h>0$ each step is also the motion of an energy, unique in the
+right range if the step carries less than one quantum. For $h=0$ the pushed pendulum is the motion
+of none. Next: is there a reason for an energy at a finite step that does not suppose the unit?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for
