@@ -68,8 +68,8 @@ step is periodic. The premise then applies to a part of the world under a regula
 moves and gives nothing](../notes/red-without-blue.md) needs no step of time. If its quantities commute
 at all times, it shifts light to the red and to the blue alike. One-sided lines give $h>0$, in the body
 or in a dark that is itself in motion, and a gap above a vacuum in which something moves does the same.
-Next: can a random field in the dark imitate one-sided lines for a body whose forces are not
-proportional to the distance?
+A random field in the dark that imitates such lines for vibrations does not last among Newtonian bodies
+with general forces. Next: does this escape survive for relativistic bodies?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

@@ -75,7 +75,11 @@ $h=0$ it would be one at every temperature.
   vibrations such a field can imitate the one-sided lines, because the scattered light interferes with
   the field that shook the body. The mean energy of the
   field is then $\frac12h\nu$ for each vibration, with $h\gt0$. The unit has moved from the bodies into
-  the dark. [This model](https://arxiv.org/abs/2210.01486) has been worked out for a mirror.
+  the dark. [This model](https://arxiv.org/abs/2210.01486) has been worked out for a mirror. The dark must also keep
+  its state while bodies scatter it. Newtonian bodies whose forces are not proportional to the distance
+  drive the random field to the law of Rayleigh and Jeans, which has no motion at the temperature zero
+  ([1711.04179](https://arxiv.org/abs/1711.04179), abstract read). For relativistic bodies the same
+  source claims that the field can last.
 * **The body rests.** For points a cold body can be at rest. It then has no lines at all to the lowest
   order.
 
@@ -154,7 +158,8 @@ No person has reviewed it.
 
 **Open.**
 
-1. The escape of the shaken dark holds for vibrations. Can a random field imitate the one-sided lines
-   of a body with other forces, for example of a rotor?
+1. The escape of the shaken dark is closed for Newtonian bodies with general forces, if the dark has to
+   keep its state. Does it survive for relativistic bodies, and does it then give the one-sided lines of
+   a body with other forces, for example of a rotor?
 2. Theorem 1 uses commuting quantities at different times. Which premise of Newton gives this for
    bodies that nobody observes?
