@@ -16,7 +16,8 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
   number of times (Theorems 1 and 2). This holds for every attraction by a power of the distance except the
   spring.
 * **Probabilities** add nothing. A part that gives probabilities is a motion of points.
-* **Amplitudes** have a half, and small equal parts of every order, for every unit of action $h\gt0$.
+* **Amplitudes** have a half, and small equal parts of every order, for every unit of action $h\gt0$. The step
+  is then the motion of an energy. For points it is the motion of no energy that respects turns.
 * **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
   velocity do not commute (section 3).
 * **A small unit.** For $h\to0$ at fixed $\tau$, half a step that commutes with turns cannot carry all sharp states into
@@ -112,6 +113,9 @@ $\varphi=45^\circ$, which stays below $90^\circ$. So it contains all states with
 among them the images of states with $\varphi=135^\circ$. But $R$ is one to one. $\square$
 
 So Premise D fails for points at every $\tau$.
+
+**No energy.** The step is therefore the motion during $\tau$ of no energy that respects turns. The motion
+during $\tau/2$ would be a half that keeps $L$ and commutes with turns.
 
 **Probabilities.** Suppose that a part gives only probabilities for the next state, and that $N$ parts
 give $S$ with certainty. Let one part lead from $u$ to $v_1$ or to $v_2$. From both, the other $N-1$ parts

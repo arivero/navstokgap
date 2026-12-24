@@ -30,7 +30,8 @@ $$
   for every force within the bounds (Theorem 1). The bound is sharp: a level that receives a
   whole quantum in each step is as easy to reach as the level zero (Proposition 3).
 * **Without a unit there is none.** For $h=0$ the pendulum with pushes at equal intervals is the
-  motion of no energy, at every short enough interval (section 4).
+  motion of no energy, at every short enough interval (section 4). Newton's own polygon is the motion of
+  no energy that respects turns, at [every interval](newton-polygon-cannot-be-halved.md).
 
 So the law of areas holds for a finite division of time with or without a unit. That a finite
 division is itself the motion of an energy needs the unit. The unit is supposed here, and its

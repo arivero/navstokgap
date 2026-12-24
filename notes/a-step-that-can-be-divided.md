@@ -62,6 +62,15 @@ for every strength of the push ([2021](https://www.jstage.jst.go.jp/article/form
 Theorem 1.1, statement read, proof not checked), and for short intervals by
 [Gelfreich](https://doi.org/10.1007/s002200050553) (corollary to the main theorem, preprint read).
 
+**A shorter way.** Let a state $u$ return after $q\ge2$ steps and not earlier, and let no other state
+near $u$ return after $q$ steps. A part $R$ that moves $u$ by little keeps it, because
+$S^qRu=RS^qu=Ru$. Then $S=R^N$ keeps it too, a contradiction. The pendulum has such a state for every
+interval and every strength of the push. With the speed of half a turn per interval it is pushed only at
+the bottom and at the top, where the push has no effect. So the step exchanges two states. Take the
+interval as the unit of time, and let a push change the speed by $-K\sin x$. The derivative of two steps
+at these states has the trace $2-K^2$ and the determinant one. For $K\gt0$ it has no eigenvalue one, so
+no other state nearby returns after two steps. This needs no crossing of paths.
+
 **What the premise does not exclude.**
 
 * A motion with a conserved energy on a line has all its roots, the motions during $\tau/N$.
