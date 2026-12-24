@@ -6,8 +6,9 @@ question for fermions. A massless field of one hand, moved in steps on a lattice
 a whole number attached to it. The numbers of successive steps add up, and a small local step has the
 number zero.
 
-**Result.** Let fermions be free, let their number be conserved, and let the law be the same at every
-place. Then a theory can have any two of these properties, and never all three.
+**Result.** Let fermions be free, let their number be conserved, and let one step of time be the same at
+every place. Its parts may differ from place to place. Then a theory can have any two of these properties,
+and never all three.
 
 1. **Lattice.** Space is a lattice, and each step of time acts locally.
 2. **Divisible time.** Each step is a product of many local steps, and each of them changes the waves of bounded
@@ -98,6 +99,15 @@ phases combine to $1$ or $-1$ for all $k$, and a sign does not change $W$. By (b
 If $U=R^N$, then $(\det R)^N=1$, so $\det R$ is constant. Up to a constant phase $R$ has the determinant
 one, and $W(U)=N\thinspace W(R)$. $\square$
 
+**Parts that differ from node to node.** Theorem 1 does not need uniform parts. Call a step local if it is
+a limit in norm of operators with a finite reach. Such operators form an algebra. It lies in a larger one
+with infinitely many components at each node, and in a space of odd dimension the group $K_1$ of the
+larger one consists of the whole numbers. The class of a uniform step there is $W$, up to the sign (Roe
+algebra, [1802.05579](https://arxiv.org/abs/1802.05579), sections 1 and 4, read). The classes of a product
+add. A step closer to rest than $2$ is $e^{-iG}$ with a $G$ in the same algebra, and $e^{-isG}$ connects
+it with rest, so its class is zero. And if $U=R^N$ with a local $R$ of any kind, $N$ divides $W$. In one
+dimension the class is the index of section 1.
+
 **Divisible time** thus gives $W=0$, as many right-handed as left-handed fermions at the energy zero. It
 does not matter whether the parts are equal. Forces that are local in space and change with time in any
 way give divisible steps.
@@ -132,12 +142,12 @@ For more than two components $W$ is $\frac1{24\pi^2}\int\mathrm{Tr}\thinspace(U^
 sign.
 
 So an automaton of free fermions with a strict speed limit on the lattice has mirror partners in three
-dimensions, even though time jumps. For more than two components this uses the relation of $W$ with the hands
-in [2006.04204](https://arxiv.org/abs/2006.04204). The example (1) needs its exponential tail. In one dimension the shift is of strictly
-finite range and has one hand. The known automaton for Weyl's equation on the body-centred lattice is the
-product $e^{-ik_1\sigma_1}e^{-ik_2\sigma_2}e^{-ik_3\sigma_3}$ of three conditional shifts. It is
-right-handed at $k=0$. At $k=(-\frac\pi2,\frac\pi2,\frac\pi2)$ the product is $1$ again, and the fermion
-there is left-handed.
+dimensions, even though time jumps. For more than two components this uses the relation of $W$ with the
+hands in [2006.04204](https://arxiv.org/abs/2006.04204). The example (1) needs its exponential tail. In
+one dimension the shift is of strictly finite range and has one hand. The known automaton for Weyl's
+equation on the body-centred lattice is the product $e^{-ik_1\sigma_1}e^{-ik_2\sigma_2}e^{-ik_3\sigma_3}$
+of three conditional shifts. It is right-handed at $k=0$. At $k=(-\frac\pi2,\frac\pi2,\frac\pi2)$ the
+product is $1$ again, and the fermion there is left-handed.
 
 ## 4. Interactions
 
@@ -171,17 +181,17 @@ Its time is continuous. A pairing field of fixed length couples to the mirrors, 
 Whether it does so at the couplings of nature is the subject of [another set of
 notes](https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-freezing-pairing-field).
 
-The statement on any two of three is one on free fermions. With interactions that make the mirrors heavy the
-light fermions can have all three properties together. The gauge charges then have to be free of anomalies,
-because a symmetry that acts at each node by itself has none.
+The statement on any two of three is one on free fermions. With interactions that make the mirrors heavy
+the light fermions can have all three properties together. The gauge charges then have to be free of
+anomalies, because a symmetry that acts at each node by itself has none.
 
 One premise thus has two consequences. If a step of time can be divided, Newton's polygon needs
 amplitudes. If space is also a lattice, the fermions of one hand need heavy mirrors.
 
 ## 6. Limits
 
-* The steps are the same at every node. In one dimension the index covers all local steps. In three
-  dimensions parts that differ from node to node are left open here.
+* The whole step is the same at every node, because the hands are counted with wave numbers. Theorem 2 also asks
+  for this.
 * The parts conserve the number of fermions. If they may create and destroy pairs, one hand is no
   protected property. A pair of right-handed particles can form a mass term, and a step with $W\ne0$ becomes
   a shallow circuit ([2309.15903](https://arxiv.org/abs/2309.15903), p. 3, read). In a theory with gauge
@@ -196,6 +206,7 @@ amplitudes. If space is also a lattice, the fermions of one hand need heavy mirr
 |:--|:--|
 | The numbers $w$ and $W$ as the net hand | **Known.** For every number of components and every energy in [2006.04204](https://arxiv.org/abs/2006.04204), Theorems 1' and 2 and eq. (15), for two components in [1806.09296](https://arxiv.org/abs/1806.09296), eq. (9), both read. |
 | Theorem 1 | **Known in substance.** A step with this winding is no shallow circuit of fermions with a conserved number ([2309.15903](https://arxiv.org/abs/2309.15903), p. 3, read). A step reached continuously from rest favours no hand ([1806.09296](https://arxiv.org/abs/1806.09296), p. 2, read). No earlier source found for halves and equal parts. |
+| Parts that differ from node to node | **Application** of the K-theory of the Roe algebra, which is known in the theory of disordered matter ([1802.05579](https://arxiv.org/abs/1802.05579)). |
 | Theorem 2 | **Inference from known algebra.** The K-group of the Laurent polynomials is used for bands of strictly finite range in [1608.04696](https://arxiv.org/abs/1608.04696), eq. (39), read. No earlier source found for the conclusion on the hands. Known automata have doublers ([1306.1934](https://arxiv.org/abs/1306.1934), p. 9, read). |
 | Any two of three | **Reading of known results.** No earlier source found that takes the mirrors as a consequence of divisible time. |
 | Decay of the vacuum | **Expected** by Gupta and Short. The count of states here is elementary. |

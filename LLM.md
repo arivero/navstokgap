@@ -63,6 +63,16 @@ with it. Under further stated premises Newton's polygon converges to Schrödinge
 equation. [The links of a gauge lattice](notes/unit-of-action-on-the-lattice.md) receive the
 unit in the same way. The interacting field without a cutoff has no finite heat for $h=0$.
 The value of $h$ is a choice of units in pure Yang–Mills theory.
+A second line starts from time instead of light. [One step of Newton's
+polygon](notes/newton-polygon-cannot-be-halved.md) exchanges the two sides of a rectangle, so it has no
+half for points or probabilities and has one for amplitudes. Uniform fields with a quartic interaction
+behave in the same way, and free fields can be divided. Unitary parts that move sharp states by little
+need $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive $c$ that is not calculated. Single pushes at random times
+conserve no energy that holds a body of points. The premise, equal parts of a step, is stated and not
+derived, and points obey it under continuous forces. [A real step of an infinite
+system](notes/a-step-that-can-be-divided.md) has no gap unless its motion repeats, and an infinite system
+of [commuting quantities](notes/red-without-blue.md) has none either. On a lattice in space divisible time
+[forces mirror fermions](notes/one-hand-and-divisible-time.md).
 No universal measured physical $\hbar$ has been derived from Newtonian completion.
 
 [Classical detector events](notes/local-detector-coincidences.md) preserve the
