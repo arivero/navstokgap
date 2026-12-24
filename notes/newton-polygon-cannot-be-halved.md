@@ -23,11 +23,14 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
   amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit. In terms of
   densities, a conserved energy with a force needs pushes with negative rates (section 6).
-* **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations, and for
-  Yang–Mills fields, if they also respect turns of space and colour (Theorem 5). A free field is a collection of
-  springs and gives no such reason.
+* **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations
+  (Theorem 5). Lattice Yang–Mills theory with pushes has no small equal parts that respect translations and
+  common turns of space and colour. A free field is a collection of springs and gives no such reason.
 * **How small can the unit be?** Let the parts be unitary, commute with turns, move sharp states by little and enlarge
   their spread by at most a factor $1+\kappa/N$. Then $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive number $c$ that depends on $\kappa$ (Theorems 3 and 4).
+  For a lattice field
+  with a quartic interaction the unit times the coupling is bounded in the same way (Theorem 6). In Yang–Mills
+  theory the corresponding number also sets the mass gap.
 
 The premise of small equal parts therefore asks for amplitudes at the first proposition of the
 *Principia*. As a statement on amplitudes alone it accepts every positive $h$. If the parts have to be
@@ -188,8 +191,8 @@ rectangle are carried by $R_h$ into amplitudes that are not sharp at any state.
 amplitudes that are sharp at a state on them into sharp ones. Amplitudes that are sharp at the same $u$
 then go to the same state $\rho(u)$, because a sum of two of them, with a suitable phase, is sharp at $u$
 too. $R_h$ commutes with turns, so $\rho$ commutes with turns and keeps $L$. $U_h$ carries amplitudes
-sharp at $u$ into amplitudes sharp at $S(u)$, because the attraction is smooth near $r_{\ast}$. So $\rho$
-commutes with $S$. As in Theorem 1, $\rho(u)$ returns after four steps and lies on a rectangle with the
+sharp at $u$ into amplitudes sharp at $S(u)$, because the attraction is smooth near $r_{\ast}$. The same holds at $\rho(u)$, whose next push is
+not at the centre because $L\ne0$. So $\rho$ commutes with $S$. As in Theorem 1, $\rho(u)$ returns after four steps and lies on a rectangle with the
 same $L$, so up to turns $\rho$ maps the pair $a$, $b$ to itself. And $\rho^N=S$ exchanges them, which an
 even power of a map of two things to themselves cannot do. $\square$
 
@@ -243,9 +246,42 @@ states follow.
 For $j=N$ the amplitude $R^N\psi=U\psi$ would be sharp close to $a$, up to a turn. But it is sharp at
 $S(a)$, which is $b$ up to a turn. $\square$
 
-The proof uses three standard facts. $U$ carries sharp amplitudes along $S$ where the attraction is
-smooth. A sum of two amplitudes that are sharp at distant states is not sharp. And $L$ is sharp if place
-and velocity are. The power in (3) is fixed by dimensions. What the theorem adds is that $c$ is positive
+**The three facts used above.** Put $\epsilon=h/L_{\ast}$. In the units above place and velocity obey
+$x_jv_k-v_kx_j=i\epsilon\delta_{jk}$, and one step is $U=e^{-iV(x)/\epsilon}e^{-iv^2/2\epsilon}$ with the
+potential $V$ of the pushes. A joint reading gives the distributions of $x$ and of $v$, each blurred by an
+amount of the order $\sqrt\epsilon$. So for $\epsilon\to0$ amplitudes $\psi$ are sharp at $(x_0,v_0)$
+exactly if $x$ concentrates at $x_0$ and $v$ at $v_0$. Then $e^{is\cdot x}\psi$ is close to
+$e^{is\cdot x_0}\psi$ in norm, and $e^{is\cdot v}\psi$ to $e^{is\cdot v_0}\psi$, for every fixed $s$. A packet of
+the area $h$ at $u$ is $\delta$-sharp with $\delta=\epsilon^{1/4}$ for small $\epsilon$.
+
+1. **One step.** $U$ carries sharp amplitudes along $S$ if the next push is not at the centre. Free motion
+   keeps the distribution of $v$ and turns $x$ into $x+v$. The identity
+   $e^{is\cdot(x+v)}=e^{i\epsilon s^2/2}e^{is\cdot x}e^{is\cdot v}$ shows that the place concentrates at
+   $x_0+v_0$. The push keeps the place and turns $e^{is\cdot v}$ into
+   $e^{i[V(x)-V(x+\epsilon s)]/\epsilon}e^{is\cdot v}$. The first factor has absolute value one, and
+   where $V$ is smooth it tends to $e^{-is\cdot\nabla V(x)}$. The place is near $x_0+v_0$ with a
+   probability near one, so $v$ concentrates at $v_0-\nabla V(x_0+v_0)$.
+2. **Sums.** If two amplitudes are $\delta$-sharp at $u$ and $u'$, and a sum of them with norm at least
+   $\sqrt2$ is $\delta$-sharp after division by its norm, then $u$ and $u'$ are nearer than $4\delta$, for
+   small $\delta$. Let the sum be sharp at $w$ and suppose the contrary. The balls of radius $\delta$ around
+   $u$ and $u'$ do not meet, and one of them, say that of $u'$, does not meet the ball of $w$. In this
+   ball a reading of the sum and of the first amplitude finds the body with a probability of at most
+   $\delta$. The square root of this probability is a norm, so for the second amplitude it is at most
+   $3\sqrt\delta$. But it is at least $\sqrt{1-\delta}$. In the proofs above both amplitudes are sharp at
+   the same state. A phase makes the norm of their sum at least $\sqrt2$, and then the sum is
+   $2\delta$-sharp there.
+3. **Angular momentum.** $L$ concentrates at its value in $u$. In the plane $L=x_1v_2-x_2v_1$, and
+   $e^{isL}$ is the turn by the angle $s\epsilon$. In space each component is of this form. A turn is a
+   product of three shears,
+   $e^{isL}=e^{-iax_2v_1}e^{ibx_1v_2}e^{-iax_2v_1}$ with $a=\tan(s\epsilon/2)/\epsilon$ and
+   $b=\sin(s\epsilon)/\epsilon$. In each factor the two quantities commute, so the factor acts on $\psi$
+   like its value at $(x_0,v_0)$. For $\epsilon\to0$ this gives $e^{isL}\psi\simeq e^{isL(u)}\psi$.
+
+The errors depend on $\epsilon$, on the probabilities outside small balls and on the smoothness of $V$ at
+the next push. So they are uniform for all states in a bounded region whose next push stays away from the
+centre. $\square$
+
+The power in (3) is fixed by dimensions. What the theorem adds is that $c$ is positive
 and serves every $N$. The assumption on the parts carries the weight. It asks of them what ordinary
 motions do. Since it is empty for $h\gt\delta_1^4L_{\ast}$, the number $c$ is at most
 $0.63\thinspace\delta_1^4$.
@@ -254,8 +290,8 @@ The proof gives no value for $c$, and a direct estimate along the same lines wou
 [A calculation in one
 example](https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-divisible-time#how-small-can-the-unit-be)
 shows the size. The best of all halves brings a round packet on the short side into one packet with the
-probability $0.92$ for $h=0.25	hinspace L_{st}$, $0.71$ for $0.1	hinspace L_{st}$ and $0.5$ for
-$0.05	hinspace L_{st}$. For an electron and a proton (3) says that $\tau$ is at most
+probability $0.92$ for $h=0.25\thinspace L_{\ast}$, $0.71$ for $0.1\thinspace L_{\ast}$ and $0.5$ for
+$0.05\thinspace L_{\ast}$. For an electron and a proton (3) says that $\tau$ is at most
 $2.4\cdot10^{-17}/c^3$ seconds. For the Earth and the Sun the same bound is $3\cdot10^{-217}/c^3$ seconds.
 So one finite step for bodies of every mass in the same attraction, with one unit of action $mh$, does not
 agree with parts of this kind.
@@ -401,15 +437,76 @@ step. So it maps these three states to themselves, and it keeps rest, the only o
 it kept one of the other two, so would the step. Two of them cannot go to the same state, because the step
 is one to one. So $R$ exchanges them, and $N$ is odd. $\square$
 
-**Yang–Mills fields** in the continuum. The uniform field $A_i^a=x\thinspace\delta_i^a$ of $SU(2)$ is the
-general one that is unchanged by common turns of space and colour. In a cubic box the turns of the cube
-are enough for this. The field satisfies the law of Gauss at every step, and its equation is
-$\ddot x=-2g^2x^3$. So Theorem 5 holds with $gx=\sqrt2/\tau$ for parts that respect translations, turns of
-space and turns of colour. The states $x$ and $-x$ are not related by such turns, because the determinant
-of $A$ changes its sign.
+**Yang–Mills fields.** Put $SU(2)$ matrices $U_i$ on the links of a periodic cubic lattice with the
+spacing $a$. Each link turns freely during $\tau$, and the energy of the plaquettes gives the pushes.
+States that respect translations and the common turns of the cube in space and colour have
+$U_i=e^{i\theta\sigma_i/2}$, with one angle $\theta$ and one speed $\omega$ per step for all links. They
+satisfy the law of Gauss, because each $U_i$ commutes with its electric field. The real part of the
+plaquette is $1-2\sin^4(\theta/2)$, and a push changes the speed by
+
+$$
+-16\thinspace(\tau/a)^2\sin^3(\theta/2)\cos(\theta/2) .                                                          \tag{7}
+$$
+
+For small $\theta=agx$ this is the equation $\ddot x=-2g^2x^3$ of the uniform field
+$A_i^a=x\thinspace\delta_i^a$. The pushes vanish at $\theta=0$ and $\theta=\pi$. So with the speed
+$\omega=\pi$ the field passes $0,\pi,2\pi,3\pi$ and returns after four steps, since $\theta$ has the period
+$4\pi$. The derivative of two steps at these states has the determinant one and the trace
+$2+16(\tau/a)^2$. It has no eigenvalue one, and the same holds for four steps. So no other state of this
+kind nearby returns after four steps. A part that respects the symmetries and moves these states by little
+keeps them, and then the step would keep them too. **So lattice Yang–Mills theory with pushes has no small
+equal parts, for any ratio of $\tau$ and $a$.** Every larger gauge group contains such an $SU(2)$.
 
 **Free fields** have $\lambda=0$. They are springs, and their step can be divided for short intervals. So
 a free field gives no reason for amplitudes, and an interaction does.
+
+**The unit.** For amplitudes of the field $\varphi$ measure $\varphi$ in units of $1/\sqrt\lambda\tau$ and
+its velocity in units of $1/\sqrt\lambda\tau^2$. The unit of action then becomes the number
+$\epsilon=h\lambda\thinspace(\tau/a)^3$. Call an amplitude $\delta$-sharp at a state $u$ if at every single
+node a joint reading finds the field and its velocity within $\delta$ of $u$ with a probability of at least
+$1-\delta$.
+
+**Theorem 6.** Let the field of Theorem 5 live on a periodic lattice, and keep $m\tau\lt2$ and $\tau/a$
+fixed. For every $\kappa$ and every $\delta_1\gt0$ there is a number $c\gt0$ with this property. Let the
+step consist of $N$ equal unitary parts that commute with translations. Let each part carry every amplitude
+that is $\delta$-sharp at a state $u$ into one that is $(1+\kappa/N)\delta$-sharp at a state whose field and
+velocity differ from those of $u$ by less than $x/2$ at every node, for all $u$ within $\delta_1$ of the
+exchanged states and all $\delta$ between $\epsilon^{1/4}$ and $\delta_1$. Here $x$ is the value of Theorem 5
+in the units above. Then
+
+$$
+h\lambda\thinspace(\tau/a)^3\ge c .                                                                              \tag{8}
+$$
+
+The number $c$ depends on $\kappa$, $\delta_1$, $m\tau$ and $\tau/a$, and neither on $N$ nor on the number of
+nodes.
+
+*Proof.* Suppose the contrary, take a sequence with $\epsilon\to0$, and let $\psi$ be sharp at the exchanged
+state $u$. Facts 1 and 2 of section 4 hold at every node, with errors that do not depend on the number of
+nodes, because a push depends on a node and its neighbours alone. Let $R^j\psi$ be sharp close to $u$. Then
+$R^{j+1}\psi$ is sharp at a state $w$ whose field and velocity differ from those of $u$ by less than $x$. For a
+translation $T$ the amplitudes $\psi$ and $T\psi$ are both sharp at $u$. As in Theorem 4 their sum shows that
+$w$ is close to $Tw$. So $w$ is nearly uniform. In the same way $U^2\psi$ shows that $w$ nearly returns
+after two steps. Hence $w$ is close to one of the three uniform states of Theorem 5, and their fields are
+$x$, $0$ and $-x$. So $w$ is close to $u$. For $j=N$ the amplitude $U\psi$ would be sharp close to $u$. But
+it is sharp at the other exchanged state. $\square$
+
+For Yang–Mills theory we expect the same reasoning to give $hg^2\tau/a\ge c$, for amplitudes of all link
+variables without the law of Gauss, and for parts that respect the turns as well and move the states of (7)
+by little. There the electric field of a link takes the place of the velocity. This is not written out.
+
+**The unit and the gap.** If this holds, the number $hg^2$ at the scale of the step decides whether the step
+can have parts of this kind. The same number sets the mass gap $\mu$ of Yang–Mills theory on this lattice with steady
+time. By asymptotic freedom
+
+$$
+\mu\simeq\frac1a\thinspace e^{-1/(2b_0hg^2)},\qquad b_0=\frac{11n}{48\pi^2}\quad\text{for }SU(n),
+$$
+
+up to a number and powers of $hg^2$. So a small gap in units of $1/\tau$ means a small $hg^2$, and below $c$ the
+step has no such parts. In the continuum limit $\mu a$ goes to zero, and then a step in a
+fixed ratio to the spacing has no such parts. With $h=0$ there is neither a gap nor a part of this kind. The formula for the gap is the usual one
+of perturbation theory and is not proved.
 
 ## 8. Limits
 
@@ -431,8 +528,8 @@ a free field gives no reason for amplitudes, and an interaction does.
 | Theorem 1 | **Known method, applied to Newton's step.** Milnor observed that an odd number of cycles of an even length excludes a square root. [1304.4067](https://arxiv.org/abs/1304.4067) (sections 1 and 2, read) proves this and constructs Hamiltonian maps close to rest without a square root. The same argument is known for quadratic polynomials ([Rice, Schweizer and Sklar 1980](https://doi.org/10.2307/2321556), Lemma 6, passage read). No earlier source found for Newton's polygon. |
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
-| Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with standard semiclassical tools. No earlier source is known to us, and none was searched for (3). |
-| Theorem 5 | **Same method.** No earlier source is known to us, and none was searched for fields. |
+| Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with elementary semiclassical tools, proved in section 4. No earlier source is known to us, and none was searched for (3). |
+| Theorems 5 and 6, lattice Yang–Mills theory | **Same method.** No earlier source is known to us, and none was searched for fields. The link with the gap uses the known law of the running coupling. |
 | Pushes at other times | **Elementary, with known parts.** Signed rates are known from Wigner's density. The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
 Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument

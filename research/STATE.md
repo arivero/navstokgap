@@ -66,7 +66,11 @@ for every power of the distance except the first: its step exchanges the two sid
 exchange has a half only with amplitudes. The same holds for uniform fields with a quartic interaction,
 Yang–Mills fields among them, and free fields are springs that can be divided. Unitary parts that commute with turns and carry
 sharp states into sharp ones, with a bounded growth of the spread, need a unit $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the
-interval $\tau$ (Theorem 4 there). Next: calculate $c$, and find a premise that fixes the interval. Pushes at random times, as
+interval $\tau$ (Theorem 4 there). For a field with a quartic
+interaction the same method bounds $h$ times the coupling at the scale of the step (Theorem 6 there). In
+Yang–Mills theory the corresponding number $hg^2$ also sets the mass gap. It goes to zero in the continuum
+limit, and there a step in a fixed ratio to the spacing would have no such parts. Next: calculate $c$,
+write out the case of gauge links, and find a premise that fixes the interval. Pushes at random times, as
 by single quanta, are divisible for points too, but they conserve no energy that holds a body of points.
 With amplitudes they conserve one, and the third law for each push makes the unit common (section 6 of the
 note on the polygon). The premise of divisible time has a second use. [On a lattice it forces mirror
