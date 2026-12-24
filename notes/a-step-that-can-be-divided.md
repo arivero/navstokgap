@@ -201,6 +201,10 @@ $\mathcal A$ under $U$ is needed. The step that multiplies every state orthogona
 $e^{i\theta}$ has a gap and no period if $\theta/2\pi$ is irrational. It does not map observables of one
 place to observables near it.
 
+* **What is left of a mass.** The theorem concerns the spectrum of the step. With equal real steps a
+  single particle can still have a smallest phase, and correlations in space can still fall
+  exponentially. But several particles together reach the phase of the vacuum. No lowest energy
+  protects it.
 * **Continuous time.** Let $U(t)=e^{-iHt/\hbar}$ move the observables continuously in norm. The same
   proof shows that sums of energies are energies. On a line such a set can have a gap if no energy is
   negative. If $E\gt0$ and $-F\lt0$ both occur, whole numbers $n,m\ge1$ bring $nE-mF$ as close to zero as
@@ -228,7 +232,7 @@ place to observables near it.
 | Divisible steps as a reason for amplitudes | **Close to known arguments.** [Aaronson](https://www.scottaaronson.com/democritus/lec9.html) asks that what takes one second should also exist for half a second, and [2108.05715](https://arxiv.org/abs/2108.05715) asks for all roots. Both start from amplitudes and conclude that they are complex. [Hardy](https://arxiv.org/abs/quant-ph/0101012) (Axiom 5) excludes a finite classical system because it has no continuous paths, which positions and momenta have. No source was found that argues from the missing root of a given step. |
 | The size of the unit, section 3 | **Known** in quantum chaos for leaky barriers. The estimate for $\tau$ combines it with the splitting of the curves and was not looked for. |
 | Section 4 | **Known**, with short proofs |
-| Theorem 4 | **Application of a known argument.** For gapped spin systems in continuous time the energies add by the same proof ([1412.2970](https://arxiv.org/abs/1412.2970), Proposition 5.3, read), which follows quantum field theory. For discrete time two consequences are known: the energy of one step cannot add over distant parts, because it is bounded ([1405.1548](https://arxiv.org/abs/1405.1548), p. 162, read), and the phases of a driven system fill the circle densely, argued by counting states ([2610.28336](https://arxiv.org/abs/2610.28336), p. 1, read). A [review](https://arxiv.org/abs/1904.13318) asks when a cellular automaton has a ground state (section on open problems, read). **No earlier source found** for the statement that the phases form a closed group, so that a gap makes the step periodic (about 30 searches). |
+| Theorem 4 | **Application of a known argument.** For gapped spin systems in continuous time the energies add by the same proof ([1412.2970](https://arxiv.org/abs/1412.2970), Proposition 5.3, read), which follows quantum field theory. For discrete time two consequences are known: the energy of one step cannot add over distant parts, because it is bounded ([1405.1548](https://arxiv.org/abs/1405.1548), p. 162, read), and the phases of a driven system fill the circle densely, argued by counting states ([2610.28336](https://arxiv.org/abs/2610.28336), p. 1, read). A [review](https://arxiv.org/abs/1904.13318) asks when a cellular automaton has a ground state (section on open problems, read). The same conclusion, a closed group, is known for the modular spectrum of a clustering state of an asymptotically abelian algebra ([Størmer 1972](https://doi.org/10.1007/BF01645629), abstract seen through a search). **No earlier source found** for the statement that the phases of a time step form a closed group, so that a gap makes the step periodic (about 30 searches). |
 
 Claude Fable 5.2 found Theorem 1 and wrote the first version. Claude Opus 5.6 checked the proofs by
 hand, found Theorem 4, wrote this text and, in separate readings, searched the literature. Claude
