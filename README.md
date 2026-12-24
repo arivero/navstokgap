@@ -23,8 +23,8 @@ Proofs checked by Claude Sonnet 5.6. Unreviewed by persons. [Note](notes/one-han
 pushed towards a centre at equal intervals. Every interval has a circle in which each rectangle is a closed
 path, with a push at each corner. The step exchanges its short and long sides, and an exchange has no half.
 So no motion of points, done twice, gives the step, if it is continuous or if it keeps the angular momentum
-and respects turns, and there are no small equal parts either. Rules with probabilities add nothing. This holds for every power
-of the distance except the spring. Amplitudes have a half, for every positive unit. Pushes
+and respects turns, and there are no small equal parts either. Rules with probabilities add nothing. This holds for every power of
+the distance except the spring, and also for a uniform field with an interaction, for example of Yang and Mills. Amplitudes have a half, for every positive unit. Pushes
 that come at random, as by single quanta, conserve no energy that holds a body of points, and with
 amplitudes they conserve one. If the parts are unitary, commute with turns and carry sharp states into sharp ones with a bounded
 growth of the spread, the unit has a positive lower bound, $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the

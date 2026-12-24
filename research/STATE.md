@@ -63,7 +63,8 @@ divided into equal parts that change little. For points this fails when the path
 rest cross at an angle, and for amplitudes it always holds. [Newton's own
 polygon](../notes/newton-polygon-cannot-be-halved.md) fails for a simpler reason, at every interval and
 for every power of the distance except the first: its step exchanges the two sides of a rectangle, and an
-exchange has a half only with amplitudes. Unitary parts that commute with turns and carry
+exchange has a half only with amplitudes. The same holds for uniform fields with a quartic interaction,
+Yang–Mills fields among them, and free fields are springs that can be divided. Unitary parts that commute with turns and carry
 sharp states into sharp ones, with a bounded growth of the spread, need a unit $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the
 interval $\tau$ (Theorem 4 there). Next: calculate $c$, and find a premise that fixes the interval. Pushes at random times, as
 by single quanta, are divisible for points too, but they conserve no energy that holds a body of points.

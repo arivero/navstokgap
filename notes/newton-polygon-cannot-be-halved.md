@@ -23,6 +23,9 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
   amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit
   (section 6).
+* **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations, and for
+  Yang–Mills fields, if they also respect turns of space and colour (Theorem 5). A free field is a collection of
+  springs and gives no such reason.
 * **How small can the unit be?** Let the parts be unitary, commute with turns, move sharp states by little and enlarge
   their spread by at most a factor $1+\kappa/N$. Then $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive number $c$ that depends on $\kappa$ (Theorems 3 and 4).
 
@@ -345,7 +348,41 @@ for the bodies.)
 So a force by single pushes that come at random goes together with a conserved energy that holds the body
 only if there are amplitudes and a positive unit.
 
-## 7. Limits
+## 7. Fields
+
+The argument reaches fields with an interaction. Let a real field $\varphi$ live on the nodes of a
+periodic box, with the potential $V(\varphi)=\frac12m^2\varphi^2+\frac14\lambda\varphi^4$, $m\ge0$,
+$\lambda\gt0$, and the usual energy of its gradient. Let it move freely and get its pushes at equal
+intervals $\tau$, with $m\tau\lt2$. A uniform field $x$ then obeys
+
+$$
+x_{n+1}+x_{n-1}=2x_n-\tau^2\thinspace V'(x_n),\qquad V'(x)=m^2x+\lambda x^3 .                                 \tag{4}
+$$
+
+**Theorem 5.** Let $R$ be a map of the states of the field that carries uniform states into uniform
+states, as every map does that respects translations, and let $R^N$ be the step. Then $N$ is odd, and $R$
+exchanges the two uniform states in which the field goes from $x$ to $-x$ and from $-x$ to $x$, with
+$\lambda x^2=4/\tau^2-m^2$.
+
+*Proof.* Let a uniform state return after two steps, so its values alternate between $x_0$ and $x_1$. Then
+$2x_1=2x_0-\tau^2V'(x_0)$ and $2x_0=2x_1-\tau^2V'(x_1)$. The sum gives $V'(x_0)+V'(x_1)=0$. $V'$ is odd
+and strictly increasing, so $x_1=-x_0$, and $4x_0=\tau^2V'(x_0)$. So exactly three uniform states return
+after two steps: rest, and the two states of the theorem, which the step exchanges. $R$ commutes with the
+step. So it maps these three states to themselves, and it keeps rest, the only one that the step keeps. If
+it kept one of the other two, so would the step. Two of them cannot go to the same state, because the step
+is one to one. So $R$ exchanges them, and $N$ is odd. $\square$
+
+**Yang–Mills fields** in the continuum. The uniform field $A_i^a=x\thinspace\delta_i^a$ of $SU(2)$ is the
+general one that is unchanged by common turns of space and colour. In a cubic box the turns of the cube
+are enough for this. The field satisfies the law of Gauss at every step, and its equation is
+$\ddot x=-2g^2x^3$. So Theorem 5 holds with $gx=\sqrt2/\tau$ for parts that respect translations, turns of
+space and turns of colour. The states $x$ and $-x$ are not related by such turns, because the determinant
+of $A$ changes its sign.
+
+**Free fields** have $\lambda=0$. They are springs, and their step can be divided for short intervals. So
+a free field gives no reason for amplitudes, and an interaction does.
+
+## 8. Limits
 
 
 * Equal parts mean a law without a clock. If a clock is one more quantity of the body, the step has parts: free motion, and
@@ -357,7 +394,7 @@ only if there are amplitudes and a positive unit.
 * A discontinuous part that changes $L$ or prefers a direction is left open.
 * With further quantities besides place and velocity, commuting ones too, a half can exist. The clock is an example.
 
-## 8. Status
+## 9. Status
 
 | Result | Novelty judgment |
 |:--|:--|
@@ -366,16 +403,18 @@ only if there are amplitudes and a positive unit.
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
 | Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with standard semiclassical tools. No earlier source is known to us, and none was searched for (3). |
+| Theorem 5 | **Same method.** No earlier source is known to us, and none was searched for fields. |
 | Pushes at other times | **Elementary, with known parts.** The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
 Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument
 by hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Claude Fable 5.2
-found no flaw in Theorem 4 and pointed out that its assumption carries the content. Proposition 1, Theorem
-1, the half (2) and the statement on probabilities, in a form for possibilities, are checked in Lean
-([PolygonHalf](https://github.com/arivero/newtonlean/blob/8f1bcc2/ModernLib/Diagnostic/PolygonHalf.lean)).
+found no flaw in Theorem 4 and pointed out that its assumption carries the content. Proposition 1,
+Theorems 1 and 5, the half (2) and the statement on probabilities, in a form for possibilities, are
+checked in Lean
+([PolygonHalf](https://github.com/arivero/newtonlean/blob/65138a6/ModernLib/Diagnostic/PolygonHalf.lean)).
 No person has reviewed the note.
 
-## 9. Consequence for STATE
+## 10. Consequence for STATE
 
 Premise D excludes $h=0$ for Newton's own polygon, at every interval and for every power of the distance
 except the first. The proof needs neither crossing paths nor smooth parts. Pushes at random times fail for
