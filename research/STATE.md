@@ -64,8 +64,12 @@ rest cross at an angle, and for amplitudes it always holds. The pushes have to c
 times. Pushes at random times, as by single quanta, are divisible for points too. A second theorem
 in the same note (section 5) excludes regular pushes as the basic law of an infinite world with a
 gap: a real step has phases that form a group on the circle, so its vacuum has no gap unless the
-step is periodic. The premise then applies to a part of the world under a regular drive. Next: does
-the demand of a gap alone lead from continuous time and additive energies to a positive unit?
+step is periodic. The premise then applies to a part of the world under a regular drive. [A body that
+moves and gives nothing](../notes/red-without-blue.md) needs no step of time. If its quantities commute
+at all times, it shifts light to the red and to the blue alike. One-sided lines give $h>0$, in the body
+or in a dark that is itself in motion, and a gap above a vacuum in which something moves does the same.
+Next: can a random field in the dark imitate one-sided lines for a body whose forces are not
+proportional to the distance?
 
 Newton's 1713 Corollary 4 to Lemma X relates force to the initial
 displacement divided by squared time. Proposition VI invokes it for

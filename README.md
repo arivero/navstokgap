@@ -12,6 +12,15 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**Red without blue, 24 December 2026.** If the quantities of a body commute at all times, as for
+points, light that one of them scatters is shifted to the red and to the blue with equal strength, and
+a quantity that changes always sets a neighbour at rest in motion. A cold body at rest that shifts
+light to the red alone therefore has $h>0$, or the dark around it is in motion with such a strength.
+The difference of the two lines, divided by twice the response to a force, is the unit itself. Bodies
+that act on each other by one energy share it. An infinite world of commuting quantities has no mass
+gap. The ingredients are known, and no earlier source was found for the conclusion on the unit.
+Proofs checked by Claude Sonnet 5.6. Unreviewed by persons. [Note](notes/red-without-blue.md)
+
 **The force in the dark, 24 December 2026.** Two heavy bodies that only scatter waves have no static
 force in Newton's mechanics of the medium. In the dark every vibration has the action $h/2$, and slow
 changes conserve it. For waves with one component this gives the attraction
