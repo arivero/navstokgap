@@ -67,7 +67,9 @@ exchange has a half only with amplitudes. Next: do parts that move sharp states 
 order of $(k^2\tau)^{1/3}$, for the force $k/r^2$ per mass and the interval $\tau$? Pushes at random times, as
 by single quanta, are divisible for points too, but they conserve no energy that holds a body of points.
 With amplitudes they conserve one, and the third law for each push makes the unit common (section 6 of the
-note on the polygon). A second theorem in the note on divided steps (section 5) excludes regular pushes as
+note on the polygon). The premise of divisible time has a second use. [On a lattice it forces mirror
+fermions](../notes/one-hand-and-divisible-time.md), because a step that favours one hand has no small local parts. A
+second theorem in the note on divided steps (section 5) excludes regular pushes as
 the basic law of an infinite world with a
 gap: a real step has phases that form a group on the circle, so its vacuum has no gap unless the
 step is periodic. The premise then applies to a part of the world under a regular drive. [A body that

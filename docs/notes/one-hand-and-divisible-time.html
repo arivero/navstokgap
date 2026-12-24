@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One hand, a lattice in space, and time that can be divided</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>One hand, a lattice in space, and time that can be divided</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/one-hand-and-divisible-time.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> <a
+href="newton-polygon-cannot-be-halved.html">One step of Newton’s polygon
+has no half</a>, because it exchanges two states. This note asks the
+same question for fermions. A massless field of one hand, moved in steps
+on a lattice in space, has a step with a whole number attached to it.
+The numbers of successive steps add up, and a small local step has the
+number zero.</p>
+<p><strong>Result.</strong> Let fermions be free, let their number be
+conserved, and let the law be the same at every place. Then a theory can
+have any two of these properties, and never all three.</p>
+<ol type="1">
+<li><strong>Lattice.</strong> Space is a lattice, and each step of time
+acts locally.</li>
+<li><strong>Divisible time.</strong> Each step is a product of many
+local steps, and each of them changes the waves of bounded wave number
+by little.</li>
+<li><strong>One hand.</strong> At the energy zero there are more
+right-handed than left-handed massless fermions.</li>
+</ol>
+<ul>
+<li><strong>Without the third</strong> every right-handed fermion has a
+left-handed mirror partner. This is the theorem of Nielsen and
+Ninomiya.</li>
+<li><strong>Without the second</strong> one hand is possible, and
+section 2 gives such a step by a formula. It has no small local parts,
+equal or unequal. A clock helps for Newton’s polygon, and here it does
+not.</li>
+<li><strong>Without the first</strong> there is Weyl’s equation in
+continuous space.</li>
+<li><strong>Strictly finite range.</strong> If a step in three
+dimensions acts only up to a fixed distance, with no tail beyond it,
+both hands are equally frequent even if time jumps (section 3).</li>
+<li><strong>Interactions.</strong> A step that favours one hand has
+energies all around the circle. With an interaction it makes particles
+out of the vacuum, in perturbation theory (section 4). So a theory of
+one hand on a lattice is expected to need divisible time, and then it
+has to make the mirror partners heavy. That is the task of a <a
+href="https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-freezing-pairing-field">pairing
+field</a>.</li>
+</ul>
+<h2 id="one-dimension">1. One dimension</h2>
+<p>The nodes of a line carry fermions with <span
+class="math inline">\(n\)</span> components. One step of time without
+interaction is a unitary matrix <span
+class="math inline">\(U(k)\)</span> that depends continuously on the
+wave number <span class="math inline">\(k\)</span> of the lattice.
+Continuity expresses that the step is local: its reach falls off. The
+eigenvalues <span class="math inline">\(e^{-i\tau\varepsilon}\)</span>
+give the energies <span class="math inline">\(\varepsilon\)</span> in
+units with <span class="math inline">\(\hbar=1\)</span>, up to multiples
+of <span class="math inline">\(2\pi/\tau\)</span>. Let <span
+class="math inline">\(w(U)\)</span> be the number of turns of <span
+class="math inline">\(\det U(k)^{-1}\)</span> around the circle when
+<span class="math inline">\(k\)</span> runs through all wave numbers. At
+every energy <span class="math inline">\(w\)</span> is the number of
+right-moving fermions minus the number of left-moving ones, because a
+right-mover has <span
+class="math inline">\(d\varepsilon/dk\gt0\)</span>.</p>
+<p>The step to the next node, <span
+class="math inline">\(U=e^{-ika}\)</span>, has <span
+class="math inline">\(w=1\)</span>. It is a single right-mover. (With a
+gauge field it is worked out in <a
+href="https://arxiv.org/abs/1805.03663">1805.03663</a>, abstract
+read.)</p>
+<p><strong>Proposition 1.</strong> (a) <span
+class="math inline">\(w(UV)=w(U)+w(V)\)</span>. (b) If no <span
+class="math inline">\(U(k)\)</span> has the eigenvalue <span
+class="math inline">\(-1\)</span>, then <span
+class="math inline">\(w(U)=0\)</span>.</p>
+<p><em>Proof.</em> (a) Determinants multiply. (b) <span
+class="math inline">\(U=e^{-iG}\)</span> with a continuous Hermitian
+<span class="math inline">\(G(k)\)</span>, and <span
+class="math inline">\(e^{-isG}\)</span> for <span
+class="math inline">\(0\le s\le1\)</span> connects <span
+class="math inline">\(U\)</span> with rest. <span
+class="math inline">\(\square\)</span></p>
+<p>On a lattice all wave numbers are bounded, so small parts are close
+to rest in norm. So a step with <span
+class="math inline">\(w\ne0\)</span> is no product of small local steps.
+In any product one factor has the eigenvalue <span
+class="math inline">\(-1\)</span> for some <span
+class="math inline">\(k\)</span> and carries an amplitude to its
+opposite. If the <span class="math inline">\(N\)</span> parts are equal,
+<span class="math inline">\(N\)</span> divides <span
+class="math inline">\(w\)</span>. The single right-mover has no half. On
+a line without a lattice the shift by <span
+class="math inline">\(a\)</span> is the product of <span
+class="math inline">\(N\)</span> shifts by <span
+class="math inline">\(a/N\)</span>, and each of them changes the waves
+of bounded wave number by little.</p>
+<p><strong>With interactions.</strong> For one-dimensional rows of cells
+with finitely many states and without fermions, Gross, Nesme, Vogts and
+Werner attach to every local reversible step an index (<a
+href="https://arxiv.org/abs/0910.3675">0910.3675</a>, Theorem 9, read).
+It is a positive rational number, it multiplies along products, and it
+is one exactly for the steps that can be made of local pieces. The shift
+of cells with two states has the index <span
+class="math inline">\(2\)</span>. A half would need the index <span
+class="math inline">\(\sqrt2\)</span>, so there is none. Fermions whose
+number is not conserved are different. The shift of a complex fermion
+then has a half, the shift of one Majorana component (<a
+href="https://arxiv.org/abs/2501.05349">2501.05349</a>, eq. (13), read).
+The index also exists for steps with a small tail, and in one dimension
+the steps with the trivial index are exactly those that a quasi-local
+force, changing with time, can produce (<a
+href="https://arxiv.org/abs/2012.00741">2012.00741</a>, abstract
+read).</p>
+<h2 id="three-dimensions">2. Three dimensions</h2>
+<p>Let the field have two components, and let <span
+class="math inline">\(U(k)\)</span> have the determinant one. Its
+eigenvalues are <span class="math inline">\(e^{\mp
+i\tau\varepsilon(k)}\)</span>. The two bands meet where <span
+class="math inline">\(U=1\)</span>, at the energy zero, or where <span
+class="math inline">\(U=-1\)</span>, at the energy <span
+class="math inline">\(\pi/\tau\)</span>. Near a point of the first
+kind</p>
+<p><span class="math display">\[
+U\simeq1-i\tau\thinspace\sigma\cdot A\thinspace\delta k ,
+\]</span></p>
+<p>which is Weyl’s equation. The fermion is right-handed if <span
+class="math inline">\(\det A\gt0\)</span> and left-handed if <span
+class="math inline">\(\det A\lt0\)</span>. Near a point of the second
+kind the same holds for <span class="math inline">\(-U\)</span>. The
+matrices with determinant one form the sphere <span
+class="math inline">\(S^3\)</span>, and <span
+class="math inline">\(U\)</span> maps the wave vectors, a torus, into
+it. Let <span class="math inline">\(W(U)\)</span> count how often it
+covers the sphere.</p>
+<p><strong>Proposition 2.</strong> (a) <span
+class="math inline">\(W\)</span> is the number of right-handed minus the
+number of left-handed points at the energy zero, and also at the energy
+<span class="math inline">\(\pi/\tau\)</span>. (b) <span
+class="math inline">\(W(UV)=W(U)+W(V)\)</span>. (c) If no <span
+class="math inline">\(U(k)\)</span> equals <span
+class="math inline">\(-1\)</span>, then <span
+class="math inline">\(W(U)=0\)</span>.</p>
+<p><em>Proof.</em> (a) The covering number can be counted at the points
+that are sent to one chosen matrix, each with the sign of the derivative
+there. For the matrix <span class="math inline">\(1\)</span> this is the
+sign of <span class="math inline">\(\det A\)</span>, with a suitable
+orientation of the sphere. The map <span
+class="math inline">\(U\mapsto-U\)</span> keeps the orientation of <span
+class="math inline">\(S^3\)</span>. (b) holds for products in every
+topological group of this kind. (c) A map that misses a point of the
+sphere covers it zero times. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>Theorem 1.</strong> Let <span
+class="math inline">\(W(U)\ne0\)</span>. Then <span
+class="math inline">\(U\)</span> is no product of local steps that are
+all closer to rest than <span class="math inline">\(2\)</span> in norm,
+whether they are equal or not. If <span
+class="math inline">\(U=R^N\)</span> with a local <span
+class="math inline">\(R\)</span>, then <span
+class="math inline">\(N\)</span> divides <span
+class="math inline">\(W\)</span>. So a step with one right-handed
+fermion at the energy zero, and no left-handed one, has no half.</p>
+<p><em>Proof.</em> Let <span class="math inline">\(V(k)\)</span> be a
+local step with <span class="math inline">\(\lVert
+V-1\rVert\lt2\)</span>. It has no eigenvalue <span
+class="math inline">\(-1\)</span>, so <span
+class="math inline">\(V=e^{-iG}\)</span> with a continuous Hermitian
+<span class="math inline">\(G(k)\)</span> whose eigenvalues <span
+class="math inline">\(g_1\)</span>, <span
+class="math inline">\(g_2\)</span> lie between <span
+class="math inline">\(-\pi\)</span> and <span
+class="math inline">\(\pi\)</span>. Write <span
+class="math inline">\(V=e^{-i(g_1+g_2)/2}\thinspace V&#39;\)</span>. The
+matrix <span class="math inline">\(V&#39;\)</span> has the determinant
+one and the eigenvalues <span class="math inline">\(e^{\pm
+i(g_1-g_2)/2}\)</span>, so it never equals <span
+class="math inline">\(-1\)</span>, and <span
+class="math inline">\(W(V&#39;)=0\)</span>. In a product with
+determinant one the phases combine to <span
+class="math inline">\(1\)</span> or <span
+class="math inline">\(-1\)</span> for all <span
+class="math inline">\(k\)</span>, and a sign does not change <span
+class="math inline">\(W\)</span>. By (b) the product has <span
+class="math inline">\(W=0\)</span>.</p>
+<p>If <span class="math inline">\(U=R^N\)</span>, then <span
+class="math inline">\((\det R)^N=1\)</span>, so <span
+class="math inline">\(\det R\)</span> is constant. Up to a constant
+phase <span class="math inline">\(R\)</span> has the determinant one,
+and <span class="math inline">\(W(U)=N\thinspace W(R)\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>Divisible time</strong> thus gives <span
+class="math inline">\(W=0\)</span>, as many right-handed as left-handed
+fermions at the energy zero. It does not matter whether the parts are
+equal. Forces that are local in space and change with time in any way
+give divisible steps.</p>
+<p><strong>An example of one hand.</strong> Let <span
+class="math inline">\(s_i=\sin k_i\)</span> and <span
+class="math inline">\(M=\sum_i(1-\cos k_i)-m\)</span> with <span
+class="math inline">\(0\lt m\lt2\)</span>, and</p>
+<p><span class="math display">\[
+U(k)=-\frac{M+i\sigma\cdot s}{\sqrt{M^2+s^2}}
+.                                                                \tag{1}
+\]</span></p>
+<p>The root never vanishes, so <span class="math inline">\(U\)</span> is
+smooth and its reach falls off exponentially. At <span
+class="math inline">\(k=0\)</span> one has <span
+class="math inline">\(U\simeq1-i\sigma\cdot k/m\)</span>, a right-handed
+fermion with the speed <span class="math inline">\(1/m\tau\)</span>. At
+the other seven wave vectors with <span
+class="math inline">\(s=0\)</span> the matrix is <span
+class="math inline">\(-1\)</span>. So there is one massless fermion at
+the energy zero, and <span class="math inline">\(W=1\)</span>. The step
+jumps, and it has no small local parts. The matrix is known from the
+overlap operator in three dimensions of space-time. Kikukawa and
+Neuberger note that for a free fermion it belongs to the nontrivial
+class of such maps and that it is not strictly local (<a
+href="https://arxiv.org/abs/hep-lat/9707016">hep-lat/9707016</a>, pp. 10
+and 24, read).</p>
+<h2 id="strictly-finite-range">3. Strictly finite range</h2>
+<p><strong>Theorem 2.</strong> Let the step <span
+class="math inline">\(U(k)\)</span> in three dimensions have any number
+of components and reach only nodes up to a fixed distance. Then its
+number <span class="math inline">\(W\)</span> is zero.</p>
+<p><em>Proof.</em> The entries of <span class="math inline">\(U\)</span>
+are polynomials in <span class="math inline">\(e^{\pm ik_1}\)</span>,
+<span class="math inline">\(e^{\pm ik_2}\)</span>, <span
+class="math inline">\(e^{\pm ik_3}\)</span>, and so are those of <span
+class="math inline">\(U^{-1}=U^\dagger\)</span>. The determinant is then
+a monomial, and a factor of this kind does not change <span
+class="math inline">\(W\)</span>. Let the determinant be one, and add
+components at rest. By a theorem of Bass, Heller and Swan, and in the
+form of Suslin for three or more components, such a matrix is a product
+of matrices <span class="math inline">\(1+f(k)e_{ij}\)</span> with <span
+class="math inline">\(i\ne j\)</span> and a polynomial <span
+class="math inline">\(f\)</span>. Each factor can be switched off as
+<span class="math inline">\(1+sf(k)e_{ij}\)</span>, <span
+class="math inline">\(0\le s\le1\)</span>. On the way the matrix stays
+invertible, and <span class="math inline">\(W\)</span> is defined for
+invertible matrices. So <span class="math inline">\(W=0\)</span>. <span
+class="math inline">\(\square\)</span></p>
+<p>For more than two components <span class="math inline">\(W\)</span>
+is <span
+class="math inline">\(\frac1{24\pi^2}\int\mathrm{Tr}\thinspace(U^{-1}dU)^3\)</span>,
+up to the sign.</p>
+<p>So an automaton of free fermions with a strict speed limit on the
+lattice has mirror partners in three dimensions, even though time jumps.
+For more than two components this uses the relation of <span
+class="math inline">\(W\)</span> with the hands in <a
+href="https://arxiv.org/abs/2006.04204">2006.04204</a>. The example (1)
+needs its exponential tail. In one dimension the shift is of strictly
+finite range and has one hand. The known automaton for Weyl’s equation
+on the body-centred lattice is the product <span
+class="math inline">\(e^{-ik_1\sigma_1}e^{-ik_2\sigma_2}e^{-ik_3\sigma_3}\)</span>
+of three conditional shifts. It is right-handed at <span
+class="math inline">\(k=0\)</span>. At <span
+class="math inline">\(k=(-\frac\pi2,\frac\pi2,\frac\pi2)\)</span> the
+product is <span class="math inline">\(1\)</span> again, and the fermion
+there is left-handed.</p>
+<h2 id="interactions">4. Interactions</h2>
+<p>Where time jumps, energies are defined up to multiples of <span
+class="math inline">\(2\pi/\tau\)</span>. Let <span
+class="math inline">\(W(U)\ne0\)</span> for two components, and let the
+vacuum be the state in which all energies between <span
+class="math inline">\(-\pi/\tau\)</span> and <span
+class="math inline">\(0\)</span> are occupied.</p>
+<p><strong>Proposition 3.</strong> The vacuum has the same energy and
+wave vector as states with two pairs of a particle and a hole.</p>
+<p><em>Proof.</em> <span class="math inline">\(U\)</span> covers the
+whole sphere, so <span class="math inline">\(\varepsilon(k)\)</span>
+takes every value from <span class="math inline">\(0\)</span> to <span
+class="math inline">\(\pi/\tau\)</span>. Take <span
+class="math inline">\(k\)</span> and <span
+class="math inline">\(k&#39;\)</span> with <span
+class="math inline">\(\varepsilon=\pi/2\tau\)</span>. A particle in the
+upper band at <span class="math inline">\(k\)</span> with a hole in the
+lower band at the same <span class="math inline">\(k\)</span> has the
+wave vector zero and the energy <span
+class="math inline">\(\pi/\tau\)</span>. Two such pairs have the energy
+<span class="math inline">\(2\pi/\tau\)</span>, which is zero. <span
+class="math inline">\(\square\)</span></p>
+<p>Such states form a continuum. An interaction that creates two pairs
+therefore empties the vacuum at a rate of second order, in units of
+<span class="math inline">\(1/\tau\)</span>, the largest energy of the
+lattice. This is an argument in perturbation theory. <a
+href="https://arxiv.org/abs/2601.15885">Gupta and Short</a> expect the
+same instability for walks with partners of high energy (introduction,
+read). Without perturbation theory, <a
+href="a-step-that-can-be-divided.html#a-real-step-of-an-infinite-system">Theorem
+4 of the earlier note</a> says that no such system has a gap.</p>
+<p>If each step is the motion of a local energy, the vacuum is the state
+of lowest energy, and nothing of this kind happens.</p>
+<h2 id="the-mirrors-and-the-pairing-field">5. The mirrors and the
+pairing field</h2>
+<p>So a theory of one hand with interactions on a lattice is expected to
+need divisible time, and then it has the mirror partners. To describe
+nature it has to make the mirrors heavy and leave the wanted fermions
+light. The <a href="https://arxiv.org/abs/2612.33953">Hamiltonian
+lattice theory</a> of the Standard Model does this. Its time is
+continuous. A pairing field of fixed length couples to the mirrors, and
+it has to keep moving. Whether it does so at the couplings of nature is
+the subject of <a
+href="https://github.com/arivero/chatpublic/tree/main/discussions/2026-12-24-freezing-pairing-field">another
+set of notes</a>.</p>
+<p>One premise thus has two consequences. If a step of time can be
+divided, Newton’s polygon needs amplitudes. If space is also a lattice,
+the fermions of one hand need heavy mirrors.</p>
+<h2 id="limits">6. Limits</h2>
+<ul>
+<li>The steps are the same at every node. In one dimension the index
+covers all local steps. In three dimensions parts that differ from node
+to node are left open here.</li>
+<li>The parts conserve the number of fermions. If they may create and
+destroy pairs, one hand is no protected property. A pair of right-handed
+particles can form a mass term, and a step with <span
+class="math inline">\(W\ne0\)</span> becomes a shallow circuit (<a
+href="https://arxiv.org/abs/2309.15903">2309.15903</a>, p. 3, read). In
+a theory with gauge charges like those of nature the charges forbid
+this.</li>
+<li>The parts act on the same components. With a further field that
+carries <span class="math inline">\(U^{-1}\)</span> the product <span
+class="math inline">\(U\oplus U^{-1}\)</span> is divisible. This field
+is the mirror partner.</li>
+<li>Sections 1 to 3 concern free fermions. Gauge fields are
+outside.</li>
+</ul>
+<h2 id="status">7. Status</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Result</th>
+<th style="text-align: left;">Novelty judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">The numbers <span
+class="math inline">\(w\)</span> and <span
+class="math inline">\(W\)</span> as the net hand</td>
+<td style="text-align: left;"><strong>Known.</strong> For every number
+of components and every energy in <a
+href="https://arxiv.org/abs/2006.04204">2006.04204</a>, Theorems 1’ and
+2 and eq. (15), for two components in <a
+href="https://arxiv.org/abs/1806.09296">1806.09296</a>, eq. (9), both
+read.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Theorem 1</td>
+<td style="text-align: left;"><strong>Known in substance.</strong> A
+step with this winding is no shallow circuit of fermions with a
+conserved number (<a
+href="https://arxiv.org/abs/2309.15903">2309.15903</a>, p. 3, read). A
+step reached continuously from rest favours no hand (<a
+href="https://arxiv.org/abs/1806.09296">1806.09296</a>, p. 2, read). No
+earlier source found for halves and equal parts.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Theorem 2</td>
+<td style="text-align: left;"><strong>Inference from known
+algebra.</strong> The K-group of the Laurent polynomials is used for
+bands of strictly finite range in <a
+href="https://arxiv.org/abs/1608.04696">1608.04696</a>, eq. (39), read.
+No earlier source found for the conclusion on the hands. Known automata
+have doublers (<a href="https://arxiv.org/abs/1306.1934">1306.1934</a>,
+p. 9, read).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any two of three</td>
+<td style="text-align: left;"><strong>Reading of known results.</strong>
+No earlier source found that takes the mirrors as a consequence of
+divisible time.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Decay of the vacuum</td>
+<td style="text-align: left;"><strong>Expected</strong> by Gupta and
+Short. The count of states here is elementary.</td>
+</tr>
+</tbody>
+</table>
+<p>One bounded search in the literature, 24 December 2026. Claude Opus
+5.6 wrote the note, and a second instance found the sources. Claude
+Sonnet 5.6 checked the proofs by hand and limited several statements. No
+person has reviewed it.</p>
+<h2 id="consequence-for-state">8. Consequence for STATE</h2>
+<p>The premise of divisible time has a second use. On a lattice it
+forces mirror fermions, and a step that favours one hand has no small
+local parts, equal or unequal. This joins the question on finite steps
+with the pairing of mirrors. The two goals stand where they were.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

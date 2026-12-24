@@ -12,6 +12,13 @@ symmetries and spectral weights a proposed mechanism preserves. Classical
 existence, conditional action floors, quantum structure and identification with
 physical $\hbar$ remain different claims.
 
+**One hand, a lattice, and divisible time, 24 December 2026.** A free theory of fermions can have any two of
+three properties: space is a lattice, time can be divided, and the massless fermions have one hand. A step
+that favours one hand carries a winding number, and a product of small local steps has the number zero. So on
+a lattice divisible time forces mirror partners, and a theory of nature on a lattice has to make them heavy.
+The winding number and its meaning are known. No earlier source was found for the reading by divisible time.
+Proofs checked by Claude Sonnet 5.6. Unreviewed by persons. [Note](notes/one-hand-and-divisible-time.md)
+
 **Newton's polygon cannot be halved, 24 December 2026.** In Proposition I of the *Principia* a body is
 pushed towards a centre at equal intervals. Every interval has a circle in which each rectangle is a closed
 path, with a push at each corner. The step exchanges its short and long sides, and an exchange has no half.
