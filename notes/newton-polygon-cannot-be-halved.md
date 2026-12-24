@@ -21,8 +21,8 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
 * **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
   velocity do not commute (section 3).
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
-  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit
-  (section 6).
+  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit. In terms of
+  densities, a conserved energy with a force needs pushes with negative rates (section 6).
 * **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations, and for
   Yang–Mills fields, if they also respect turns of space and colour (Theorem 5). A free field is a collection of
   springs and gives no such reason.
@@ -326,6 +326,35 @@ pushes per unit of time. Poincaré objected to Lesage's theory of gravity that r
 would heat the Earth ([*Science and Method*](https://www.gutenberg.org/ebooks/39713), "The Theory of
 Lesage", read).
 
+**What conservation needs.** Let the law of a push depend on the place alone, not on the velocity. The
+density $f(x,v)$ of the body then obeys
+
+$$
+\partial_tf+v\cdot\nabla f=\sum_\Delta w(x,\Delta)\bigl[f(x,v-\Delta)-f(x,v)\bigr] ,                            \tag{4}
+$$
+
+where $w(x,\Delta)$ is the rate of the push $\Delta$ at the place $x$.
+
+**Proposition 3.** The mean of $\frac12v^2+V(x)$ is conserved for every $f$ exactly if
+
+$$
+\sum_\Delta w\thinspace\Delta=-\nabla V,\qquad\sum_\Delta w\thinspace\lvert\Delta\rvert^2=0 .                   \tag{5}
+$$
+
+So if there is a force, some of the rates are negative.
+
+*Proof.* A push $\Delta$ changes $\frac12v^2$ by $v\cdot\Delta+\frac12\lvert\Delta\rvert^2$, and in flight
+$V$ changes at the rate $v\cdot\nabla V$. The mean is conserved for every $f$ exactly if
+$v\cdot(\sum w\Delta+\nabla V)+\frac12\sum w\lvert\Delta\rvert^2=0$ for all $x$ and $v$. $\square$
+
+Points have positive rates, so (5) leaves them no force. If the law of a push may depend on the velocity,
+positive rates can keep the mean of the energy for every state, by pushes that speed the body up downhill
+and brake it uphill. By Proposition 2 the energy then fluctuates, and the state is no lasting equilibrium.
+Quantum mechanics has the form (4), with rates of both signs. For $V=A\cos kx$ Wigner's density obeys (4)
+with the two pushes $\pm\frac12hk$ and the rates $\pm\frac Ah\sin kx$. They fulfil (5). This is known as
+the formulation of quantum mechanics with signed particles
+([1509.06708](https://arxiv.org/abs/1509.06708), abstract read).
+
 Pushes at definite places are Newton's too. A body that crosses a thin space between two parallel planes
 gets a push at right angles to them (Book I, Proposition XCIV). The square of the velocity in this
 direction changes by a fixed amount, so the push depends on the velocity. Elastic walls are of this kind
@@ -356,7 +385,7 @@ $\lambda\gt0$, and the usual energy of its gradient. Let it move freely and get 
 intervals $\tau$, with $m\tau\lt2$. A uniform field $x$ then obeys
 
 $$
-x_{n+1}+x_{n-1}=2x_n-\tau^2\thinspace V'(x_n),\qquad V'(x)=m^2x+\lambda x^3 .                                 \tag{4}
+x_{n+1}+x_{n-1}=2x_n-\tau^2\thinspace V'(x_n),\qquad V'(x)=m^2x+\lambda x^3 .                                 \tag{6}
 $$
 
 **Theorem 5.** Let $R$ be a map of the states of the field that carries uniform states into uniform
@@ -404,7 +433,7 @@ a free field gives no reason for amplitudes, and an interaction does.
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
 | Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with standard semiclassical tools. No earlier source is known to us, and none was searched for (3). |
 | Theorem 5 | **Same method.** No earlier source is known to us, and none was searched for fields. |
-| Pushes at other times | **Elementary, with known parts.** The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
+| Pushes at other times | **Elementary, with known parts.** Signed rates are known from Wigner's density. The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
 Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument
 by hand. Claude Sonnet 5.6 repeated the proofs by hand and corrected several statements. Claude Fable 5.2
