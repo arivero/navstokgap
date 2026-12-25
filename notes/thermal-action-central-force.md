@@ -61,8 +61,7 @@ condition on equilibrium entropy.
 
 1. For an initial equilibrium and each smooth positive strength
    protocol from $\omega$ to $\omega_f$, inclusive work satisfies
-   $\langle e^{-W/\theta}\rangle=\exp[-(F(\theta,\omega_f)-
-   F(\theta,\omega))/\theta]$, with finite Helmholtz free energies.
+   $\langle e^{-W/\theta}\rangle=\exp[-(F(\theta,\omega_f)- F(\theta,\omega))/\theta]$, with finite Helmholtz free energies.
    The right side is common to all routes between the two strengths.
    This is Jarzynski's identity for an initially thermal, subsequently
    isolated drive. It is used here as a constraint on *any* candidate
@@ -351,15 +350,14 @@ $(J\omega)^2$ are $80/9,33/4$.
 
 For each regular oscillator eigenfunction $\psi$, integration by
 parts gives
-$2\operatorname{Re}\langle K\psi,V\psi\rangle
-\ge -a^2\omega^2\|\psi\|^2$, since $\Delta V=2m\omega^2$ in
+$2\operatorname{Re}\langle K\psi,V\psi\rangle \ge -a^2\omega^2\Vert \psi\Vert ^2$, since $\Delta V=2m\omega^2$ in
 the plane and the remaining integral is
 $(a^2/m)\int V|\nabla\psi|^2$. Thus
 $\langle V^2\rangle\le\langle H_\omega^2\rangle+a^2\omega^2$
 also in the thermal mixtures. Both have
-$\langle r^4\rangle\le40L^4$ and $\langle r\rangle<2L$. The
+$\langle r^4\rangle\le40L^4$ and $\langle r\rangle\lt 2L$. The
 loss from rounding and saturation is at most
-$2\rho\langle r\rangle+\langle r^4\rangle/(64L)^2<L^2/64$.
+$2\rho\langle r\rangle+\langle r^4\rangle/(64L)^2\lt L^2/64$.
 The intervals for $\langle f\rangle/L^2$ therefore lie within
 $[8/3-1/64,8/3]$ and $[5/2-1/64,5/2]$, respectively.
 The action changes the thermal populations and their position laws.
@@ -449,10 +447,10 @@ transverse wall impacts. Bounded convergence therefore gives the stated
 work comparison. Two distinct nonzero shifts from this full-measure
 set suffice below.
 
-Let $\Pi(dr)=\mathbb E_\mu[v^2{\bf1}_{\{r\in dr\}}]$, a finite
+Let $\Pi(dr)=\mathbb E_\mu[v^2{\bf1} _{\lbrace r\in dr\rbrace }]$, a finite
 measure. For a smooth test $f$ supported in the interior, stationarity
 of $vf(r)$ at the original strength gives
-$\int f'\,d\Pi=m^{-1}\int f U_\mu'\,dP_\mu$.
+$\int f'\thinspace d\Pi=m^{-1}\int f U_\mu'\thinspace dP_\mu$.
 For the tilted measure differentiate its constant mean of $f(r_t)$
 twice at zero, using Newton's short-time acceleration at strength
 $\lambda$. This gives
@@ -474,8 +472,7 @@ now reads $P_\mu'=-(U_\mu'/\theta)P_\mu$. Multiplication by
 $e^{U_\mu/\theta}$ and normalization give (8).
 
 An immediate strength change then gives
-$G_K(\theta)=F(\theta,\mu_2)-F(\theta,\mu_1)
-=-\theta\log(I_{\mu_2}/I_{\mu_1})$. Near each circle $U_{\mu_i}$ has
+$G_K(\theta)=F(\theta,\mu_2)-F(\theta,\mu_1) =-\theta\log(I_{\mu_2}/I_{\mu_1})$. Near each circle $U_{\mu_i}$ has
 a unique nondegenerate minimum $E_{c,i}$ of curvature $m\nu_i^2$,
 where $\nu_i=\nu_{\mu_i}$. The leading Laplace formula gives
 $I_{\mu_i}\sim e^{-E_{c,i}/\theta}\sqrt{2\pi\theta/m}/\nu_i$.
@@ -583,8 +580,7 @@ $$
     =e^{-\omega J/\theta}\frac{\theta}{\nu b_{\rm cl}}.
 $$
 
-Consequently $F_{\rm cl}(\theta,2\omega)-F_{\rm cl}(\theta,\omega)
-=\omega J+\theta\log2$. Differentiation gives one bit in the sense
+Consequently $F_{\rm cl}(\theta,2\omega)-F_{\rm cl}(\theta,\omega) =\omega J+\theta\log2$. Differentiation gives one bit in the sense
 of an entropy loss $k_B\log2$. The reference cell cancels from this
 difference. The converse (1) recovers the same loss from the work
 identity without positing Liouville counting for every candidate law.
@@ -614,8 +610,7 @@ $$
 $$
 
 Thus the free-energy increment is
-$\omega J+\theta\log(2\cosh u)
-=\omega(J+a)+\theta\log(1+e^{-2u})$.
+$\omega J+\theta\log(2\cosh u) =\omega(J+a)+\theta\log(1+e^{-2u})$.
 At small $u$ the loss tends to $k_B\log2$. At large $u$ the
 energy shift tends to $\omega(J+a)$ and its entropy contribution
 vanishes with the bound after condition 2. Subtracting the work
@@ -662,10 +657,10 @@ $\sin^2(2s)\sin^2((\nu_1-\nu_2)t/2)$.
 
 Use the inclusive work observable from two measurements of total
 energy. For any driven $s(t)$, let $U$ be its unitary propagator.
-For initial energy $E_i$ and final energy $E'_j$ the Gibbs weight
+For initial energy $E_i$ and final energy $E' _j$ the Gibbs weight
 times transition probability is
 $Z_{\rm initial}^{-1}e^{-\beta E_i}|\langle j'|U|i\rangle|^2$,
-and $W=E'_j-E_i$. Multiplication by $e^{-\beta W}$ cancels the
+and $W=E' _j-E_i$. Multiplication by $e^{-\beta W}$ cancels the
 initial energy in the weight. Summing over $i$ gives one in each
 final row by unitarity. Hence
 
@@ -774,14 +769,14 @@ There is an explicit unequal-positive test in their §IV, equations
 (39)–(50). It assumes a particular Langevin prescription with
 unequal diagonal noise strengths $D=\operatorname{diag}(a_1,a_2)$.
 In momentum space let the drift be $k^2 I+M$ with positive
-$M=\left(\begin{smallmatrix}m_1^2&g\\g&m_2^2\end{smallmatrix}\right)$.
+$M=\left(\begin{smallmatrix}m_1^2&g\cr g&m_2^2\end{smallmatrix}\right)$.
 The stationary covariance solves the Lyapunov equation with right
 side $2D$. In the eigenspaces of $M$, of eigenvalues $\lambda_\pm$,
 its projected entries have denominators
 $k^2+(\lambda_i+\lambda_j)/2$. For $g\ne0$ the residue of the
 middle pole is $P_+DP_-+P_-DP_+$, where $P_\pm$ are the eigenprojections.
 The off-diagonal entry of $D$ in that basis has magnitude
-$|a_1-a_2|\,|g|/\sqrt{(m_1^2-m_2^2)^2+4g^2}$, by the rotation that
+$|a_1-a_2|\thinspace |g|/\sqrt{(m_1^2-m_2^2)^2+4g^2}$, by the rotation that
 diagonalizes $M$. Thus the middle residue has eigenvalues of
 opposite signs for unequal strengths, including two positive ones.
 Its pole is distinct, and reflection positivity requires positive
@@ -944,8 +939,7 @@ $$
 The positive constants would have to be in energy
 units, uniform in $L$ and along the weak-coupling trajectory.
 The law of total variance and the defining infimum give
-$\operatorname{Var}_\mu(f)\le
-(M_{\rm short}^{-1}+M_{\rm long}^{-1})\mathcal E_{\delta,L}(f)$.
+$\operatorname{Var} _\mu(f)\le (M_{\rm short}^{-1}+M_{\rm long}^{-1})\mathcal E_{\delta,L}(f)$.
 By the ground-state transform this would bound the physical
 gap below by $(M_{\rm short}^{-1}+M_{\rm long}^{-1})^{-1}$.
 The second estimate requires control of the normalized

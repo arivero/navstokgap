@@ -14,7 +14,7 @@ That scalar estimate remains open on the Wilson history.
 
 T1 gives a unique physical vacuum and positive gap on each finite
 Kogut--Susskind (KS) lattice. T2 gives an existential volume-uniform
-strong-coupling bound for KS. T2$'$ asks for a positive full-link volume
+strong-coupling bound for KS. T2′ asks for a positive full-link volume
 liminf at every fixed bare coupling. T3 asks for finite positive
 physical gap scaling and spectral transfer along the Wilson history
 into the selected vacuum. The lattice energy unit is $\hbar c/a$.
@@ -79,12 +79,12 @@ retain different geometries, sectors and approximation assumptions.
 **Theorem 1.** For every $a>0$, $N_s\ge2$, $g>0$ and $G$ as above:
 
 1. $H$ is self-adjoint, bounded below, and has compact resolvent; its
-   spectrum is a sequence $E_0<E_1<\cdots\to\infty$ of eigenvalues of
+   spectrum is a sequence $E_0\lt E_1\lt \cdots\to\infty$ of eigenvalues of
    finite multiplicity.
 2. $E_0$ is simple with a strictly positive eigenfunction $\psi_0$, so
-   $\Delta_{a,L}=E_1-E_0>0$.
+   $\Delta_{a,L}=E_1-E_0\gt 0$.
 3. $\psi_0\in\mathcal H_{\rm phys}$, $\mathcal H_{\rm phys}$ reduces $H$,
-   and the physical gap satisfies $\Delta^{\rm phys}_{a,L}\ge\Delta_{a,L}>0$.
+   and the physical gap satisfies $\Delta^{\rm phys} _{a,L}\ge\Delta_{a,L}\gt 0$.
 
 *Proof.* (1) $-\Delta_\ell$ is essentially self-adjoint on
 $C^\infty(G)$, nonnegative, with compact resolvent, since $G$ is a compact
@@ -147,9 +147,8 @@ uniform in the side length under this restriction. At shorter periodic
 sides winding cycles can be shorter; nonabelian networks can also branch.
 
 **The naive bound fails.** The magnetic term satisfies
-$0\le g^{-2}V\le4N|\mathcal P|g^{-2}$ in operator norm, so positivity and min–max give $\Delta^{\rm phys}\ge\gamma_{\rm phys}-\|g^{-2}V\|\hbar c/a
-=(2C_2g^2-4N|\mathcal P|g^{-2})\hbar c/a$, positive only when
-$g^4>2N|\mathcal P|/C_2$. The bound is extensive in the volume and useless
+$0\le g^{-2}V\le4N|\mathcal P|g^{-2}$ in operator norm, so positivity and min–max give $\Delta^{\rm phys}\ge\gamma_{\rm phys}-\Vert g^{-2}V\Vert \hbar c/a =(2C_2g^2-4N|\mathcal P|g^{-2})\hbar c/a$, positive only when
+$g^4\gt 2N|\mathcal P|/C_2$. The bound is extensive in the volume and useless
 as $N_s\to\infty$. Volume uniformity therefore requires using that $V$ is a
 sum of $|\mathcal P|$ terms each of norm at most $4N g^{-2}$ and each
 acting on four links: locality, not smallness of the norm.
@@ -193,8 +192,8 @@ set can be defined using $\delta^{\rm phys}$, but the two sets have not
 been identified here.
 
 T1 gives positivity at every finite volume and T2 gives
-$[g_0(G),\infty)\subset\mathcal G$. T2$'$ asks whether $c(g)>0$ at
-every fixed bare $g>0$, equivalently $\mathcal G=(0,\infty)$.
+$[g_0(G),\infty)\subset\mathcal G$. T2′ asks whether $c(g)\gt 0$ at
+every fixed bare $g\gt 0$, equivalently $\mathcal G=(0,\infty)$.
 The Wilson construction in §6 fixes a cutoff trajectory and supplies
 its own bare couplings, which may depend on both cutoff and volume.
 For that history one can ask for lower bounds on its physical Wilson
@@ -209,7 +208,7 @@ Proposition 2 identifies the slowest temporal correlation decay with
 the spectral threshold **assuming a specified limiting vacuum theory**;
 it does not identify that threshold with $c(g)$. Global openness and
 closedness of $\mathcal G$ remain open. If openness is established,
-closedness and the known nonemptiness would imply T2$'$ by connectedness.
+closedness and the known nonemptiness would imply T2′ by connectedness.
 This is a sufficient route to a lattice statement, not an equivalence
 with the continuum mass-gap conjecture or with phase-transition absence.
 
@@ -331,7 +330,7 @@ further problems. [Jaffe and Witten, §§4–5](https://www.claymath.org/wp-cont
 
 **Same tensor observations, different gaps (6.1 Sol Max, 2026-11-18).**
 Let $H_T$ be the free massive spin-two Fock Hamiltonian on $\mathbb R^3$
-with mass $M>0$. Use any tensor-field sources belonging to this theory.
+with mass $M\gt 0$. Use any tensor-field sources belonging to this theory.
 Adjoin a decoupled free scalar of mass $0\le\mu\le M$ and set
 
 $$
@@ -345,7 +344,7 @@ tensor particle pole, its residue and the spectral measure of every
 such centered source are unchanged. Yet $\Delta=\mu c^2$ by the
 free dispersion $E_\mu(p)=\sqrt{c^2|p|^2+\mu^2c^4}$ and additivity
 of Fock energies. For $\mu=0$, one-scalar packets supported at
-$0<|p|<\eta/c$ have energy below any prescribed $\eta>0$. Taking
+$0\lt |p|\lt \eta/c$ have energy below any prescribed $\eta\gt 0$. Taking
 $\mu=M$ and $\mu=0$ gives an explicit gapped and gapless pair.
 The same tensor-factor identity preserves scattering amplitudes of an
 interacting first factor whenever it has such amplitudes. The free
@@ -409,10 +408,10 @@ Uniqueness of the translation-invariant vector up to scalars in this
 sector gives $\ker H_\omega=\mathbb C\Omega_\omega$.
 
 Let $k$ index the cutoff at fixed $L_j$. Use the physical Wilson
-transfer Hamiltonian $H^{\rm W}_{j,k}$ of §5 with vacuum
+transfer Hamiltonian $H^{\rm W} _{j,k}$ of §5 with vacuum
 $\Omega_{j,k}$ and vacuum energy zero. For each smeared local
 gauge-invariant observable $A$ in a family with
-$\operatorname{span}\{\psi_{\omega,A}\}$ dense in
+$\operatorname{span}\lbrace \psi_{\omega,A}\rbrace $ dense in
 $\Omega_\omega^\perp$, let $A_{j,k}$ be its matched, renormalized
 lattice insertion. Assume the insertions act on the respective
 vacua, and set
@@ -460,16 +459,16 @@ $$
 
 The projection is bounded and the centered vectors have dense span
 in $\Omega_\omega^\perp$. It vanishes on that subspace, hence
-$\Delta_\omega:=\inf\sigma(H_\omega|_{\Omega_\omega^\perp})\ge E_-$.
+$\Delta_\omega:=\inf\sigma(H_\omega| _{\Omega_\omega^\perp})\ge E_-$.
 For example, if the physical Wilson gaps have a finite iterated limit
-$E_{\ast}>0$, then every $E_-<E_{\ast}$ eventually bounds the physical gaps
+$E_{\ast}\gt 0$, then every $E_-\lt E_{\ast}$ eventually bounds the physical gaps
 from below in this order. Under the measure convergence just assumed,
 letting $E_-\uparrow E_{\ast}$ gives $\Delta_\omega\ge E_{\ast}$.
 
 **Identification of the edge.** Suppose the lower bound
-$\Delta_\omega\ge E_{\ast}$ holds for some $E_{\ast}\ge0$. For every $\eta>0$ let
+$\Delta_\omega\ge E_{\ast}$ holds for some $E_{\ast}\ge0$. For every $\eta\gt 0$ let
 $I_\eta=[\max(0,E_{\ast}-\eta/2),E_{\ast}+\eta/2]$. It suffices that for each
-$\eta$ there is a matched observable $A$ and a weight $w_\eta>0$ with
+$\eta$ there is a matched observable $A$ and a weight $w_\eta\gt 0$ with
 
 $$
 \liminf_{j\to\infty}\liminf_{k\to\infty}
@@ -486,7 +485,7 @@ $\Delta_\omega=E_{\ast}$. Conversely, if $\Delta_\omega=E_{\ast}$, the excited
 spectral projection onto every neighbourhood of $E_{\ast}$ is nonzero and
 must act nontrivially on some member of the dense family. For the
 relative interior $J_\eta$ of $I_\eta$ choose such an $A$ with
-$\nu_{\omega,A}(J_\eta)>0$. The two open-set inequalities give
+$\nu_{\omega,A}(J_\eta)\gt 0$. The two open-set inequalities give
 
 $$
 \liminf_j\liminf_k\nu_{j,k,A}(I_\eta)
@@ -533,7 +532,7 @@ original argument.
 
 **Corollary 3 (original equivalence withdrawn, 2026-10-02).** There is
 no proved equivalence here between $\mathcal G=(0,\infty)$ and absence
-of bulk phase transitions. T2$'$ means only the all-coupling lower-bound
+of bulk phase transitions. T2′ means only the all-coupling lower-bound
 property defined in the lead. Identifying it with phase behaviour needs
 a limit theory, a specified vacuum/sector and spectral comparison.
 
@@ -545,7 +544,7 @@ $SU(N\ge5)$, with source
 It does not prove a hole in the $\mathcal G$ of this KS Hamiltonian:
 the Euclidean Wilson operator differs, and the spectral comparison is
 missing. Such intermediate-coupling lattice phenomena do not by
-themselves obstruct a continuum limit along $g\to0$. T2$'$ asks for
+themselves obstruct a continuum limit along $g\to0$. T2′ asks for
 positivity even at couplings outside a weak-coupling trajectory. T3
 additionally needs scaling and physical spectral matching.
 
@@ -557,7 +556,7 @@ $T(t)=\exp(-tH/(\hbar c))$ with $H$ the physical energy generator.
 For a finite linear combination $F$ of separated positive-time words
 in the matched local fields, write $\Theta$ for the reflected adjoint
 and $\tau_t$ for translation forward by $t$. Use the unselected
-Wilson limit $S$ to form, at fixed $s>0$,
+Wilson limit $S$ to form, at fixed $s\gt 0$,
 
 $$
 D_s(F,t)=S((\Theta F)\tau_t F)-S((\Theta F)\tau_{t+s}F),\qquad t\ge0 .
@@ -574,7 +573,7 @@ limits for smearing) give convergence to $D_s$ for each fixed $F,t,s$.
 [Fixed-period returns and the continuum interface](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/FiniteVolume.lean)
 (reading: definitions and proof interface).
 
-**Proposition.** For one $s,\ell>0$ and $0<q<1$, a sufficient
+**Proposition.** For one $s,\ell\gt 0$ and $0\lt q\lt 1$, a sufficient
 estimate for a physical gap of at least $-(\hbar c/\ell)\log q$ in
 every selected character of this hierarchy is
 
@@ -667,7 +666,7 @@ $$
 
 Covariance here is bilinear, with conjugation already included in
 $G=\Theta F$. The identity follows by inserting and subtracting
-$\int f_G f_J\,d\mu_0$. The two-word density is
+$\int f_G f_J\thinspace d\mu_0$. The two-word density is
 $\mathcal B(\rho_{\rm fine}GJ)$. It follows by transferring the product before
 division, as in the complete source polynomial of §22.2.
 
@@ -711,7 +710,7 @@ $\mathcal M_m$ under its output-anchor separation and radius
 hypotheses. For the reference block these hypotheses must still be
 checked. Moving a whole word farther into positive time can give
 more cross-separation without losing density of the word span,
-since $T(d)$ has dense range for each fixed $d>0$.
+since $T(d)$ has dense range for each fixed $d\gt 0$.
 
 The exceptional contribution to the conditional term includes
 $P_{12}/P_0-P_1P_2/P_0^2$, with subscripts denoting mark coefficients.
@@ -749,8 +748,8 @@ $$
 In the ordered continuum limit both are positive semidefinite.
 If $\sigma_F$ is the spectral measure of the filtered vector for
 $x=T(s)=e^{-sH/(\hbar c)}$, the two quadratic forms on a coefficient
-vector of a polynomial $p$ are $\int |p(x)|^2\,d\sigma_F$ and
-$\int x|p(x)|^2\,d\sigma_F$. This gives $0\le K_M\le H_M$
+vector of a polynomial $p$ are $\int |p(x)|^2\thinspace d\sigma_F$ and
+$\int x|p(x)|^2\thinspace d\sigma_F$. This gives $0\le K_M\le H_M$
 including on null vectors. The best upper bound for the quotient
 on the nonnull span increases with $M$ to
 $x_{\ast}=\sup\operatorname{supp}\sigma_F$: it is bounded by $x_{\ast}$ and
@@ -767,10 +766,9 @@ soft spectral weight. Fix $M$ and start with a positive energy
 measure with density supported in a compact interval above
 $-(\hbar c/s)\log q$. Then $qH_M-K_M$ is positive definite:
 a nonzero polynomial cannot vanish on an interval of positive
-density. In reference inverse-length units, add $\varepsilon
-\lambda\,d\lambda$ on $0<\lambda<1$ to the energy measure before
+density. In reference inverse-length units, add $\varepsilon \lambda\thinspace d\lambda$ on $0\lt \lambda\lt 1$ to the energy measure before
 filtering. The matrix difference changes continuously in
-$\varepsilon$, so for small enough $\varepsilon>0$ it is still
+$\varepsilon$, so for small enough $\varepsilon\gt 0$ it is still
 positive definite. The enlarged span has limiting quotient one
 because the filter leaves positive weight at arbitrarily small
 energies. This is a spectral countertest of the finite-matrix
@@ -816,7 +814,7 @@ integral. The ordinary variance of a bare plaquette at a coincident
 point does not enter this norm.
 
 Put $T(t)=\exp[-tH/(\hbar c)]$ and $U=rH/(\hbar c)$. For every
-fixed $z\ge0$, let $I(z)=\int_{1/2}^1\int_{1/2}^1(u+v+z)^{-8}\,du\,dv$.
+fixed $z\ge0$, let $I(z)=\int_{1/2}^1\int_{1/2}^1(u+v+z)^{-8}\thinspace du\thinspace dv$.
 The trace asymptotic is uniform on the compact interval of ratios
 $1+z\le s/r\le2+z$. Thus
 
@@ -826,7 +824,7 @@ $$
        \longrightarrow \frac{I(z)}{I(0)} .
 $$
 
-For $z=1$ the integrand ratio is at most $(2/3)^8<1/25$.
+For $z=1$ the integrand ratio is at most $(2/3)^8\lt 1/25$.
 The Laplace transforms on the left are those of probability measures
 of $U$. On the right, expand the inverse eighth power by the gamma
 integral. The limiting probability has density
@@ -840,7 +838,7 @@ It integrates to one. The continuity theorem for Laplace transforms
 gives weak convergence, hence convergence of the mass in $[1,24]$.
 To bound that mass, view the density as a mixture of gamma laws of
 shape eight with rates $b=u+v\in[1,2]$ and mixing weights proportional
-to $b^{-8}du\,dv$. For each component the probability below one is
+to $b^{-8}du\thinspace dv$. For each component the probability below one is
 at most $2^8/8!$ by integrating $b^8x^7/7!$. Above 24, Markov's
 inequality with $e^{x/2}$ bounds it by
 $e^{-12}(b/(b-1/2))^8\le 2^8 e^{-12}$. The sum is below $1/100$.
@@ -848,11 +846,11 @@ $e^{-12}(b/(b-1/2))^8\le 2^8 e^{-12}$. The sum is below $1/100$.
 The same calculation identifies what a small transfer reading costs
 at fixed physical energy. Let $d\nu(k)$ be the positive time-energy
 marginal of the centered trace at the spatial origin, in units
-$k=E/(\hbar c)$, so $C(s)=\int e^{-sk}\,d\nu(k)$. This measure is
+$k=E/(\hbar c)$, so $C(s)=\int e^{-sk}\thinspace d\nu(k)$. This measure is
 finite on every bounded interval. On any such interval $J$, the
 spectral weight of $v_r$ before normalization tends to $\nu(J)/4$,
 since the two time integrals give the multiplier
-$(\int_{1/2}^1e^{-ruk}\,du)^2$. Consequently
+$(\int_{1/2}^1e^{-ruk}\thinspace du)^2$. Consequently
 
 $$
  \lim_{r\downarrow0}
@@ -871,12 +869,12 @@ transfer quotient on a dense family are infrared questions.
 #### Integrating the exceptional term before the time subtraction
 
 Keep the same periodic Wilson row and $s=a_{\rm ref}$. In (22.7)
-write the full marked density as $\exp L\,P$, where $P$ is the sum
+write the full marked density as $\exp L\thinspace P$, where $P$ is the sum
 over admissible exceptional families, and put
 $Z=\int e^{L_0}P_0$. Subscripts $1,2,12$ denote the source
 coefficients at zero marks. Integrate the mixed conditional
 logarithm against the actual reference probability
-$d\mu_0=e^{L_0}P_0\,dV/Z$. The result for its exceptional part is
+$d\mu_0=e^{L_0}P_0\thinspace dV/Z$. The result for its exceptional part is
 
 $$
  B_{\rm exc}(t)=Z^{-1}\int e^{L_0}
@@ -908,7 +906,7 @@ reference theory.
 
 **A bound on the actual row.** Apply Lemma 33.1 to a real stress
 trace on an admitted $h$-grid with $s/h$ integral. Its bounded
-cutoff representative $G_k$ has $\|G_k\|_\infty\le C_k$ uniformly
+cutoff representative $G_k$ has $\Vert G_k\Vert _\infty\le C_k$ uniformly
 on the admitted cutoff and period tails at each fixed approximation
 level $k$. It is obtained by averaging a coarser cylinder *given the
 fine links*. When estimating $B$ above we condition these bounded
@@ -968,7 +966,7 @@ write $u=2a_{\rm ref}$ so that $u/2$ is also a grid translation.
 Place the reflection seam halfway between two adjacent grid sites.
 Since $h/a_N$ is odd it is also a fine link seam. Put the trace on
 a grid site at distance $d=(j_0+1/2)h$ from this seam, with
-$2d>b_F$ and room for its support. Let $b_{k,n}^{N,j}$ be the pair of real cutoff
+$2d\gt b_F$ and room for its support. Let $b_{k,n}^{N,j}$ be the pair of real cutoff
 approximants at separation $2d+nu$, on the cutoff $N$ and physical
 period row $j$. For each fixed delay use boxes large enough to avoid
 wraparound. The approximant is the conditional expectation of the
@@ -982,7 +980,7 @@ It does not assume independence under the marginal.
 [November manuscript, Lemma 33.1 and its pullback, pp. 336–340](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
 (reading: construction of the bounded real cutoff cylinders).
 
-**Proposition.** Suppose one $q<1$, $q>0$, works for every sufficiently
+**Proposition.** Suppose one $q\lt 1$, $q\gt 0$, works for every sufficiently
 large fixed $k$ in the coarse marginal estimate
 
 $$
@@ -1088,7 +1086,7 @@ $$
 
 Indeed the average of $i+j$ in this square is $2n$, and the sum
 telescopes in each index. Each endpoint vector has norm at most
-$\|P\|_\infty$. This gives the bound $2\|P\|_\infty/(2n+1)$ for
+$\Vert P\Vert _\infty$. This gives the bound $2\Vert P\Vert _\infty/(2n+1)$ for
 the prediction norm on **each** such row, at any Wilson coupling.
 
 For matched words there is a stronger choice of constant. Fix a
@@ -1103,7 +1101,7 @@ Lemma 23.2 bounds the original single-cell replication seminorm, and
 the proof of Lemma 33.1 (p. 340) bounds the seminorm of the difference
 by a number tending to zero. Equation (23.10) therefore bounds each
 reflected endpoint pair by a product of fixed cell constants. Thus
-$\|v_0\|_2,\|v_{2n+1}\|_2\le M_F$, with $M_F$ independent of $n,k,N,R$
+$\Vert v_0\Vert _2,\Vert v_{2n+1}\Vert _2\le M_F$, with $M_F$ independent of $n,k,N,R$
 on these tails, where $N$ is the fine cutoff. The same proof applies to
 the literal cutoff monomial. It yields the finite-row estimate
 
@@ -1112,7 +1110,7 @@ $$
  \le \frac{2M_F}{2n+1} .
 $$
 
-The cell estimate avoids the potentially divergent $\|P_k\|_\infty$
+The cell estimate avoids the potentially divergent $\Vert P_k\Vert _\infty$
 as $k$ increases. Replacing the factors of a reflected pair one by
 one by their literal fields costs at most $C_F\eta_k$, with
 $\eta_k\to0$, uniformly in the allowed separations: each summand has
@@ -1123,7 +1121,7 @@ in distinct cells. This is the final telescoping argument of Lemma
 336–340](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
 (reading: statement, reflected copies and pullback estimates).
 
-**Sufficient dynamical estimate.** Fix $0<q<1$ in physical step $u$.
+**Sufficient dynamical estimate.** Fix $0\lt q\lt 1$ in physical step $u$.
 For each such monomial it suffices to find unbounded integers $n_r$,
 levels $k_r$ and a finite $A_F$ such that
 
@@ -1157,7 +1155,7 @@ $$
 
 Here $\mu_F$ is the spectral measure of $X$ on the padded vector.
 Any positive mass in $(q,1)$ would give positive filtered mass above
-some $x_0>q$, contradicting the bound along $n_r\to\infty$.
+some $x_0\gt q$, contradicting the bound along $n_r\to\infty$.
 Padding multiplies the spectral measure by a strictly positive factor
 on $(q,1)$ and can therefore be removed separately for each word.
 The spectral projection vanishes on each monomial. Their linear span
@@ -1193,8 +1191,8 @@ provides no such estimate. [November manuscript, §7.1, pp. 37–38](https://git
 For a loop this loss can be computed exactly. Use the defining $SU(3)$
 Wilson cost $s(g)=1-f(g)$ with $f(g)=\operatorname{Re}\operatorname{tr}(g)/3$.
 Take a closed path traversing $m$ distinct unoriented bonds once each,
-and denote its normalized real trace by $W$. Write $a(b)=\int f(g)p_b(g)\,dg$.
-Conjugation invariance and irreducibility make $\int g p_b(g)\,dg$ a
+and denote its normalized real trace by $W$. Write $a(b)=\int f(g)p_b(g)\thinspace dg$.
+Conjugation invariance and irreducibility make $\int g p_b(g)\thinspace dg$ a
 scalar matrix; inversion symmetry makes its scalar real and equal to
 $a(b)$. The same identity holds for the inverse link. Independence of
 the final bond noises at fixed predictors then gives
@@ -1208,7 +1206,7 @@ The derivative follows by differentiating the finite Haar integral,
 and is positive since $f$ is nonconstant and the density is positive
 everywhere. Averaging over the shared tags and the interior leaves the
 same factor on the two-seam conditional time increment of this loop.
-At fixed $b>0$ and $m$ the factor changes its amplitude and preserves
+At fixed $b\gt 0$ and $m$ the factor changes its amplitude and preserves
 its exponential rate in the depth. As $b\downarrow0$ the multiplier
 vanishes. This calculation tests the noise on an actual blocked loop;
 it provides no matching of that loop with a renormalized field word.
@@ -1257,17 +1255,16 @@ $$
 Only positive-weight initial indices are used. A null outgoing mode
 counts at infinity. The total is $\omega_R(F^2)$, where $\omega_R$
 is the original periodic Wilson law. Subtracting the mean changes
-only zero-difference terms. The target is $\mathcal M_R(F,[k_0,k_1])
-\ge w>0$ for a centered unit-variance $F$, with
-$0<k_0<k_1<\infty$ independent of both regulators.
+only zero-difference terms. The target is $\mathcal M_R(F,[k_0,k_1]) \ge w\gt 0$ for a centered unit-variance $F$, with
+$0\lt k_0\lt k_1\lt \infty$ independent of both regulators.
 
 **An unconditional starting signal.** Set $b=a_{\rm ref}$ (one in
 reference units). Take a sufficiently fine fixed allowed grid, with
-lengths $s,d,u>0$ on it satisfying $s<d<d+u<b$. Use a bounded
+lengths $s,d,u\gt 0$ on it satisfying $s\lt d\lt d+u\lt b$. Use a bounded
 real matched stress-trace cylinder $A(d)$ centered at depth $d$,
 with its translated copy at $d+u$, both strictly inside $(s,b)$.
 Fix its approximation level once and divide by a common constant
-so $\|A\|_\infty\le1/2$. Let
+so $\Vert A\Vert _\infty\le1/2$. Let
 
 $$
  P=A(d)-A(d+u),\qquad
@@ -1276,10 +1273,10 @@ $$
 
 The expectation uses the Wilson slab with transverse endpoint links
 $x,y$. In particular $|D(x,y)|\le K_b(x,y)$ and
-$\|D\|_{\rm op}\le1$ by pointwise domination. A fixed small spatial
+$\Vert D\Vert _{\rm op}\le1$ by pointwise domination. A fixed small spatial
 average of translates on that grid can be included in $A$.
 
-There is an $m>0$ such that, on the ordered tails,
+There is an $m\gt 0$ such that, on the ordered tails,
 
 $$
  B_0=D K_{L-b}/\sqrt{Z(R)},\qquad
@@ -1307,7 +1304,7 @@ trace asymptotic).
 
 **Sufficient trace estimate.** At each admitted $R$ remove the cutoff
 first, then take the allowed volume subsequence of §6. It suffices that
-for one fixed $\tau>0$, rounded up to lattice lengths $\tau_N$,
+for one fixed $\tau\gt 0$, rounded up to lattice lengths $\tau_N$,
 
 $$
  \liminf_j\liminf_N
@@ -1323,7 +1320,7 @@ $(1-m/32)e^{-\tau_N k_{\ast}}$. Neither concentration on the vacuum
 nor a lower spectral gap is assumed.
 
 To prove sufficiency first set $k_{\ast}=(\log 2)/\tau$.
-By (S2), $\sum_{k_i>k_{\ast}}p_i\le m/4$ eventually. For the corresponding
+By (S2), $\sum_{k_i\gt k_{\ast}}p_i\le m/4$ eventually. For the corresponding
 projection $Q$, Schatten Hölder gives
 
 $$
@@ -1347,8 +1344,8 @@ $$
 In fact the lower bound on $B$ alone suffices below. This permits a
 test on the part of the original signal that survives the extra time,
 even if the total trace test fails.
-Indeed $\|B\|_{\rm HS}^2=\sum_i e^{-4bk_i}\|B_0\phi_i\|^2$.
-Since $\|B_0\|_{\rm HS}^2\le1$, a positive lower bound $\sigma$
+Indeed $\Vert B\Vert _{\rm HS}^2=\sum_i e^{-4bk_i}\Vert B_0\phi_i\Vert ^2$.
+Since $\Vert B_0\Vert _{\rm HS}^2\le1$, a positive lower bound $\sigma$
 implies at least $\sigma/2$ of the squared norm of $B_0$ on incoming
 $k_i\le \log(2/\sigma)/(4b)$. Conversely any fixed positive amount
 on bounded incoming energies gives a positive lower bound on $B$.
@@ -1366,7 +1363,7 @@ $$
 \end{aligned}
 $$
 
-Strict positivity gives $h>0$. Since $|B|\le S$ pointwise, $|W|\le1$.
+Strict positivity gives $h\gt 0$. Since $|B|\le S$ pointwise, $|W|\le1$.
 Indeed the auxiliary seam density is $S(x,z)^2$ and the prediction
 from both seams is $B(x,z)/S(x,z)$. Thus $W$ predicts $P$ from $x$
 alone on that circle. The other candidates are the components $U_i$ of the normalized
@@ -1410,7 +1407,7 @@ Here at each $x$ the probabilities on the indices are $U_i(x)^2$.
 Put $f(v)=1/\max(v,J^{-1})$ and
 $z(x)=\sum_i U_i(x)^2 f(\lambda_i)$. The function $f$ is
 $J^2$-Lipschitz. Thus
-$\|S f(K_b)-zS\|_{\rm HS}\le J^2\sqrt{2\mathcal D}$ by the
+$\Vert S f(K_b)-zS\Vert _{\rm HS}\le J^2\sqrt{2\mathcal D}$ by the
 pairwise formula for variance. Also
 
 $$
@@ -1418,12 +1415,12 @@ $$
  =\sum_i p_i\lambda_i^2(1-\lambda_i f(\lambda_i))^2\le J^{-2}.
 $$
 
-In $\|G\|_{\rm HS}^2=\langle G,B\rangle_{\rm HS}$ we may therefore
+In $\Vert G\Vert _{\rm HS}^2=\langle G,B\rangle_{\rm HS}$ we may therefore
 replace $B$ by $D z S$ at the first two costs in (S4), since
-$\|G\|_{\rm HS}\le\|B\|_{\rm HS}\le1$.
+$\Vert G\Vert _{\rm HS}\le\Vert B\Vert _{\rm HS}\le1$.
 
 Write $c(x,y)=\langle U_x,U_y\rangle\in[0,1]$ and
-$d\mu_t=K_t(x,y)h(x)h(y)\,dx\,dy$, of mass at most one by contraction.
+$d\mu_t=K_t(x,y)h(x)h(y)\thinspace dx\thinspace dy$, of mass at most one by contraction.
 Expanding the two kernels and using Cauchy–Schwarz gives
 
 $$
@@ -1451,7 +1448,7 @@ Use $\mathcal M'$ for the spectral sum with $w_j$ in place of $p_j$.
 For any band $I$, $\mathcal M'\le\mathcal M_R$ term by term.
 
 If $\mathcal D\le\delta$, orthogonal projection and (S3)–(S4) give
-$\int W^2h^2\,dx\ge\sigma/2$. This equals the mixed reading of
+$\int W^2h^2\thinspace dx\ge\sigma/2$. This equals the mixed reading of
 $W(0)P$ on the auxiliary circle with mass $Z(R')/Z(R)$. Move the
 time difference by translation onto $W(0)-W(-u)$. Reflect about
 $s$ and apply Cauchy–Schwarz. The reflected norm of $A(d)$ is at
@@ -1461,7 +1458,7 @@ $$
  \sigma^2/4\le C_W(2s)-2C_W(2s+u)+C_W(2s+2u).
 $$
 
-Group swapped transfer indices with $k=|k_i-k_j|>0$. Against the
+Group swapped transfer indices with $k=|k_i-k_j|\gt 0$. Against the
 weight of the lower initial energy the multiplier is
 
 $$
@@ -1474,7 +1471,7 @@ $k_1$ are at most $2(uk_0)^2$ and $2e^{-2sk_1}$, respectively.
 Choose their sum at most $\sigma^2/8$. The multiplier is at most two,
 so $\mathcal M'(W,[k_0,k_1])\ge\sigma^2/16$.
 
-If $\mathcal D>\delta$, differences below $k_0$ contribute at most
+If $\mathcal D\gt \delta$, differences below $k_0$ contribute at most
 $(bk_0)^2$ by the Lipschitz bound on $e^{-bk}$. For a positive
 lattice length $t$, put $a_t=\sum_j w_j(1-e^{-t k_j})\le t/(4eb)$.
 The total outgoing cost satisfies
@@ -1484,8 +1481,8 @@ $$
  =\sum_j w_j-\int c^2\,d\mu_t\le 2a_t .
 $$
 
-In fact $c^2\ge 2c-1$, $\int c\,d\mu_t=\sum_j w_j e^{-tk_j}$
-and $\mu_t(1)\le\|h\|^2=\sum_j w_j$. A difference above $k_1$
+In fact $c^2\ge 2c-1$, $\int c\thinspace d\mu_t=\sum_j w_j e^{-tk_j}$
+and $\mu_t(1)\le\Vert h\Vert ^2=\sum_j w_j$. A difference above $k_1$
 requires an incoming or outgoing energy above $\hbar c k_1$. Its
 contribution to $\mathcal D$ is at most $3a_t/(1-e^{-tk_1})$.
 Choose $1/k_1\le t\le2/k_1$ by rounding up on sufficiently fine rows.
@@ -1496,7 +1493,7 @@ $$
 $$
 
 Then $\sum_i\mathcal M'(U_i,[k_0,k_1])\ge\delta/2$. Since
-$\sum_i\operatorname{Var}_{\omega_R}(U_i)\le1$, some nonconstant
+$\sum_i\operatorname{Var} _{\omega_R}(U_i)\le1$, some nonconstant
 component has original band weight at least $\delta/4$ times its
 original variance. One can choose it without a spectral projection
 onto the target band. For component $i$ let $\mathcal D_i$ denote
@@ -1522,8 +1519,7 @@ low-difference cost uses only off-diagonal entries, bounded in
 total by the original variance after centering. The two positive
 terms in $C_i$ pay for the high differences as above.
 
-In the first case $\operatorname{Var}_{\omega_R}(W)
-\le1$. In either case center the chosen scalar and divide by its
+In the first case $\operatorname{Var} _{\omega_R}(W) \le1$. In either case center the chosen scalar and divide by its
 original standard deviation. Its original weight between $\hbar c k_0$
 and $\hbar c k_1$ is at least $\min(\delta/4,\sigma^2/16)$.
 This completes the reduction.
@@ -1537,9 +1533,9 @@ $$
  \|V-W_0\|_2^2\le Z(R-2b)/Z(R)-1 .                           \tag{S5}
 $$
 
-Keep the seam law $K_L(x,z)^2\,dx\,dz/Z(R)$. Independently of $z$
+Keep the seam law $K_L(x,z)^2\thinspace dx\thinspace dz/Z(R)$. Independently of $z$
 given $x$, draw the first slab by the ground-state transition
-$K_b(x,y)\Omega(y)/\Omega(x)$, with $\Omega>0$ the Perron vector,
+$K_b(x,y)\Omega(y)/\Omega(x)$, with $\Omega\gt 0$ the Perron vector,
 and use the usual conditional interior law. Compare the
 [stationary ground-state construction](constructive-qft-one-time.md#3-arbitrary-time-refinement)
 (reading: equation (8)). Relative to this comparison probability
@@ -1571,7 +1567,7 @@ $$
 where $T$ is the unnormalized one-step operator. All per-step
 constants cancel. This is $\log\sum_i\sqrt{p_i}$.
 If $\mathcal L_R\le C R$ with a fixed inverse length $C$, the
-thermal tail above $k_{\ast}>2C$ is at most
+thermal tail above $k_{\ast}\gt 2C$ is at most
 $e^{-Rk_{\ast}/2} Z(R/2)/Z(R)\le e^{-R(k_{\ast}/2-C)}$, giving (S2).
 With the Perron normalization available it suffices to bound the
 smaller log ratio on the right, since convexity of $\log Z$ gives
@@ -1586,7 +1582,7 @@ There is an elementary bound on $\mathcal L_R$ on these same rows
 that cancels the leading Haar powers. It still costs the number of
 spatial sites. Put $n=(R/a)^3$, let $\beta\ge1$ be the bare Wilson
 coefficient and take the [one-link Haar constants](dobrushin-uniqueness-wilson.md#a-matched-upper-bound-for-a-local-plaquette)
-(reading: ball and integral bounds), denoted here by $0<H\le1\le B_1$.
+(reading: ball and integral bounds), denoted here by $0\lt H\le1\le B_1$.
 For $SU(3)$ the radius $\beta^{-1/2}$ ball has measure at least
 $H\beta^{-4}$ and one plaquette integral at coupling $\beta$ is at
 most $B_1\beta^{-4}$.
@@ -1744,7 +1740,7 @@ The sum converges by exponential decay. Hence the lengthening ratio
 tends to one by $1-e^{-x}\le x$ even though the gap tends to zero.
 Conversely a decoupled spectator can defeat (S2) with no change to
 any original reading. Give each spatial site an independent two-state
-transfer with eigenvalues $1,e^{-a\nu}$ for fixed $\nu>0$ in the
+transfer with eigenvalues $1,e^{-a\nu}$ for fixed $\nu\gt 0$ in the
 symmetric and antisymmetric directions. Its entries are strictly
 positive. All original observables tensored with the identity keep
 their normalized readings and energy-difference weights, while the
@@ -1820,7 +1816,7 @@ $$
 $$
 
 The closed-set weak convergence inequality, applied first at fixed $j$
-and then as $j\to\infty$, gives $\nu_{\omega,A_f}(I)>0$. This is the
+and then as $j\to\infty$, gives $\nu_{\omega,A_f}(I)\gt 0$. This is the
 squared norm of the continuum projection of the centered action-density
 vector onto $I$. It gives an upper bound $\Delta_\omega\le\sup I$.
 The matching and surviving weight for this candidate remain open.
@@ -1874,11 +1870,10 @@ $$
 \end{aligned}
 $$
 
-At the prescribed energy $E_B$, $(H_K-E_B)\eta_{K,E_B}
-=\chi_K(1-g_K I_K(E_B))=0$. For real $z<0$,
-$I_K'(z)=\|\eta_{K,z}\|^2>0$, so there is just one negative pole.
+At the prescribed energy $E_B$, $(H_K-E_B)\eta_{K,E_B} =\chi_K(1-g_K I_K(E_B))=0$. For real $z\lt 0$,
+$I_K'(z)=\Vert \eta_{K,z}\Vert ^2\gt 0$, so there is just one negative pole.
 The resolvent term singular there is $P_K/(E_B-z)$ with $P_K$
-the projection onto $\eta_{K,E_B}/\|\eta_{K,E_B}\|$.
+the projection onto $\eta_{K,E_B}/\Vert \eta_{K,E_B}\Vert $.
 
 At fixed $q>0$ with $q\ne\kappa$, the subtraction in the denominator
 has the finite limit
@@ -1917,11 +1912,10 @@ $$
 \end{aligned}
 $$
 
-Consequently $\phi_\kappa(k)=\sqrt{4\pi}\,\kappa/(|k|^2+\kappa^2)$
+Consequently $\phi_\kappa(k)=\sqrt{4\pi}\thinspace \kappa/(|k|^2+\kappa^2)$
 is a unit vector. The normalized cutoff eigenfunction is
-$\phi_{\kappa,K}=u_{\kappa,K}/\|u_{\kappa,K}\|
-=\chi_K\phi_\kappa/\|\chi_K\phi_\kappa\|$, with
-$\|\chi_K\phi_\kappa\|^2=K^2/(K^2+\kappa^2)$. The tail of the
+$\phi_{\kappa,K}=u_{\kappa,K}/\Vert u_{\kappa,K}\Vert  =\chi_K\phi_\kappa/\Vert \chi_K\phi_\kappa\Vert $, with
+$\Vert \chi_K\phi_\kappa\Vert ^2=K^2/(K^2+\kappa^2)$. The tail of the
 restriction has squared norm $\kappa^2/(K^2+\kappa^2)$, so
 $\phi_{\kappa,K}\to\phi_\kappa$ strongly. Passing to the limit in
 $(H_K-z_0)^{-1}\phi_{\kappa,K}=(E_B-z_0)^{-1}\phi_{\kappa,K}$
@@ -2001,7 +1995,7 @@ $$
 
 from $\mathcal H_2$ onto $L^2(d^2x)$, extended by Plancherel. Use
 $e^{in\theta}/\sqrt{2\pi}$ in position and $\sqrt{2\pi}e^{in\varphi}$
-in momentum, with radial measures $r\,dr$ and $p\,dp$, $p=|k|$.
+in momentum, with radial measures $r\thinspace dr$ and $p\thinspace dp$, $p=|k|$.
 The plane-wave angular integral then gives the unitary radial map
 
 $$
@@ -2046,7 +2040,7 @@ $$
 
 The integral converges, giving the constant $B$. Integrating once more
 gives $f(r)=A+B\log(r/\ell_0)+o(r)$ for any reference length
-$\ell_0>0$. With the inner product linear in its second slot,
+$\ell_0\gt 0$. With the inner product linear in its second slot,
 $\langle f,hg\rangle-\langle hf,g\rangle=\bar A_f B_g-\bar B_f A_g$.
 The far endpoint contributes zero by the limit-point property. Cut off
 the two zero solutions smoothly at large radius to realize arbitrary
@@ -2060,12 +2054,12 @@ $$
 
 Indeed the self-adjoint trace lines equal their own annihilators in
 this boundary form. The Friedrichs extension has $B=0$ since a nonzero
-$B$ makes $\int_0^1 |f'|^2r\,dr$ infinite. The whole-plane free domain
+$B$ makes $\int_0^1 |f'|^2r\thinspace dr$ infinite. The whole-plane free domain
 $H^2(\mathbb R^2)$ gives this same radial extension by continuity at
 zero and self-adjointness. Denote the direct sum with the finite-$b$
 condition by $h_\ell$, using the square-summable graph norms.
 
-**Matching the resolvent.** Write $v_q(r)=K_0(qr)$ for $q>0$.
+**Matching the resolvent.** Write $v_q(r)=K_0(qr)$ for $q\gt 0$.
 The inverse transform of $(|k|^2+q^2)^{-1}$ is $v_q/(2\pi)$.
 Indeed integrate the heat kernel $(4\pi t)^{-1}\exp(-r^2/(4t))$
 against $e^{-q^2t}dt$ and use
@@ -2093,7 +2087,7 @@ $$
 $$
 
 This is $A=b_\kappa B$ even when $c_q=0$. Off zero the added term
-solves the homogeneous equation. Hence at $q>\kappa$ the transformed
+solves the homogeneous equation. Hence at $q\gt \kappa$ the transformed
 resolvent maps into this domain and is a right inverse of
 $\alpha(h_\ell+q^2)$. Self-adjointness and surjectivity give zero
 kernel. Equality at this one resolvent point proves
@@ -2107,7 +2101,7 @@ As a normalization check, $U\phi_\kappa=(\kappa/\sqrt\pi)K_0(\kappa r)$
 in the full plane. The eigenvalue is $-s^2\kappa^2/(2m)$.
 
 **Which phase?** Take $r/L$ as the numerical radial coordinate in
-PaperLib, with length unit $L>0$. Its
+PaperLib, with length unit $L\gt 0$. Its
 [mode](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBesselDeficiency.lean#L780-L792)
 uses the [Macdonald integral](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/SpecialFunctions/ComplexBesselK.lean#L55-L66).
 The [extension domain](https://github.com/google-deepmind/formal-papers/blob/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729/PaperLib/Analysis/UnboundedOperator/RadialBesselDeficiency.lean#L1250-L1315)
@@ -2128,7 +2122,7 @@ $$
 At $z=-1$ the traces are $(i\pi/2,0)$, giving Friedrichs. In
 particular $\rho=0$ corresponds to $\kappa L=1$.
 
-**Dilation and time evolution.** For $\lambda>0$ the unitary
+**Dilation and time evolution.** For $\lambda\gt 0$ the unitary
 $D_\lambda f(r)=\lambda f(\lambda r)$ preserves maximal-domain
 regularity and sends $(A,B)$ to $(\lambda(A+B\log\lambda),\lambda B)$.
 Its inverse gives equality of the corresponding domains. Thus
@@ -2146,7 +2140,7 @@ with $(K,\kappa)$ replaced by $(\lambda K,\lambda\kappa)$. Holding
 $E_B$ fixed while varying $s$ instead requires
 $\kappa=\sqrt{2m|E_B|}/s$, changing the domain length.
 
-For fixed $s>0$, finite $T\ge0$ and fixed $\psi\in L^2(d^2x)$,
+For fixed $s\gt 0$, finite $T\ge0$ and fixed $\psi\in L^2(d^2x)$,
 put $\widetilde H_K=UH_KU^{-1}$. Then
 
 $$
@@ -2154,7 +2148,7 @@ $$
  (e^{-it\widetilde H_K/s}-e^{-itH_\ell/s})\psi\|\longrightarrow0 .
 $$
 
-Indeed all spectra lie above or at $E_B$. At $z_0<E_B$ the positive
+Indeed all spectra lie above or at $E_B$. At $z_0\lt E_B$ the positive
 resolvents converge in norm. On their common compact spectral interval
 $[0,(E_B-z_0)^{-1}]$, the functions
 $x\mapsto x\exp[-it(z_0+1/x)/s]$ extended by zero at $x=0$
@@ -2179,11 +2173,10 @@ must specify how the contact datum is supplied or selected.
 
 #### The two orders of a decay-rate limit
 
-For an energy $M>0$, inverse-energy time $t>0$ and $0<\epsilon<1$,
+For an energy $M\gt 0$, inverse-energy time $t\gt 0$ and $0\lt \epsilon\lt 1$,
 take the positive two-atom measure
 $(1-\epsilon)\mathrm d_M+\epsilon\mathrm d_{\epsilon M}$, with
-Laplace transform $C_\epsilon(t)=(1-\epsilon)e^{-Mt}+\epsilon
-e^{-\epsilon Mt}$. Factoring the slow exponential gives
+Laplace transform $C_\epsilon(t)=(1-\epsilon)e^{-Mt}+\epsilon e^{-\epsilon Mt}$. Factoring the slow exponential gives
 
 $$
 r_\epsilon(t)=-\frac{\log C_\epsilon(t)}{t}
@@ -2214,9 +2207,9 @@ calculation exhibits it with an energy tending to zero.
 Boya and Rivero work on the line, with a spatial cutoff length $a$
 and free Schrödinger dynamics outside $(-a,a)$. The zero-range
 operators are self-adjoint realizations of
-$H_1=-(s_1^2/2m_1)\,d^2/dx^2$ off the origin on $L^2(\mathbb R,dx)$.
+$H_1=-(s_1^2/2m_1)\thinspace d^2/dx^2$ off the origin on $L^2(\mathbb R,dx)$.
 The mass $m_1$ and action $s_1$ are supplied. Use their convention
-$S(k)=\left(\begin{smallmatrix}T_r&R_l\\R_r&T_l\end{smallmatrix}\right)$,
+$S(k)=\left(\begin{smallmatrix}T_r&R_l\cr R_r&T_l\end{smallmatrix}\right)$,
 so the second column gives the outgoing amplitudes for incidence from
 the left. The dimensionless variable is $\tilde k=ak$ and
 $S(k)=\tilde S(ak)$. With $a\mapsto ae^\tau$, equality at each
@@ -2228,12 +2221,12 @@ $$
 
 At a fixed point this equality for every rescaling makes $S$ constant
 in the wave number. For constant unitary $S$, the paper's condition
-$S^\dagger=QSQ$ with $Q=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$
+$S^\dagger=QSQ$ with $Q=\left(\begin{smallmatrix}0&1\cr 1&0\end{smallmatrix}\right)$
 makes $QS$ Hermitian and unitary. Eigenvalues both $+1$ or both
 $-1$ give the isolated points $S=\pm Q$. In the time-reversal-invariant
 sector $S$ is real. For the remaining eigenvalue pair $(+1,-1)$,
 $QS$ is real symmetric with trace zero and has the form
-$\left(\begin{smallmatrix}u&v\\v&-u\end{smallmatrix}\right)$,
+$\left(\begin{smallmatrix}u&v\cr v&-u\end{smallmatrix}\right)$,
 $u^2+v^2=1$. With $u=\sin\varphi$, $v=\cos\varphi$, left multiplication
 by $Q$ gives the fixed-point circle
 
@@ -2318,7 +2311,7 @@ An asymptotically free trajectory instead approaches $g=0$ with
 $a\Lambda_{\rm lat}(g)\to0$ as described in
 §5 below.
 A possible finite-$g_{\ast}$ scaling limit would be a different trajectory;
-T2$'$ alone classifies neither continuum limits nor universality classes.
+T2′ alone classifies neither continuum limits nor universality classes.
 Numerically, the fundamental--adjoint plane of $SU(3)$ exhibits scalar
 softening consistent with a critical endpoint and a $\phi^4$ continuum
 interpretation ([Heller 1995](https://arxiv.org/abs/hep-lat/9508009),
@@ -2336,7 +2329,7 @@ gives the KS bound
 $$\delta(g;N_s,U(1))\ge\gamma\frac{g^2}{2},\qquad
 g^4\ge\frac{24}{\beta_*},$$
 
-with existential constants $\gamma,\beta_{\ast}>0$ independent of volume.
+with existential constants $\gamma,\beta_{\ast}\gt 0$ independent of volume.
 This proves a strong-coupling half-line is contained in $\mathcal G$,
 not that $\mathcal G$ is exactly a half-line.
 
@@ -2382,7 +2375,7 @@ This is a topological fact, not a regularity theorem for $c(g)$.
 | --- | --- | --- |
 | $\mathcal G\ne\varnothing$ | proved by T2: $[g_0,\infty)\subset\mathcal G$ | [strong-coupling theorem](strong-coupling-uniform-gap.md) |
 | $\mathcal G$ open | unproved globally; $(g_0,\infty)$ is a known interior region | volume-uniform stability under changes of $g$ |
-| $\mathcal G$ closed | unproved; sufficient for T2$'$ if openness holds | positivity at every finite limit point of gapped couplings, with control preventing lower bounds from collapsing |
+| $\mathcal G$ closed | unproved; sufficient for T2′ if openness holds | positivity at every finite limit point of gapped couplings, with control preventing lower bounds from collapsing |
 
 **Correction (2026-10-02): later locality result.** The original text
 left a Lieb--Robinson extension for the unbounded electric terms as the
@@ -2397,9 +2390,9 @@ verified at general finite KS coupling, including frustration-freeness.
 No universal assertion that every stability theorem requires that
 hypothesis is intended.
 
-Closedness alone is not T2$'$ without openness, and excluding the two
+Closedness alone is not T2′ without openness, and excluding the two
 originally proposed scenarios would not establish either property.
-Finite-volume analytic dependence provides neither estimate. T2$'$
+Finite-volume analytic dependence provides neither estimate. T2′
 would give a KS lower-gap function at fixed coupling. T3 would still
 need physical scaling and transfer to the Wilson vacuum of T4.
 
@@ -2431,7 +2424,7 @@ $$
 0<\frac{\Delta_\omega}{\hbar c\Lambda_{\rm lat}}<\infty?
 $$
 
-Here $\Delta_\omega=\inf\sigma(H_\omega|_{\Omega_\omega^\perp})$ for
+Here $\Delta_\omega=\inf\sigma(H_\omega| _{\Omega_\omega^\perp})$ for
 the physical time-translation Hamiltonian $H_\omega$ of that Wightman
 sector. The scale $\Lambda_{\rm lat}$ is a fixed positive inverse
 length in the matched lattice scheme. The inner limit removes the cutoff at
@@ -2460,8 +2453,7 @@ $$
 
 with the integration constant absorbed into $\Lambda_{\rm lat}$.
 Exponentiating the negative of this expression gives the dimensionless
-scale $\rho(g)=a\Lambda_{\rm lat}=(b_0g^2)^{-b_1/(2b_0^2)}
-e^{-1/(2b_0g^2)}[1+O(g^2)]$. For $SU(3)$,
+scale $\rho(g)=a\Lambda_{\rm lat}=(b_0g^2)^{-b_1/(2b_0^2)} e^{-1/(2b_0g^2)}[1+O(g^2)]$. For $SU(3)$,
 $b_0=11/(16\pi^2)\simeq0.06966$,
 $b_1/(2b_0^2)=51/121\simeq0.4215$ and
 $1/(2b_0)=8\pi^2/11\simeq7.178$. Thus
@@ -2473,7 +2465,7 @@ limit $\delta_\infty(g)=\lim_{N_s\to\infty}\delta(g;N_s,G)$ at fixed
 $a$ and $g$. Taking $g\to0$ with $a=\rho(g)/\Lambda_{\rm lat}$
 then makes the ratio the KS energy gap in units $\hbar c\Lambda_{\rm lat}$.
 A finite positive ratio requires the KS gap to vanish with the same
-asymptotic factor as $\rho(g)$ and a finite positive prefactor. T2$'$
+asymptotic factor as $\rho(g)$ and a finite positive prefactor. T2′
 gives positivity of a volume liminf and leaves convergence and that
 scaling rate open. Using this formula for T3 needs matching of the
 full-link or Gauss-law KS spectrum to the physical Wilson transfer
@@ -2540,10 +2532,10 @@ $(\mathbb R^4)^n$ vanish to all orders on every coincidence diagonal.
 The predicates are E0 (temperedness, linearity and reality), E1
 (translations and proper Euclidean rotations), E2 (reflection
 positivity for ordered positive-time tests), E3 (permutation symmetry)
-and E4 (spatial clustering). The E0$'$ check normalizes the zero-point
+and E4 (spatial clustering). The E0′ check normalizes the zero-point
 function and bounds each $|S_n(f)|$ by
 $\alpha\beta^n(n!)^\gamma\max_{k,\ell\le ns}p_{k,\ell}(f)$ for common
-constants $\alpha,\beta>0$, $\gamma\in\mathbb R$ and $s\in\mathbb N$,
+constants $\alpha,\beta\gt 0$, $\gamma\in\mathbb R$ and $s\in\mathbb N$,
 using the joint Schwartz seminorms $p_{k,\ell}$. Independent positivity
 for every field on arbitrary test functions across the diagonals is
 outside this check. Contact terms are invisible to these flat tests.
@@ -2642,14 +2634,14 @@ Sénéor. [Balaban source archive](../docs/balaban/README.md) and
 
 | Statement | Content | Status |
 | --- | --- | --- |
-| T1 | finite lattice: unique physical ground state, gap $\Delta_{a,L}=(\hbar c/a)\delta(g;N_s,G)>0$ | proved (Theorem 1) |
+| T1 | finite lattice: unique physical ground state, gap $\Delta_{a,L}=(\hbar c/a)\delta(g;N_s,G)\gt 0$ | proved (Theorem 1) |
 | T2 | $\delta(g;N_s,G)\ge c(N)g^2$ for $g\ge g_0(N)$, uniformly in $N_s$ | Osterwalder--Seiler for the Euclidean form. The KS form is a corollary of Yarotsky's theorem in [the strong-coupling note](strong-coupling-uniform-gap.md). |
-| T2$'$ | Full-link KS gap has positive volume liminf at every fixed $g>0$ | Open. The selected Wilson history permits a restricted question for its own couplings and physical transfer operator (§4). |
-| T3 | For a chosen Wilson volume subsequence and vacuum $\omega$, the cutoff-first energy gap tends to $\Delta_\omega$ with $0<\Delta_\omega/(\hbar c\Lambda_{\rm lat})<\infty$ | Open. Requires operator, scale and spectral-measure matching, including near-edge weight (§§4b–5). |
+| T2′ | Full-link KS gap has positive volume liminf at every fixed $g\gt 0$ | Open. The selected Wilson history permits a restricted question for its own couplings and physical transfer operator (§4). |
+| T3 | For a chosen Wilson volume subsequence and vacuum $\omega$, the cutoff-first energy gap tends to $\Delta_\omega$ with $0\lt \Delta_\omega/(\hbar c\Lambda_{\rm lat})\lt \infty$ | Open. Requires operator, scale and spectral-measure matching, including near-edge weight (§§4b–5). |
 | T4 | One four-dimensional Wilson history per compact matrix group with simple Lie algebra. Full UV limit at fixed physical volume, one common subsequence per strictly increasing allowed volume sequence, and Wightman reconstruction in a selected vacuum. | Comparator and Lean default-kernel checks. The October acceptance checks port to a November witness. Independent OS axioms and growth apply to its centered stress-trace hierarchy on diagonal-flat joint Schwartz tests. Human review remains limited. [25 November assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) (§6) |
 | S | small-volume corner $z(L)=\delta_1g(L)^{2/3}[1+O(g^{2/3})]$ | C133 plus Lüscher's expansion |
 
-T2$'$ is stronger than the gap control needed along a weak-coupling
+T2′ is stronger than the gap control needed along a weak-coupling
 history. T3 requires physical spectral transfer in the order of
 limits used by T4. Uniqueness across the reconstructed limits is open.
 
@@ -2658,7 +2650,7 @@ limits used by T4. Uniqueness across the reconstructed limits is open.
 ## Existing estimates and examined routes
 
 For the $SU(3)$ Wilson transfer matrix, the separate sufficient bounds are
-$g^2>24/\log(19/18)$ (integer $g^2>444$ sufficient) from
+$g^2\gt 24/\log(19/18)$ (integer $g^2\gt 444$ sufficient) from
 [Dobrushin](dobrushin-uniqueness-wilson.md), and
 $g^2\ge6/\log(1+21/(500e^2))$ (integer $1059$ sufficient) from the
 [all-representation polymer proof](wilson-strong-coupling-explicit.md).
@@ -2669,7 +2661,7 @@ $$
  4\log\frac1{176(e^{6/g^2}-1)}.
 $$
 
-The latter rate additionally needs $g^2>6/\log(177/176)$ to be positive.
+The latter rate additionally needs $g^2\gt 6/\log(177/176)$ to be positive.
 The leading-activity figure $176$, linearization $1056$ and sufficient integer
 $1059$ are different statements. Neither criterion is a phase boundary.
 For KS, the explicit volume-uniform $388$ threshold is withdrawn; the
@@ -2682,12 +2674,12 @@ The following are failures of the specified routes, not an exhaustion theorem:
 
 | route | why it closes |
 | --- | --- |
-| variational upper bounds, for $m>0$ | a spectral measure with all negative moments finite can have $m=0$ |
+| variational upper bounds, for $m\gt 0$ | a spectral measure with all negative moments finite can have $m=0$ |
 | expansion around the free theory | the bound reaches $m$ only at the confinement scale, where its coefficient is nonperturbative |
 | blocking by projection | a surface-to-gap estimate worsens by $3M^2/8$ in the stated strong-coupling asymptotic; all-coupling monotonicity is not proved |
 | conjugation by the flow | the spectrum is invariant; a changed local decomposition requires control of generated terms |
 | flow before decimation | sup norms are bijection-invariant and spectra conjugation-invariant |
-| Agmon estimate on the ground state | $\|\nabla V\|_\infty$ is extensive, so it bounds the global excess only |
+| Agmon estimate on the ground state | $\Vert \nabla V\Vert _\infty$ is extensive, so it bounds the global excess only |
 | pointwise Gibbs domination | the comparison function bites only above the extensive threshold $V_{\ast}\simeq N|\mathcal P|$ |
 
 

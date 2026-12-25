@@ -256,8 +256,7 @@ $$\langle x^2\rangle_{\rm res}\sim\frac\kappa{M\omega_0},\quad
 The window must contain asymptotically many linewidths while remaining narrow
 relative to $\omega_0$; a fixed few linewidths capture only a fraction.
 Linear Gaussian response is Gaussian. The squared inverse susceptibility near
-resonance is $4\omega_0^2(\omega-\omega_0)^2+
-\tau_{\rm rad}^2\omega_0^6$, with integral
+resonance is $4\omega_0^2(\omega-\omega_0)^2+ \tau_{\rm rad}^2\omega_0^6$, with integral
 $\pi/(2\tau_{\rm rad}\omega_0^4)$, yielding cancellation of charge and
 mass and equal kinetic/potential resonant energies.
 This is a band-filtered stationary-response statement, not a causal

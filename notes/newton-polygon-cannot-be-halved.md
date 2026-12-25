@@ -16,22 +16,24 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
   number of times (Theorems 1 and 2). This holds for every attraction by a power of the distance except the
   spring.
 * **Probabilities** add nothing. A part that gives probabilities is a motion of points.
-* **Amplitudes** have a half, and small equal parts of every order, for every unit of action $h\gt0$. The step
+* **Amplitudes** have a half, and small equal parts of every order, for every unit of action $h\gt0$. (Here
+  and below $h$ is $\hbar$ divided by the mass.) The step
   is then the motion of an energy. For points it is the motion of no energy that respects turns.
 * **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
   velocity do not commute (section 3).
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
-  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit. The unit and
-  the force fix the mean interval between the pushes. In terms of
-  densities, a conserved energy with a force needs pushes with negative rates (section 6).
+  amplitudes the same kind of pushes conserves one, and by the third law bodies that act on each other share
+  the unit. The unit and the force fix the mean interval between the pushes (section 6).
 * **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations
   (Theorem 5). Lattice Yang–Mills theory with pushes has no small equal parts that respect translations and
   common turns of space and colour. A free field is a collection of springs and gives no such reason.
-* **How small can the unit be?** Let the parts be unitary, commute with turns, move sharp states by little and enlarge
-  their spread by at most a factor $1+\kappa/N$. Then $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive number $c$ that depends on $\kappa$ (Theorems 3 and 4).
+* **How small can the unit be?** Let $N$ equal parts be unitary, commute with turns, move sharp states by
+  little and enlarge their spread by at most a factor $1+\kappa/N$, with a fixed $\kappa$. Then
+  $h\ge c\thinspace(k^2\tau)^{1/3}$ for the attraction $k/r^2$ per mass, with a positive number $c$ that depends
+  on $\kappa$ (Theorem 4).
   For lattice
-  fields the unit times the coupling is bounded in the same way (Theorems 6 and 7). In Yang–Mills theory this
-  number also sets the mass gap.
+  fields the unit times the coupling is bounded in the same way (Theorems 6 and 7). By the usual law of the
+  running coupling, which is not proved, this number also sets the mass gap of Yang–Mills theory.
 
 The premise of small equal parts therefore asks for amplitudes at the first proposition of the
 *Principia*. As a statement on amplitudes alone it accepts every positive $h$. If the parts have to be
@@ -425,9 +427,9 @@ points is this limit.
 
 The factor $e^{-iV\tau/h}$ of one push at a regular time is the sum of the terms $(-iV\tau/h)^n/n!$, and the
 largest ones have $n$ close to $\lvert V\rvert\tau/h$. (These are powers of $V$. The sum in (11) is infinite
-for the attraction $k/r^2$.) At the circle $r_{\ast}$ of Newton's polygon this number is $2L_{\ast}/h$. So the
-bound (3) says that the step has ordinary parts only if the largest terms of its push at $r_{\ast}$ have an
-$n$ of at most $2^{1/3}/c$. A step with ordinary parts is one of few orders of the force.
+for the attraction $k/r^2$.) At $r_{\ast}$ this number is
+$2L_{\ast}/h$, and the bound (3) limits it to $2^{1/3}/c$. A step with ordinary parts contains few orders of the
+force.
 
 Two unit charges at the distance $r$ have the energy $e^2/r$. During the time $r/c$ that light needs from one
 to the other the same number is $e^2/\hbar c\simeq1/137$, at every distance. Here $\hbar$ is the common unit
@@ -464,8 +466,9 @@ is one to one. So $R$ exchanges them, and $N$ is odd. $\square$
 spacing $a$. Each link turns freely during $\tau$, and the energy of the plaquettes gives the pushes.
 States that respect translations and the common turns of the cube in space and colour have
 $U_i=e^{i\theta\sigma_i/2}$, with one angle $\theta$ and one speed $\omega$ per step for all links. They
-satisfy the law of Gauss, because each $U_i$ commutes with its electric field. The real part of the
-plaquette is $1-2\sin^4(\theta/2)$, and a push changes the speed by
+satisfy the law of Gauss, because each $U_i$ commutes with its electric field. A node has three links with the
+kinetic energy $a\dot\theta^2/2g^2$ and three plaquettes with the energy $\frac4{g^2a}(1-P)$, where
+$P=1-2\sin^4(\theta/2)$ is half the trace. So a push changes the speed by
 
 $$
 -16\thinspace(\tau/a)^2\sin^3(\theta/2)\cos(\theta/2) .                                                          \tag{7}
@@ -586,7 +589,7 @@ of perturbation theory and is not proved.
 * The theorems speak of finite steps. For $\tau\to0$ the rectangles shrink into the centre, and Kepler's motion can be
   divided.
 * In [an infinite world with a gap](a-step-that-can-be-divided.md#5-a-real-step-of-an-infinite-system) pushes at regular times
-  cannot be the basic law.
+  cannot be the basic law, unless every motion repeats after some steps.
 * Parts that jump and prefer directions exist. For $L\ne0$ every path has infinitely many copies that differ by a
   turn. Group the copies in sets of $N$. Let $R$ carry each state to the same state on the next copy of its set, and
   from the last copy to the state that comes one step later on the first. Then $R^N=S$, for every $N$ and without a
