@@ -432,8 +432,8 @@ $2L_{\ast}/h$, and the bound (3) limits it to $2^{1/3}/c$. A step with ordinary 
 force.
 
 Two unit charges at the distance $r$ have the energy $e^2/r$. During the time $r/c$ that light needs from one
-to the other the same number is $e^2/\hbar c\simeq1/137$, at every distance. Here $\hbar$ is the common unit
-$mh$.
+to the other the same number is $e^2/\hbar c\simeq1/137$, at every distance. For the Earth
+and the Sun it is $2.5\cdot10^{70}$. Here $\hbar$ is the common unit $mh$.
 
 So a force by single pushes that come at random goes together with a conserved energy that holds the body
 only if there are amplitudes and a positive unit.
