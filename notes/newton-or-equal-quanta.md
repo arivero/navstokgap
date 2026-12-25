@@ -233,6 +233,23 @@ fewer premises (section 8). A ceiling on the heat is a floor on the unit. The re
 zero is that of the medium in space. Theorem 1 and Proposition 3 suffice for
 this, without Boltzmann's factor.
 
+**The floor in numbers, with the weights left open.** Suppose Boltzmann's factor and give every action
+$J=E/\omega$ an unknown weight $W(dJ)$, the same for all frequencies. In Newton's mechanics $W=dJ$. Let $w_0$ be
+the weight of rest, and count $J$ from there. If the weight up to each action $j$ is at least $j$, then at
+every temperature
+
+$$
+ w_0\ \ge\ \frac1e\left(\frac{K\thinspace\theta^{d+1}}{\varepsilon(\theta)}\right)^{1/d},\qquad K=\frac{g\thinspace S_d}{(2\pi c)^d} .
+$$
+
+*Proof.* Put $Z(x)=\int e^{-xJ}W(dJ)$ and $u=-Z'/Z$. The heat is $\varepsilon=K\theta^{d+1}\int_0^\infty x^du\thinspace dx$.
+The condition gives $Z(x)\ge1/x$. For $w_0=0$ the integral of $u$ to infinity diverges, and so does the heat.
+For $w_0\gt0$ let $Z(x_1)=e\thinspace w_0$, so that $x_1\ge1/(e\thinspace w_0)$. The integral of $u$
+from $x_1$ to infinity is $\log Z(x_1)-\log w_0=1$. So $\int x^du\thinspace dx\ge x_1^d\ge(e\thinspace w_0)^{-d}$. $\square$
+
+In Planck's law the weights are $h$ at the actions $0,h,2h,\ldots$ above rest, so $w_0=h$. In three dimensions the
+right side is then about $0.2\thinspace h$.
+
 ## 5. One shared quantum
 
 Join $N$ bodies of equal frequency by weak springs. Absorb the masses in the

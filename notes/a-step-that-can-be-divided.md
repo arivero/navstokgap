@@ -90,6 +90,12 @@ no other state nearby returns after two steps. This needs no crossing of paths.
   and every part of a stretch of time is a motion of the same kind. The theorem needs pushes at
   regular times.
 
+**Finitely many states.** For a system with finitely many states at each energy the premise fails at once.
+Let the step be a one-to-one map of the states that conserves the energy, and suppose that for every $N$ it
+is the $N$-fold repetition of such a map. Then nothing moves. At an energy with $\nu$ states every such map
+$R$ obeys $R^{\nu!}=1$, and it is enough to take $N=\nu!$. Hardy's continuity axiom (section 6) separates
+classical from quantum probability by the same fact.
+
 ## 2. Amplitudes
 
 **Proposition 2.** (a) Every unitary step $U$ has for every $N$ a unitary root $V$, $V^N=U$, with
