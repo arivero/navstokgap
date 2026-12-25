@@ -29,8 +29,8 @@ pushes has no small equal parts either. Amplitudes have a half, for every positi
 that come at random, as by single quanta, conserve no energy that holds a body of points, and with
 amplitudes they conserve one. If the parts are unitary, commute with turns and carry sharp states into sharp ones with a bounded
 growth of the spread, the unit has a positive lower bound, $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the
-interval $\tau$. For a lattice field with a quartic interaction the unit times the coupling is
-bounded in the same way. In Yang–Mills theory the corresponding number also sets the mass gap. The method is known for
+interval $\tau$. For lattice fields, those of Yang and Mills among them, the unit times the
+coupling is bounded in the same way. In Yang–Mills theory this number also sets the mass gap. The method is known for
 other maps (Milnor), and no earlier source was found for Newton's polygon. Proofs repeated by Claude Sonnet
 5.6, the algebraic part checked in Lean. Unreviewed by persons.
 [Note](notes/newton-polygon-cannot-be-halved.md)

@@ -28,9 +28,9 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
   common turns of space and colour. A free field is a collection of springs and gives no such reason.
 * **How small can the unit be?** Let the parts be unitary, commute with turns, move sharp states by little and enlarge
   their spread by at most a factor $1+\kappa/N$. Then $h\ge c\thinspace(k^2\tau)^{1/3}$ with a positive number $c$ that depends on $\kappa$ (Theorems 3 and 4).
-  For a lattice field
-  with a quartic interaction the unit times the coupling is bounded in the same way (Theorem 6). In Yang–Mills
-  theory the corresponding number also sets the mass gap.
+  For lattice
+  fields the unit times the coupling is bounded in the same way (Theorems 6 and 7). In Yang–Mills theory this
+  number also sets the mass gap.
 
 The premise of small equal parts therefore asks for amplitudes at the first proposition of the
 *Principia*. As a statement on amplitudes alone it accepts every positive $h$. If the parts have to be
@@ -491,12 +491,58 @@ after two steps. Hence $w$ is close to one of the three uniform states of Theore
 $x$, $0$ and $-x$. So $w$ is close to $u$. For $j=N$ the amplitude $U\psi$ would be sharp close to $u$. But
 it is sharp at the other exchanged state. $\square$
 
-For Yang–Mills theory we expect the same reasoning to give $hg^2\tau/a\ge c$, for amplitudes of all link
-variables without the law of Gauss, and for parts that respect the turns as well and move the states of (7)
-by little. There the electric field of a link takes the place of the velocity. This is not written out.
+**The same for gauge links.** Let $\omega_a$ be the electric field of a link times $\tau g^2/a$, so that it is
+the speed of the link per step, and put $\epsilon=hg^2\tau/a$. Then
+$[\omega_a,U]=\frac12\epsilon\thinspace\sigma_aU$ and
+$[\omega_a,\omega_b]=-i\epsilon\thinspace\varepsilon_{abc}\omega_c$. The free motion $F=e^{-i\omega^2/2\epsilon}$ of one step
+keeps every $\omega_a$, and it turns the link by
 
-**The unit and the gap.** If this holds, the number $hg^2$ at the scale of the step decides whether the step
-can have parts of this kind. The same number sets the mass gap $\mu$ of Yang–Mills theory on this lattice with steady
+$$
+F^{\ast}UF=e^{-3i\epsilon/8}\thinspace e^{i\sigma\cdot\omega/2}\thinspace U ,                                  \tag{9}
+$$
+
+because $[\omega^2,U]=\epsilon\thinspace(\sigma\cdot\omega)U-\frac34\epsilon^2U$, and $\sigma\cdot\omega$
+commutes with $\omega^2$. A push is a phase that depends on the links. It adds to $\omega_a$ exactly the
+classical change, a smooth and bounded function of the links nearby. Call an amplitude $\psi$ of the links
+$\delta$-sharp at a state $(U_0,\omega_0)$ if at every link the norms of $(U-U_0)\psi$ and
+$(\omega_a-\omega_{0a})\psi$ are at most $\delta$.
+
+**Theorem 7.** Keep $\tau/a$ fixed. There is a number $d\gt0$, and for every $\kappa$ and every
+$\delta_1\gt0$ there is a number $c\gt0$, with this property. Let one step $W$ of $SU(2)$ lattice Yang–Mills
+theory consist of $N$ equal unitary parts that commute with translations and with the common turns of the
+cube in space and colour. Let each part carry every amplitude that is $\delta$-sharp at a state $u$ into one
+that is $(1+\kappa/N)\delta$-sharp at a state nearer than $d$ to $u$ at every link, for all $u$ within
+$\delta_1$ of the four states of (7) and all $\delta$ between $\epsilon^{1/4}$ and $\delta_1$. Then
+
+$$
+hg^2\thinspace\tau/a\ge c .                                                                                    \tag{10}
+$$
+
+The numbers $c$ and $d$ depend neither on $N$ nor on the number of nodes.
+
+*Proof.* By (9) and the formula for the push, $W$ carries an amplitude that is $\delta$-sharp at $u$ into
+one that is $C(\delta+\epsilon)$-sharp at $S(u)$. Here and below $C$ depends on $\tau/a$ and $\kappa$ alone.
+Sums behave as in section 4. Let $\psi$ and $\psi'$ be $\delta$-sharp, and let a quantity $A$ of a link have
+the values $\alpha$ and $\alpha'$ in their states. Then
+$\lvert\alpha-\alpha'\rvert\lvert\langle\psi',\psi\rangle\rvert\le2\delta$, so the amplitudes are nearly
+orthogonal if the values are far apart. If the sum of the two, divided by its norm, is $\delta$-sharp as well,
+this gives $\lvert\alpha-\alpha'\rvert\le7\delta$.
+
+Let $\psi$ be $\epsilon^{1/4}$-sharp at one of the four states $u$. A product of narrow packets on the links
+is of this kind. Its moved and turned copies are $C(\delta+\epsilon)$-sharp at $u$. We follow $R^j\psi$
+together with $R^jW^4\psi$, with these copies, and with their sums. If all of them are sharp close to $u$ for one $j$, then
+$R^{j+1}\psi$ is sharp at a state $w$ near $u$. As in Theorem 6 the state $w$ respects the symmetries and
+returns after four steps, up to errors $C\delta$. Among the states with the symmetries $u$ is the only one in
+its neighbourhood that returns, and the derivative of four steps has no eigenvalue one there. So for a
+suitable $d$ the state $w$ lies within $C\delta$ of $u$. For $j=N$ the amplitude $R^N\psi=W\psi$ would be sharp
+close to $u$, but it is sharp at the next of the four states. This is impossible if $\epsilon$ is small.
+$\square$
+
+The theorem speaks of amplitudes of all link variables. Amplitudes that
+obey the law of Gauss are spread over all gauge copies of a state, and none of them is sharp in this sense.
+
+**The unit and the gap.** So the number $hg^2$ at the scale of the step decides whether the step can have parts
+of this kind. The same number sets the mass gap $\mu$ of Yang–Mills theory on this lattice with steady
 time. By asymptotic freedom
 
 $$
@@ -529,7 +575,7 @@ of perturbation theory and is not proved.
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
 | Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with elementary semiclassical tools, proved in section 4. No earlier source is known to us, and none was searched for (3). |
-| Theorems 5 and 6, lattice Yang–Mills theory | **Same method.** No earlier source is known to us, and none was searched for fields. The link with the gap uses the known law of the running coupling. |
+| Theorems 5 to 7, lattice Yang–Mills theory | **Same method.** No earlier source is known to us, and none was searched for fields. The link with the gap uses the known law of the running coupling. |
 | Pushes at other times | **Elementary, with known parts.** Signed rates are known from Wigner's density. The growth of the energy under random hits is in [quant-ph/0302164](https://arxiv.org/abs/quant-ph/0302164), eq. (6.57), read. No earlier source found that sets points and amplitudes side by side. |
 
 Three bounded searches in the literature, 24 December 2026. Claude Opus 5.6 found and wrote the argument
