@@ -334,7 +334,8 @@ $$
 
 Let a part of $S$ keep $L$ and commute with turns, and count states that differ by a turn as one. For a
 slightly different $L$ the angle is $120^\circ+\delta$, and three steps carry $\alpha$ to
-$\alpha+3i(\delta\alpha+c\bar\alpha^2)$, up to terms of third order. So besides $\alpha=0$ three states
+$\alpha+3i(\delta\alpha+c\bar\alpha^2)$, up to terms of third order, if $\alpha$ is corrected by suitable
+quadratic terms. So besides $\alpha=0$ three states
 with $\lvert\alpha\rvert\simeq\lvert\delta/c\rvert$ return after three steps, and each step carries them
 into each other. They are isolated. A part that moves states near them by less than their distance
 commutes with three steps, so it keeps each of them. Then $S$ would keep them too, a contradiction.
@@ -602,7 +603,8 @@ of perturbation theory and is not proved.
 | Result | Novelty judgment |
 |:--|:--|
 | The rectangles, Proposition 1 | **Elementary.** At infinite distance, where $g$ tends to zero, all orbits of a radial map have this period of four ([2405.05657](https://arxiv.org/abs/2405.05657), section V, passage read). No earlier source found for a circle at a finite distance or for Kepler's problem. |
-| Theorem 1 | **Known method, applied to Newton's step.** Milnor observed that an odd number of cycles of an even length excludes a square root. [1304.4067](https://arxiv.org/abs/1304.4067) (sections 1 and 2, read) proves this and constructs Hamiltonian maps close to rest without a square root. The same argument is known for quadratic polynomials ([Rice, Schweizer and Sklar 1980](https://doi.org/10.2307/2321556), Lemma 6, passage read). No earlier source found for Newton's polygon. |
+| Theorem 1 | **Known method, applied to Newton's step.** Milnor observed that an odd number of cycles of an even length excludes a square root. [1304.4067](https://arxiv.org/abs/1304.4067) (sections 1 and 2, read) proves this and constructs Hamiltonian maps close to rest without a square root. The same argument is known for quadratic polynomials ([Rice, Schweizer and Sklar 1980](https://doi.org/10.2307/2321556), Lemma 6, passage read). For roots of any order of a permutation the count of cycles is in [2105.02171](https://arxiv.org/abs/2105.02171) (p. 8, read). No earlier source found for Newton's polygon. |
+| The larger circle, section 5 | **Partly known.** For small steps the relation between $\theta$ and $\varphi$ gives a turn of the apsides by $-\frac\pi2\varphi^2$ in each revolution, as in [Vermeeren](https://arxiv.org/abs/1602.01049), Theorem 6 (read). [Ribón](https://arxiv.org/abs/1107.3601), Theorem 1.5 (read), excludes that a step with such quadratic terms belongs to a flow, by our inference also here. It says nothing about roots. No earlier source found for the relation at finite angles and for the conclusion on roots. |
 | Theorem 2 and its corollary | **No earlier source found.** Elementary topology of the same exchange. |
 | Probabilities and the half (2) | **Known.** That amplitudes explain the half of an exchange, and probabilities do not, is the argument of [math/9911150](https://arxiv.org/abs/math/9911150) (pp. 6 and 7, read). No earlier source found that starts from Newton's mechanics. |
 | Quantities, Theorems 3 and 4 | **Consequences** of Theorems 1 and 2 with elementary semiclassical tools, proved in section 4. No earlier source is known to us, and none was searched for (3). |

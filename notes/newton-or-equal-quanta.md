@@ -426,6 +426,16 @@ corrections of the orders $aMk/h^2$, $h/Mca$ and $k/hc$. This route uses neither
 slow changes nor an argument for the zero-point energy, and it agrees with the
 first one.
 
+**A check by the square of a complex number.** In the plane put $w=z^2$ and $dt=4|z|^2ds$. A motion $w(t)$
+of a body of mass $m$ under the force $k/r^2$ with the energy $E\lt0$ becomes a vibration $z(s)$ with
+$\omega^2=-8E/m$ and the energy $4k$. This map is known (Levi-Civita, Bohlin). The two constants change
+places: the strength of the force becomes the energy of the vibration. Let this energy be $h\omega(N+c)$ for
+$N$ quanta. $N$ is an even number $2j$, because $z$ and $-z$ are the same place. The result is (5) with
+$n_r+\ell=j$ and $\delta=c/2$. For $c=0$ these are Bohr's levels. For $c=1$, which is the energy
+$\frac12h\omega$ along each of two lines, $\delta=\frac12$. So the energy of rest of the vibration decides
+between the two. The time $s$ depends on the state, and the premise of heat does not carry over to it. The
+map is therefore a check of (5) and no derivation.
+
 The construction also closes. An impulse $p$ on the quantum is a short uniform
 gradient of the frequencies. It multiplies $z$ by $e^{ip\cdot x/h}$. For
 $V=\frac12M\omega^2x^2$ the energy then follows the law of Theorem 2 with the same

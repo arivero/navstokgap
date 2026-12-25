@@ -204,10 +204,10 @@ amplitudes. If space is also a lattice, the fermions of one hand need heavy mirr
 
 | Result | Novelty judgment |
 |:--|:--|
-| The numbers $w$ and $W$ as the net hand | **Known.** For every number of components and every energy in [2006.04204](https://arxiv.org/abs/2006.04204), Theorems 1' and 2 and eq. (15), for two components in [1806.09296](https://arxiv.org/abs/1806.09296), eq. (9), both read. |
+| The numbers $w$ and $W$ as the net hand | **Known.** For every number of components and every energy in [2006.04204](https://arxiv.org/abs/2006.04204), Theorems 1' and 2 and eq. (15), for two components in [1806.09296](https://arxiv.org/abs/1806.09296), eq. (9), both read. A driven lattice with a single Weyl fermion of this kind is in [Higashikawa, Nakagawa and Ueda](https://arxiv.org/abs/1806.06868) (read in part). |
 | Theorem 1 | **Known in substance.** A step with this winding is no shallow circuit of fermions with a conserved number ([2309.15903](https://arxiv.org/abs/2309.15903), p. 3, read). A step reached continuously from rest favours no hand ([1806.09296](https://arxiv.org/abs/1806.09296), p. 2, read). No earlier source found for halves and equal parts. |
 | Parts that differ from node to node | **Application** of the K-theory of the Roe algebra, which is known in the theory of disordered matter ([1802.05579](https://arxiv.org/abs/1802.05579)). |
-| Theorem 2 | **Inference from known algebra.** The K-group of the Laurent polynomials is used for bands of strictly finite range in [1608.04696](https://arxiv.org/abs/1608.04696), eq. (39), read. No earlier source found for the conclusion on the hands. Known automata have doublers ([1306.1934](https://arxiv.org/abs/1306.1934), p. 9, read). |
+| Theorem 2 | **Inference from known algebra.** The K-group of the Laurent polynomials is used for bands of strictly finite range in [1608.04696](https://arxiv.org/abs/1608.04696), eq. (39), read. No earlier source found for the conclusion on the hands. Known automata have doublers ([1306.1934](https://arxiv.org/abs/1306.1934), p. 9, read). A staggering of the flavours against them is proposed in [2505.07900](https://arxiv.org/abs/2505.07900) (abstract). |
 | Any two of three | **Reading of known results.** No earlier source found that takes the mirrors as a consequence of divisible time. |
 | Decay of the vacuum | **Expected** by Gupta and Short. The count of states here is elementary. |
 
