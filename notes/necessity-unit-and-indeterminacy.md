@@ -53,9 +53,9 @@ The normalization is conventional; fixed positive numerical multiples are
 equally universal units. Enclosure independence permits dependence on other
 universal constants, including microscopic masses or charges. It is not
 independence from every such constant. No finite-monomial hypothesis is used.
-If $y^4\varphi(y)$ has a specified finite positive maximizer $y_*$, the
+If $y^4\varphi(y)$ has a specified finite positive maximizer $y_{\ast}$, the
 wavelength peak $\lambda_{\max}T=b$ satisfies
-$h_{\rm rad}=y_*k_Bb/c$. Integrability alone permits narrow high-frequency
+$h_{\rm rad}=y_{\ast}k_Bb/c$. Integrability alone permits narrow high-frequency
 spikes and does not imply that peak or its uniqueness.
 
 For the Planck shape $\varphi_P(y)=y/(e^y-1)$ in its usual normalization,
@@ -163,6 +163,7 @@ cutoff $\Lambda>\omega_0>0$ and the stable weak-damping dipole approximation
 
 $$m\ddot x+m\gamma\dot x+m\omega_0^2x=qE(t),\qquad
 \gamma=\frac{q^2\omega_0^2}{6\pi\epsilon_0mc^3}>0,$$
+
 $$\langle E(t)E(0)\rangle=\int_{\mathbb R}\frac{d\omega}{2\pi}
  S_E(\omega)e^{-i\omega t},\qquad
 S_E(\omega)=\frac{K}{3\pi\epsilon_0c^3}|\omega|^3
@@ -179,6 +180,7 @@ and Fourier response gives exactly in this effective model
 $$J_* =\frac{q^2}{2m\omega_0}\int_{-\Lambda}^{\Lambda}\frac{d\omega}{2\pi}
  \frac{(\omega^2+\omega_0^2)S_E(\omega)}
  { (\omega_0^2-\omega^2)^2+\gamma^2\omega^2},$$
+
 $$\frac{J_*}{K}=\frac{\gamma}{\pi\omega_0^3}\int_0^\Lambda
  \frac{\omega^3(\omega^2+\omega_0^2)}
  { (\omega_0^2-\omega^2)^2+\gamma^2\omega^2}d\omega\quad(K>0).$$
@@ -189,7 +191,7 @@ integrand has numerator $2\omega_0^5$ and denominator
 $\omega_0^2(4u^2+\gamma^2)$, and
 $\int du/(4u^2+\gamma^2)=\pi/(2\gamma)$. Away from a fixed resonance
 neighbourhood the integral is bounded and its prefactor vanishes. Shrinking
-that neighbourhood afterwards proves $J_*\to K$.
+that neighbourhood afterwards proves $J_{\ast}\to K$.
 For any fixed even finite-cutoff spectrum continuous at resonance the same
 calculation gives
 
@@ -202,7 +204,7 @@ small $K\omega_0/(mc^2)$. Taking $q\to0$ at finite time removes both
 forcing and damping and retains initial energy, because relaxation time
 has diverged. It does not give the stationary-first limit.
 
-Amplitude scaling $E\mapsto aE$ sends $(K,J_*)\mapsto(a^2K,a^2J_*)$ at
+Amplitude scaling $E\mapsto aE$ sends $(K,J_{\ast})\mapsto(a^2K,a^2J_{\ast})$ at
 fixed damping; $K=0$ admits rest. At fixed damping, cutoff removal instead
 has
 
@@ -332,8 +334,8 @@ $$V=\omega[J-J_*-J_*\log(J/J_*)]+e-e_*-e_*\log(e/e_*)$$
 has compact sublevel sets inside the positive quadrant. Writing deviations
 $\delta J,\delta e$, the oscillator term contributes
 $2g\omega\delta J\delta e$, while
-$\dot e=-(\nu+2g\omega J_*)\delta e-2g\omega e\delta J$.
-Multiplying by $1-e_*/e$ cancels the cross term, giving
+$\dot e=-(\nu+2g\omega J_{\ast})\delta e-2g\omega e\delta J$.
+Multiplying by $1-e_{\ast}/e$ cancels the cross term, giving
 
 $$\dot V=-(\nu+2g\omega J_*)\frac{(e-e_*)^2}{e}\le0.$$
 
@@ -345,7 +347,7 @@ The quiet equilibrium has action growth rate $2(gP/\nu-\gamma)$.
 At the same supplied power, frequencies acquire the same energy, not the
 same action. A common positive $K$ requires
 $P(\omega)=P_c+2\gamma\omega K$, inserting that action into the source.
-Also $J_*\downarrow0$ continuously as $P\downarrow P_c$. Attraction does
+Also $J_{\ast}\downarrow0$ continuously as $P\downarrow P_c$. Attraction does
 not give universality or exclusion of exact rest. Mechanism source:
 Schweitzer–Ebeling–Tilch [1998](https://doi.org/10.1103/PhysRevLett.80.5044),
 publisher abstract; the specific law and Lyapunov proof above are the written

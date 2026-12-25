@@ -260,7 +260,7 @@ limited. Matching is at each fixed finite order to the submitted
 reference. Identification with conventional Landau-gauge
 $\overline{\mathrm{MS}}$, infinite-volume uniqueness and the
 physical pure $SU(3)$ gap remain open.
-[Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#t4-existence).
+[Pure-gauge assessment](https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf) · [T4 and scope](../notes/mass-gap-obligations-lattice.md#6-t4-existence).
 
 On the actual finite Wilson rows, the equilibrium prediction from two site
 seams of a matched word's time increment at depth $nu$ has norm at most
