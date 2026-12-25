@@ -556,14 +556,17 @@ of perturbation theory and is not proved.
 
 ## 8. Limits
 
-
 * Equal parts mean a law without a clock. If a clock is one more quantity of the body, the step has parts: free motion, and
   a push at the right moment. These parts are not equal.
 * The theorems speak of finite steps. For $\tau\to0$ the rectangles shrink into the centre, and Kepler's motion can be
   divided.
 * In [an infinite world with a gap](a-step-that-can-be-divided.md#5-a-real-step-of-an-infinite-system) pushes at regular times
   cannot be the basic law.
-* A discontinuous part that changes $L$ or prefers a direction is left open.
+* Parts that jump and prefer directions exist. For $L\ne0$ every path has infinitely many copies that differ by a
+  turn. Group the copies in sets of $N$. Let $R$ carry each state to the same state on the next copy of its set, and
+  from the last copy to the state that comes one step later on the first. Then $R^N=S$, for every $N$ and without a
+  unit. The direction of the path serves as a clock here: after $N-1$ jumps the body makes one whole step. So
+  Theorems 1 and 2 need continuity or respect for turns.
 * With further quantities besides place and velocity, commuting ones too, a half can exist. The clock is an example.
 
 ## 9. Status
@@ -584,6 +587,7 @@ found no flaw in Theorem 4 and pointed out that its assumption carries the conte
 Theorems 1 and 5, the half (2) and the statement on probabilities, in a form for possibilities, are
 checked in Lean
 ([PolygonHalf](https://github.com/arivero/newtonlean/blob/65138a6/ModernLib/Diagnostic/PolygonHalf.lean)).
+Formula (7), the four states and the trace were also confirmed by a numerical calculation on a small lattice.
 No person has reviewed the note.
 
 ## 10. Consequence for STATE
