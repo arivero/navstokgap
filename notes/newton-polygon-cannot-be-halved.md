@@ -21,7 +21,8 @@ asks that such a step consist of $N$ equal parts, and that each part change litt
 * **Quantities.** If half a step carries place and velocity into quantities made of place and velocity, then place and
   velocity do not commute (section 3).
 * **Other times.** Single pushes that come at random conserve no energy that holds a body of points. With
-  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit. In terms of
+  amplitudes the same kind of pushes conserves one, and by the third law all bodies share the unit. The unit and
+  the force fix the mean interval between the pushes. In terms of
   densities, a conserved energy with a force needs pushes with negative rates (section 6).
 * **Fields.** The same holds for a field with the interaction $\varphi^4$, if the parts respect translations
   (Theorem 5). Lattice Yang–Mills theory with pushes has no small equal parts that respect translations and
@@ -410,6 +411,28 @@ third law the two pushes are opposite, so $m_1h_1=m_2h_2$. All bodies that act o
 unit of action $mh$. ([The recoil note](recoil-shares-the-unit.md) derives this without a law of motion
 for the bodies.)
 
+**The unit and the interval.** In this representation the pushes come at the total rate
+
+$$
+\Gamma=\frac1h\sum_{k\ne0}\lvert\nu_k\rvert .                                                                  \tag{11}
+$$
+
+So the force and the unit fix the mean interval $1/\Gamma$ between pushes, and the force and the interval fix
+the unit. If at most $\Gamma$ pushes per unit of time are available, then
+$h\ge\frac1\Gamma\sum_{k\ne0}\lvert\nu_k\rvert$. For $h\to0$ the pushes $hk$ become small and their number
+grows without end. A push times its rate has the size of the force and stays the same. A continuous force on
+points is this limit.
+
+The factor $e^{-iV\tau/h}$ of one push at a regular time is the sum of the terms $(-iV\tau/h)^n/n!$, and the
+largest ones have $n$ close to $\lvert V\rvert\tau/h$. (These are powers of $V$. The sum in (11) is infinite
+for the attraction $k/r^2$.) At the circle $r_{\ast}$ of Newton's polygon this number is $2L_{\ast}/h$. So the
+bound (3) says that the step has ordinary parts only if the largest terms of its push at $r_{\ast}$ have an
+$n$ of at most $2^{1/3}/c$. A step with ordinary parts is one of few orders of the force.
+
+Two unit charges at the distance $r$ have the energy $e^2/r$. During the time $r/c$ that light needs from one
+to the other the same number is $e^2/\hbar c\simeq1/137$, at every distance. Here $\hbar$ is the common unit
+$mh$.
+
 So a force by single pushes that come at random goes together with a conserved energy that holds the body
 only if there are amplitudes and a positive unit.
 
@@ -540,6 +563,8 @@ $\square$
 
 The theorem speaks of amplitudes of all link variables. Amplitudes that
 obey the law of Gauss are spread over all gauge copies of a state, and none of them is sharp in this sense.
+At $\theta=\pi$ the push of one plaquette has the phase $8(\tau/a)/hg^2$. This is the number $n$ of section 6,
+and Theorem 7 bounds it, as (3) does for Newton's polygon.
 
 **The unit and the gap.** So the number $hg^2$ at the scale of the step decides whether the step can have parts
 of this kind. The same number sets the mass gap $\mu$ of Yang–Mills theory on this lattice with steady
