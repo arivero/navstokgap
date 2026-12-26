@@ -23,9 +23,11 @@ For three finite central forces that agree on a moving circle, the
 terminal radii impose a common-preparation inequality. A positive
 classical distribution with the stated spread in initial conditions
 gives a mean score at most $2/3$. A squeezed state has a three-quadrature
-score of about $0.687$. Identifying this number with the terminal-radius
-score of the three forces requires the uniform quantum transport
-estimate in (28), which is a detailed sketch.
+terminal-radius score $1/2+\sqrt7/(8\sqrt\pi)>2/3$. The
+continuum transfer in (28) holds uniformly for fixed profiles, bounded
+boosts and bounded positive action ratios, including ratios going to
+zero. This is a relative action test. The common trajectory still admits
+a classical completion if the preparation restriction is dropped.
 
 This phenomenon has substantial prior art. [Athanassoulis--Paul,
 Theorem 2.1 and Lemma 5.3](https://arxiv.org/pdf/1011.1651)
@@ -371,10 +373,11 @@ amplitude includes $r^{-1/2}$. The angle is uniform. The incoming
 scaled radial position has limiting density $|\phi|^2$, and the radial
 velocity scale is $d\ell^2$. The product of the position and momentum
 units is the trial action. The actual standard deviations also depend
-on $\phi$. Equation (28) is a detailed sketch for the three continuum
-Schrödinger evolutions. It requires uniform Jacobi and amplitude bounds
-of the kind used in (C11)–(C12) of the polygon argument, here for a
-different width and effective action:
+on $\phi$.
+
+**Continuum transport theorem (26 December 2026, continuation of
+6.1 Sol Max).** For the specified three Hamiltonians and every fixed
+normalized Schwartz profile the terminal expectation satisfies
 
 $$
   p_\kappa\longrightarrow
@@ -429,51 +432,110 @@ $\widehat{\exp(i\kappa Q^2/2)\phi}$. The radial phase has slope
 $p_r=\ell^2(A/B)y$. Thus on each side of the circle it points away
 from the circle.
 
-**Transport to the terminal radius.** Localize that envelope smoothly
-to $\eta\le|\xi|\le M$ on either side. The exact classical rays for
-$W$ start there at time $u_*/\ell^2=o(1)$ with the displayed phase
-slope. They stay on that side by the acceleration bound used in (27).
-Their terminal radii converge uniformly to the corresponding
-$1\pm e^{-1/(\kappa T)}$. To control diffraction, use the
-[Jacobi and transported-amplitude estimates (C11)–(C12)](balaban-ode-lesson.md#quantum-transport-through-the-circle)
-with width $D$. The following rates account for the larger action
-$\epsilon/D^2=\ell^2/B^2$ in these estimates.
+**Transport to the terminal radius.** We prove this step directly for the
+continuous flow. The [impulse estimates (C11)–(C12)](balaban-ode-lesson.md#quantum-transport-through-the-circle)
+concern a different dynamics. No convergence of those impulses is used.
 
-Measure time from the start of this transport and let
-$t_1=4000\log\ell/\ell^2$, $t_2=2t_1$. Along the support,
-$J(0)=1$, $J'(0)=\ell^2 A/B$ for the derivative of position with
-respect to its initial radius. The initial second and third
-derivatives of the velocity vanish. Write $F=-W'$ there. Then
-$J''=F'J$ with $F'=\kappa^2\alpha'-3(\gamma-1)/r^4>0$.
-Up to $t_2$, $|y|\le CD\exp(C\ell^2t_2)<\sqrt d$ since
-$|y|\ge\eta D$ and $F=O(\ell^4 |y|)$. In this interval
-the pointwise derivative bound follows from $L\ge\ell/2$ and
-$\alpha'\ge L^4/2$ for $L\ge12$. Since $\kappa\ge1/2$,
-$F'\ge\ell^4/128-3|\gamma-1|/r^4\ge\ell^4/200$ for sufficiently
-large $\ell$ on this support. The signed acceleration estimate
-$\ell^4|y|/200$ also requires the modal shift to be small relative to
-$|y|\ell^4$. The same block summation, or
-integration over blocks of length $100/\ell^2$, gives
-$|y|\ge D\ell^8$ after $t_1$ and $J(v)/J(t)=O(\ell^{-8})$
-for $v\le t_1,\ t\ge t_2$. Both $J$ and $|y|$ are increasing.
+Keep a smooth cutoff of the exit envelope supported on
+$\eta<|\xi|<M$, with $0<\eta<M$ fixed. Let $t$ now denote elapsed
+physical time in dimensionless units since the exit, and $R(t,x)$
+the ray launched from $r=x$. Its initial velocity is the phase
+gradient just found. The following proof also allows an affine
+initial velocity whose derivative lies between $c\ell^2$ and
+$C\ell^2$ and whose signed value divided by $\kappa |x-1|\ell^2$
+lies between two positive constants. Assume
+$|\gamma-1|=o(D\ell^4)$.
 
-In (C12) the time measure here is ordinary time. The scaled higher
-derivative bounds $D|F''|+D^2|F'''|$ are $O(\ell^3)$ at first since
-$|y|\ge\eta D$. They are $O(D+\ell^{-5})$ after $t_1$ by (25).
-Consequently $E_2+E_3=O(1)$ up to $t_2$ and $O(\ell^{-5})$ after
-$t_2$, by splitting the two integrals in (C12) at $t_1$.
-The envelope on each cutoff has bounded derivatives in $\xi$ through
-order two. The transported half-density estimate thus bounds its
-total WKB error in norm by
-
+Put $q=|R-1|$, $q_0=|x-1|$. On either side, as long as
+$q_0\le q\le b$, the outward acceleration is at least
+$\kappa^2 qL(q)^4/2$ for small $d$, since $qL(q)^4$ is increasing
+there. Consequently the sign cannot change. Energy conservation in
+(29) gives
 $$
- C\,\frac{\ell^2}{B^2}\big(t_2+T\ell^{-5}\big)=o(1),
+ \dot q^2=\dot q_0^2+\kappa^2(q^2L(q)^4-q_0^2L(q_0)^4)
+          +O(|\gamma-1|(q-q_0)).
 $$
+The error is little-oh of the positive potential difference uniformly,
+by its derivative. Since $L(q_0)/\ell\to1$ uniformly, the speed is
+bounded above and below by fixed positive multiples of $qL(q)^2$.
+The time to $\sqrt d$ is $O(1/\ell)$ by integrating $dq/(qL^2)$.
+On $[\sqrt d,b]$ the launch energy divided by $q^2L(q)^4$ tends
+uniformly to zero, so $\dot q/(\kappa qL(q)^2)\to1$. The first
+arrival time at $b$ therefore tends to $1/(20\kappa)>T$.
+At the prescribed terminal time the two signed radii converge
+uniformly to $1\pm e^{-1/(\kappa T)}$. These estimates include the
+vanishing delay $u_*/\ell^2$.
 
-since $B$ grows as a positive power of $\ell$. The two propagated
-parts are supported in disjoint terminal plateaus, with their
-respective initial cutoff masses. Under the uniform transport bounds, sending $\eta$ to zero and $M$ to infinity gives the integral in (28). Conjugating momentum by
-the displayed quadratic phase gives its spectral form.
+**Jacobi estimates at width $D$.** Write $F=-W'$ and
+$(J,H,I)=(R_x,R_{xx},R_{xxx})$. Along the retained rays
+$F'=\kappa^2\alpha'-3(\gamma-1)/R^4>0$.
+We have $J(0)=1$, $J'(0)=\ell^2 A/B$ for the original phase, and zero initial data
+for $H,I$ and their time derivatives. Thus $J''=F'J$ implies
+$J\ge1$ and $J$ is increasing. Put
+$$
+ t_1=4000\log\ell/\ell^2,\qquad t_2=2t_1 .
+$$
+While $q\ge\eta D$, $|\ddot q|\le C\ell^4 q$. Comparison with
+the constant-coefficient growing solution gives
+$q(t)\le CD\exp(C\ell^2t_2)<\sqrt d$ up to $t_2$.
+Thus $L(q)\ge\ell/2$. Differentiation gives
+$\alpha'=L^4-6L^3+6L^2\ge L^4/2$ in the annulus. Both $q$ and
+$J$ dominate their starting values at any time $v$ times
+$\cosh(\ell^2(t-v)/\sqrt{200})$ for $v\le t\le t_2$.
+In particular
+$$
+ q(t)\ge D\ell^8\quad(t\ge t_1),\qquad
+ J(v)/J(t)\le C\ell^{-8}\quad(v\le t_1,\ t\ge t_2).
+$$
+All bounds stop at the prescribed terminal time. Constants can depend
+on the envelope cutoffs and $T$.
+
+The zero-data Green kernel for $\partial_t^2-F'(R)$ is
+$J(t)J(v)\int_v^t J(w)^{-2}dw\le(t-v)J(t)/J(v)$.
+The sources for $H,I$ are $F''J^2$ and $F'''J^3+3F''JH$.
+With $D_2=D|F''|$, $D_3=D^2|F'''|$, $E_2=D|H|/J^2$,
+$E_3=D^2|I|/J^3$ and $P=J(v)/J(t)$, this gives
+$$
+ \begin{aligned}
+ E_2(t)&\le\int_0^t(t-v)P D_2(v)\,dv,\\
+ E_3(t)&\le\int_0^t(t-v)P^2(D_3+3D_2 E_2)(v)\,dv .
+ \end{aligned}
+$$
+Differentiating (25) on each side gives
+$D_j\le C[D^{j-1}+\ell^3(D/q)^{j-1}]$ for $j=2,3$.
+Up to $t_2$ use $P\le1$ and $\ell^3t_2^2=o(1)$, first for $E_2$
+and then for $E_3$. For $t\ge t_2$ the part $v\le t_1$ gains
+$\ell^{-8}$ and the later integrands have $D_j=O(\ell^{-5})$.
+Applying these bounds in order gives $E_2+E_3=O(\ell^{-5})$
+there. In particular no derivative is taken through the cusp.
+
+**Closing the norm estimate.** Transport the phase by the action
+integral and the amplitude by
+$A_t(R(t,x))=D^{-1/2}a_d((x-1)/D)J^{-1/2}$.
+The map is injective on each interval and the cutoffs vanish near its
+endpoints. The phase satisfies Hamilton–Jacobi by differentiating
+the action with its initial phase. Applying $J^{-1}\partial_x$
+twice to the amplitude gives $D^{-5/2}J^{-1/2}$ times
+$$
+ \frac{a_d''}{J^2}-\frac{2DH}{J^3}a_d'
+ +\left(\frac{5D^2H^2}{4J^4}-\frac{D^2I}{2J^3}\right)a_d .
+$$
+Here primes on $a_d$ are in the initial scaled variable.
+The Jacobian cancels in the squared norm. The eikonal and transport
+equations leave only the amplitude Laplacian in the Schrödinger
+residual. Thus by unitarity the norm error is at most
+$$
+ \frac{\epsilon}{2}\int\|\partial_r^2 A_t\|_2\,dt
+ \le C\frac{\ell^2}{B^2}(t_2+T\ell^{-5})=o(1).
+$$
+Indeed $B$ grows like $\ell^{\kappa/20}/(2\kappa)$. The two terminal
+supports lie in disjoint constant regions of $f$. Their squared norms
+are their initial cutoff masses. The missing initial norm can be made
+arbitrarily small by first taking $d\downarrow0$, then shrinking the
+excluded interval at zero and increasing the outer cutoff. Unitarity
+and $\|f\|_\infty\le1$ control the resulting expectation error by twice
+the missing norm for norm-bounded states. This proves (28), including
+its spectral form by conjugating momentum with the quadratic phase.
 
 One can use a single moving point as the limiting launch. Replace
 the constant angular amplitude by $d^{-1/4}g(\theta/\sqrt d)$,
@@ -488,14 +550,15 @@ profile and $\gamma-1=O_M(\epsilon/\sqrt d)$. In the inner potential
 comparison this replaces $Cd|X|/\ell^2$ by
 $C_M\sqrt d\,|X|/\ell^2$, still giving $o(1)$ in norm by $u_*$.
 The outer force and Jacobi estimates are uniform for these sectors
-since $\epsilon/\sqrt d=o(D\ell^4)$. With those bounds, orthogonality for the radial readout and then $M\to\infty$ extend (28) to this localized launch.
+since $\epsilon/\sqrt d=o(D\ell^4)$. Orthogonality for the radial readout and then $M\to\infty$ extend (28) to this localized launch.
+
 
 ### A common preparation with score above two thirds
 
 Write $L_\kappa=\Pi+\kappa Q$ and $s=(\sqrt3/2)^{1/2}$. The pair
 $Q'=sL_{3/2}$ and $P'=2s(L_{1/2}+L_{3/2}/2)/\sqrt3$ has
 $[Q',P']=i$. Its three quadratures at angles $0,2\pi/3,4\pi/3$ are
-$sL_{3/2},sL_{1/2},-2sL_1$. Equation (28) would therefore identify the limiting radial score (26) with the Tsirelson three-quadrature score. Take $\phi$ in the oscillator
+$sL_{3/2},sL_{1/2},-2sL_1$. Equation (28) therefore identifies the limiting radial score (26) with the Tsirelson three-quadrature score. Take $\phi$ in the oscillator
 number basis of $(Q',P')$ to be
 
 $$
@@ -513,8 +576,22 @@ for all sufficiently small $d$ in this specified quantum family.
 At each fixed $d>0$ its score also survives arbitrarily fine time
 subdivision by the bounded-potential product formula.
 
+For an exact check let $h_n$ be the normalized real oscillator
+functions in $Q'$, with positive leading Hermite coefficients.
+For even $j=0,6$ the half-line overlap with $h_3$ follows by
+integrating the oscillator equations against each other:
+$$
+ I_{j3}=\int_0^\infty h_j h_3
+ =\frac{h_j(0)h'_3(0)}{2(3-j)},\qquad
+ I_{03}=-\frac1{2\sqrt{3\pi}},\quad I_{63}=\frac{\sqrt5}4 I_{03}.
+$$
+Here $h_6(0)/h_0(0)=-\sqrt5/4$. The even-even off-diagonal
+overlap vanishes by parity and orthogonality. Thus
+$P_*=1/2-(4 I_{03}+\sqrt5 I_{63})/\sqrt{21}
+=1/2+\sqrt7/(8\sqrt\pi)>2/3$.
+
 All three number states in $\phi$ have the same phase under rotation
-by $2\pi/3$. Thus if $P_*$ denotes the cited score, the three
+by $2\pi/3$. Thus the three
 outward probabilities in increasing $\kappa$ order are
 $(P_*,1-P_*,P_*)$. If only the limiting launch point and final
 radii are specified, a classical construction can reproduce this
@@ -600,12 +677,155 @@ gives a parity-invariant mixture. All three linear quadratures then
 have symmetric distributions and the boosted limiting score is $1/2$.
 
 Equation (30) bounds the action relative to the declared preparation
-area from its spread and a dimensionless probability. It compares
-the limits at fixed trial ratios. A remainder uniform in a trial
-ratio tending to zero together with $d$ is open. The dimensional
+area from its spread and a dimensionless probability. The uniform comparison below also covers joint decreases of the ratio and $d$ for fixed profiles. The dimensional
 reference area itself tends to zero in this family. Newton's common
 circular trajectory supplies the three force coefficients at launch.
 It does not supply a premise requiring a positive boosted excess.
+
+### Simultaneous decrease of the width and the trial ratio
+
+There is a uniform version for a **fixed initial profile**. For every
+fixed normalized Schwartz $\phi$, finite $\tau_0,Z_0>0$ and boost
+$|z|\le Z_0$, take $\epsilon=\tau d^2\ell^2$, round the angular mode
+using that $\epsilon$, and launch $e^{izX/\tau}\phi(X)$ with the same
+radial cutoff as above. Then, uniformly in $0<\tau\le\tau_0$ and in $z$,
+$$
+ p_\kappa=\langle\phi,\mathbf1_{(0,\infty)}
+     (\Pi_\tau+\kappa Q+z)\phi\rangle+o(1).
+$$
+This includes the localized angular launch. We prove it in two
+overlapping regimes. In both, the retained angular sectors satisfy
+$|\gamma-1|\le C_M\tau d^{3/2}\ell^2$.
+
+**Ratios at least $\ell^{-1/2}$.** The scaled initial momentum
+is shifted by at most $Z_0$. The inner position and momentum norm
+estimates therefore hold with uniform constants, using
+$\Pi_\tau$ in the linear evolution. The extra $1/\tau$ in Duhamel
+costs at most $\ell^{1/2}$, so the error still vanishes since
+$3\kappa/20<1/2$. For the cutoff commutator the coefficients after
+division by $\tau$ are of order $d$ on $\Pi_\tau$ and $\tau d^2$
+on the state.
+
+To bound envelope derivatives independently of $\tau$, factor the
+oscillator flow into a momentum shear, a dilation and free evolution.
+At $u_*$ put $h=B/A$ and $U_\tau(h)=\exp(i\tau h\partial_X^2/2)$.
+The exact expression up to constant phase is
+$$
+ A^{-1/2}
+ \exp\left[\frac{i}{\tau}\left(\frac{\kappa^2 B}{2A}X^2+
+                \frac zA X\right)\right]
+ (U_\tau(h)\phi)(X/A-hz).
+$$
+Indeed the classical matrix has lower left entry $\kappa^2 B$
+and determinant one. Free evolution carries the boost into translation
+by $hz$. At $X=B\xi$ the scaled envelope is
+$\sqrt h (U_\tau(h)\phi)(h(\xi-z))$, uniformly Schwartz since $h$
+stays in a compact subset of $(0,\infty)$. The new radial phase slope
+is $\ell^2(\kappa^2 h y+dz/A)$, outward with the required uniform
+bounds on each retained interval. The transport proof applies with
+$J'(0)=\ell^2\kappa^2h$ and the residual multiplied by $\tau$.
+Since $h\to1/\kappa$, the exit sign probability tends uniformly to the
+displayed spectral probability by
+$U_\tau(h)^* Q U_\tau(h)=Q+h\Pi_\tau$. The uniformly bounded densities
+and tails justify removing both cutoffs.
+
+**Ratios below $\ell^{-1/2}$.** Here $\tau\to0$. Use a single phase
+starting at launch, with initial momentum $z$ in the scaled equation.
+Cut off smoothly to $|X|\le M$ and $|z+\kappa X|\ge\eta$.
+Enlarging $M$ and shrinking $\eta$ removes arbitrarily little norm,
+uniformly for the boosts. The unperturbed scaled rays
+$$
+ X(u)=X(0)\cosh(\kappa u)+(z/\kappa)\sinh(\kappa u)
+$$
+are uniformly outgoing on their selected sides at a sufficiently
+large **fixed** $u=U$. Choose $U$ so both the signed position and
+velocity there are bounded below by positive constants. On $[0,U]$
+each zero is transverse because vanishing speed there would force both
+initial coordinates to vanish, excluded by the cutoff. By compactness
+the speed is bounded away from zero in one common neighbourhood of zero.
+
+We detail the treatment of those crossings. Only on $[0,U]$ replace
+$\log|X|$ in the scaled potential by
+$\log\sqrt{X^2+w^2}$ with $w=\tau^{2/3}$.
+Put $H_w=1+|\log w|$. On a fixed compact interval containing the
+rays with a margin the potential error is $O(w^2 H_w^4)$. Indeed, use
+$X^2\log(1+w^2/X^2)\le w^2$ for $|X|\ge w$ and rescale $X/w$
+inside. The scaled accelerations converge uniformly there to
+$\kappa^2 X$ including the centrifugal error. For example, inside
+$|X|\le w$ the force is $O(wH_w^4)$ plus the modal error, and
+outside it $|X|\,|\log|X||^j$ is bounded for $1\le j\le4$.
+Comparison with the limiting linear equation up to first exit thus
+gives uniform position and velocity convergence through $U$.
+
+Write $G$ for the smoothed scaled acceleration. With
+$P=1-\log\sqrt{X^2+w^2}/\ell$, its cusp part is
+$\kappa^2 X P^3(P-2 X^2/(\ell(X^2+w^2)))$.
+Hence $G'\ge0$ on this compact set for large $\ell$ and
+$$
+ |G^{(j)}(X)|\le C
+ \frac{(1+|\log\sqrt{X^2+w^2}|)^4}{(|X|+w)^{j-1}},
+ \qquad j=1,2,3 .
+$$
+Here $P$ is bounded below away from zero and derivatives of $P$
+of order $j$ cost at most $C_j/(\ell(|X|+w)^j)$.
+In the small neighbourhood the velocity of the limiting linear
+ray has fixed sign and is separated from zero whenever that ray
+approaches zero. A linear ray is monotone or has a single turning
+point, outside a slightly enlarged neighbourhood. Using the uniform
+velocity comparison there, change variables to $X$ on these passages.
+The three bounds integrated in $u$ along each ray are respectively
+$O(1),O(H_w^5),O(H_w^5/w)$. There is no factor proportional to the
+total number of time steps.
+
+At $U$ restore the original force. The rays have $|y|\asymp d$,
+outgoing speed comparable to $d\ell^2$ and the required sign.
+The energy argument gives their terminal radii. Use the same
+Jacobi integrals from time zero with width $d$, $J(0)=1,J'(0)=0$.
+The position and velocity derivatives match continuously at the
+switch. The derivative of the force stays nonnegative, so $J\ge1$
+and the ratio of earlier to later $J$ is at most one. For the early
+part, $d^{j-1}|F^{(j)}|=\ell^4 |G^{(j)}|$, $dt=du/\ell^2$.
+The bounds on the interval after $U/\ell^2$ through $t_2$ are as
+above, now with $q\ge c d$. Growth by $\cosh$ from $U/\ell^2$
+to $t_1$ and from $t_1$ to $t_2$ still gains at least $\ell^8$.
+Consequently, putting $H_*=1+\log\ell+H_w$, the two Jacobi integrals
+give successively
+$$
+ E_2=O(H_*^6),\qquad E_3=O(H_*^{12}/w)\quad (0\le t\le t_2).
+$$
+Indeed, the first interval costs $O(\ell^2t_2 H_w^5)$ for $E_2$,
+and $O(\ell^2t_2 H_w^5(w^{-1}+\sup E_2))$ for $E_3$.
+The later part costs $O(t_2^2\ell^3)$ times the respective factors
+$1,1+\sup E_2$. For $t\ge t_2$, the earlier times through $t_1$
+gain $\ell^{-8}$ in $E_2$ and $\ell^{-16}$ in $E_3$, while the
+remaining force factors are $O(\ell^{-5})$. This gives
+$E_2=O(\ell^{-5}H_*^6)$ and $E_3=O(\ell^{-5}H_*^{12}/w)$ there.
+The Green estimates apply on both retained intervals without a
+caustic. Their images at the switch have opposite signs and velocities
+and stay disjoint.
+
+Transporting the amplitude as above and using the potential error
+only through $U$, the total norm error is bounded by
+$$
+ C\left[\frac{w^2 H_w^4}{\tau}
+       +\tau\ell^2(t_2+T\ell^{-5})H_*^{12}/w\right]=o(1).
+$$
+Indeed $w^2/\tau=\tau/w=\tau^{1/3}$ and
+$\log\ell\le2|\log\tau|$ here. The transported compactly supported
+function lies in the radial operator domain throughout and is continuous
+at the switch. Duhamel on the two intervals therefore compares it with
+the original evolution, without changing the physical potential.
+The terminal expectation tends to the initial probability that
+$z+\kappa X>0$. The spectral expression has the same limit uniformly
+in $z$ by the free shear above and $U_\tau(1/\kappa)\phi\to\phi$
+in norm. This completes the uniform comparison.
+
+The result extends to fixed density matrices by trace-norm approximation.
+It supplies no uniform error for arbitrary $d$-dependent profiles.
+In particular the boosted excess for a fixed profile must vanish in
+positive part if $\tau\to0$ jointly with $d$. This follows also by
+averaging the uniform comparison over $z$ and applying the Husimi
+estimate. No fixed nonzero dimensional floor follows.
 
 ## 5. Consequence for STATE
 
@@ -621,5 +841,9 @@ or a necessary positive action constant.
 
 Three forces sharing the same Lemma X displacement now give a
 radial-position inequality for a common classical preparation.
-If the quantum transport estimates in (28) hold, the explicit squeezed preparation violates that inequality and (30) converts a surviving excess into an action bound relative to the preparation. Whether Newton's trajectory argument independently
+The continuum transport estimate proves the violation for the explicit
+squeezed preparation. Equation (30) gives a relative action bound.
+For fixed profiles a positive boosted excess cannot persist if the trial
+ratio tends to zero with the width. The discrete impulse comparison (C7)
+uses other launch data and a different evolution. Whether Newton's trajectory argument independently
 requires admission of those three responses remains open.

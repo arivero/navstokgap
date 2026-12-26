@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-24. New research is mathematical physics. The
+Updated 2026-12-26. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -156,6 +156,10 @@ a local Euclidean transfer misses at least $9/80$ of a specified
 real-time squared displacement. A positive jump transfer keeps both frequencies.
 [Time cuts and orbital speeds](../notes/alpoge-balaban-newton-peek.md#kepler-motion-and-reflection-at-a-cut)
 and [three-time Kepler preparations](../notes/self-sufficiency-contrast.md#three-radial-readings-on-a-near-circular-kepler-orbit).
+
+The [continuum three-force calculation](../notes/cusp-quantum-preparation-selection.md#three-central-forces-on-the-same-moving-circle)
+now proves the terminal excess for a common squeezed state. The remaining
+question is what would require this excess independently of that state.
 
 Two ellipses approaching the same moving circle recover the force
 gradient on a common subdivision. Each separately can keep its
