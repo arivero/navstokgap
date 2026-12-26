@@ -67,7 +67,10 @@ exchange has a half only with amplitudes. The same holds for uniform fields with
 Yang–Mills fields among them, and free fields are springs that can be divided. Unitary parts that commute with turns and carry
 sharp states into sharp ones, with a bounded growth of the spread, need a unit $h\ge c\thinspace(k^2\tau)^{1/3}$ for the force $k/r^2$ per mass and the
 interval $\tau$ (Theorem 4 there). For lattice fields the
-same method bounds $h$ times the coupling at the scale of the step (Theorems 6 and 7 there). In Yang–Mills
+same method bounds $h$ times the coupling at the scale of the step (Theorems 6 and 7 there).
+[Theorem 8](../notes/newton-polygon-cannot-be-halved.md#equal-parts-on-the-gauss-invariant-space)
+now covers Gauss-invariant states at fixed volume. Its physical-space
+bound still needs control as the number of sites grows. In Yang–Mills
 theory this number, $hg^2$, also sets the mass gap. It goes to zero in the continuum
 limit, and there a step in a fixed ratio to the spacing would have no such parts. For pushes at random times the unit and the force
 fix the mean interval, $h/\sum\lvert\nu_k\rvert$ (section 6 there). For regular pushes the interval is free. Next:

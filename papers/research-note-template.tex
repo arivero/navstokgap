@@ -14,6 +14,15 @@ $else$
 \DeclareUnicodeCharacter{1E93}{\d{z}}
 $endif$
 \usepackage{amsmath,amssymb}
+% Accept the comparison commands used by the web renderer.
+\providecommand{\gt}{>}
+\providecommand{\lt}{<}
+$if(graphics)$
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+% The build converts local SVG figures before the no-shell-escape TeX pass.
+\providecommand{\includesvg}[2][]{\includegraphics[width=.68\linewidth]{papers/#2.pdf}}
+$endif$
 \usepackage[margin=25mm]{geometry}
 $if(tables)$
 \usepackage{longtable,booktabs,array,calc}

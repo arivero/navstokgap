@@ -24,6 +24,13 @@ check:
 programme:
 	$(error Programme snapshots are retired; use research/STATE.md)
 
+ifeq ($(NOTE),newton-polygon-cannot-be-halved)
+paper: papers/newton-rectangle.svg.pdf
+endif
+
+papers/%.svg.pdf: notes/%.svg
+	inkscape "$<" --export-type=pdf --export-filename="$@"
+
 paper:
 	@test -n "$(NOTE)" || (echo "usage: make paper NOTE=<slug> (builds notes/<slug>.md only)"; exit 1)
 	@set -e; title=$$(sed -n '1s/^# //p' notes/$(NOTE).md | cut -c1-90); \

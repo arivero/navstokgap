@@ -79,7 +79,7 @@ src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 <a href="https://github.com/arivero/navstokgap/issues">Issues</a>
 </nav></div></header>
 <main class="wrap">
-<h1>Newton’s polygon cannot be halved</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md">Markdown source</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> In Proposition I
+<h1>Newton’s polygon cannot be halved</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/newton-polygon-cannot-be-halved.pdf">PDF</a></p><p><strong>Claude Opus 5.6, 24 December 2026.</strong> In Proposition I
 of the <em>Principia</em> (Book I) a body moves freely and is pushed
 towards a centre at equal intervals <span
 class="math inline">\(\tau\)</span>. <a
@@ -135,8 +135,10 @@ attraction <span class="math inline">\(k/r^2\)</span> per mass, with a
 positive number <span class="math inline">\(c\)</span> that depends on
 <span class="math inline">\(\kappa\)</span> (Theorem 4). For lattice
 fields the unit times the coupling is bounded in the same way (Theorems
-6 and 7). By the usual law of the running coupling, which is not proved,
-this number also sets the mass gap of Yang–Mills theory.</li>
+6 and 7). On the physical gauge space Theorem 8 gives a bound for each
+fixed box, uniform in the number of parts. By the usual law of the
+running coupling, which is not proved, this number also sets the mass
+gap of Yang–Mills theory.</li>
 </ul>
 <p>The premise of small equal parts therefore asks for amplitudes at the
 first proposition of the <em>Principia</em>. As a statement on
@@ -1244,11 +1246,339 @@ class="math inline">\(\theta=\pi\)</span> the push of one plaquette has
 the phase <span class="math inline">\(8(\tau/a)/hg^2\)</span>. This is
 the number <span class="math inline">\(n\)</span> of section 6, and
 Theorem 7 bounds it, as (3) does for Newton’s polygon.</p>
-<p><strong>The unit and the gap.</strong> So the number <span
-class="math inline">\(hg^2\)</span> at the scale of the step decides
-whether the step can have parts of this kind. The same number sets the
-mass gap <span class="math inline">\(\mu\)</span> of Yang–Mills theory
-on this lattice with steady time. By asymptotic freedom</p>
+<h3 id="equal-parts-on-the-gauss-invariant-space">Equal parts on the
+Gauss-invariant space</h3>
+<p><strong>Theorem 8 (26 December 2026, continuation of 6.1 Sol
+Max).</strong> Fix a finite periodic spatial box with <span
+class="math inline">\(V\)</span> vertices, three side lengths at least
+three, and <span class="math inline">\(\tau/a&gt;0\)</span>. Use the
+gauge step of (7) and (9), with the phase and the free turn in the order
+giving free motion first. Here <span class="math inline">\(h\)</span> is
+the action entering the gauge commutator and <span
+class="math inline">\(\epsilon=hg^2\tau/a\)</span>. There is a
+gauge-invariant localization test, given below, for which the conclusion
+<span class="math inline">\(\epsilon\ge c_V&gt;0\)</span> holds on <span
+class="math display">\[
+{\cal H}_{\rm phys}=L^2(SU(2)^{3V})^{SU(2)^V}.
+\]</span> The hypotheses are the following. On this space <span
+class="math inline">\(R^N=W\)</span> is a root by one unitary <span
+class="math inline">\(R\)</span> commuting with translations and the
+proper lattice turns. For some fixed <span
+class="math inline">\(\kappa\ge0,\delta_1&gt;0\)</span>, whenever a unit
+vector is <span class="math inline">\(\delta\)</span>-localized at a
+reduced point near the launch orbit, <span
+class="math inline">\(\epsilon^{1/4}\le\delta\le\delta_1\)</span>, its
+image is <span
+class="math inline">\((1+\kappa/N)\delta\)</span>-localized at a reduced
+point displaced by less than <span class="math inline">\(d_V\)</span>.
+We choose <span class="math inline">\(d_V\)</span> sufficiently small
+below. The constant is uniform in the number of parts, with no assertion
+of uniformity in <span class="math inline">\(V\)</span>. The
+localization assumption is a dynamical premise on the parts. Spectral
+roots alone need not satisfy it.</p>
+<p><strong>Reduced return.</strong> Use space-fixed electric vectors in
+the frame at the starting end of each directed link. Under a gauge
+rotation <span class="math inline">\(g_x\)</span> they transform by
+<span class="math inline">\(\operatorname{Ad}g_x\)</span>, and <span
+class="math inline">\(U_{xi}\mapsto g_x U_{xi}g_{x+i}^{-1}\)</span>. On
+the four states of (7) the outgoing electric vectors at each vertex are
+<span class="math inline">\(\pi e_i\)</span> in speed units. The
+incoming vectors transported to this vertex have the same three values,
+so the Gauss moment map is zero. Preserving the triad forces each <span
+class="math inline">\(g_x\)</span> to be central. Preserving the links
+then forces a common sign. This stabilizer is exactly the ineffective
+kernel of the action. In particular the phase point is regular even when
+the configuration alone has extra stabilizers.</p>
+<p>Comparing the states at <span class="math inline">\(\theta\)</span>
+and <span class="math inline">\(\theta+2\pi\)</span> requires opposite
+signs across every edge. The checkerboard signs give this gauge
+transformation precisely when every period is even. They keep all
+electric vectors unchanged. An odd period forbids it by multiplication
+around that cycle. The plaquette half traces at zero and <span
+class="math inline">\(\pi\)</span> are respectively <span
+class="math inline">\(1\)</span> and <span
+class="math inline">\(-1\)</span>. Thus the reduced return period <span
+class="math inline">\(p\)</span> is two in the first case and four
+otherwise. Write <span class="math inline">\(u\)</span> for the launch
+class at zero, <span class="math inline">\(S\)</span> for the reduced
+step and <span class="math inline">\(\mathcal B\)</span> for the finite
+translation and proper rotation group of the box.</p>
+<p>We need isolation among symmetry-fixed classes, including
+perturbations of all the links. The effective gauge group acts freely
+near the orbit. The moment map there has full rank since the
+differentials of its components are symplectic contractions with the
+independent action vectors. Take a normal slice to the orbit in the zero
+level using a metric invariant under gauge and lattice transformations.
+The slice maps diffeomorphically to a neighbourhood in the quotient by
+the inverse function theorem and compactness. Lift the lattice turns by
+the common colour turns fixing the representative. Their binary
+ambiguity is in the common central kernel. These lifts and translations
+preserve the slice. Every invariant tangent class has an invariant
+representative, either by that slice or by averaging over the finite
+group.</p>
+<p>Translation invariance of a tangent representative forces constant
+link variations in each direction. The half-turn around axis <span
+class="math inline">\(i\)</span> keeps its directed links and forces
+both variations on them to be parallel to <span
+class="math inline">\(e_i\)</span>. Reversing another link replaces its
+momentum by minus its parallel transport to the other end. For axial
+variations that transport commutes with the link. Thus even on a
+rectangular box the fixed tangent lies in the three angle-speed planes
+<span class="math inline">\((\theta_i,\omega_i)\)</span>. A cube also
+identifies the three planes diagonally. All six axial variations before
+the permutation restrictions satisfy linearized Gauss. None is a nonzero
+pure gauge variation: a spatially constant representative of a gauge
+tangent comes by averaging its infinitesimal gauge parameter over
+translations, and a constant gauge rotation changes the electric vectors
+transversely. These axial families exhaust the local fixed set by the
+fixed-set chart for a finite group (use the exponential of an averaged
+metric). This argument includes nearby classes with changed holonomies.
+It makes no claim of isolation in directions breaking the
+symmetries.</p>
+<p>For unequal axial angles the half trace in plane <span
+class="math inline">\(ij\)</span> is <span
+class="math inline">\(1-2\sin^2(\theta_i/2)\sin^2(\theta_j/2)\)</span>.
+The push along <span class="math inline">\(i\)</span> is therefore <span
+class="math display">\[
+-8(\tau/a)^2\sin(\theta_i/2)\cos(\theta_i/2)
+          \sum_{j\ne i}\sin^2(\theta_j/2).
+\]</span> At the cycle its mixed derivatives with respect to the other
+angles vanish. The diagonal derivatives of the push alternate between
+zero and <span class="math inline">\(8(\tau/a)^2\)</span>. Hence on
+every plane the two-step derivative has determinant one and trace <span
+class="math inline">\(2+16(\tau/a)^2\)</span>. For the even box the
+checkerboard identification has identity differential on these
+parameters. For the other boxes square the two-step derivative. In
+either case the return derivative has no fixed vector on the
+symmetry-fixed tangent. This also proves the local classical
+obstruction. A symmetry-preserving root commutes with <span
+class="math inline">\(S^p\)</span>, so a sufficiently small first
+displacement of <span class="math inline">\(u\)</span> must fix <span
+class="math inline">\(u\)</span>.</p>
+<p><strong>Physical localization.</strong> Put <span
+class="math inline">\(Q=SU(2)^{3V}\)</span> with its product
+bi-invariant metric. Use finitely many real, smooth, gauge-invariant
+observables <span class="math inline">\(F_i\)</span> on <span
+class="math inline">\(T^*Q\)</span> with compact momentum support. Take
+coordinates on a tube about each cycle orbit modulo gauge, multiplied by
+a cutoff equal to one on a smaller tube. Include the cutoff itself for
+each disjoint tube and take all lattice translates and turns of the
+list. Such coordinates exist on the full phase-space tubes by the same
+free-action argument. Restricting to the Gauss surface gives local
+coordinates there. The list separates each point in the inner tubes from
+every other orbit, and its Euclidean distance is locally equivalent to
+orbit distance. Let <span class="math display">\[
+D(v,w)=|F(v)-F(w)|,\quad b_v=|F-F(v)|^2,\quad
+\delta_v(\psi)^2=\langle\psi,{\cal A}_\epsilon(b_v)\psi\rangle .
+\]</span> Here <span class="math inline">\(D\)</span> measures the small
+displacement in the hypothesis, within the inner tubes. To define the
+positive unital quantization <span class="math inline">\(\mathcal
+A\)</span>, use a finite chart partition <span
+class="math inline">\(\sum\chi_j^2=1\)</span> on <span
+class="math inline">\(Q\)</span>. Transfer <span
+class="math inline">\(\chi_j\psi\)</span> as a half-density to Euclidean
+space by zero extension. Use the Gaussian coherent-state resolution of
+identity of width <span class="math inline">\(\sqrt\epsilon\)</span>
+there with a larger chart cutoff on symbols, filling the remaining
+symbol weight by evaluation at a fixed phase point. Choose the larger
+cutoff equal to one near <span
+class="math inline">\(\operatorname{supp}\chi_j\)</span>. Pull back,
+sum, and average the quantization covariantly over gauge and lattice
+symmetries. Covariant averaging rotates both symbol and operator, so it
+preserves the principal symbol. Invariant symbols give operators
+preserving the physical space. Equivalently, measure the list on the
+resulting positive operator-valued measure and use its root mean square
+distance to the classical list.</p>
+<p>Two estimates will be used. For unit vectors with widths <span
+class="math inline">\(\delta,\delta&#39;\)</span> at <span
+class="math inline">\(v,w\)</span>, Cauchy–Schwarz in the common
+resolution gives <span class="math display">\[
+D(v,w)|\langle\psi,\psi&#39;\rangle|\le\delta+\delta&#39;.
+\]</span> The width at one centre is a seminorm before normalization and
+obeys the triangle inequality. Also, for <span
+class="math inline">\(0\le j\le p\)</span> and <span
+class="math inline">\(v\)</span> sufficiently near <span
+class="math inline">\(u\)</span>, <span class="math display">\[
+\delta_{S^jv}(W^j\psi)\le C_V(\delta_v(\psi)+\sqrt\epsilon).
+\]</span> To justify the latter, <span
+class="math inline">\(b_{S^jv}\circ S^j\le C_V b_v\)</span> on the full
+phase space by the smooth step and the coordinate bounds in the tubes.
+Outside the coordinate neighbourhood <span
+class="math inline">\(b_v\)</span> is bounded below by separation,
+compactness and the cutoff component at large momenta. Here <span
+class="math inline">\(S\)</span> also denotes the unreduced step. The
+fixed-time symbol error is <span
+class="math inline">\(O_V(\epsilon)\)</span> in operator norm. We spell
+out the inputs since the unbounded electric momentum is absent from the
+test list.</p>
+<p>For smooth symbols constant outside compact momentum sets, subtract
+the constant. Gaussian quantization in a chart has the Weyl symbol
+smoothed by a Gaussian of variance <span
+class="math inline">\(O(\epsilon)\)</span>, changing each fixed finite
+symbol seminorm by <span class="math inline">\(O(\epsilon)\)</span> by
+Taylor expansion. The auxiliary cutoff outside the larger chart
+contributes an exponentially small norm after multiplication by <span
+class="math inline">\(\chi_j\)</span> on both sides. Local coordinate
+changes, the partition and compact group averaging give the same
+principal symbol modulo <span
+class="math inline">\(O_V(\epsilon)\)</span> by the smooth semiclassical
+calculus. For propagation use the fixed-time Egorov argument <a
+href="https://math.jhu.edu/~lindblad/633/Zworski_final.pdf">Zworski,
+<em>Semiclassical Analysis</em>, Theorem 11.1</a> (smooth-symbol
+theorem, as used in the <a href="newton-insertion-action.html">earlier
+propagation estimate</a>). Here the free generator is the semiclassical
+Laplacian divided by two with the positive sign, the kick generator a
+smooth multiplication operator. All transported compact symbols stay in
+a compact momentum set for the at most eight unit flows. In each chart
+the commutator divided by <span class="math inline">\(i\epsilon\)</span>
+differs from the corresponding Poisson bracket by <span
+class="math inline">\(O_V(\epsilon)\)</span> in operator norm. The
+differential part has degree two and its coefficients are smooth on the
+chart support. The cutoff derivatives at principal order sum to the
+derivative of <span class="math inline">\(\sum\chi_j^2=1\)</span>.
+Integrate the transported-symbol derivative and use unitarity. This
+proves the claimed error for a conventional smooth quantization, hence
+also for the positive one by the endpoint comparisons. No estimate for
+an individual unknown root was used.</p>
+<p><strong>An actual physical packet.</strong> Write <span
+class="math inline">\(u=[q,\xi]\)</span>. In metric normal coordinates
+<span class="math inline">\(y\)</span> at <span
+class="math inline">\(q\)</span> take a normalized cut-off Gaussian
+<span class="math inline">\(\varphi_\epsilon\)</span> proportional to
+<span class="math inline">\(\exp(-|y|^2/(2\epsilon)+i\xi
+y/\epsilon)\)</span> with radial cutoff one near zero. It is fixed by
+the lifted box symmetries. Average it over the effective gauge group
+with Haar probability, writing the orthogonal projector as <span
+class="math inline">\(\mathcal P\)</span>. If <span
+class="math inline">\(m=3V\)</span> then <span class="math display">\[
+\|\mathcal P\varphi_\epsilon\|^2
+   =\epsilon^{m/2}(c_u+o(1)),\quad c_u&gt;0,\qquad
+\delta_u\left(\frac{\mathcal P\varphi_\epsilon}
+                    {\|\mathcal P\varphi_\epsilon\|}\right)
+   =O_V(\sqrt\epsilon).
+\]</span></p>
+<p>For the first assertion integrate the matrix coefficient <span
+class="math inline">\(\langle\varphi_\epsilon,g\varphi_\epsilon\rangle\)</span>.
+At <span class="math inline">\(g=\exp(\sqrt\epsilon\,X)\)</span> let
+<span class="math inline">\(v_X\)</span> be the infinitesimal
+configuration displacement and <span class="math inline">\(w_X\)</span>
+the infinitesimal covector change in these coordinates. The phase of
+order <span class="math inline">\(1/\sqrt\epsilon\)</span> vanishes by
+<span class="math inline">\(\xi v_X=0\)</span>, exactly the Gauss
+constraint. Writing <span
+class="math inline">\(y=\sqrt\epsilon\,z\)</span>, the limiting phase is
+<span class="math inline">\(w_X\cdot(z-v_X/2)\)</span>. Expand the
+inverse flow of the action vector field <span
+class="math inline">\(B\)</span> as <span
+class="math inline">\(y-\sqrt\epsilon B(y)+\epsilon DB(y)B(y)/2\)</span>
+with <span class="math inline">\(w_X=-DB(0)^T\xi\)</span>. The product
+of Gaussian envelopes is centred at <span
+class="math inline">\(v_X/2\)</span>. The limiting matrix coefficient is
+<span class="math inline">\(\exp[-(|v_X|^2+|w_X|^2)/4]\)</span>. Its
+integral against the Haar density at the identity is finite and positive
+by injectivity of the infinitesimal phase-space action.</p>
+<p>For domination, cut-off packets have overlap bounded by <span
+class="math inline">\(C_{V,k}(1+\operatorname{dist}(g,1)/\sqrt\epsilon)^{-k}\)</span>
+for arbitrary fixed <span class="math inline">\(k\)</span>. Indeed the
+phase-point separation controls group distance by the trivial effective
+stabilizer and compactness. Position separation gives Gaussian tails.
+When covector separation dominates, discard the tails outside a
+sufficiently small fixed fraction of that separation in the normal chart
+and integrate the phase difference by parts. Its gradient there is
+bounded below by a constant times the separation and each derivative of
+the envelopes costs <span
+class="math inline">\(O_V(\epsilon^{-1/2})\)</span> in scaled norms. For
+separations below <span class="math inline">\(\sqrt\epsilon\)</span> use
+the trivial bound. This proves domination with <span
+class="math inline">\(k&gt;m\)</span> after rescaling.</p>
+<p>For the width numerator integrate the same coefficient with <span
+class="math inline">\(\mathcal A_\epsilon(b_u)\)</span> inserted once,
+since this operator commutes with <span class="math inline">\(\mathcal
+P\)</span>. It gains a factor <span
+class="math inline">\(O_V(\epsilon)\)</span> in the overlap bound. In
+fact applying the operator to the initial packet gives <span
+class="math inline">\(\epsilon\)</span> times a packet with uniformly
+Schwartz rescaled envelope, up to errors of arbitrary order. In the
+rescaled Weyl integral the constant and linear Taylor terms vanish at
+<span class="math inline">\((q,\xi)\)</span> and the Gaussian smoothing
+and lower symbols start at order <span
+class="math inline">\(\epsilon\)</span>. Taylor’s formula with
+derivatives gives the same bound in every fixed Schwartz seminorm, using
+integration by parts off the chart. The compact averages preserve these
+bounds. Division by the first estimate proves the second. Averaging the
+packet itself thus costs a volume-dependent normalization, with no loss
+of a power in the normalized width.</p>
+<p><strong>An overlap kept by all parts.</strong> Let <span
+class="math inline">\(\psi\)</span> be this normalized invariant packet
+and <span class="math inline">\(U=W^p\)</span>. Both <span
+class="math inline">\(\psi\)</span> and <span
+class="math inline">\(U\psi\)</span> have width <span
+class="math inline">\(O_V(\sqrt\epsilon)\)</span> at <span
+class="math inline">\(u\)</span>. Put <span
+class="math inline">\(v_\theta=\psi+e^{i\theta}U\psi\)</span>. The mean
+of <span class="math inline">\(e^{i\theta}\langle
+v_\theta,Uv_\theta\rangle\)</span> is one using the inner product linear
+in the second entry. For some phase the overlap has modulus at least
+one, hence <span class="math inline">\(1\le\|v_\theta\|\le2\)</span>.
+Its normalization <span class="math inline">\(\Psi\)</span> is symmetry
+invariant, has width <span
+class="math inline">\(O_V(\sqrt\epsilon)\)</span> and satisfies <span
+class="math inline">\(|\langle\Psi,U\Psi\rangle|\ge1/4\)</span>. Every
+<span class="math inline">\(\Psi_j=R^j\Psi\)</span> has the same two
+properties of symmetry and return overlap because <span
+class="math inline">\(R\)</span> commutes with its power <span
+class="math inline">\(W\)</span>.</p>
+<p>In the reduced chart, the map consisting of <span
+class="math inline">\(F(S^p v)-F(v)\)</span> and all <span
+class="math inline">\(F(\sigma v)-F(v)\)</span>, <span
+class="math inline">\(\sigma\in\mathcal B\)</span>, has injective
+derivative at <span class="math inline">\(u\)</span>. Indeed a kernel
+vector would be invariant and fixed by the return derivative just
+computed. Thus on a sufficiently small closed ball of radius <span
+class="math inline">\(r_V\)</span> about <span
+class="math inline">\(u\)</span>, <span
+class="math inline">\(D(v,u)\)</span> is at most a constant times the
+largest of these differences in norm. Choose the ball inside the
+admitted neighbourhood, disjoint from <span
+class="math inline">\(Su\)</span>, and take <span
+class="math inline">\(d_V&lt;r_V/3\)</span>. Start <span
+class="math inline">\(\Psi\)</span> at <span
+class="math inline">\(u\)</span> with declared width <span
+class="math inline">\(\epsilon^{1/4}\)</span>. At any part, a centre
+<span class="math inline">\(v\)</span> in this ball with declared width
+at most <span class="math inline">\(e^\kappa\epsilon^{1/4}\)</span> has
+<span class="math display">\[
+D(v,\sigma v)\le2e^\kappa\epsilon^{1/4},\qquad
+D(v,S^p v)\le C_V(1+e^\kappa)\epsilon^{1/4}.
+\]</span> Use symmetry for the first bound and the return overlap and
+propagation for the second. Hence the centre is within <span
+class="math inline">\(B_V\epsilon^{1/4}\)</span> of <span
+class="math inline">\(u\)</span> at <strong>every</strong> part, with no
+summation of centre errors. Choose <span
+class="math inline">\(\epsilon\)</span> small enough for packet and
+propagation estimates and <span class="math display">\[
+e^\kappa\epsilon^{1/4}&lt;\delta_1,\qquad
+B_V\epsilon^{1/4}&lt;r_V/3,\qquad
+(B_V+C_V)\epsilon^{1/4}&lt;D(u,Su).
+\]</span> Increase <span class="math inline">\(C_V\)</span> to include
+the one-step width bound. Induction now keeps every next centre in the
+ball since each displacement is below <span
+class="math inline">\(d_V\)</span>. At <span
+class="math inline">\(j=N\)</span> this contradicts localization of
+<span class="math inline">\(W\Psi\)</span> at <span
+class="math inline">\(Su\)</span>. These three inequalities and the
+finite packet threshold specify the dependence of <span
+class="math inline">\(c_V\)</span> on the chosen chart and box. The
+orbit integral has dimension <span class="math inline">\(3V\)</span> and
+the chart, symbol and inverse derivative constants depend on the box. A
+bound uniform under volume growth remains open. This proof assumes no
+physical spectral gap.</p>
+<h3 id="the-unit-and-the-gap">The unit and the gap</h3>
+<p>For the unreduced, volume-uniform premise of Theorem 7 the number
+<span class="math inline">\(hg^2\)</span> at the scale of the step
+decides whether the step can have parts of this kind. The same number
+sets the mass gap <span class="math inline">\(\mu\)</span> of Yang–Mills
+theory on this lattice with steady time. By asymptotic freedom</p>
 <p><span class="math display">\[
 \mu\simeq\frac1a\thinspace e^{-1/(2b_0hg^2)},\qquad
 b_0=\frac{11n}{48\pi^2}\quad\text{for }SU(n),
@@ -1389,6 +1719,10 @@ Formula (7), the four states and the trace were also confirmed by a
 numerical calculation on a small lattice. No person has reviewed the
 note.</p>
 <h2 id="consequence-for-state">10. Consequence for STATE</h2>
+<p>On a fixed gauge lattice the physical orbit and a normalized
+invariant packet now give a small-part obstruction directly on the Gauss
+space. The constants can deteriorate with the number of sites. A
+continuum action floor would require additional uniform estimates.</p>
 <p>Premise D excludes <span class="math inline">\(h=0\)</span> for
 Newton’s own polygon, at every interval and for every power of the
 distance except the first. The proof needs neither crossing paths nor
