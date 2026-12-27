@@ -29,3 +29,7 @@ The [original plan](research/continuum-proof-assault-plan.md), [source annotatio
 - [A gauge-invariant nonconstant-mode Feshbach benchmark in $3+1$ dimensions: free $U(1)$ Maxwell theory](notes/u1-maxwell-fibre-feshbach-benchmark.md)
 - [Halving goes to the ultraviolet; confinement lives in the infrared](notes/uv-halving-ir-confinement.md)
 - [The weak-coupling gap in a small box reduces to three inequalities through the Schur complement](notes/weak-coupling-feshbach-reduction.md)
+
+## Working drafts
+
+[Five September drafts](publication-drafts/README.md) develop the Maxwell projection, Gaussian blocking, strong-coupling mixing, reconstruction and conditional action argument. The [publication plan](publication-routes/04-gauge-benchmark-publication-plan.md) records the scope and review still required at the time. These drafts have no journal or authorship approval.
