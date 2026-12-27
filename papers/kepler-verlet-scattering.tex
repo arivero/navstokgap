@@ -1,0 +1,575 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{booktabs,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,urlcolor=MidnightBlue,citecolor=MidnightBlue]{hyperref}
+\hypersetup{pdftitle={Kepler scattering under simultaneous mesh refinement and angular momentum collapse}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\av}[1]{\overline{#1}}
+\newcommand{\ang}{\operatorname{arg}}
+\newcommand{\diag}{\operatorname{diag}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Kepler scattering near collision}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[2]
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\textsc{Mathematical physics \quad / \quad navstokgap}\hfill 27 December 2026}
+\par\medskip\hrule\bigskip
+\noindent{\LARGE\bfseries Kepler scattering under simultaneous mesh refinement and angular momentum collapse\par}
+\medskip
+\noindent{\small Research note \quad $\cdot$ \quad Continuation credit \quad 6.1 Sol Max}
+\bigskip
+
+\noindent\textbf{Abstract.}
+Two equal-time polygons start from identical parabolic data at a fixed
+radius. Both preserve the area law, both return to that radius with
+exactly zero energy, and their actions approach the same value.
+Their exit directions can stay apart as both meshes go to zero.
+We construct these passages for velocity Verlet by tuning the step
+to place the minimum nodal radius at a symmetry vertex. For specific angular momentum $\ell$,
+force parameter $k$ and step $h$, the relevant ratio is $d=hk^2/\ell^3$.
+We prove a return-angle defect $-5\pi d^2/8$ to leading order, with
+a remainder uniform in the distance to the initial point in periapsis
+units. The peak energy error and the action defect have different
+scalings. A uniform physical bound on energy at all vertices restores
+angular convergence in the small-$d$ family.
+
+\section{What does the area law control?}
+
+Newton's construction in Book I, Proposition I of the \emph{Principia}
+gives an exact statement at every finite subdivision. A radial impulse
+leaves the areal velocity unchanged \cite{newton}. To study the orbit
+selected by refinement one must also prescribe the impulses. We take
+the planar inverse-square force, with a centered velocity at each node.
+All quantities are per unit mass. Write $Q,V$ for physical position and
+velocity, $k>0$ for the gravitational parameter, $R>0$ for the observation
+radius and $0<\ell<\sqrt{2kR}$ for the angular momentum. Start with
+\[
+ Q_0=(R,0),\qquad V_0=\left(-\sqrt{2k/R-\ell^2/R^2},\,\ell/R\right).
+\]
+Our two polygons use the same $Q_0,V_0$ for each $\ell$. Their first
+chord velocities include the respective half kicks. The data vary
+with $\ell$, so fixed-data convergence away from collision remains intact.
+
+The length, time and speed units are $\ell^2/k$, $\ell^3/k^2$ and
+$k/\ell$. Denote the scaled variables by $x,v$ and set
+\[
+ A=\frac{kR}{\ell^2},\qquad d=\frac{hk^2}{\ell^3},\qquad
+ g(x)=\frac{x}{|x|^3},\qquad E=\frac{|v|^2}{2}-\frac1{|x|}.
+\]
+Thus $x_0=(A,0)$ and $v_0=(-\sqrt{2A-1}/A,1/A)$. A prime denotes
+one complete step of velocity Verlet,
+\begin{equation}\label{map}
+ w=v-\tfrac d2g(x),\qquad x'=x+dw,\qquad v'=w-\tfrac d2g(x').
+\end{equation}
+This map preserves $x\times v=1$ and $x\times x'=d$ exactly, where
+$\times$ is the signed planar determinant. Its position recurrence is
+$x_{j+1}-2x_j+x_{j-1}=-d^2g(x_j)$. The continuum comparison is the
+parabola with $r=|x|=1/(1+\cos f)$ at true anomaly $f$. Its sweep
+between the two visits to $A$ is $2F$, where $F=\arccos(A^{-1}-1)$.
+
+\begin{theorem}[Reflected return]\label{thm}
+There are absolute constants $A_0$ large and $s_0>0$ small with the
+following property. For $A\ge A_0$ and $0<s<s_0$, one can choose an
+integer $N$ and a step $d=s+O(s^2 A^{-3/2})$ for which the vertex radii
+decrease strictly to a turning vertex at $N$ and return in reverse
+order. At $2N$ the radius is $A$ and $E=0$ exactly. Let $\Theta$ be
+the sum of the positive angular increments. With $z_j=1/|x_j|$,
+let $\mathcal E_j=(k^2/\ell^2)E_j$ and take the specific discrete action
+\[
+ S_h=\ell\sum_{j=0}^{2N-1}d\left(\frac{|w_j|^2}{2}
+                    +\frac{z_j+z_{j+1}}{2}\right).
+\]
+Uniformly in $A,s$, one has
+\begin{align}
+ \Theta-2F&=-\frac{5\pi}{8}d^2+O(d^4+d^2 A^{-7/2}),\label{mainangle}\\
+ \max_j|\mathcal E_j|&=\frac{k^2}{\ell^2}
+       \left[2d^2+O(d^4+d^2 A^{-4})\right],\label{mainenergy}\\
+ S_h-4\sqrt{2kR-\ell^2}&=-\frac{3\pi}{4}\ell d^2+
+                O\left(\ell d^4+\ell d^2 A^{-5/2}\right).\label{mainact}
+\end{align}
+For fixed sufficiently small $s>0$ the exit angle has a limit as
+$A\to\infty$ along these vertex-centered solutions.
+\end{theorem}
+
+Compare the construction at $s=\lambda$ fixed and at $s=A^{-1}$
+for all sufficiently large $A$. Both physical steps tend to zero.
+The second sweep tends to $2\pi$. The first differs from it in the
+limit by $-5\pi\lambda^2/8+O(\lambda^4)$, nonzero for small positive
+$\lambda$. At return, conservation of angular momentum and zero energy
+fix both velocity components in the radial frame, so the velocity
+directions differ by the same angle. Both actions tend to $4\sqrt{2kR}$.
+
+\paragraph{Relation to ordinary precession.}
+For a bound ellipse, the leading St\"ormer--Verlet precession per
+revolution in these units is $-\pi(1+e^2/4)d^2/2$ at eccentricity $e$
+\cite{vermeeren,chin}. Its formal value at $e=1$ predicts the coefficient
+in \eqref{mainangle}. That substitution gives no bound on a remainder
+as the scaled flight time diverges. We obtain such a bound directly,
+together with a construction satisfying the two endpoint conditions.
+
+\section{Controlling a long incoming leg}\label{sec:tails}
+
+Write $r=|x|$, $z=1/r$, $e=x/r$, $t=Je$ for counterclockwise
+quarter-turn $J$, and $v=u e+z t$. Then
+\begin{equation}\label{ident}
+ u^2=2z-z^2+2E,\qquad
+ |x'|^2=(r+du-d^2z^2/2)^2+d^2 z^2.
+\end{equation}
+All $O$ constants below are uniform for the indicated small steps.
+We first estimate one step at any $r>0$ where $\sqrt r\,|v|$ is bounded.
+Rescaling length by $r$ and time by $r^{3/2}$ puts this step on a compact
+set with step $\delta=d/r^{3/2}$. All derivatives needed below are
+bounded for small $|\delta|$, since the rescaled chord stays away from
+zero. Primes and endpoint averages $\av{B}=(B+B')/2$ refer to \eqref{map}.
+
+\begin{lemma}[Energy and chord estimates]\label{lem:mod}
+Put $U=-1/r$, $g=\nabla U$, and
+\[
+ B=\frac{v\cdot Dg\,v}{12}-\frac{|g|^2}{24}
+ =\frac{z^4(2z-3)}8-\frac{z^3E}3,\qquad K=E+d^2B .
+\]
+On the above scaled compact sets,
+\begin{align}
+ E'-E&=O(d^3r^{-11/2}),&
+ K'-K&=O(d^5r^{-17/2}),\label{defects}\\
+ C:=|w|^2/2-\av z&=\av E+3d^2\av B+O(d^4 r^{-7}).\label{chord}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+The formula for $B$ uses $Dg=z^3(I-3ee^T)$ and \eqref{ident}.
+Direct substitution gives
+\[
+ E'-E=U(x')-U(x)-\tfrac d2 w\cdot(g+g')
+                +\tfrac{d^2}8(|g'|^2-|g|^2).
+\]
+At unit radius the cubic coefficient is
+$-D^3U[v,v,v]/12+v\cdot Dg\,g/4$, the negative of the derivative
+of $B$ along the exact flow. Thus $K'-K$ starts at order four.
+Reversibility eliminates that order. Indeed, any smooth local defect
+$L_d(y)=-L_{-d}(M_d y)$ for the step map $M_d$ has vanishing leading
+even coefficient, by comparing coefficients with $M_0=I$. Here $K$
+is even in $d$. For the chord identity use
+\[
+ C-\av E=\frac d4 w\cdot(g'-g)-\frac{d^2}{16}(|g|^2+|g'|^2).
+\]
+Its quadratic coefficient is $3B$. Subtracting $3d^2\av B$ gives
+a quantity invariant under reversing the step, which eliminates the
+cubic coefficient by the same comparison. Finally energy scales as
+$r^{-1}$ and $d^2B$ as $r^{-1}\delta^2$, giving all the displayed powers.
+\end{proof}
+
+\begin{lemma}[Arrival clock]\label{lem:clock}
+For all small $d>0$, start at $A\ge 8$ and let $j_*$ be the first
+index with $r_{j_*}\le4$. This index is finite, $r_{j_*}\ge3$,
+and up to and including entry
+\begin{align}
+ |E_j|&\le C d^2 r_j^{-4},&
+ |K_j-K_0|&\le C d^4 r_j^{-7},\label{inbound}\\
+ T(r_j)&=T(A)-jd+O(d^2),&
+ T(r)&=\frac{y^3+3y}{6},\qquad y=\sqrt{2r-1}.\label{clock}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+On the incoming leg, suppose $r\ge4$, $u<0$ and $|E|\le 1/(8r)$.
+Then $-u\asymp r^{-1/2}$, $|v|\le2r^{-1/2}$ and
+\[
+ c d r^{-1/2}\le r-r'\le C d r^{-1/2},\qquad
+ u'=u+O(d r^{-2})<0
+\]
+by \eqref{map}--\eqref{ident}. In particular the first step past 4
+cannot go below 3. For any prefix on which these estimates hold and
+any $p>3/2$,
+\begin{equation}\label{tailsum}
+ \sum_{j<m}d r_j^{-p}\le C_p\int_{r_m}^A r^{1/2-p}\,\dd r
+ \le C'_p r_m^{3/2-p}.
+\end{equation}
+Summing \eqref{defects} at $p=11/2,17/2$ gives \eqref{inbound},
+improving the energy hypothesis for small $d$. This closes the
+induction, and the radial decrement is bounded below by $cd/\sqrt A$
+until entry.
+
+For $P(r)=\sqrt{2r-1}/r$, we have $T'=1/P$ and
+$u=-P+O(d^2r^{-7/2})$. Expanding \eqref{ident} yields
+\[
+ r'-r=-dP+\tfrac12 d^2 PP'+O(d^3r^{-7/2}),
+ \qquad PP'=r^{-3}-r^{-2},
+\]
+where $P'$ is the ordinary derivative. In the Taylor expansion of
+$T(r')$ the quadratic terms cancel. Since $T'''=O(r^{-3/2})$ on the
+tail, $T(r')-T(r)=-d+O(d^3r^{-3})$. Equation \eqref{tailsum} at $p=3$
+bounds the total clock error by $O(d^2)$ even as $A\to\infty$.
+\end{proof}
+
+\section{Choosing the step to match the exit energy}\label{sec:shoot}
+
+In a frame aligned with periapsis, the exact parabola has the
+parametrization
+\[
+ x=\big((1-Y^2)/2,Y\big),\quad r=(1+Y^2)/2,\quad
+ t_{\rm orb}=(Y^3+3Y)/6,\quad M=x\cdot v=Y .
+\]
+Thus $Y$ as a function of $t_{\rm orb}$ has derivative $1/r$.
+At entry $j_*$, after a rotation, the radial and transverse components
+and the radius agree to $O(d^2)$ with the exact orbit at time
+$j_*d-T(A)$ by Lemma~\ref{lem:clock}. Over any fixed subsequent
+time interval the parabola stays in a compact annulus away from the
+origin. The map \eqref{map} has local error $O(d^3)$ by Taylor expansion
+and Lipschitz bound $1+Cd$ on a compact tube around that arc. Summing
+the geometric error bound gives state error $O(d^2)$ and keeps the
+iterates within the tube for small $d$. In particular \eqref{inbound}
+continues to hold through the turn by summing \eqref{defects} over
+$O(1/d)$ steps there.
+
+Take $N$ nearest to $T(A)/s$ and vary $d$ between
+\[
+ d_\pm=\frac{T(A)\pm s/4}{N}.
+\]
+Throughout the interval $d=s+O(s^2 A^{-3/2})$. The previous estimates
+apply through step $N+1$ since $T(r_{j_*})$ stays in a fixed positive
+interval and $Nd-T(A)\in[-s/4,s/4]$. In particular
+\[
+ M_N=Y\big(Nd-T(A)\big)+O(d^2).
+\]
+The two endpoint signs differ since $\dot Y(0)=2$. The full finite
+composition is continuous in $d$ throughout the interval, even where
+the auxiliary entry index changes. Choose a root of $M_N=0$. Then
+\begin{equation}\label{center}
+ Nd=T(A)+O(d^2),\qquad r_N=\tfrac12+O(d^2).
+\end{equation}
+Reflection $S$ across the line through $x_N$ and the origin gives
+$(x_{N+j},v_{N+j})=(Sx_{N-j},-Sv_{N-j})$, since this time reversal
+fixes the central state and reverses \eqref{map}. In particular the
+energy at return is exactly zero and \eqref{inbound} holds by reflection
+on the entire orbit. We have $r\ge1/3$ and $|v|+|w|\le C/\sqrt r$.
+
+To check monotonicity and the first return, use
+\begin{equation}\label{virial}
+ M'-M=d(|w|^2-\av z),\qquad
+ \frac{r'^2-r^2}{2d}=M+\tfrac d2(|w|^2-z)
+                   =M'-\tfrac d2(|w|^2-z').
+\end{equation}
+Since $|w|^2=2z+O(d r^{-5/2}+d^2r^{-4})$ and $z'=z+O(d r^{-5/2})$,
+the middle value in the second identity lies strictly between $M$ and
+$M'$. Thus $M$ increases and the radii turn precisely at its zero.
+Each half of the polygon obeys the summation bound
+$\sum d r_j^{-p}\le C_p$ for $p>3/2$, using \eqref{tailsum}
+on the tail and bounded duration in the central region.
+
+\section{Turning the angular error into a finite integral}\label{sec:angle}
+
+The Runge--Lenz vector in our units and its magnitude are
+\[
+ L=-Jv-e=(z-1)e-u t,\qquad a=|L|=\sqrt{1+2E}.
+\]
+Write $\theta=\ang x$, $\phi=\ang L$ and $f=\theta-\phi$, taking
+successive small angular increments with continuous lifts. Then
+\begin{equation}\label{anomaly}
+ z=1+a\cos f,\qquad u=a\sin f,\qquad |a-1|\le Cd^2 .
+\end{equation}
+We will sum the defect in $\phi$ using $f$ as the independent
+variable. This keeps the integration interval bounded.
+
+\paragraph{One step at large radius.}
+In the initial radial frame, put $\eta=dz$ and
+\[
+ X=x'/r=(1+\eta u-\eta^2z/2)e+\eta zt,\quad
+ v'=v-\tfrac12\eta z(e+X/|X|^3),\quad z'=z/|X|.
+\]
+For $|E|\le1/4$, $z\ge0$ the pairs $(z,u)$ lie in a compact set,
+and $a$ stays away from zero. These formulas and both angular
+increments have bounded derivatives in small $\eta$, including at
+$z=0$. Since \eqref{map} is second order and $L$ is constant for
+the exact flow, $\Delta\phi=O(d^3z^3)$ by Taylor expansion in $\eta$
+at fixed $z>0$ and continuity at $z=0$. The polar increment is
+$\arctan(\eta z/(1+\eta u-\eta^2z/2))$. Hence
+\begin{equation}\label{df}
+ \tfrac12 dz^2\le\Delta f\le 2dz^2<\pi/2.
+\end{equation}
+Initially $f=-F$. On the incoming leg $u<0$ up to the turning vertex
+by \eqref{virial}. Equations \eqref{anomaly} and \eqref{df} prevent
+a jump past zero, and $f_N=0$. Reflection gives $f_{2N}=F$,
+so $\Theta=2F+\sum\Delta\phi$.
+
+\paragraph{Local rotation.}
+With $b(x)=Jg(x)=z^2 t$ we have exactly
+\[
+ \Delta L=\tfrac d2\big(b(x)+b(x')\big)-(e'-e).
+\]
+On the exact orbit $\dot e=b(x)$. Replacing $x'$ by the exact
+endpoint would give the trapezoid error $d^3 e^{(3)}/12+O(d^4)$
+at a fixed state. The position in \eqref{map} exceeds the exact
+endpoint by $d^3Dg\,v/6+O(d^4)$ as a vector difference. The resulting
+change of $e'$ is $d^3z^5 t/6+O(d^4)$, while the change in the first
+term is fourth order. Differentiating with $\dot z=-uz^2$,
+$\dot u=z^3-z^2$ and $\dot t=-z^2 e$ gives
+\[
+ e^{(3)}=6uz^5e+(6u^2z^4+2z^5-3z^6)t .
+\]
+Consequently the cubic coefficient in $\Delta L$ is
+$D=uz^5e/2+(u^2z^4/2-z^6/4)t$. That in $\Delta\phi$ is
+$L\times D/a^2=z^2G$ with
+\[
+ G(z,u)=\frac{(2z-1)u^2 z^2/2-(z-1)z^4/4}{(z-1)^2+u^2}.
+\]
+A symmetric version with summable remainder is
+\begin{equation}\label{symangle}
+ \Delta\phi=d^2\Delta f\,\av G+O(d^5z^5).
+\end{equation}
+Indeed, the residual vanishes through degree three at each fixed state
+since $\Delta f=dz^2+O(d^2)$. It changes sign on reversing the step,
+so the fourth coefficient also vanishes. The residual is smooth in
+$\eta$ up to $z=0$ because $G/z^2$ extends smoothly and
+$d^2z'^2=\eta^2/|X|^2$. This gives the stated uniform remainder.
+
+\paragraph{Summation.}
+By \eqref{anomaly}, $G=P_*(1+\cos f)+O(d^2)$ with
+$P_*(z)=-z^3+11z^4/4-5z^5/4$. The sum of the remainders in
+\eqref{symangle} is $O(d^4)$ by the weighted bound after \eqref{virial}.
+Replacing $G$ at both ends of each step costs $O(d^4)$ since
+$\sum\Delta f=2F$. The trapezoid rule in $f$ has error bounded by a
+constant times $\sum(\Delta f)^3=O(d^2)$. Thus
+\begin{equation}\label{angleintegral}
+ \Theta-2F=d^2\int_{-F}^F P_*(1+\cos f)\,\dd f+O(d^4).
+\end{equation}
+The full-period means of $(1+\cos f)^n$ are $2^{-n}\binom{2n}{n}$.
+For $n=3,4,5$ they give $5/2,35/8,63/8$, so the full integral
+is $-5\pi/8$. The omitted ends contribute $O(A^{-7/2})$ because
+$\pi-F=O(A^{-1/2})$ and the integrand vanishes to order six.
+This proves \eqref{mainangle}.
+
+\section{Energy and action measure different effects}\label{sec:action}
+
+The modified energy estimate in \eqref{inbound} starts at either
+endpoint by symmetry. It gives the pointwise expansion
+\begin{equation}\label{estar}
+ E_j=d^2(B_0-B_j)+O(d^4 r_j^{-7}),\qquad B_0=O(A^{-4}).
+\end{equation}
+By \eqref{center} and monotonicity, $0<z\le 2+O(d^2)$, with
+$z_N=2+O(d^2)$. The largest absolute value of $z^4(2z-3)/8$
+on $[0,2]$ is 2 at $z=2$. The term $-z^3E/3$ in $B$ is uniformly
+$O(d^2)$. The upper bound and the value at the central vertex therefore
+give \eqref{mainenergy}. In particular the physical energy at periapsis
+has a negative leading error even when the return energy is exact.
+
+To compute the action, sum the first identity in \eqref{virial}.
+Since $M$ goes from $-\sqrt{2A-1}$ to $\sqrt{2A-1}$,
+\begin{equation}\label{actidentity}
+ S_h/\ell=4\sqrt{2A-1}-3\sum_j d C_j .
+\end{equation}
+The first term also equals the continuum specific action divided by
+$\ell$, since the exact Lagrangian is $2/r$ in scaled units and
+$\dd t_{\rm orb}=r\,\dd Y$. Combining \eqref{chord} and
+\eqref{estar} yields
+\[
+ C_j=d^2 B_0+2d^2\av B_j+O(d^4r_j^{-7}).
+\]
+The accumulated initial term is $O(d^2A^{-5/2})$ by \eqref{center}.
+For the remaining sum we claim
+\begin{equation}\label{bsum}
+ \sum_j d\av B_j
+   =\int_{-F}^F \frac{(1+\cos f)^2(2(1+\cos f)-3)}8\,\dd f+O(d^2)
+   =\frac{\pi}{8}+O(d^2+A^{-5/2}).
+\end{equation}
+Indeed, put $H=B/z^2$. The polar increment is $\arcsin(dzz')$
+because $x\cdot x'>0$. Thus $\Delta f=dzz'+O(d^3 z^3)$.
+The identity
+\[
+ \av B-zz'\av H=\tfrac12(z-z')(B/z-B'/z')
+\]
+is $O(d^2z^7)$, since the two factors are respectively $O(z\delta)$
+and $O(z^3\delta)$ by the scaled compact estimate of
+Lemma~\ref{lem:mod}, with $\delta=dz^{3/2}$. Hence
+$d\av B-\Delta f\,\av H=O(d^3(z^7+z^5))$, summable to $O(d^2)$.
+Using \eqref{anomaly} and $E=O(d^2)$ to replace $H$ by its parabolic
+value and applying the trapezoid rule in $f$ proves the first equality.
+The full-period means for powers two and three are $3/2$ and $5/2$.
+The omitted integrand vanishes to order four at $\pm\pi$.
+This proves \eqref{bsum} and then \eqref{mainact}.
+
+\section{Why the exit direction has a limit}\label{sec:unique}
+
+The uniform angle estimate already separates the two ranges of
+exit directions. To prove a single limit for fixed $s$, we show that
+all centered subsequential limits coincide. Rotate the turn to
+$x=(b,0)$ and index the outgoing half from $j=0$. Now $v=(0,1/b)$
+there, with $b=1/2+O(d^2)$. Along a subsequence $b$ converges.
+Continuity at each fixed index gives an infinite outward orbit at
+step $d=s$ since $N\to\infty$ and all radii stay away from zero.
+Reflection and \eqref{inbound} give $|E_j|\le Cd^2r_j^{-4}$ and
+$|K_j|\le Cd^4r_j^{-7}$ in the limit since the launch value of $K$
+tends to zero. Reflecting \eqref{clock} and using \eqref{center}
+gives, for $t_j=jd$ on the tail,
+\begin{equation}\label{growth}
+ T(r_j)=t_j+O(d^2),\qquad r_j\asymp t_j^{2/3},\qquad
+ 2/r_j^3\le t_j^{-2}\quad(t_j\ge T_*).
+\end{equation}
+Here $T_*$ is uniform, since the time to radius 4 is bounded and
+$2\lim_{r\to\infty} T(r)^2/r^3=4/9<1$.
+
+Compare two such limiting orbits with the same $d$. Use a tilde
+for the second orbit, $\epsilon=|b-\tilde b|$, $Z_j=|x_j-\tilde x_j|$
+and $P_j=|w_{j-1}-\tilde w_{j-1}|$. For bounded times the state
+differences are $O_{T_*}(\epsilon)$ by the compact Lipschitz bound.
+For arbitrary nonzero $x,y$,
+\[
+ |g(x)-g(y)|\le 2|x-y|/\min(|x|,|y|)^3 .
+\]
+This follows by squaring and separating the radial difference and
+the difference of unit vectors, using
+$|re-Rf|^2=(r-R)^2+rR|e-f|^2$ for unit $e,f$.
+Combining the two half kicks at a vertex and using \eqref{growth} gives
+\[
+ P_{j+1}\le P_j+d t_j^{-2}Z_j,\qquad
+ Z_{j+1}\le Z_j+dP_{j+1}\qquad(t_j\ge T_*).
+\]
+The bounds $Z_j\le C\epsilon t_j^2$ and
+$P_j\le C\epsilon(2t_j-d)$ propagate by induction. The proposed
+bound on $P$ increases by $2C\epsilon d$, and the position bound has
+the required increment exactly. Take $C$ large enough at the first
+index past $T_*$. Both estimates are uniform in small $d$.
+
+It remains to compare the accumulated energy defects. Regard
+$D_d=E'-E$ as a function of $x,w$ via the exact formula in the
+proof of Lemma~\ref{lem:mod}. With $m=\min(r_j,\tilde r_j)$,
+\[
+ |D_d-\widetilde D_d|
+ \le C d^3\left(m^{-13/2}Z_j+m^{-5}P_{j+1}\right).
+\]
+For $Z_j<m/2$, rescale by the common length $m$ and differentiate
+the cubic Taylor estimate on the joining segment in $(x,w)$.
+The first derivatives have the same cubic cancellation, and
+the derivative factors are $m^{-1}$ and $m^{1/2}$ respectively.
+For $Z_j\ge m/2$ the two separate bounds \eqref{defects} suffice.
+The right side is at most $C d^3\epsilon(1+t_j)^{-7/3}$ by
+\eqref{growth} and the preceding induction.
+
+The initial scaled energy is $E_*(b)=1/(2b^2)-1/b$ and
+$E_*'(1/2)=-4$. Telescoping the two energies to zero at infinity gives
+\[
+ 2\epsilon\le |E_*(b)-E_*(\tilde b)|
+ \le C d^3\epsilon\sum_{j\ge0}(1+jd)^{-7/3}
+ \le C' d^2\epsilon.
+\]
+Thus $\epsilon=0$ for small $d$. This proves uniqueness among the
+centered limits of our construction. Finally the outgoing angular sum
+past $t_j\ge L\ge T_*$ is at most $C\sum d\,t_j^{-4/3}\le C'L^{-1/3}$
+by \eqref{growth}, uniformly also on the finite orbits.
+Finite-index convergence and this uniform tail bound give convergence
+of the full reflected angle. This completes Theorem~\ref{thm}.
+\hfill$\square$
+
+\section{The geometric discrepancy at macroscopic radius}\label{sec:area}
+
+Let $a$ and $b$ denote the limiting exit points for the two choices
+$s=\lambda$ and $s=A^{-1}$. Write $\Delta$ for their angular separation
+with sign. Interpolate both polygons by their physical chords and
+match equal fractions of flight time. Let $\mathcal C_\ell$ be the
+union of segments joining matched positions. Then
+\begin{equation}\label{area}
+ \lim_{\ell\downarrow0}|\mathcal C_\ell|
+ =\tfrac12 |a\times b|
+ =\tfrac12 R^2|\sin\Delta|
+ =\frac{5\pi}{16}R^2\lambda^2+O(R^2\lambda^4),
+\end{equation}
+where $|\mathcal C_\ell|$ is planar area. In contrast, the sum of
+the positive triangle areas about the force center for either polygon
+is $\ell$ times half its physical flight time. That area tends to zero
+because the flight times stay bounded.
+
+\begin{proof}
+Both half-flight times tend to $\sqrt{2}R^{3/2}/(3\sqrt{k})$
+by \eqref{center}. At any fixed positive fraction $u$ of a half-flight
+measured outwards from the turn, \eqref{growth} gives limiting physical
+radius $R u^{2/3}$ uniformly on compact subintervals of $(0,1]$.
+The same is true on chords since their scaled lengths are bounded.
+Monotonicity at vertices and convexity of the norm on each chord
+give uniform smallness on the remaining interval near zero. The
+direction on each outer portion converges uniformly to that of
+the corresponding endpoint by the angular tail bound.
+Consequently the two incoming paths approach the same radial segment,
+and the two outgoing paths approach $u^{2/3}a$ and $u^{2/3}b$ uniformly.
+Every connector therefore lies in a shrinking neighborhood of the
+triangle $0ab$ or of the incoming segment. This proves the upper bound.
+
+For the lower bound one can even use any increasing homeomorphism
+matching the two full flight intervals. Choose a small physical
+radius $\eta$. After the later of the two last outgoing crossings
+of $\eta$, both angles are within $\ell T_{\rm flight}/\eta^2$ of
+their terminal angles, using the respective durations. Indeed the
+chordwise angular velocity is $\ell/|Q|^2$ exactly. Fix a closed
+subinterval of directions strictly inside the terminal wedge.
+For small $\ell$ every such ray intersects each connector on the
+remaining interval in a unique point, continuously in matched time.
+At its start one endpoint has radius $\eta$, so each intersection is
+within $C\eta$ of the origin, uniformly on the chosen directions
+by the sine rule. At the end it is on the terminal chord. The
+intermediate value theorem fills each intervening radial interval.
+Letting $\ell$ go to zero, then $\eta$ to zero and the angular
+subinterval expand to the full wedge, yields the area of $0ab$.
+\end{proof}
+
+\paragraph{Scope.}
+Within this small-step family \eqref{mainenergy} makes bounded
+absolute nodal energy equivalent to bounded $kd/\ell$ as $\ell\to0$.
+This requires $h=O(\ell^4/k^3)$ for fixed physical energy bound,
+and forces the angular defect to vanish. Endpoint energy alone
+allows a finite angle defect. Even then the part of the action in
+any fixed scaled neighborhood of the turn is $O(\ell)$ by bounded
+scaled duration and speed. Thus the example supplies a refinement
+criterion for a particular singular family and leaves open the
+existence of a universal positive action scale. It uses the
+trapezoidal potential in \eqref{map}. Stationarity for a potential
+integrated exactly along each chord is a separate question.
+
+\paragraph{Context.}
+Nauenberg derives a discrete work identity for Newton's graphical
+method and illustrates divergence near the center \cite{nauenberg}.
+Here energy means the ordinary Kepler energy of a centered nodal state.
+Huang and Leimkuhler compare fixed and adaptive Verlet energy errors
+near eccentricity one \cite{huang}. Blanes and Budd discuss the scaling
+of Kepler motion in adaptive integration \cite{blanes}. Wang and Nitadori
+analyze a step threshold in a time-transformed leapfrog method
+\cite{wang}. Here the clock is physical and constant along each polygon.
+The essential joint requirements are a fixed outer radius, identical
+launch data for the pair, a step chosen for exact reflection and
+estimates uniform in the scaled outer radius.
+
+\begin{thebibliography}{9}
+\bibitem{newton} I. Newton.
+\emph{The Mathematical Principles of Natural Philosophy}.
+A. Motte translation, N. W. Chittenden edition (1846),
+\href{https://www.gutenberg.org/files/76404/76404-h/76404-h.htm\#i_104}{Book I, Section II, Proposition I}, pp.~103--104.
+\bibitem{nauenberg} M. Nauenberg.
+\href{https://doi.org/10.1119/1.5050620}{Newton's graphical method for central force orbits}.
+Am. J. Phys. \textbf{86} (2018), 765--771, Sections III--IV and Appendix B.
+\bibitem{vermeeren} M. Vermeeren.
+\href{https://doi.org/10.1007/978-3-030-01397-4_10}{Numerical precession in variational discretizations of the Kepler problem}.
+Springer Proceedings in Mathematics \& Statistics \textbf{267}
+(2018), 333--348. See \href{https://arxiv.org/abs/1602.01049}{Theorem 6}.
+\bibitem{chin} S. A. Chin.
+\href{https://doi.org/10.1103/PhysRevE.75.036701}{Physics of symplectic integrators: Perihelion advances and symplectic corrector algorithms}.
+Phys. Rev. E \textbf{75} (2007), 036701.
+See \href{https://arxiv.org/abs/math-ph/0608012}{Eqs.~(3.17), (3.37) and (5.2)}.
+\bibitem{huang} W. Huang and B. Leimkuhler.
+\href{https://doi.org/10.1137/S1064827595284658}{The adaptive Verlet method}.
+SIAM J. Sci. Comput. \textbf{18} (1997), 239--256, Fig.~5.
+\bibitem{blanes} S. Blanes and C. J. Budd.
+\href{https://doi.org/10.1137/S1064827502416630}{Adaptive geometric integrators for Hamiltonian problems with approximate scale invariance}.
+SIAM J. Sci. Comput. \textbf{26} (2005), 1089--1113, Section~3.2.
+\bibitem{wang} L. Wang and K. Nitadori.
+\href{https://doi.org/10.1093/mnras/staa2295}{Step-size effect in the time-transformed leapfrog integrator on elliptic and hyperbolic orbits}.
+Mon. Not. R. Astron. Soc. \textbf{497} (2020), 4384--4389.
+\end{thebibliography}
+\end{document}

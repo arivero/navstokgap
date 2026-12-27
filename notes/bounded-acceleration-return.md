@@ -609,6 +609,40 @@ The full sampled defect has the limit (9). The pericentre speed
 diverges. This example tests chord interpolation. It makes no
 stationarity claim about the near-central chord.
 
+### Kepler scattering on a uniform time mesh
+
+Can the full action converge while the return angle retains a mesh
+dependence? The [scattering calculation](../papers/kepler-verlet-scattering.tex)
+([PDF](../out/papers/kepler-verlet-scattering.pdf)) gives such a family
+for one fixed point source. It uses velocity Verlet, with the potential
+averaged at the two ends of each edge. Equation (6) uses the potential
+integrated along the edge.
+
+Here $\ell$ denotes specific angular momentum. At radius $R$ prescribe
+an inward velocity with tangential component $\ell/R$ and zero specific
+energy in the potential $-k/r$. Put $A=Rk/\ell^2$ and $d=hk^2/\ell^3$
+for the physical time step $h$. As $\ell\downarrow0$, one can tune $h$
+so that $d$ tends to any sufficiently small positive constant and the
+orbit reflects at a vertex. On returning to $R$ the specific energy
+is again exactly zero. For the unwrapped angle
+$\Theta$, trapezoidal specific action $S_h$ and nodal specific energies
+$E_j$, the estimates are
+$$
+\begin{aligned}
+ \Theta-2\arccos(A^{-1}-1)
+   &=-5\pi d^2/8+O(d^4+d^2 A^{-7/2}),\\
+ S_h-4\sqrt{2kR-\ell^2}
+   &=-3\pi\ell d^2/4+O(\ell d^4+\ell d^2 A^{-5/2}),\\
+ \max_j |E_j|
+   &=\frac{k^2}{\ell^2}\bigl(2d^2+O(d^4+d^2 A^{-4})\bigr).
+\end{aligned}
+$$
+Thus the angle defect survives while the action defect vanishes.
+In this small-step family a common bound $|E_j|\le E_*$ would force
+$d=O(\ell\sqrt{E_*}/k)$, hence a vanishing angle defect. A uniform
+speed bound also excludes these passages since the tangential speed
+near periapsis is of order $k/\ell$.
+
 ## Consequence for STATE and source comparison
 
 [Liberzon's double-integrator example](https://liberzon.csl.illinois.edu/teaching/cvoc/node85.html)

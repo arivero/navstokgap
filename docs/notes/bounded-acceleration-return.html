@@ -925,6 +925,49 @@ there, with mesh at most <span class="math inline">\(d_\ell\)</span>.
 The full sampled defect has the limit (9). The pericentre speed
 diverges. This example tests chord interpolation. It makes no
 stationarity claim about the near-central chord.</p>
+<h3 id="kepler-scattering-on-a-uniform-time-mesh">Kepler scattering on a
+uniform time mesh</h3>
+<p>Can the full action converge while the return angle retains a mesh
+dependence? The <a
+href="https://github.com/arivero/navstokgap/blob/main/papers/kepler-verlet-scattering.tex">scattering
+calculation</a> (<a
+href="https://github.com/arivero/navstokgap/blob/main/out/papers/kepler-verlet-scattering.pdf">PDF</a>)
+gives such a family for one fixed point source. It uses velocity Verlet,
+with the potential averaged at the two ends of each edge. Equation (6)
+uses the potential integrated along the edge.</p>
+<p>Here <span class="math inline">\(\ell\)</span> denotes specific
+angular momentum. At radius <span class="math inline">\(R\)</span>
+prescribe an inward velocity with tangential component <span
+class="math inline">\(\ell/R\)</span> and zero specific energy in the
+potential <span class="math inline">\(-k/r\)</span>. Put <span
+class="math inline">\(A=Rk/\ell^2\)</span> and <span
+class="math inline">\(d=hk^2/\ell^3\)</span> for the physical time step
+<span class="math inline">\(h\)</span>. As <span
+class="math inline">\(\ell\downarrow0\)</span>, one can tune <span
+class="math inline">\(h\)</span> so that <span
+class="math inline">\(d\)</span> tends to any sufficiently small
+positive constant and the orbit reflects at a vertex. On returning to
+<span class="math inline">\(R\)</span> the specific energy is again
+exactly zero. For the unwrapped angle <span
+class="math inline">\(\Theta\)</span>, trapezoidal specific action <span
+class="math inline">\(S_h\)</span> and nodal specific energies <span
+class="math inline">\(E_j\)</span>, the estimates are <span
+class="math display">\[
+\begin{aligned}
+\Theta-2\arccos(A^{-1}-1)
+   &amp;=-5\pi d^2/8+O(d^4+d^2 A^{-7/2}),\\
+S_h-4\sqrt{2kR-\ell^2}
+   &amp;=-3\pi\ell d^2/4+O(\ell d^4+\ell d^2 A^{-5/2}),\\
+\max_j |E_j|
+   &amp;=\frac{k^2}{\ell^2}\bigl(2d^2+O(d^4+d^2 A^{-4})\bigr).
+\end{aligned}
+\]</span> Thus the angle defect survives while the action defect
+vanishes. In this small-step family a common bound <span
+class="math inline">\(|E_j|\le E_*\)</span> would force <span
+class="math inline">\(d=O(\ell\sqrt{E_*}/k)\)</span>, hence a vanishing
+angle defect. A uniform speed bound also excludes these passages since
+the tangential speed near periapsis is of order <span
+class="math inline">\(k/\ell\)</span>.</p>
 <h2 id="consequence-for-state-and-source-comparison">Consequence for
 STATE and source comparison</h2>
 <p><a

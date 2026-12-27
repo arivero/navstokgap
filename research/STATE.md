@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-26. New research is mathematical physics. The
+Updated 2026-12-27. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -139,7 +139,12 @@ orbital action, even as the pericentre shrinks. The result includes a
 bounded-speed stationary polygon following the same orbit in position.
 A [cell residual and inverse-Hessian test](../notes/bounded-acceleration-return.md#a-newton-orbit-certified-by-a-stationary-polygon) now identifies a unique nearby orbit, including an index-three saddle.
 Unresolved logarithmic circles retain an error only by sending their
-energy to $-\infty$ at the fixed potential zero. The open question is
+energy to $-\infty$ at the fixed potential zero. In a
+[near-radial Kepler passage](../notes/bounded-acceleration-return.md#kepler-scattering-on-a-uniform-time-mesh)
+the return angle can depend on the mesh even when the action converges
+and endpoint energies agree. Bounding the specific energy at every
+vertex excludes this discrepancy on the reflected Verlet family.
+The open question is
 what could require a common positive phase action on the regular orbits
 that already admit classical refinement.
 [Fixed-source theorem and countermodels](../notes/bounded-acceleration-return.md#uniform-action-refinement-under-one-spherical-source).
