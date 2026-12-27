@@ -14,3 +14,5 @@ verification; it is not a mathematical proof or independent peer review.
 Shared citations live in [library.bib](../references/library.bib). Git history
 preserves superseded versions; former published note pages redirect to canonical
 sections without retaining duplicate source-note files.
+
+The [September 2026 archive](2026-09/README.md) retains the early collection and its original assumptions. The current catalog above takes precedence for later corrections.

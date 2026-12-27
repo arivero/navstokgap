@@ -15,7 +15,7 @@ endif
 endif
 PAPER_ENGINE ?= pdflatex
 
-.PHONY: check paper papers figures programme publication site opening
+.PHONY: check paper papers figures programme publication site opening condensed
 
 check:
 	$(PYTHON) scripts/check_repository.py
@@ -46,6 +46,9 @@ paper:
 
 papers:
 	$(error Full rebuild disabled: use make paper NOTE=<slug> or scripts/build_papers.py --paper <slug>)
+
+condensed:
+	$(PYTHON) scripts/condense_papers.py
 
 figures:
 	$(error Disabled: the legacy figure script runs mathematical verification; preserve existing figures and use written proofs)
