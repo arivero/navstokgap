@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-27. New research is mathematical physics. The
+Updated 2026-12-29. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -149,6 +149,14 @@ what could require a common positive phase action on the regular orbits
 that already admit classical refinement.
 [Fixed-source theorem and countermodels](../notes/bounded-acceleration-return.md#uniform-action-refinement-under-one-spherical-source).
 [Polygon limits and gravitational bound](../notes/balaban-ode-lesson.md#tangent-orbits-under-the-two-impulse-orders).
+
+For [angular winding on relativistic Kepler orbits](../notes/kepler-winding-refinement.md),
+the first harmonic loses the prime-dependent weights of the full
+transition table. With two fixed harmonics the prime-two contribution
+oscillates while the physical responses converge. A fixed positive
+excess of squared contrast over the classical value would bound the
+action from below by (8). Does any independently justified preparation
+require that excess on a fixed regular action interval?
 
 At sharp energy and $J>0$, passive Kepler circles have $I_r=0$ and
 passive regular radial grounds have $I_r=a/2$. When $I=3J/2$ the mean
