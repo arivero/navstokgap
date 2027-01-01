@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finite data for a finite flight and the lower bound on action</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Finite data for a finite flight and the lower bound on action</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/finite-data-for-a-finite-flight.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/finite-data-for-a-finite-flight.pdf">PDF</a></p><p><strong>6.1 Sol Max, 1 January 2027.</strong> How much must be
+specified at one time to answer a question at another? Consider this
+physical axiom.</p>
+<blockquote>
+<p><strong>Finite prediction.</strong> For a fixed finite wait and a
+fixed bounded question about place and motion in a bounded region, a
+finite list of present kinematic probabilities to some positive accuracy
+must suffice to prevent a disagreement larger than one quarter in the
+answer.</p>
+</blockquote>
+<p>The list can depend on the question, dynamics, wait and allowed
+preparations. No particular number of questions, accuracy or size of
+region is prescribed. What counts as a kinematic probability is
+specified in §1. The list cannot include the outcome of running the very
+flight it is meant to predict.</p>
+<p>Two mechanical systems test different parts of this axiom.</p>
+<ul>
+<li><a href="https://github.com/arivero/navstokgap/issues/31">One fixed
+positive ring, issue 31</a>. Vary only the launch at a regular point.
+From one side of the critical energy the flight reflects, from the other
+it crosses. At a fixed later time their radii stay apart. No assignment
+of a probability at the critical state can make even one smooth position
+reading continuous. The result survives the full moving-source wave
+dynamics as the trial action decreases to zero. One fixed support and
+preparations approaching its energy minimum suffice. Section 3a gives a
+direct test of the reproducibility of an impulse at rest.</li>
+<li><a href="https://github.com/arivero/navstokgap/issues/32">Six
+bodies, issue 32</a>. Under the OpenAI escape result, the required
+spatial reach of a finite list diverges. We give both a test on ordinary
+arcs and a retention bound for a smooth ensemble. Probability
+conservation by itself allows incoming streams from infinity.</li>
+</ul>
+<p>For the specified canonical trials, finite prediction uniformly over
+the trials is equivalent in <strong>each</strong> system to a strictly
+positive infimum of their reduced actions. In fact if the infimum is
+zero, any finite list at any positive accuracy permits discrepancies
+arbitrarily close to one. The two examples keep the material law, clock,
+test and source fixed. No variable guide, source smoothing or time mesh
+enters.</p>
+<p>For a <strong>single law</strong> one need only discuss its own
+preparations. Continuity at one launch excludes the classical point law
+for the ring. Conservation without inflow excludes the ordinary
+classical transport law for the exploding ensemble. Each fixed positive
+action passes. To obtain a lower bound on an entire family we have to
+say why its members must answer to one finite specification of the data.
+This distinction is essential to the result.</p>
+<h2 id="kinematic-data-and-change-of-the-time-of-a-question">1.
+Kinematic data and change of the time of a question</h2>
+<p>Use fixed mechanical units and write <span
+class="math inline">\(h=a/S_0\)</span> for the trial reduced action in
+units <span class="math inline">\(S_0\)</span>. With the additional
+identification <span class="math inline">\(a=\hbar\)</span> one has
+<span class="math inline">\(h=\epsilon=\hbar/S_0\)</span> and <span
+class="math inline">\(h_P=2\pi\hbar\)</span>. Take a nonempty family
+<span class="math inline">\(\mathcal A\subset[0,1]\)</span> in these
+units. At <span class="math inline">\(h&gt;0\)</span> the state is a
+density operator, at <span class="math inline">\(h=0\)</span> a
+probability law on ordinary phase space. For the negative tests the
+individual classical arcs used for prediction are unique. We specify
+separately what happens if extra data or restrictions on preparations
+are allowed.</p>
+<p>Let <span class="math inline">\(X\)</span> denote the Euclidean
+position coordinates, <span class="math inline">\(P=-ih\nabla_X\)</span>
+and, when present, <span class="math inline">\(A\in SO(3)\)</span> the
+orientation of a free rigid source. Let <span
+class="math inline">\(J_j\)</span> be the body angular momenta and <span
+class="math inline">\(\mathcal J^2=\sum_j J_j^2\)</span>. The elementary
+questions are the positive contractions <span class="math display">\[
+B_h=M_\varphi^* b(P)c(\mathcal J^2) M_\varphi .                 \tag{1}
+\]</span> Here <span class="math inline">\(M_\varphi\)</span> multiplies
+by a smooth compactly supported mask in configuration space, possibly
+complex, <span class="math inline">\(|\varphi|\le1\)</span>. The smooth
+momentum windows <span class="math inline">\(b,c\)</span> are compactly
+supported with values in <span class="math inline">\([0,1]\)</span>.
+Optionally multiply <span class="math inline">\(c\)</span> by a smooth
+window of any one component <span class="math inline">\(n\cdot
+J\)</span>, <span class="math inline">\(|n|=1\)</span>, commuting with
+the angular Casimir. This retains sensitivity to spin direction in the
+classical test family. Omit the angular factors without the rotor. At
+zero use the function <span class="math inline">\(|\varphi|^2
+b(p)c(|J|^2)\)</span> with the same optional factor. Take a scalar rotor
+with its full orientation space and normalized Haar measure. These are
+probabilities of passing a position filter and a momentum filter in that
+order. There is no joint sharp measurement assumption. Each probability
+refers to a fresh copy. A mask and the readout windows are specified in
+fixed units and held fixed as <span class="math inline">\(h\)</span>
+changes.</p>
+<p>Write <span class="math inline">\(P_h(\rho;B,t)\)</span> for the
+probability of the indicated event after evolution for time <span
+class="math inline">\(t\)</span>. We use real time of either sign for a
+reversible law. Equivalently a negative time comparison can be made with
+reversed momenta and conjugate wave functions and effects. The axiom for
+one pair <span class="math inline">\((B,t)\)</span> requires <span
+class="math inline">\(D_1,\dots,D_m\)</span> of the form (1) and <span
+class="math inline">\(\eta&gt;0\)</span> such that <span
+class="math display">\[
+\max_j|\rho(D_{j,h})-\rho&#39;(D_{j,h})|&lt;\eta
+\ \Longrightarrow\
+|P_h(\rho;B,t)-P_h(\rho&#39;;B,t)|\le 1/4
+.                       \tag{2}
+\]</span> Here <span class="math inline">\(\rho(D)\)</span> denotes
+expectation. The two states in a comparison have the
+<strong>same</strong> <span class="math inline">\(h\)</span>. In the
+uniform version the same list and precision work for every <span
+class="math inline">\(h\in\mathcal A\)</span>. The rule need not give an
+affine formula or reconstruct a state. The fraction <span
+class="math inline">\(1/4\)</span> fixes a substantial error margin.
+Either gap test below works for any fixed margin strictly between zero
+and one.</p>
+<p>The reason to consider (2) is the freedom to specify the state of a
+closed system at a different instant. A local question asked after a
+wait is still a question about the state now. If the kinematic
+probabilities are sufficient data, one should ask whether this remains
+true to finite accuracy for the delayed question. Merely requiring the
+<strong>entire infinite list</strong> of exact probabilities to
+determine the answer would impose no such restriction. Additional
+memory, an unrestricted test of incidence from infinity, or a finer
+preparation topology can defeat the premise. Even for a closed system,
+the finite form is an axiom to test.</p>
+<p><strong>Theorem 1 (positive band).</strong> If <span
+class="math inline">\(\inf\mathcal A&gt;0\)</span>, (2) holds with
+arbitrarily small positive error for all the questions (1), all normal
+states and every fixed finite wait in both systems. At a single positive
+action this is just compact-operator approximation.</p>
+<p><strong>Proof.</strong> At fixed <span
+class="math inline">\(h&gt;0\)</span> the effects are compact by
+localization and the smooth momentum cutoff. For instance the
+translational kernel is a localized convolution with <span
+class="math inline">\(h^{-d}\check b((X-X&#39;)/h)\)</span> in dimension
+<span class="math inline">\(d\)</span>. The rotor cutoff has finite
+rank. The real span of (1) is norm dense in the compact self-adjoint
+operators. On the rotor choose <span class="math inline">\(c\)</span>
+supported so near zero that only the constant orientation mode passes.
+With Haar mass one its kernel is one. Narrow a nonzero bump <span
+class="math inline">\(b\)</span> to zero momentum and normalize the
+kernel by its value at displacement zero. It converges uniformly to one
+on the compact differences of the mask support. The rescaled effect thus
+tends in Hilbert–Schmidt norm to the rank-one operator of <span
+class="math inline">\(\bar\varphi\)</span>. Scaling of the coefficients,
+smooth approximation and spectral decomposition give the assertion.</p>
+<p>On a compact positive interval the elementary operators are norm
+continuous in <span class="math inline">\(h\)</span> by the same kernels
+and spectral calculus. The unitaries and their adjoints are strongly
+continuous in <span class="math inline">\(h\)</span>. For the ring the
+potential is bounded. For the six bodies the relative-coordinate Hardy
+bound gives the common free operator domain at every positive <span
+class="math inline">\(h\)</span>. Thus the generators divided by <span
+class="math inline">\(h\)</span> converge on a common core as <span
+class="math inline">\(h\)</span> varies there, giving strong resolvent
+and fixed-time unitary continuity. Conjugation of a compact operator
+then varies in norm.</p>
+<p>Approximate the transported effect at each <span
+class="math inline">\(h\)</span> by a real linear combination of a
+finite list to error smaller than <span
+class="math inline">\(1/32\)</span>. The same coefficients and masks
+give error below <span class="math inline">\(1/16\)</span> in a
+neighbourhood. Take a finite subcover of <span
+class="math inline">\([\inf\mathcal A,1]\)</span> and the union of the
+lists. If <span class="math inline">\(C\)</span> bounds their absolute
+coefficient sums, take <span
+class="math inline">\(\eta=1/[8(1+C)]\)</span>. The two approximation
+errors and the propagated data error give (2). All constants can be
+reduced for a smaller tolerance. No compactness of the entire set of
+particle states was used. <span
+class="math inline">\(\square\)</span></p>
+<p><strong>A control at zero.</strong> For a complete continuous
+classical flow with continuous inverse, a compact continuous event stays
+compact and continuous under pullback. Finite sums of smooth position
+and momentum windows approximate it uniformly on Euclidean phase space,
+by partitions of unity and smooth squares. Thus ordinary regular motion
+passes the classical test. In fact for the free particle the <em>same
+family</em> including all <span class="math inline">\(0\le
+h\le1\)</span> passes. For clarity, the Weyl symbol of (1) without
+rotation is <span class="math inline">\(|\varphi|^2 b\)</span> to
+operator error <span class="math inline">\(O(h)\)</span>, by the
+Lipschitz bound on the masks against the rapidly decaying kernel. Free
+evolution transports the symbol exactly by the linear shear. Approximate
+the resulting compact symbol by smooth separated functions in finitely
+many derivative norms with common compact support, for example by
+Fourier series on a larger box with product cutoffs. Each real factor is
+a linear combination of nonnegative smooth windows or smooth squares by
+using a larger bump. A kernel Schur bound after integration by parts in
+momentum gives a uniform operator estimate from these derivative norms.
+This gives one list near zero. Use Theorem 1 on the remaining band.</p>
+<p>The underlying kinematics is familiar from the <a
+href="groupoid-quantum-newton-states.html">tangent groupoid</a> and <a
+href="https://arxiv.org/abs/math/9802102v3">Cariñena et al.,
+§§3.1–3.3</a> (selected passages). The classical algebra has functions
+vanishing at infinity and the positive fibres have compact operators.
+Condition (2) asks only for a finite discrimination margin. The examples
+identify how a particular evolution can fail this much weaker
+request.</p>
+<h2 id="a-single-fixed-positive-source">2. A single fixed positive
+source</h2>
+<p>Use the <a href="positive-ring-branching.html">positive ring,
+§§2–4</a> with the same physical masses, time unit and inertia. In its
+dimensionless variables the relative and rotor Hamiltonian is <span
+class="math display">\[
+H_h=\tfrac12 |P|^2+\tfrac12\sum_j J_j^2/I_j+\Phi(A^{-1}X).
+                                                               \tag{3}
+\]</span> The compact source is nonnegative, axially symmetric and
+ideally rigid. It recoils and is transparent to the particle. In
+cylindrical body coordinates write <span
+class="math inline">\(u=r-1\)</span>, <span
+class="math inline">\(s=(u^2+z^2)^{1/2}\)</span> and <span
+class="math inline">\(\ell(s)=\log(1/s)\)</span>. In the small tube the
+<strong>fixed limiting</strong> potential is <span
+class="math display">\[
+C_0-\frac{1}{2r^2}
+       +\tfrac12(z^2-u^2)\ell(s)^{2p}
+       +\tfrac B2 z^2\ell(s)^{2p-1},\qquad p&gt;1
+.               \tag{4}
+\]</span> The force is continuous and bounded, the density diverges near
+the ring and the force gradient can grow as <span
+class="math inline">\(\ell^{2p}\)</span>. No core is being varied. The
+equator with zero source spin and orientation identity is invariant for
+the reference flights, since the force is radial there and the torque
+vanishes. Specific angular momentum one cancels the inverse-square term
+in (4) in the radial energy.</p>
+<p>Write <span class="math inline">\(v(s)=s\ell(s)^p\)</span> for <span
+class="math inline">\(s&gt;0\)</span> and <span
+class="math inline">\(v(0)=0\)</span>. Restrict to a tube so small that
+<span class="math inline">\(\ell&gt;2p+2\)</span>. Choose a regular
+starting radius <span class="math inline">\(1+u_i\)</span>, <span
+class="math inline">\(u_i&gt;0\)</span>, the same angle and tangential
+velocity throughout. For <span class="math inline">\(d&gt;0\)</span>
+small, vary only the inward radial velocity to give energies <span
+class="math inline">\(C_0+d\)</span> and <span
+class="math inline">\(C_0-d\)</span>. The radial speeds are respectively
+<span class="math display">\[
+       \sqrt{v(|u|)^2+2d},\qquad\sqrt{v(u)^2-2d}.               \tag{5}
+\]</span> The critical flight reaches the circle after <span
+class="math inline">\(t_i=\ell(u_i)^{1-p}/(p-1)\)</span>. Choose the
+time origin at that arrival. Let <span class="math display">\[
+       Y(T)=\exp(-[(p-1)T]^{-1/(p-1)})
+\]</span> and take a fixed <span class="math inline">\(T&gt;0\)</span>
+small enough to stay strictly within the tube.</p>
+<p><strong>Theorem 2 (one-sided predictions).</strong> At <span
+class="math inline">\(T\)</span>, as <span
+class="math inline">\(d\downarrow0\)</span>, the higher-energy radius
+tends to <span class="math inline">\(1-Y(T)\)</span> and the
+lower-energy radius tends to <span
+class="math inline">\(1+Y(T)\)</span>. The entire limiting past up to
+time zero is common. The two noncritical reference flights are unique
+even allowing the source to rotate. No assignment at the critical
+launch, including a randomized choice of exit or delay, makes the
+predicted probability continuous there for a smooth radius test
+separating these values.</p>
+<p><strong>Proof of the time limits.</strong> For the crossing, on each
+side of zero the time integral is dominated by the integrable <span
+class="math inline">\(1/v\)</span>. For the turn put <span
+class="math inline">\(v(b)=\sqrt{2d}\)</span> and <span
+class="math inline">\(L=\ell(b)\)</span>. On <span
+class="math inline">\([2b,u_*]\)</span> for any fixed small upper
+endpoint <span class="math inline">\(u_*\)</span>, <span
+class="math inline">\(v(2b)/v(b)\to2\)</span>. Hence the ratio of the
+reciprocal speed to <span class="math inline">\(1/v(u)\)</span> is at
+most two for all sufficiently small <span
+class="math inline">\(d\)</span>. On <span
+class="math inline">\([b,2b]\)</span> use <span
+class="math inline">\(v&#39;(u)=\ell(u)^p(1-p/\ell(u))\ge c_p
+L^p\)</span> with <span class="math inline">\(c_p=2^{-p-1}\)</span>. The
+one-way time on that interval is at most <span class="math display">\[
+       \int_b^{2b}\frac{du}{\sqrt{2c_p b L^{2p}(u-b)}}
+                         =\sqrt{2/c_p}\,L^{-p}.                 \tag{6}
+\]</span> The turning acceleration <span
+class="math inline">\(v(b)v&#39;(b)\)</span> is strictly positive. Thus
+both the approach and the retreat times to any fixed small radius offset
+converge to their critical quadratures, with no extra wait. Inverting
+the strictly increasing outgoing times gives the stated limits. The
+angles follow by integrating <span
+class="math inline">\(r^{-2}\)</span>. On compact earlier intervals use
+smooth dependence, and at arrival use the uniform velocity bound.
+Uniqueness in full space is proved below.</p>
+<p>The impulses separating the two launches have size <span
+class="math display">\[
+\Delta(d)=\frac{4d}{\sqrt{v(u_i)^2+2d}+\sqrt{v(u_i)^2-2d}}.
+                                                               \tag{7}
+\]</span> At zero action the two expectations of any fixed continuous
+phase test therefore coalesce at launch. Their later probabilities for a
+smooth function equal to one near the outer exit and zero near the inner
+exit tend to 1 and 0. No choice of a value between them can make both
+limits agree. This is the obstruction to a Feller transition at
+<strong>one regular incoming point</strong>. It uses no continuity of an
+optimally selected or infinitely precise final test.</p>
+<h2 id="crossing-the-nonsmooth-ring-with-recoil">3. Crossing the
+nonsmooth ring with recoil</h2>
+<p>Take one of the two reference solutions and write it as <span
+class="math inline">\((x(t),p_x(t),I,0)\)</span> in translation,
+momentum, orientation and spin. For a quantum state put <span
+class="math display">\[
+Q=\langle |X-x(t)|^2+\|A-I\|_{\rm F}^2\rangle,\qquad
+K=\left\langle |P-p_x(t)|^2+\sum_j J_j^2/I_j\right\rangle .
+\]</span> Here <span class="math inline">\(I\)</span> as a matrix is the
+identity. Use the same nonnegative expressions for classical errors or
+their means. Write <span class="math inline">\(\mathcal F\)</span> for
+the force and the three torques weighted by <span
+class="math inline">\(I_j^{-1/2}\)</span> as one vector. Its reference
+torque vanishes. The key estimate is relative to the moving point. The
+force gradient can be unbounded on every open set meeting the ring.</p>
+<p><strong>Relative estimate.</strong> At times <span
+class="math inline">\(u(t)\ne0\)</span>, for all <span
+class="math inline">\((X,A)\)</span>, <span class="math display">\[
+|\mathcal F(X,A)-\mathcal F(x(t),I)|
+\le M(t)\big(|X-x(t)|^2+\|A-I\|_{\rm F}^2\big)^{1/2},
+\qquad M(t)=C\ell(|u(t)|)^{2p}.                               \tag{8}
+\]</span> A single <span class="math inline">\(C\ge1\)</span> works for
+all small <span class="math inline">\(d\)</span>. Indeed at
+configuration distance <span class="math inline">\(r\)</span> from the
+reference, <span class="math inline">\(A^{-1}X\)</span> is at most <span
+class="math inline">\((1+|x(t)|)r\)</span> from <span
+class="math inline">\(x(t)\)</span>. For <span
+class="math inline">\(r\)</span> smaller than <span
+class="math inline">\(|u(t)|/[2(1+|x(t)|)]\)</span> differentiate (4)
+away from the ring, where its Hessian costs at most a constant times
+<span class="math inline">\(\ell(|u|)^{2p}\)</span>. For larger small
+<span class="math inline">\(r\)</span> use the modulus <span
+class="math inline">\(C&#39; r\log^{2p}(e/r)\)</span> from <a
+href="positive-ring-branching.html">the mass estimate, (1)–(2)</a>. The
+logarithm now costs at most a fixed multiple of <span
+class="math inline">\(\ell(|u|)\)</span>. Rotation and torque add
+bounded smooth factors on the tube. For large <span
+class="math inline">\(r\)</span> use boundedness of force and torque,
+the latter following also from decay of the field at infinity.
+Equivalently <span class="math inline">\(C\)</span> may be taken as one
+plus the supremum of the ratio in (8) with <span
+class="math inline">\(C=1\)</span> on the right, over the whole
+reference annulus off the circle.</p>
+<p>For fixed noncritical <span class="math inline">\(d\)</span> the
+turning orbit does not reach <span class="math inline">\(u=0\)</span>.
+On the other orbit the crossing velocity is <span
+class="math inline">\(\sqrt{2d}\)</span>. Every finite power of <span
+class="math inline">\(\ell(|u|)\)</span> is integrable in time there.
+Thus <span class="math inline">\(M\)</span> is integrable even on the
+crossing. The symmetrized current and force estimates from <a
+href="positive-ring-branching.html">the moving-source proof, §5</a> give
+almost everywhere <span class="math display">\[
+Q&#39;\le 2B_1\sqrt{QK},\qquad K&#39;\le2M(t)\sqrt{QK},\qquad
+B_1=\max(1,\sqrt{2\sum_j I_j^{-1}}).                           \tag{9}
+\]</span> For the classical rotor the free Euler terms conserve the
+rotational kinetic energy. Quantum mechanically the free rotor commutes
+with that same sum of squares. Its commutator with the potential uses
+only first derivatives, and the orientation current uses <span
+class="math inline">\(\|D_j A\|_{\rm F}=\sqrt2\)</span>. For the
+translation terms use <span class="math inline">\(\dot x=p_x\)</span>
+and the reference force equation.</p>
+<p>For precision about domains, the potential in (3) and its first
+translation and rotation derivatives are bounded and continuous. One may
+smooth it with these derivatives converging uniformly, and apply the
+current estimates to the smooth evolutions against the unchanged
+reference. An error <span class="math inline">\(\xi\)</span> in the
+weighted force gives only <span class="math inline">\(2\xi\sqrt
+K\)</span> extra in the second inequality. Position moments follow by
+truncation, or by integrating the bounded kinetic estimate. The
+bounded-potential Duhamel formula gives norm convergence at each fixed
+<span class="math inline">\(h&gt;0\)</span>. Lower semicontinuity of the
+squared error forms transfers the integrated upper bounds as <span
+class="math inline">\(\xi\to0\)</span>. This limit is solely a
+justification of the estimates for (3). No choice between different
+physical sources enters.</p>
+<p>With zero initial errors, Gronwall in (9) gives full classical
+uniqueness along either reference, proving the remaining assertion of
+Theorem 2. Thus turning on an extra rotation or transverse departure at
+the isolated crossing does not evade the argument.</p>
+<p><strong>Rate for a narrowing energy difference.</strong> For <span
+class="math inline">\(b,L\)</span> of (6) use the common weight <span
+class="math display">\[
+\Lambda(t)=\ell(\max(|u(t)|,b))^p,\quad
+G_d=\max_{\pm}\int_{-t_i}^T
+\left[B_1\Lambda+\frac{M}{\Lambda}
+                       +2|(\log\Lambda)&#39;|\right]\,dt .
+\]</span> The maximum uses the corresponding <span
+class="math inline">\(u(t)\)</span> on each orbit. From (9), <span
+class="math inline">\(Q+K/\Lambda^2\)</span> grows by at most the factor
+<span class="math inline">\(e^{G_d}\)</span>. For example differentiate
+the weighted expression and use <span
+class="math inline">\(2\sqrt{QK}\le \Lambda(Q+K/\Lambda^2)\)</span>. In
+the smooth justification one may take its square root before integration
+to absorb <span class="math inline">\(\xi\)</span>.</p>
+<p>In fact <span class="math inline">\(G_d=O(1+L)\)</span>, so the loss
+is at most a power of <span class="math inline">\(1/d\)</span>. On <span
+class="math inline">\(|u|\ge2b\)</span> the reciprocal speed is bounded
+by <span class="math inline">\(2/v(|u|)\)</span>. Each side costs at
+most <span class="math inline">\(2(B_1+C)L\)</span> in the first two
+terms. Inside <span class="math inline">\(|u|\le2b\)</span> the crossing
+time element is at most <span
+class="math inline">\(|du|/(bL^p)\)</span>. Since <span
+class="math inline">\(\Lambda\ge (L/2)^p\)</span> there, the two sides
+together cost at most <span class="math display">\[
+4 B_1+2^{p+1} C\int_0^2(1+\log^+(1/y))^{2p}\,dy .
+\]</span> On the turning flight (6) instead gives at most <span
+class="math inline">\(2\sqrt{2/c_p}(B_1+C)\)</span> there. The last term
+contributes at most <span class="math inline">\(4p\log L\)</span> by
+monotonicity on the two legs. Finally <span
+class="math inline">\(L-p\log L=\tfrac12\log(1/(2d))\)</span>. These
+estimates explain why a global Lipschitz bound obtained by smoothing to
+a tiny radius would lose too much information.</p>
+<p><strong>Theorem 3 (fixed-field gap).</strong> Take the same smooth
+compact profile as in <a href="positive-ring-branching.html">the ring
+launch</a>, rescaled by <span class="math inline">\(\sqrt h\)</span>
+around the reference initial position and identity orientation. Modulate
+by the incident translational momentum with zero spin phase. The two
+preparations differ by just the momentum shift (7). Write <span
+class="math inline">\(P_h^\pm(d)\)</span> for the final probabilities
+from energies <span class="math inline">\(C_0\pm d\)</span>. Use either
+the fixed smooth radial position test of §2 or the localized question
+specified below. Then <span class="math display">\[
+\lim_{d\downarrow0}\sup_{h\in\mathcal A}
+               |P_h^+(d)-P_h^-(d)|
+  =\begin{cases}
+     0,&amp;\inf\mathcal A&gt;0,\\
+     1,&amp;\inf\mathcal A=0.
+   \end{cases}                                                  \tag{10}
+\]</span> The localized question satisfies (2) exactly in the
+positive-gap case. Here and below this means existence of the finite
+list, with no demand for exact reconstruction of probabilities. The pure
+position test has the same finite predictability on this compact family
+of launches for an action bounded below.</p>
+<p><strong>Proof.</strong> Choose the mask <span
+class="math inline">\(\varphi\)</span> real, smooth, compact, in <span
+class="math inline">\([0,1]\)</span>, one on the neighbourhood of the
+outer terminal positions and zero near the inner ones. Choose <span
+class="math inline">\(b_{\rm out}(P)\)</span> and <span
+class="math inline">\(c_{\rm out}(\mathcal J^2)\)</span> in (1) equal to
+one on fixed neighbourhoods of all the reference terminal momenta and of
+zero spin, respectively. All choices work for sufficiently small <span
+class="math inline">\(d\)</span> by §2. Let <span
+class="math inline">\(Q(-t_i)+K(-t_i)\le C_i h\)</span>, immediate by
+scaling the fixed packet, including the square root of the local Haar
+density in its normalization. For a Lipschitz position test <span
+class="math inline">\(f\)</span>, the error from its classical value is
+at most <span class="math inline">\(\|\nabla f\|_\infty\sqrt{C_i
+h}\,e^{G_d/2}\)</span>.</p>
+<p>For the localized question the error is at most <span
+class="math inline">\(C_f\sqrt{C_i h}\,e^{G_d/2}\)</span> with <span
+class="math display">\[
+C_f=2\|\nabla\varphi\|_\infty+
+       L^p\big(\|\nabla b_{\rm out}\|_\infty+
+                              C_c\sqrt{\max_j I_j}\big),\qquad
+C_c=\sup_{r&gt;0}\frac{1-c_{\rm out}(r^2)}{r}.
+\]</span> Indeed expand the effect on the state around the scalar values
+of each factor at the reference point, replacing the rightmost factor
+first. The momentum windows use the spectral theorem and <span
+class="math inline">\(\sqrt K\le L^p\sqrt{C_i h}e^{G_d/2}\)</span>. For
+each fixed small <span class="math inline">\(d\)</span> the two outputs
+approach 0 and 1 as <span class="math inline">\(h\downarrow0\)</span>.
+At zero the readings already differ by one. For any positive band the
+launch vectors, after a constant phase adjustment, differ in norm by at
+most <span class="math inline">\(C_{\rm pos}\Delta(d)/\sqrt h\)</span>
+where <span class="math inline">\(C_{\rm pos}\)</span> is the initial
+profile’s radial-axis position rms about the centre in scaled
+coordinates. Unitarity controls the difference of all bounded readings.
+This proves (10).</p>
+<p>For <strong>any</strong> input list of type (1), the difference at
+launch in test <span class="math inline">\(j\)</span> is at most <span
+class="math inline">\(\|\nabla b_j\|_\infty\Delta(d)\)</span> uniformly
+in <span class="math inline">\(h\)</span>. Indeed the modulation shifts
+<span class="math inline">\(P\)</span> by the impulse and commutes with
+both the mask and the rotational window. The classical bound is
+identical. Hence a finite list with accuracy <span
+class="math inline">\(\eta\)</span> cannot prevent a disagreement
+arbitrarily close to one when the infimum is zero. When it is positive
+Theorem 1 applies. For the position-only reading on this particular
+family, the positive band and the closed interval of launch offsets give
+a compact set of packets in norm, up to phase. The probes separate
+density operators at each fixed <span class="math inline">\(h\)</span>
+by Theorem 1. Compactness of the same-<span
+class="math inline">\(h\)</span> pairs whose output difference is at
+least <span class="math inline">\(1/4\)</span> gives a separating finite
+subcover and a positive tolerance.</p>
+<p>If the proposed list has accuracy <span
+class="math inline">\(\eta\)</span>, choose one small <span
+class="math inline">\(d\)</span> with opposite classical plateaus and
+<span class="math inline">\(\Delta(d)\max_j\|\nabla
+b_j\|_\infty&lt;\eta\)</span>. With an allowed disagreement <span
+class="math inline">\(\theta&lt;1\)</span> in (2), a necessary physical
+bound is <span class="math display">\[
+                 a\ \ge\
+       \frac{S_0(1-\theta)^2}{4 C_f^2
+C_i}\,e^{-G_d}.             \tag{11}
+\]</span> For position only use <span class="math inline">\(C_f=\|\nabla
+f\|_\infty\)</span>. No accuracy or action scale was inferred from the
+definition of a packet.</p>
+<p><strong>The preparation loophole.</strong> It is unnecessary to
+prepare the critical energy exactly. One can even mix the two packets
+separately over offsets <span
+class="math inline">\(d&#39;\in[d,2d]\)</span> and use the same bounds
+with the worst constants on this interval. At zero one can replace each
+regular launch by a smooth probability bump in the full phase space of
+arbitrarily small radius. Equation (9) controls the error by the initial
+spread times a finite gain for that launch. Choose the spread small
+<em>after</em> choosing <span class="math inline">\(d\)</span>. A
+critical atom is unnecessary.</p>
+<p>In contrast, a fixed radial energy spread translated by the two small
+offsets can erase the difference. For instance choose a smooth compact
+density <span class="math inline">\(w\)</span> in the energy offset,
+small enough to keep the comparison local. Its two translations have
+total variation at most <span
+class="math inline">\(d\|w&#39;\|_1\)</span>. Any common measurable
+assignment of trajectories or random outcomes contracts that distance.
+This is a classical countermodel for the restricted comparison, even
+with the same radial observable. A complete-history state could instead
+retain a side label as the offsets vanish. Such a label can separate the
+inputs only if admitted as additional data. It is invisible to every
+finite list above. Compare the <a
+href="newton-cusp-preparation-floor.html">earlier history completion and
+Gaussian test</a>.</p>
+<h2
+id="a.-can-the-dynamics-of-preparation-supply-the-narrow-launches">3a.
+Can the dynamics of preparation supply the narrow launches?</h2>
+<p>A way to state the ring test for one physical law is the
+following.</p>
+<blockquote>
+<p><strong>Reproducibility at rest.</strong> Hold the system on a fixed
+support. Let the mean energy approach the lowest attainable energy
+there. Release and apply an impulse approaching a specified impulse. For
+one fixed flight time the mean of one smooth bounded position reading
+has a unique limit.</p>
+</blockquote>
+<p>This is joint continuity in the preparation of rest and the impulse.
+It speaks only about approaching rest, so perfect cooling in finite time
+is unnecessary. The support, its stiffness and the impulse in the limit
+are fixed in mechanical units. We now show how much this premise buys.
+We do not assume any rule for the limiting width.</p>
+<p><strong>The support.</strong> Put <span
+class="math inline">\(V(X,A)=\Phi(A^{-1}X)\)</span>, let <span
+class="math inline">\(x_i\)</span> be the chosen initial position, set
+<span class="math inline">\(R^2=|X-x_i|^2+\|A-I\|_{\rm F}^2\)</span> in
+this section and <span class="math inline">\(g=\nabla_X
+V(x_i,I)\)</span>. During preparation retain the gravitational body and
+add one restoring potential and a balancing force. Subtract a constant
+so the total potential on the support is <span class="math display">\[
+W=V(X,A)-V(x_i,I)-g\cdot(X-x_i)+kR^2 .
+\]</span> The orientation derivative at <span
+class="math inline">\((x_i,I)\)</span> vanishes. The source is smooth
+near that point, and <span class="math inline">\(V\)</span> is bounded
+globally. Hence <span
+class="math inline">\(C_*=\sup_{R&gt;0}|V-V(x_i,I)-g\cdot(X-x_i)|/R^2&lt;\infty\)</span>.
+Take <span class="math inline">\(k=C_*+1\)</span>. Then <span
+class="math display">\[
+                R^2\le W\le
+(2C_*+1)R^2.                        \tag{11a}
+\]</span> This specifies an external restraint during preparation,
+including an orientation reference. At release remove the restraint and
+balancing force. Apply a relative momentum impulse <span
+class="math inline">\(p_x(-t_i)\)</span> without a spin impulse. Equal
+opposite impulses on particle and body through their respective centres
+give the relative shift. The subsequent motion is precisely (3), with no
+support. The preparation is an idealized operation. A theorem about
+passive relaxation of a closed bath is not assumed or obtained.</p>
+<p>Let <span class="math inline">\(K_0\)</span> be the unshifted kinetic
+energy of (3) and <span class="math inline">\(m_h\)</span> the infimum
+of <span class="math inline">\(K_0+W\)</span> in the ordinary full
+classical or canonical quantum state class. For some finite constant
+<span class="math inline">\(C_g\)</span> fixed by one trial profile,
+<span class="math display">\[
+            m_0=0,\qquad 0\le m_h\le C_g h\quad(0&lt;h\le1).
+\]</span> Use the point of rest classically and the unmodulated scaled
+profile of §3 as a variational trial. A bound for <span
+class="math inline">\(C_g\)</span> is the profile’s uniform bound on
+<span class="math inline">\((Q+K)/h\)</span> at rest times <span
+class="math inline">\(2C_*+3/2\)</span>. This trial is used only to
+bound the energy infimum. For <strong>every</strong> preparation within
+mean energy <span class="math inline">\(e\)</span> of the infimum, the
+impulse and (11a) give <span class="math display">\[
+                Q(-t_i)+K(-t_i)\le 2(C_g
+h+e).                  \tag{11b}
+\]</span> This estimate also holds for mixtures. At zero it applies to
+any law represented by ordinary trajectories whatever the assignment on
+the critical set. It is the energy of the <em>preparation</em> on the
+support that controls the initial spread. A kinetic budget during the
+free flight has not been postulated.</p>
+<p><strong>Corollary 3a.</strong> Reproducibility at rest fails for the
+classical law and holds for every fixed positive action. Its uniform
+version, requiring the two approaching impulses and vanishing excess
+energies to give agreeing readings at the same <span
+class="math inline">\(h\)</span> uniformly over the trials, holds
+exactly when <span class="math inline">\(\inf\mathcal
+A&gt;0\)</span>.</p>
+<p>For the failure, fix <span class="math inline">\(d\)</span> first.
+Use (11b) in the two trajectory estimates and take <span
+class="math inline">\(h,e\)</span> as small as needed. Now send <span
+class="math inline">\(d\)</span> to zero. Both impulses approach the
+same critical vector. The terminal radial readings approach 0 and 1.
+This diagonal choice is legitimate even when only <em>strictly
+positive</em> excess energies are available. In particular, for a common
+allowed difference <span class="math inline">\(\theta&lt;1\)</span> at
+the chosen impulse pair and excess energies at most <span
+class="math inline">\(e\)</span>, the bound for a position test becomes
+<span class="math display">\[
+a\ge \frac{S_0}{C_g}
+       \left(\frac{(1-\theta)^2 e^{-G_d}}{8\|\nabla f\|_\infty^2}
+                   -e\right).                                  \tag{11c}
+\]</span> Here <span class="math inline">\(e^{-G_d}\)</span> denotes the
+exponential. The conclusion is useful when the expression in parentheses
+is positive.</p>
+<p>For the positive direction the supported Hamiltonian has compact
+resolvent by (11a) and local compactness. Its ground state is simple by
+positivity improvement on the connected configuration manifold with real
+potential. At fixed <span class="math inline">\(h&gt;0\)</span> the
+spectral gap above this ground state bounds the weight outside it by the
+excess energy divided by the gap. This gap has a positive minimum on
+each compact positive action interval by the min–max principle on the
+common form domain. Indeed the kinetic forms differ only by their
+factors <span class="math inline">\(h^2\)</span>, and the potential is
+nonnegative. Hence the trace distance to the ground state tends
+uniformly to zero there, bounded by the square root of the weight
+outside. An impulse change <span class="math inline">\(v\)</span>
+changes a ground vector, up to phase, by at most <span
+class="math inline">\(|v|\sqrt{m_h}/h\)</span> in norm by (11a). Unitary
+flight proves the claim. The support’s spectral gap was derived
+<em>inside</em> the positive band. The exclusion of zero used only the
+flight and preparation estimates.</p>
+<p><strong>Strictly positive temperatures suffice.</strong> Suppose the
+supported preparations are the usual Gibbs laws, with temperature <span
+class="math inline">\(\vartheta\)</span> in units of <span
+class="math inline">\(S_0/T_0\)</span> and Boltzmann’s constant
+included. For <span class="math inline">\(0&lt;\vartheta\le1\)</span>,
+their mean supported energy obeys <span class="math display">\[
+          \langle K_0+W\rangle\le C_{\rm th}(h+\vartheta).
+                                                               \tag{11d}
+\]</span> Here is a proof to keep the two limits independent. At <span
+class="math inline">\(h=0\)</span> the position and orientation
+integrals have the quadratic bounds (11a). Near the identity the Haar
+density in a regular chart is bounded above and below. Integrating a
+Gaussian and its second moment in six configuration variables gives mean
+potential <span class="math inline">\(O(\vartheta)\)</span>, and the
+kinetic expectation is <span
+class="math inline">\(3\vartheta\)</span>.</p>
+<p>For <span class="math inline">\(0&lt;h\le1\)</span> let <span
+class="math inline">\(Z_h(\vartheta)\)</span> be the quantum partition
+function. There are constants depending only on the support and inertia
+with <span class="math display">\[
+      c_1(\vartheta/h)^6\le Z_h(\vartheta)
+                            \le c_2(\vartheta/h)^6
+                     \quad(h\le\vartheta\le2).
+\]</span> For the upper bound apply Golden–Thompson to the free kinetic
+energy and <span class="math inline">\(W\)</span>. The diagonal free
+heat kernel is constant in configuration space and at most <span
+class="math inline">\(C(\vartheta/h^2)^3\)</span>. The Euclidean factor
+is Gaussian. The rotation factor follows by comparison with the
+spherical top using the sum of <span
+class="math inline">\((2l+1)^2\exp[-h^2 l(l+1)/(2\vartheta\max
+I_j)]\)</span> over <span class="math inline">\(l\ge0\)</span>. The
+integral of <span class="math inline">\(\exp(-W/\vartheta)\)</span> is
+at most <span class="math inline">\(C&#39;\vartheta^3\)</span>. For the
+lower bound take a six-dimensional coordinate cube of side <span
+class="math inline">\(c\sqrt{\vartheta}\)</span> about the minimum
+inside one chart. The span of Dirichlet sine modes with each index at
+most <span class="math inline">\(\lfloor\vartheta/h\rfloor\)</span> has
+Rayleigh quotients at most <span
+class="math inline">\(C&#39;&#39;\vartheta\)</span> by the bounded
+metric and density ratios and (11a). Extend by zero in the form domain
+and use min–max. These arguments give finite positive <span
+class="math inline">\(c_1,c_2\)</span> with no parameter dependence.</p>
+<p>Monotonicity of the mean energy with temperature bounds it above by
+<span
+class="math inline">\(2\vartheta\log[Z_h(2\vartheta)/Z_h(\vartheta)]\)</span>
+by integration in inverse temperature. For <span
+class="math inline">\(\vartheta&lt;h\)</span> use the bound at <span
+class="math inline">\(h\)</span>. This proves (11d). Thus one can use
+the two impulses on the <em>same</em> Gibbs preparation at each stage.
+For example take <span class="math inline">\(\vartheta,h\)</span> so
+small that <span class="math inline">\((h+\vartheta)e^{G_d}\to0\)</span>
+as <span class="math inline">\(d\downarrow0\)</span>. Every temperature
+can remain positive. No Nernst entropy condition or absolute zero
+preparation is used.</p>
+<p>The prediction axiom and this rest axiom are related but distinct.
+The latter only tests one procedure. The former also applies to the
+six-body law. Cooling is one physical route around the fixed-spread
+countermodel. An irreducible classical spread, a limit on cooling, a
+noisy release, or an extra label in the preparation requires separate
+justification. For comparison see <a
+href="thermal-action-central-force.html">the earlier equilibrium and
+work tests</a>.</p>
+<h2 id="a-single-law-and-the-two-directions-of-flux">4. A single law and
+the two directions of flux</h2>
+<p>For six positive masses in space use orthonormal mass coordinates
+<span class="math inline">\(q\)</span> about the centre of mass. In
+fixed units let <span class="math display">\[
+     H=|p|^2/2-U(q),\qquad
+     U(q)=\sum_{i&lt;j}Gm_i m_j/|q_i-q_j|.
+\]</span> The particle positions <span
+class="math inline">\(q_i\)</span> are the usual linear functions of
+<span class="math inline">\(q\)</span>. Use the point Hamiltonian. By <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/build/main.tex#L129-L147">OpenAI,
+Newtonian explosions I, Theorem 1.1(i)</a> (passage), for every <span
+class="math inline">\(T&gt;0\)</span> the set of regular launches
+exploding before <span class="math inline">\(T\)</span> has positive
+phase volume. Take a smooth density <span
+class="math inline">\(\mu\)</span> of compact support away from
+collisions with exploding probability <span
+class="math inline">\(\xi&gt;9/10\)</span>. One can concentrate a smooth
+bump at a Lebesgue density point of the set, as in <a
+href="recoil-at-a-distance.html">Recoil at a distance, §3</a>. No open
+set of explosions is needed. The numerical choice <span
+class="math inline">\(9/10\)</span> is dispensable.</p>
+<p>For the classical comparison allow a positive evolution on ordinary
+phase space which follows each ordinary flight up to its first
+singularity. Allow re-entry and even random continuation at the
+boundary. Require the local position balance on a smooth radial function
+<span class="math inline">\(\chi_R(q)=\chi(q/R)\)</span> equal to one
+through radius <span class="math inline">\(R\)</span>, zero from <span
+class="math inline">\(2R\)</span> on, decreasing in between. Denote the
+state at <span class="math inline">\(t\)</span> by <span
+class="math inline">\(\mu_t\)</span>. Count <strong>incoming and
+outgoing streams separately</strong> using <span class="math display">\[
+\begin{aligned}
+I_R&amp;=\int_0^T\!\int(\nabla\chi_R(q)\cdot p)_+\,d\mu_t\,dt,\\
+O_R&amp;=\int_0^T\!\int(-\nabla\chi_R(q)\cdot p)_+\,d\mu_t\,dt,\\
+\mu_T(\chi_R)-\mu_0(\chi_R)&amp;=I_R-O_R .
+\end{aligned}                                                    \tag{12}
+\]</span> This formulation assumes finite directional integrals on each
+sufficiently large shell. If the incoming one is infinite, the no-inflow
+test already fails. If only the outgoing one is infinite, the balance
+with finite endpoint probabilities fails. A signed current with
+infinite, cancelling streams is a weaker condition.</p>
+<p><strong>Theorem 4.</strong> A probability-preserving classical
+continuation satisfying these requirements must obey <span
+class="math display">\[
+                    \liminf_{R\to\infty}
+I_R\ge\xi.              \tag{13}
+\]</span> Indeed, once <span class="math inline">\(R\)</span> contains
+the launch support, each exploding trajectory crosses from <span
+class="math inline">\(\chi_R=1\)</span> to <span
+class="math inline">\(\chi_R=0\)</span> on a regular prefix before <span
+class="math inline">\(T\)</span>. Its integral of the negative part of
+the derivative is at least one, independent of all later motion.
+Positivity and integration over the labels give <span
+class="math inline">\(O_R\ge\xi\)</span>. The same proof works for a
+positive local Liouville solution dominating the transported surviving
+initial density at each time. That domination follows on the ordinary
+flow domain by pulling a nonnegative test back through a compact tube of
+regular arcs, then exhausting that domain. Conservation on finite states
+implies <span class="math inline">\(\mu_T(\chi_R)\to1\)</span>. Now (12)
+proves (13).</p>
+<p>Thus conservation and <strong>no incoming probability from
+infinity</strong> are incompatible for this classical launch class. A
+zero <em>net</em> flux at infinity follows already from conservation and
+does not help. The two reversible <a
+href="newtonian-horizon.html">Liouville extensions, Theorem 2</a> supply
+concrete probability-preserving alternatives when re-entry is allowed.
+One cannot rule out classical continuations merely by demanding a
+unitary group on phase-space functions.</p>
+<p><strong>Comparison with waves.</strong> Mix smooth normalized compact
+packets at the labels of <span class="math inline">\(\mu\)</span>,
+scaled in position by <span class="math inline">\(\sqrt h\)</span> and
+modulated at the corresponding momentum. For <span
+class="math inline">\(0&lt;h\le1\)</span> let <span
+class="math inline">\(H_h=P^2/2-U\)</span>, <span
+class="math inline">\(P=-ih\nabla\)</span>, with the full-space
+self-adjoint Coulomb realization. For the mixed state <span
+class="math inline">\(\rho_h(t)\)</span> write <span
+class="math display">\[
+    \|\rho\|_{H_h}=(\operatorname{Tr}\rho H_h^2)^{1/2}
+                     =\|H_h\rho^{1/2}\|_{\rm HS}.
+\]</span> This is the root mean square energy of the preparation. Choose
+<span class="math inline">\(E_0\ge1\)</span> bounding it at launch
+uniformly in <span class="math inline">\(h\)</span>. At small <span
+class="math inline">\(h\)</span> the packet supports miss the pair
+planes, and at larger <span class="math inline">\(h\)</span> use the
+relative-coordinate Hardy inequality. The same bound holds at every
+time. As in <a href="recoil-at-a-distance.html">the recoil estimate,
+(7)–(8)</a>, with <span class="math inline">\(C_H=2\sum_{i&lt;j}Gm_i
+m_j\sqrt{m_i m_j/(m_i+m_j)}\)</span>, <span class="math display">\[
+H_h\ge P^2/4-C_H^2/h^2,\qquad
+h(\operatorname{Tr}\rho_h(t)P^2)^{1/2}
+                       \le 2\sqrt{E_0+C_H^2}=:C_P.              \tag{14}
+\]</span></p>
+<p>For the wave current <span class="math inline">\(j_h\)</span> the sum
+of the two directional integrals, taking signs of <span
+class="math inline">\(\nabla\chi_R\cdot j_h\)</span> at each position,
+is at most <span class="math display">\[
+           \frac{T\|\nabla\chi\|_\infty}{R}
+                    (\sup_t\operatorname{Tr}\rho_h(t)P^2)^{1/2}.
+\]</span> This follows by Cauchy–Schwarz on the component wave functions
+and their scaled gradients. The same bound holds summing the absolute
+currents of the pure components before mixing. This is a current
+statement, with no assertion of a joint sharp quantum law of place and
+velocity. At each fixed <span class="math inline">\(h&gt;0\)</span> both
+directional integrals tend to zero. This argument alone gives no common
+radius as <span class="math inline">\(h\downarrow0\)</span>.</p>
+<h2 id="one-finite-prediction-implies-a-common-retention-radius">5. One
+finite prediction implies a common retention radius</h2>
+<p>Choose one elementary event <span class="math inline">\(B\)</span> of
+type (1) with <span class="math display">\[
+              \operatorname{Tr}\rho_h(0) B_h\ge 1-1/64          \tag{15}
+\]</span> for the whole wave family. A position mask equal to one on the
+compact launch supports and a smooth momentum window equal to one on a
+sufficiently large ball suffice, by the uniform <strong>initial</strong>
+momentum second moment. We can make both windows even under momentum
+reversal by taking a real mask and a radial momentum window. Use (2) for
+this event with wait <span class="math inline">\(-T\)</span>. Given the
+state now, could one predict whether the system was in that bounded
+region of place and momentum a time <span
+class="math inline">\(T\)</span> ago? No earlier measurement is made.
+Time reversal of (3) or of the six-body problem gives the equivalent
+forward formulation with reversed states.</p>
+<p><strong>Theorem 5.</strong> Suppose (2) holds for this one question
+on all normal states with root mean square total energy at most <span
+class="math inline">\(3E_0\)</span>, uniformly over the admitted
+positive actions. Then a common finite ball contains at least half the
+position probability of <span class="math inline">\(\rho_h(T)\)</span>.
+No uniform bound on the kinetic or potential energy separately is
+assumed.</p>
+<p><strong>Proof.</strong> Put <span
+class="math inline">\(U_h(t)=\exp(-itH_h/h)\)</span> and <span
+class="math inline">\(C_h=U_h(T) B_h U_h(T)^*\)</span>. This is a
+compact positive contraction. On <span
+class="math inline">\(\rho=\rho_h(T)\)</span> it has expectation at
+least <span class="math inline">\(63/64\)</span>. Choose <span
+class="math inline">\(R\)</span> containing all present position masks
+in the list (2). Put <span class="math inline">\(Z=1-\chi_R\)</span>.
+Increase <span class="math inline">\(R\)</span> if necessary so that
+<span class="math display">\[
+       C_P\|\nabla\chi\|_\infty/R+
+                \|\Delta\chi\|_\infty/(2R^2)\le
+E_0.             \tag{16}
+\]</span> This is independent of <span class="math inline">\(h\)</span>.
+The commutator with <span class="math inline">\(Z\)</span> is purely
+kinetic. By (14) and (16), <span class="math display">\[
+       \|H_h Z\rho^{1/2}\|_{\rm HS}\le 2E_0.
+\]</span> If the probability outside <span
+class="math inline">\(2R\)</span> were at least <span
+class="math inline">\(1/2\)</span>, then <span
+class="math inline">\(m=\operatorname{Tr}\rho Z^2\ge1/2\)</span>. The
+normalized exterior state <span class="math inline">\(\sigma=Z\rho
+Z/m\)</span> has energy rms at most <span class="math inline">\(2\sqrt2
+E_0\)</span> and all list probabilities zero.</p>
+<p>At this same <span class="math inline">\(h\)</span> there are
+normalized states with those same zero probabilities and with <span
+class="math inline">\(C_h\)</span> expectation tending to zero.
+Translate a smooth compact wave to infinity along a collision-free ray
+in centred configuration space. Start with a wide enough fixed bump that
+the norm of the kinetic operator applied to it is at most <span
+class="math inline">\(E_0\)</span>. All potential terms then vanish in
+norm along the translations. The states are admitted, their masks miss,
+and compactness of <span class="math inline">\(C_h\)</span> gives the
+assertion from weak convergence of the vectors to zero. Thus (2) bounds
+the <span class="math inline">\(\sigma\)</span> expectation of <span
+class="math inline">\(C_h\)</span> by <span
+class="math inline">\(1/4\)</span>.</p>
+<p>But the normalized Hilbert–Schmidt vectors <span
+class="math inline">\(\rho^{1/2}\)</span> and <span
+class="math inline">\(Z\rho^{1/2}/\sqrt m\)</span> have overlap <span
+class="math inline">\(\operatorname{Tr}(\rho Z)/\sqrt m\ge\sqrt
+m\)</span>. Split the inner product with <span
+class="math inline">\(C_h\)</span> and <span
+class="math inline">\(1-C_h\)</span> acting on the left. By
+Cauchy–Schwarz and (15), <span class="math display">\[
+         \sqrt m\le\sqrt{1/4}+\sqrt{1/64}=5/8 .
+\]</span> This contradicts <span class="math inline">\(m\ge1/2\)</span>.
+The ball of radius <span class="math inline">\(2R\)</span> works. The
+proof only used a masked exterior preparation and remote comparison
+states in addition to the released family. Admitting these states is a
+physical assumption. A bound on total energy still permits large
+cancelling energies. <span class="math inline">\(\square\)</span></p>
+<p><strong>The obstruction from escape.</strong> The initial Husimi laws
+converge to <span class="math inline">\(\mu\)</span> by packet
+localization. By <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/build/main.tex#L256-L288">OpenAI,
+Newtonian explosions V, Theorem 1.1</a> (passage), for every fixed
+position ball the upper limit as <span
+class="math inline">\(h\downarrow0\)</span> is at most <span
+class="math inline">\(1-\xi&lt;1/10\)</span>. The weak limit is taken on
+the compactified space. The mass at infinity is excluded by a closed
+finite ball, and finite collisions have zero launch probability. Thus
+Theorem 5 excludes every sequence of positive actions tending to zero.
+This argument uses a smooth launch law. No particular exploding point
+need be prepared in it.</p>
+<p><strong>Why conservation is insufficient even for a whole
+family.</strong> Take the unmodified quantum laws <span
+class="math inline">\(h=1/n\)</span>. At each <span
+class="math inline">\(n\)</span> they have unitary evolution, no
+incoming current at infinity in the sense above and the same bound on
+rms total energy. They have no common retention radius. Thus even these
+three properties together at every member do not prove the uniform
+axiom. A bound on the speed of every particle would preclude explosion
+at the outset and change the problem.</p>
+<h2 id="a-second-proof-with-only-ordinary-finite-arcs">6. A second proof
+with only ordinary finite arcs</h2>
+<p>The failure of (2) for the six bodies can also be shown without paper
+V, a classical boundary rule, or a terminal truncation of states. We
+give it because it identifies the exact cost of restricting the reach of
+the present questions.</p>
+<p>Take a collision-free launch <span class="math inline">\(z_*\)</span>
+exploding at time <span class="math inline">\(T&gt;0\)</span> as in
+paper I. One may arrange the exact lifetime by Newtonian dilation, which
+multiplies times by the length factor to the <span
+class="math inline">\(3/2\)</span> power. Enlarge the plateaus of the
+mask and momentum window in (15) once to include neighbourhoods of <span
+class="math inline">\(z_*\)</span> and its velocity reversal. For any
+finite list of present questions, start at <span
+class="math inline">\(\Phi_{T-\epsilon}z_*\)</span> with momenta
+reversed. Take <span class="math inline">\(\epsilon&gt;0\)</span> fixed
+so small that this position is outside every mask and the forward flight
+of duration <span class="math inline">\(T\)</span> ends in the event.
+Indeed the endpoint is the reversal of <span
+class="math inline">\(\Phi_{-\epsilon} z_*\)</span>. This whole flight
+is ordinary. It never reaches the singularity.</p>
+<p>For a second starting point take a large dilation of a separated
+centred configuration, at rest. In a fixed time it stays remote, by
+Newtonian similarity, and misses the event. The two states agree on
+every input in the list. Their total energies in absolute value stay
+bounded by one fixed constant as the list varies, since the first energy
+is conserved along the orbit and the second tends to zero. This proves
+failure at zero even for an evolution with unlimited memory which agrees
+on all ordinary arcs and uses (1) as its present data. A rule excluding
+remote incoming preparations would have to specify that restriction
+separately.</p>
+<p>For positive actions, after fixing these two ordinary arcs launch
+compact packets of width <span class="math inline">\(\sqrt h\)</span> at
+their initial points. The initial list probabilities vanish for small
+enough <span class="math inline">\(h\)</span>. For each fixed arc the
+rms total energy tends to the absolute classical energy, by
+differentiating the initial packet away from the pole. The final
+readings approach one and zero by <a
+href="recoil-at-a-distance.html">regular-tube localization</a>, since
+the fixed arcs have positive minimum pair distances on the closed
+interval. There is no uniform semiclassical claim about the tubes as
+<span class="math inline">\(\epsilon\)</span> varies. Enlarge <span
+class="math inline">\(E_0\)</span> once to accommodate these energies.
+Reversing the initial momenta back and conjugating the packets gives the
+identical comparison with wait <span class="math inline">\(-T\)</span>
+as in §5.</p>
+<p>Each flight in this comparison stays regular on its entire closed
+interval. The margin from a singularity can shrink across flights.
+Together with Theorem 1 this gives the positive-gap equivalence of the
+ring. The ring requires arbitrarily fine input resolution on a bounded
+region. The six-body test requires arbitrarily distant input regions, or
+an extra datum for incoming motion.</p>
+<h2 id="two-exact-distances-from-the-kinematic-observables">7. Two exact
+distances from the kinematic observables</h2>
+<p>For a more quantitative comparison with the tangent groupoid, take
+the positive fibres with <span class="math inline">\(h\in\mathcal
+A_+=\mathcal A\cap(0,1]\)</span> and the supremum of their operator
+norms. Let <span class="math inline">\(\mathcal D\)</span> be the
+closure of finite sums <span class="math inline">\(\sum_j
+c_j(h)D_{j,h}\)</span> with real continuous coefficients on <span
+class="math inline">\([0,1]\)</span> and <span
+class="math inline">\(D_j\)</span> as in (1). We work with this concrete
+space. We do not need a classification of continuous sections on a
+curved configuration space. In particular <strong>do not adjoin the
+identity</strong> to these localized tests.</p>
+<p>For positive actions accumulating at zero, the distance of the
+transported localized question from <span class="math inline">\(\mathcal
+D\)</span> is exactly <span class="math display">\[
+       \frac12\quad\text{for the ring},\qquad
+       1\quad\text{for the six-body return}.                    \tag{17}
+\]</span> With a positive infimum both distances are zero by Theorem 1,
+using a partition of unity in the action parameter for the local
+approximations.</p>
+<p>For the ring, the difference between the two input expectations of
+any fixed finite sum tends to zero with <span
+class="math inline">\(d\)</span> by (7) and the bounded coefficients.
+The output difference approaches one along a diagonal sequence. The
+triangle inequality gives distance at least <span
+class="math inline">\(1/2\)</span>. For the six bodies the first launch
+of §6 is invisible to the whole sum, not just close in response to a
+second launch. Its transported expectation tends to one. The zero
+approximant attains the bound one.</p>
+<p>Here is the matching ring upper bound. Let <span
+class="math inline">\(C_h\)</span> now denote the transported localized
+ring effect. Uniformly for <span
+class="math inline">\(\|v\|\le1\)</span>, the vectors <span
+class="math inline">\(C_h v\)</span> have bounded first position norm
+and bounded scaled translational and rotational derivative norms. Indeed
+the unevolved mask localizes position and its derivative is bounded, the
+filters localize the momenta, and the scaled derivative of the mask
+costs at most its unscaled bound. The potential is bounded. Energy
+conservation therefore controls the derivatives during the remaining
+evolution. Integrating translational velocity controls position. This
+argument uses the order <span class="math inline">\(U^* B_h U\)</span>
+and only needs these bounds <em>after</em> applying <span
+class="math inline">\(B_h\)</span>.</p>
+<p>Take a question <span class="math inline">\(D_{R,h}\)</span> with
+real mask one through <span class="math inline">\(|X|\le R\)</span>, and
+windows one through <span class="math inline">\(|P|,|\mathcal J|\le
+R\)</span>, with smooth cutoffs to zero by twice those radii. By the
+moment bounds and a telescoping estimate on the contraction factors,
+<span class="math inline">\(\|(1-D_{R,h})C_h\|\le C/R\)</span>. Thus
+<span class="math inline">\(\|C_h-D_{R,h}C_hD_{R,h}\|\le2C/R\)</span>.
+For <span class="math inline">\(D=D_{R,h}\)</span>, <span
+class="math display">\[
+-I/2\le D C_h D-D/2\le D^2-D/2\le I/2 .
+\]</span> Letting <span class="math inline">\(R\)</span> tend to
+infinity proves (17). The ring loses resolution but retains
+localization. The six-body return loses localization itself. Adding a
+constant answer <span class="math inline">\(1/2\)</span> would obscure
+the second distinction. It would not defeat either two-state test in
+(2).</p>
+<h2 id="what-would-make-the-axiom-acceptable">8. What would make the
+axiom acceptable?</h2>
+<p>There is a way to state the extra assumption without specifying any
+modulus, error or length in advance.</p>
+<ul>
+<li>Take the closure of the admitted lists of instantaneous
+probabilities in the topology of agreement on each fixed kinematic
+question. Include <span class="math inline">\(h\)</span> as a label if
+it is independently specified.</li>
+<li>Suppose these limiting data suffice for predictions after a finite
+wait. In particular, two sequences converging to the same data must give
+the same limiting probability for each delayed question. Include the
+all-zero local record if arbitrarily remote preparations are allowed. It
+stands for absence from every fixed window, not a normalized state at a
+finite point.</li>
+</ul>
+<p>This <strong>implies</strong> (2). One can restrict to a countable
+dense list of smooth masks and filters in supremum norm, since the
+elementary effect error is bounded by the sum of the two mask errors and
+the window errors. If (2) fails, pick pairs agreeing to within <span
+class="math inline">\(1/n\)</span> on the first <span
+class="math inline">\(n\)</span> questions and differing by more than
+<span class="math inline">\(1/4\)</span> at the end. Compactness of
+<span class="math inline">\([0,1]\)</span> and a diagonal subsequence
+supply a common limit of all the inputs and different limiting outputs.
+The total energy estimate (14) alone does not give this sufficiency
+assumption. It says what a completed physical state is allowed to
+forget. In particular a finite data law for each <span
+class="math inline">\(h&gt;0\)</span> separately need not descend to
+such a completion.</p>
+<p>There are two reasons to hesitate.</p>
+<ol type="1">
+<li>For the ring the critical data are ordinary, reachable at finite
+position, speed and time. Continuity there asks comparatively little of
+a point mechanics. Yet the limiting matter is singular and rigid. One
+can forbid that source, forbid sequences of sharp launches, or resolve
+the incident side by an extra physical variable. If only a
+<em>single</em> law is at stake, asking for continuity there rules out
+the zero point law, while every fixed positive trial passes. It supplies
+no numerical scale.</li>
+<li>For the six masses there is no need to change the inverse-square
+interaction or introduce a rigid source. Demanding that arrivals from
+outside every finite aperture play no role for a fixed wait is stronger.
+An incoming state with a tight pair can have enormous speed at fixed
+total energy. Treating its remote record as physically complete is
+precisely what Newtonian return invalidates. A finite impenetrable core
+can suppress this effect, but then the escape theorem for the point
+interaction is no longer an input.</li>
+</ol>
+<p>This is also the distinction from the <a
+href="leibniz-continuity-records.html">continuity test on optimized
+records</a>. Here the output and its resolution stay fixed. In the ring
+example one may even use a fixed smooth radial test alone. In the
+six-body example the position mask and momentum window of the final
+event are fixed jointly.</p>
+<p><strong>Historical scope.</strong> In the General Scholium Newton
+declines to assign a cause for the properties of gravity that he has not
+deduced from phenomena. See <a
+href="https://github.com/arivero/navstokgap/blob/main/docs/classics/Newton_Principia_GeneralScholium_Motte1846_wikisource.md">Motte’s
+translation in Chittenden’s 1846 edition, Book III</a> (passage
+beginning “Hitherto”) and the Latin quotation “hypotheses non fingo” in
+<a
+href="https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00385#par204">Newton
+Project NATP00385, paragraph 204</a> (normalized passage). This is a
+useful discipline for deciding where to stop the inference. Neither
+passage states (2) or attributes a quantum action to Newton.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p><strong>Reached for the two mathematical tests, narrowed for action
+necessity.</strong> A fixed positive ring needs no change of source to
+give a discontinuity at a regular launch. A closed six-body ensemble
+with no incoming streams cannot conserve classical probability on
+ordinary states. Finite prediction at one accuracy yields a common
+retention radius under the stated state permissions. Both systems
+obstruct closure of finite kinematic questions under a finite change of
+observation time down to zero action.</p>
+<p>One fixed support and approach to its energy minimum supply the two
+narrow incident bands, even using only positive temperatures. What
+remains is to justify reproducibility under release, including a common
+tolerance across refinements. Can a closed preparation with the release
+agent and its recoil retained guarantee the needed impulse accuracy, or
+must it retain enough noise or memory to evade the split? No common
+action between different species, calibration of <span
+class="math inline">\(\hbar\)</span> or Yang–Mills spectral gap follows
+from these results.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

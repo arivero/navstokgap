@@ -26,6 +26,14 @@ principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
 
+[Finite prediction](../notes/finite-data-for-a-finite-flight.md) gives
+one test on a fixed positive ring and one on six point masses.
+Approach to minimum energy on a fixed support suffices for the ring.
+The next estimate is the impulse error when a closed release agent
+acts on that preparation. Can its error stay below the incident
+energy separation, including its recoil, or does the preparation
+necessarily retain noise or a distinguishing label?
+
 For [two regular Newtonian bodies](../notes/two-body-tidal-entropy.md),
 uniform independence under exchange of distant partners gives an
 explicit action floor for cold launches. A fixed smooth spread of
@@ -151,9 +159,8 @@ and a work response below its classical value.
 A nonnegative spherical mass gives unique nonradial motion under joint
 source and time refinement. A [positive axisymmetric source](../notes/positive-ring-branching.md)
 admits different departures at a moving circle above a sharp logarithmic
-concentration threshold. The action bound needs uniform source independence
-at a sharp launch. Can unconstrained gravitating matter sustain the ring
-during the passage?
+concentration threshold. Can unconstrained gravitating matter sustain
+the ring during the passage?
 For one fixed finite spherical source, bounded physical speed and energy
 force the full polygon and summed one-step least actions to converge to the
 orbital action, even as the pericentre shrinks. The result includes a
