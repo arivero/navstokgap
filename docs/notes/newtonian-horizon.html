@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Newtonian horizon at infinity and a conditional gap in action</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>A Newtonian horizon at infinity and a conditional gap in action</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/newtonian-horizon.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/newtonian-horizon.pdf">PDF</a></p><p><strong>6.1 Sol Max, 1 January 2027.</strong> Six positive point
+masses can lose predictability in finite time while the field on every
+bounded set goes to zero faster than any power of the remaining time.
+There is a continuum of returning futures of one past, with the same
+masses, energy and angular momentum. A finite list of local tidal
+derivatives distinguishes the futures. These statements use the escape
+construction in the December 2026 OpenAI preprint specified below.</p>
+<p>What is continued matters. In ordinary finite particle phase space
+the orbit has <strong>no continuation</strong>. We continue the locally
+tested mass and momentum equations, together with the Poisson field. All
+particles go through spatial infinity. At the intervening instant the
+mass measure on finite space is zero. Retaining the labels at infinity
+preserves the count but supplies no incoming directions. A requirement
+of continuity as finite measures tested even against the constant one,
+with all mass in ordinary space, rules out this passage.</p>
+<p>Three results distinguish this construction from an arbitrary choice
+of past and future.</p>
+<ul>
+<li>Local mass balance permits the joins. Even reversible, positive,
+volume-preserving transport need not select a unique law. The ordinary
+Liouville operator has an essential self-adjointness threshold between
+five and six bodies in the stated volume.</li>
+<li>Different returns arise from limits of smooth autonomous changes
+confined to remote configurations. Their potential heights can tend to
+zero arbitrarily fast. Their forces must grow without bound. Smoothing
+just the pair collisions cannot produce the returns.</li>
+<li>For a fixed launch family and a fixed bounded position test, uniform
+insensitivity to these distant changes is equivalent to a positive lower
+bound on the allowed trial actions. The proof includes joint removal of
+a short-distance core.</li>
+</ul>
+<p>We use <em>horizon</em> for the end of determination by a common past
+in this class of local solutions. Newtonian time continues on a fixed
+background. There is no null hypersurface, gravitational radiation or
+causal cone in this construction. Section 7 compares the result with a
+relativistic Cauchy horizon and gives a conditional implication for a
+quantum field.</p>
+<h2 id="choosing-an-ordinary-past">1. Choosing an ordinary past</h2>
+<p>Use fixed units of length <span class="math inline">\(L_0\)</span>
+and mass <span class="math inline">\(M_0\)</span>, with <span
+class="math inline">\(T_0^2=L_0^3/(G_{\rm phys}M_0)\)</span> and <span
+class="math inline">\(S_0=M_0 L_0^2/T_0\)</span>. Write <span
+class="math inline">\(h=a/S_0\)</span> for the dimensionless trial
+reduced action. The assignment <span
+class="math inline">\(a=\hbar\)</span> would give <span
+class="math inline">\(h=\epsilon=\hbar/S_0\)</span>, <span
+class="math inline">\(h_P=2\pi\hbar\)</span>. There is no time mesh. For
+simplicity take six equal positive masses, set their common mass and
+<span class="math inline">\(G\)</span> equal to one, and work about the
+stationary centre of mass. The configuration space is the Euclidean
+subspace <span class="math inline">\(\sum_i q_i=0\)</span> of <span
+class="math inline">\((\mathbb R^3)^6\)</span>, of dimension 15. Use
+<span class="math display">\[
+U(q)=\sum_{i&lt;j}|q_i-q_j|^{-1},\qquad
+H=\tfrac12|p|^2-U(q),\qquad p=\dot q,\qquad
+J=\sum_i q_i\times p_i.
+\]</span> Write <span
+class="math inline">\(D=\max_{i,j}|q_i-q_j|\)</span>, <span
+class="math inline">\(r=|q|\)</span> and <span
+class="math inline">\(d=\min_i |q_i|\)</span>. In this frame <span
+class="math inline">\(r\)</span> and <span
+class="math inline">\(D\)</span> are comparable. The ordinary flow is
+stopped at its first singularity.</p>
+<p><strong>Source input.</strong> <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf">OpenAI,
+Newtonian explosions I</a>, Theorem B(iii), Theorems 23.1 and 27.1,
+(27.7) and the realization paragraphs of §27.6 (passages). On the
+regular part of a centred joint level one can prescribe a normal past,
+complete to <span class="math inline">\(-\infty\)</span>, and a finite
+explosive end at <span class="math inline">\(T\)</span> with <span
+class="math display">\[
+\log D(t)\sim c (T-t)^{-\beta},\qquad
+d(t)\ge D(t)^{1-\varepsilon},\qquad
+|q_1(t)-q_2(t)|\longrightarrow0.                               \tag{1}
+\]</span> Here <span class="math inline">\(c&gt;0\)</span> may depend on
+the orbit, <span class="math inline">\(\beta\)</span> can be any
+prescribed positive algebraic number and we take <span
+class="math inline">\(\varepsilon=1/4\)</span>. The pair has been named
+after choosing the orbit. We may relabel equal masses. The individual
+recession and persistence of a close pair use the geometric conclusions
+retained in Theorem 27.1. Diameter growth by itself would not suffice.
+The realization is of positive volume, even infinite conditional volume
+on the indicated joint. The paper also gives the phase-volume version.
+This is a borrowed result, with <a
+href="https://github.com/arivero/navstokgap/blob/main/docs/newtonian-gravity/thresholds.md">reading
+coverage and dependencies</a>. No independent check of the construction
+in papers I–III is claimed.</p>
+<p>Use <span class="math inline">\(H=0,J=0\)</span> for the individual
+construction. The regular locus is nonempty. For instance take
+noncollinear centred positions and velocities parallel to the
+configuration vector with magnitude chosen for zero energy. The angular
+derivative in velocities has rank three, and velocity scaling varies
+energy at fixed zero <span class="math inline">\(J\)</span>. Taking the
+time of escape to be zero, choose the past <span
+class="math inline">\(A\)</span> with <span
+class="math inline">\(\beta=1\)</span>. For the possible futures take
+other ordinary pasts <span class="math inline">\(B\)</span>, reverse
+time at their ends and allow a fixed proper rotation. All the integrals
+specified above agree. Using <span
+class="math inline">\(\beta=2\)</span> and <span
+class="math inline">\(\beta=3\)</span> for two such <span
+class="math inline">\(B\)</span> will give a particularly simple
+separation.</p>
+<h2 id="what-a-finite-region-can-determine">2. What a finite region can
+determine</h2>
+<p>For <span class="math inline">\(t&lt;0\)</span> follow <span
+class="math inline">\(A(t)\)</span>. For <span
+class="math inline">\(t&gt;0\)</span> follow <span
+class="math inline">\(O B(-t)\)</span> with <span
+class="math inline">\(O\in SO(3)\)</span>. For a particle <span
+class="math inline">\(q_i(t)\)</span> the field of the <em>other</em>
+particles gives its acceleration. Away from the particles set <span
+class="math display">\[
+\Phi(t,x)=-\sum_i |x-q_i(t)|^{-1},\qquad \Phi(0,x)=0.
+\]</span> Keep the ordinary zero at spatial infinity at each regular
+time.</p>
+<p><strong>Theorem 1 (local continuation).</strong> These are solutions
+of the following distributional point-particle equations on finite space
+and time. Define <span class="math display">\[
+\rho=\sum_i\delta_{q_i},\quad j=\sum_i\dot q_i\delta_{q_i},
+\quad \Pi=\sum_i\dot q_i\otimes\dot q_i\,\delta_{q_i}.
+\]</span> At zero set these measures to zero on finite space. Then <span
+class="math display">\[
+\partial_t\rho+\operatorname{div}j=0,\qquad
+\partial_t j+\operatorname{div}\Pi
+   =-\sum_i \nabla\Phi_{\ne i}(t,q_i)\delta_{q_i},\qquad
+\Delta\Phi=4\pi\rho .                                           \tag{2}
+\]</span> The force on the right omits each self-field. The solutions
+are ordinary and unique from their past data at every strictly earlier
+time, up to the end of that ordinary interval. No positive duration of
+ordinary motion after zero is determined by the complete past under
+(2).</p>
+<p><strong>Proof.</strong> Each compact spatial support has a time
+neighbourhood of zero on which no worldline meets it. Thus the matter
+terms, including each acceleration measure, vanish there. Everywhere
+else on compact time intervals away from zero the usual particle proof
+by integration by parts applies. The fundamental solution gives
+Poisson’s equation also across zero. No finite event emits mass. For
+each fixed <span class="math inline">\(b\)</span>, and each spatial
+multi-index <span class="math inline">\(\alpha\)</span>, once <span
+class="math inline">\(d&gt;2b\)</span>, <span class="math display">\[
+\sup_{|x|\le b}|\partial_x^\alpha\Phi(t,x)|
+       \le 6 C_\alpha (d-b)^{-1-|\alpha|}
+       =O_{\alpha,b,k}(|t|^k)\quad\text{for every }k.           \tag{3}
+\]</span> Here <span class="math inline">\(C_\alpha\)</span> is the
+maximum absolute derivative of <span
+class="math inline">\(1/|x|\)</span> of that order on the unit sphere.
+The acceleration and tidal field therefore have zero Taylor
+approximations to every order in the sense of remainders at zero. This
+statement does <strong>not</strong> differentiate rapid internal motion
+arbitrarily many times. Full smoothness in time of the individual tidal
+signals is not asserted.</p>
+<p>The local formulation deliberately leaves open data at infinity. In a
+one-point spatial compactification each labelled path is continuous
+through that point. On finite space, the two limits of the mass in a
+ball, first taking its radius to infinity or first taking time to zero,
+are six and zero. The first is computed off the crossing. Momentum,
+energy and angular momentum refer to equal constants on the two ordinary
+pieces. There is no finite kinetic energy assigned at zero. In fact
+Cauchy–Schwarz gives <span class="math display">\[
+\int_{t_0}^t \tfrac12 |p|^2\,ds
+      \ge \frac{|q(t)-q(t_0)|^2}{2(t-t_0)}
+        \longrightarrow\infty\qquad(t\uparrow0).
+\]</span> A finite kinetic-action condition across the end would exclude
+every such history, including its prescribed past. See also the <a
+href="recoil-at-a-distance.html">chord bound</a> for any partition.</p>
+<p><strong>Reading the future without using the potential zero.</strong>
+Let <span class="math inline">\(M_l(t)=\|\nabla_x^l\Phi(t,0)\|\)</span>
+with Euclidean tensor norm. Orders 2 through 7 suffice. For <span
+class="math inline">\(d\ge1\)</span> there are constants <span
+class="math inline">\(c_0,C_0&gt;0\)</span> depending only on the six
+masses such that <span class="math display">\[
+       c_0 d^{-8}\le \max_{2\le l\le7}M_l\le C_0 d^{-3}.         \tag{4}
+\]</span> To prove the lower bound divide all source positions by <span
+class="math inline">\(d\)</span>. The resulting configurations, allowing
+individual sources to go to infinity and allowing coincidences in the
+closure, form a compact set with at least one source on the unit sphere.
+The derivatives of the normalized potential at the origin are continuous
+on that set. They cannot vanish together. Indeed for a complex vector
+<span class="math inline">\(z\)</span> with <span
+class="math inline">\(z\cdot z=0\)</span> in the bilinear convention,
+the <span class="math inline">\(l\)</span>th directional derivative for
+a finite normalized source <span class="math inline">\(Q_i\)</span> is,
+up to a common nonzero factor, <span class="math display">\[
+           |Q_i|^{-1}\left(\frac{z\cdot Q_i}{|Q_i|^2}\right)^l .
+\]</span> This follows by expanding the inverse square root on the
+complex line. Choose the real and imaginary parts orthonormal so that
+the finite distinct vectors <span
+class="math inline">\(Q_i/|Q_i|^2\)</span> project to distinct nonzero
+complex numbers. Only finitely many forbidden normal directions must be
+avoided. Combine coincident sources. For <span
+class="math inline">\(m\le6\)</span> distinct numbers the powers <span
+class="math inline">\(2,\ldots,m+1\)</span> give an invertible
+Vandermonde matrix times a nonsingular diagonal. All positive weights
+would have to vanish. Compactness gives a strictly positive minimum of
+the maximum, and rescaling gives (4).</p>
+<p>By (1) and (4), for two different exponents the larger exponent has
+strictly smaller maximum for <strong>all</strong> sufficiently small
+positive times. Even a freely falling test observer initially at the
+origin with finite velocity stays in a bounded ball near zero by (3).
+The same estimate applies about its instantaneous position since the
+nearest distances change by a bounded amount. The observer has a unique
+local motion in each prescribed field, by the spatial Lipschitz bound in
+(3). The ambiguity is in the field’s continuation.</p>
+<p><strong>Continuum many.</strong> At zero energy and angular momentum
+also take <span class="math inline">\(B_\lambda(t)=\lambda
+B(t/\lambda^{3/2})\)</span>, <span
+class="math inline">\(1\le\lambda\le2\)</span>. The coefficient of <span
+class="math inline">\(|t|^{-\beta}\)</span> in <span
+class="math inline">\(\log D\)</span> changes by the factor <span
+class="math inline">\(\lambda^{3\beta/2}\)</span>. These futures differ
+intrinsically. Even the list of centred norms in (4) distinguishes any
+two on every open time interval sufficiently near the crossing. If the
+lists coincided on an interval, real analyticity of the squared norms
+off zero would extend equality towards zero. Each norm scales by <span
+class="math inline">\(\lambda^{-l-1}\)</span> with the stated change of
+time. Iterating the resulting dilation identity towards zero contradicts
+(3) for any nonzero norm. At least one such norm exists by (4).</p>
+<p><strong>Smooth statistical readings.</strong> There is an exact
+smooth version at ensemble level. Dilate each complete joined history
+about zero by a random factor <span class="math inline">\(b\)</span>
+with a common smooth density compactly supported inside <span
+class="math inline">\((1,2)\)</span>. This preserves the common past
+<em>law</em>. For the scalar <span
+class="math inline">\(Z(t)=\sum_{l=2}^7 M_l(t)^2\)</span> the new mean
+is the sum of integrals of <span class="math inline">\(b^{-2l-2}
+M_l(t/b^{3/2})^2\)</span> against that density. In <span
+class="math inline">\(\log|t|\)</span> this is convolution with smooth
+compact kernels. Every logarithmic derivative can be put on the kernels
+and retains the decay in (3), uniformly on the bounded dilation range.
+Thus all ordinary time derivatives extend continuously by zero at the
+crossing. The two exponents remain separated by (4). This averages
+readings of exact solutions. It makes no claim that an averaged mass
+distribution follows the point law with its own mean field.</p>
+<h2 id="is-probability-conservation-a-boundary-condition">3. Is
+probability conservation a boundary condition?</h2>
+<p>A different way to count the missing data uses the ordinary centred
+phase space <span class="math inline">\(\Omega\)</span> off the
+collision planes, with full Liouville volume <span
+class="math inline">\(dz\)</span>. Here we do not condition on a single
+joint level. Write <span class="math inline">\(X\)</span> for the
+Hamiltonian vector field and let <span class="math display">\[
+          L=-iX\cdot\nabla,\qquad D(L)=C_c^\infty(\Omega)
+                     \subset L^2(\Omega,dz).
+\]</span> This is classical transport in the <a
+href="lipschitz-certificate-quantum-lift.html">Koopman
+representation</a>. The position and momentum functions on this space
+still commute.</p>
+<p><strong>Theorem 2.</strong> For two through five positive masses
+<span class="math inline">\(L\)</span> is essentially self-adjoint. For
+six it has infinite deficiency indices of both signs. There are distinct
+positive, probability-preserving unitary transport groups extending the
+local transport, even with conservation of the energy and angular
+momentum of each flight. Positivity here means preservation of
+nonnegative functions.</p>
+<p><strong>Proof.</strong> The field is smooth and divergence free on
+<span class="math inline">\(\Omega\)</span>. For a deficiency vector,
+testing in regular flow boxes gives <span class="math inline">\(f(\Phi_t
+z)=e^{\pm t} f(z)\)</span> along ordinary arcs, with the sign depending
+on the deficiency space. This follows by the one-dimensional
+distributional equation in flow time. Countably many boxes and
+composition give the identity almost everywhere for each fixed
+admissible time. For up to five masses the ordinary flow is complete
+almost everywhere by paper I, Theorem 1.1(i). The volume norm at time
+one then forces <span class="math inline">\(f=0\)</span> for either
+sign.</p>
+<p>For six masses use the ordinary histories with infinite past and the
+explosive future of (1). Retain a fixed exponent, allowing any close
+pair, and all time origins. This Borel sector has positive volume by §1.
+Write <span class="math inline">\(s\)</span> for ordinary time measured
+from its future end, <span
+class="math inline">\(-\infty&lt;s&lt;0\)</span>. Label a history by its
+point <span class="math inline">\(b\)</span> at <span
+class="math inline">\(s=-1\)</span>, reached by flowing for the
+remaining lifetime minus one. The measure is <span
+class="math display">\[
+                        d\nu(b)\,ds .                            \tag{5}
+\]</span> Indeed the map and its inverse are Borel since the flow domain
+is open and the lifetime is measurable. Translating time preserves
+volume wherever both intervals lie in the same flight. On a measurable
+set of labels the time factor is therefore Lebesgue up to a constant.
+For local finiteness one can exhaust the labels by their points at <span
+class="math inline">\(-1\)</span> in compact sets with a common small
+existence interval and compact flow tube. The constant defines a
+sigma-finite measure <span class="math inline">\(\nu\)</span>. It has no
+atoms since a single smooth curve has zero phase volume and the label
+space is standard Borel.</p>
+<p>Now <span class="math inline">\(e^s u(b)\)</span> for <span
+class="math inline">\(u\in L^2(\nu)\)</span>, extended by zero off this
+sector, gives one deficiency space of infinite dimension. In the adjoint
+test there is no endpoint term at zero because the positions escape the
+test support. At <span class="math inline">\(-\infty\)</span> the
+exponential vanishes. One may first use bounded <span
+class="math inline">\(u\)</span> on finite-measure label sets, then take
+the <span class="math inline">\(L^2\)</span> limit. Reversing velocities
+gives the other sign.</p>
+<p>Here is an explicit choice of reversible transport. For each angular
+momentum vector <span class="math inline">\(J\ne0\)</span> take a
+measurable half-turn <span class="math inline">\(O_J\)</span> about an
+axis perpendicular to it, chosen identically for <span
+class="math inline">\(J\)</span> and <span
+class="math inline">\(-J\)</span>. For instance project the least
+parallel coordinate axis onto the perpendicular plane, resolving ties by
+index. Take <span class="math inline">\(O_0=I\)</span>. Define <span
+class="math display">\[
+        C(q,p)=(O_J q,-O_J p).
+\]</span> This is a time-reversing involution preserving <span
+class="math inline">\(H,J\)</span> and volume. For volume, disintegrate
+over <span class="math inline">\(J\)</span>. Velocity reversal takes the
+conditional measure to the one at <span
+class="math inline">\(-J\)</span>, and the fixed rotation on that fibre
+takes it back, by invariance of the full volume and the orthogonal
+change of the three angular coordinates. Equivalently use coarea on the
+regular part, whose complement is null. One can also use <span
+class="math inline">\(-C\)</span> (simultaneous spatial inversion after
+<span class="math inline">\(C\)</span>), with the same properties.</p>
+<p>At a finite end continue along the image under <span
+class="math inline">\(C\)</span> of the preceding orbit traversed
+backwards. In (5) this joins the two half-lines with equal transverse
+measure and defines translation on a full line. At a past end use the
+inverse rule. On double-finite orbits alternate the two arcs, each of
+the same positive duration, in both directions. No accumulation of
+crossings occurs. More explicitly the coordinates there are the point at
+the temporal midpoint and elapsed time within that arc. Disintegration
+as in (5), on sets with durations bounded below, gives Lebesgue measure
+in elapsed time. The involution on midpoints preserves duration and
+transverse measure. Translation with this identification preserves
+volume even if the two arcs coincide. Complete arcs keep their ordinary
+law. At any fixed time the seams have measure zero. Finite collisions
+are null under this volume by paper I, §1.</p>
+<p>Pullback by backward translation is a unitary group preserving
+positivity and integrals of densities. Strong continuity and the
+generator on compact smooth tests follow from ordinary flow on a common
+short interval about each compact support, then density. A point ending
+in the support on that interval must come from its ordinary backward
+tube. The two rules <span class="math inline">\(C\)</span> and <span
+class="math inline">\(-C\)</span> differ on positive volume after
+crossing since an ordinary configuration and its negative differ almost
+everywhere. This proves the theorem.</p>
+<p>These measurable completions keep the approaching history as boundary
+data. They need no rule that chooses a departure from the single symbol
+infinity alone. Neither a canonical transformation through the seam nor
+a Hamiltonian approximation of the whole ensemble is claimed. In
+particular imposing unitarity at this level cannot choose quantum
+mechanics. The earlier <a
+href="newton-cusp-preparation-floor.html#the-trajectory-state-completion">cusp
+construction</a> also retained history, there at a finite point.</p>
+<h2 id="can-a-conservative-limit-produce-a-return">4. Can a conservative
+limit produce a return?</h2>
+<p>The next test concerns a <strong>single launch</strong> on the
+zero-energy, zero-angular-momentum past in §1. We now construct smooth
+autonomous potentials realizing different continuations. The design is
+in the full relative configuration space. The changes may depend on the
+chosen classical flight but are fixed before the trial action is
+varied.</p>
+<p><strong>Theorem 3.</strong> For each of the two future exponents 2
+and 3 there are smooth nonnegative rotation-invariant potentials <span
+class="math inline">\(W_n\)</span> of compact support off the pair
+planes, with <span class="math display">\[
+\operatorname{supp} W_n\subset
+      \{r&gt;R_n,\ \min_i|q_i|&gt;R_n^{1/2}\},\qquad
+R_n\longrightarrow\infty,\qquad \|W_n\|_\infty\le\delta_n,       \tag{6}
+\]</span> where <span class="math inline">\(\delta_n&gt;0\)</span> may
+decrease arbitrarily fast. The flights of <span
+class="math inline">\(H+W_n\)</span> from the same finite initial state
+converge, up to a subsequence, to the indicated join with some fixed
+rotation. The convergence is smooth on compact time intervals off the
+crossing, and the positions converge through the crossing in one-point
+compactified physical space for each particle. In particular the
+ordinary, unmodified force acts on each fixed bounded configuration
+region for all sufficiently large <span
+class="math inline">\(n\)</span>.</p>
+<p>The <span class="math inline">\(W_n\)</span> are auxiliary many-body
+potentials. We have no realization of them by additional positive
+masses. Their role is to test what the local force law and a bound on
+energy perturbations can select. The two limiting open arcs themselves
+have exactly the Newtonian pair force.</p>
+<p><strong>Choice of cuts.</strong> On each arc <span
+class="math inline">\(I=r^2\)</span> satisfies <span
+class="math inline">\(I&#39;&#39;=2K+2H\)</span> with <span
+class="math inline">\(K=|p|^2/2\)</span>. Thus <span
+class="math inline">\(r\)</span> increases strictly eventually towards
+the explosive end, since <span class="math inline">\(H=0\)</span> and
+<span class="math inline">\(r\to\infty\)</span>. Cut <span
+class="math inline">\(A\)</span> and the ordinary past <span
+class="math inline">\(B\)</span> of the intended return at the same
+large radius <span class="math inline">\(R\)</span>. On the finite time
+stretches of interest all earlier positions have smaller radii. We can
+choose arbitrarily large common radii at which the two configurations
+are noncollinear and distinct modulo proper rotations.</p>
+<p>Indeed collinearity cannot hold on an interval. At <span
+class="math inline">\(J=0\)</span> an always collinear segment has fixed
+line since the angular momentum of its rotating line would be its
+positive inertia times angular velocity. Uniqueness keeps the line
+fixed, and the two outermost bodies accelerate inwards, precluding
+finite-time expansion to infinite diameter. Analyticity on ordinary arcs
+thus leaves only isolated collinear times. Likewise if the two shapes
+agreed on a tail, the aligning rotations would be smooth locally at
+noncollinear points and constant by zero angular momentum. Equal energy
+would give the same speed, hence identical remaining times at matched
+radii. This contradicts the different exponents. Equivalently the
+analytic lists of pair distances and signed triple products in the
+radius parameter distinguish the two curves except at isolated large
+radii. Finitely many such exclusions still leave a common sequence for
+both choices of <span class="math inline">\(B\)</span>.</p>
+<p><strong>A short connection in physical time.</strong> Use the smooth
+space of noncollinear labelled configurations modulo proper rotations.
+The action is free there. Its metric measures lengths of horizontal
+lifts, those perpendicular to infinitesimal rotations in the mass
+metric. A path lifts from a given initial orientation by solving for
+angular velocity using the invertible inertia tensor. Horizontality is
+exactly <span class="math inline">\(J=0\)</span>. Projection does not
+increase length.</p>
+<p>We need a smooth embedded arc in this space from the first cut to the
+second. It must start by following the outgoing orbit and end by
+following the other one backwards. Everywhere between the cuts it has
+<span class="math inline">\(r&gt;R\)</span> and all individual radii
+<span class="math inline">\(&gt;R^{1/2}\)</span>. Let <span
+class="math inline">\(d_R\)</span> be the larger of the two distances of
+the designated pair at the cuts, plus <span
+class="math inline">\(R^{-6}\)</span>. Relabel that pair as 1,2 on both
+flights. We can arrange the following lengths and separations, with
+constants independent of <span class="math inline">\(R\)</span>. <span
+class="math display">\[
+\begin{array}{c|c|c}
+       &amp;\text{length}&amp; |q_1-q_2|\\ \hline
+\text{two end portions together}&amp; O(d_R)&amp; O(d_R)\\
+\text{middle}&amp; O(R)&amp; \le 2R^{-6}.
+\end{array}                                                     \tag{7}
+\]</span></p>
+<p>Here are details to justify the geometry of (7).</p>
+<ol type="1">
+<li>Follow each ordinary orbit a strictly positive but arbitrarily short
+extra distance, less than <span class="math inline">\(d_R\)</span>, with
+pair distance at most <span class="math inline">\(2d_R\)</span>. Turn in
+the exterior and dilate radially by a distance <span
+class="math inline">\(10d_R\)</span> in the mass metric. Contract the
+binary about its midpoint to length <span
+class="math inline">\(R^{-6}\)</span>. This costs <span
+class="math inline">\(O(d_R)\)</span> in length and the radial margin
+keeps the whole path outside <span class="math inline">\(R\)</span>. At
+the cuts every individual radius is at least <span
+class="math inline">\(cR^{3/4}\)</span> by (1). Small displacements here
+preserve a strict margin.</li>
+<li>With the pair merged for purposes of choosing the path of its
+midpoint, join the two centred five-site configurations by a path of
+length <span class="math inline">\(O(R)\)</span> staying outside radius
+<span class="math inline">\(R\)</span> and with each site at distance
+<span class="math inline">\(\gg R^{1/2}\)</span> from zero. For example
+dilate each to radius <span class="math inline">\(2R\)</span> and join
+their directions by two shorter spherical arcs through an intermediate
+direction. Choose this direction away from the antipodes of the endpoint
+directions and with each of its five site vectors of length bounded
+below in unit coordinates and away in angle from the negative of both
+corresponding site directions. Such uniform margins exist: on the
+centred unit sphere each site projection has a rotationally symmetric
+law with no atom at zero. The excluded caps and small projections have
+total measure less than one for sufficiently small fixed margins.
+Normalized linear interpolation then keeps each site’s length at least a
+fixed multiple of its smaller endpoint length. Reinsert the pair with
+separation <span class="math inline">\(R^{-6}\)</span>, interpolating
+its unit direction on a sphere.</li>
+<li>All strict margins can be retained under rounding and arbitrarily
+small perturbations away from the prescribed end germs. The pair planes
+have codimension three and the collinear locus has codimension greater
+than one. A transverse interior path avoids both. Project and perturb in
+the quotient, of dimension 12, to make a smooth embedded arc relative to
+the disjoint end germs. This uses the ordinary general-position theorem
+for curves (immersion and transversality to the diagonal for distinct
+parameter pairs). Perturbations may be chosen separately for each <span
+class="math inline">\(R\)</span>, much smaller than the binary length,
+in <span class="math inline">\(C^1\)</span> on the smooth pieces. The
+length bounds persist. At the two transitions do the rounding within the
+end allowance or where the binary length is already strictly below <span
+class="math inline">\(2R^{-6}\)</span>.</li>
+</ol>
+<p>Lift this arc horizontally, starting with the actual orientation of
+<span class="math inline">\(A\)</span>. At the other end the lift agrees
+with the reversed germ of <span class="math inline">\(B\)</span> up to
+one rotation. That rotation need not be prescribed.</p>
+<p><strong>Realizing the path by a small potential.</strong> Write <span
+class="math inline">\(s\)</span> for mass arc length on the lift <span
+class="math inline">\(Q(s)\)</span>, and choose a smooth function <span
+class="math inline">\(b(s)\)</span> between zero and <span
+class="math inline">\(\delta_n/2\)</span>, zero near the ends, strictly
+positive on the part that leaves the Newtonian germs. Make the
+transitions on the germs and, if necessary, lower the maximum to ensure
+<span class="math inline">\(b&lt;U/2\)</span>. Prescribe <span
+class="math display">\[
+        \frac{ds}{dt}=\sqrt{2(U(Q)-b)},\qquad
+        N=\nabla U(Q)-\ddot Q .
+\]</span> Then <span class="math inline">\(N\cdot Q&#39;=b&#39;\)</span>
+by differentiation of the energy. Also <span
+class="math inline">\(N\)</span> is horizontal since the angular
+momentum is identically zero. Its projection is the required gradient on
+the quotient. The normal part is <span class="math display">\[
+N_\perp=(\nabla U)_\perp-2(U-b)\,\nabla_s Q&#39; ,
+\]</span> using the quotient covariant derivative for the projected
+curve. On the Newtonian germs this is <span
+class="math inline">\(2b\,\nabla_s Q&#39;\)</span>. Therefore <span
+class="math inline">\(|N_\perp|\le C_n b\)</span> along the arc for a
+finite, possibly very large <span
+class="math inline">\(C_n\)</span>.</p>
+<p>In tubular normal coordinates <span
+class="math inline">\((s,\zeta)\)</span> on the quotient extend <span
+class="math inline">\(b+\langle N_\perp,\zeta\rangle\)</span> times a
+smooth nonnegative cutoff at most one, equal to one near the arc. Use
+width smaller than <span class="math inline">\(1/(2+2C_n)\)</span> and
+small enough that the support over the nonzero part satisfies (6) and
+misses all collisions. Extend by zero and pull back to centred space.
+The resulting potential has the prescribed value and full gradient, is
+nonnegative, and is bounded by <span
+class="math inline">\(\delta_n\)</span>. The rotation fibres are
+compact. No explicit time dependence or momentum impulse has been
+introduced. The autonomous equation <span class="math inline">\(\ddot
+Q=\nabla U-\nabla W_n\)</span> now follows exactly.</p>
+<p>Since <span class="math inline">\(U\ge1/|q_1-q_2|\)</span>, (7)
+bounds the transit time by <span
+class="math inline">\(O(d_R^{3/2}+R^{-2})=o(1)\)</span>. Both cut times
+tend to zero in their respective clocks. After the second cut the
+ordinary reversed orbit is followed with a time shift tending to zero.
+On any fixed finite observation interval it remains inside <span
+class="math inline">\(R\)</span> after this cut for all large <span
+class="math inline">\(R\)</span>. Choose a subsequence of exit rotations
+convergent in <span class="math inline">\(SO(3)\)</span>. This proves
+the asserted convergence, including at the seam since the entire
+inserted arc recedes in every particle coordinate. This proves Theorem
+3.</p>
+<h2 id="a-gap-from-independence-of-the-boundary-at-infinity">5. A gap
+from independence of the boundary at infinity</h2>
+<p>Use the same past, with fixed initial point <span
+class="math inline">\((q_0,p_0)\)</span> at time <span
+class="math inline">\(-t_0&lt;0\)</span>. Choose a small <span
+class="math inline">\(\tau&gt;0\)</span> at which the two returns of §4
+have different mass radii, possible by (1). Set <span
+class="math inline">\(L=t_0+\tau\)</span>. Take a single smooth <span
+class="math inline">\(0\le F\le1\)</span> of compact support on centred
+configuration space, depending only on <span
+class="math inline">\(r\)</span>, one on a neighbourhood of one final
+radius and zero on a neighbourhood of the other. It measures the size of
+the whole system at time <span class="math inline">\(\tau\)</span>. The
+supports, time and launch do not change as the guides recede.</p>
+<p>Choose a common sequence of smooth pair cores of radii <span
+class="math inline">\(\rho_n\downarrow0\)</span>, each so small that it
+misses both entire guided paths between the two times. This is possible
+by compactness and absence of collisions at each fixed <span
+class="math inline">\(n\)</span>. Write <span
+class="math inline">\(U_{\rho_n}\)</span> for the corresponding sum,
+with each summand nonnegative, at most <span
+class="math inline">\(1/r_{ij}\)</span> and equal to it outside the
+core. One may use a fixed smooth scaled profile. The two Hamiltonians
+are <span class="math display">\[
+H_{n,h}^{(j)}=-\tfrac12 h^2\Delta-U_{\rho_n}+W_n^{(j)},
+                    \qquad j=1,2.                               \tag{8}
+\]</span> For <span class="math inline">\(0&lt;h\le1\)</span> use <span
+class="math inline">\(i h\partial_t\psi=H_{n,h}^{(j)}\psi\)</span> on
+centred <span class="math inline">\(L^2\)</span>, from the normalized
+state <span class="math display">\[
+       (\pi h)^{-15/4}
+       \exp\left(-\frac{|q-q_0|^2}{2h}
+                   +\frac{i p_0\cdot(q-q_0)}{h}\right).
+\]</span> At zero use the two ordinary regularized point trajectories.
+Let <span class="math inline">\(P_{j,n}(h)\)</span> be the final
+expectation of <span class="math inline">\(F\)</span>.</p>
+<p><strong>Theorem 4.</strong> For every nonempty <span
+class="math inline">\(\mathcal A\subset[0,1]\)</span>, <span
+class="math display">\[
+\lim_{n\to\infty}\ \sup_{h\in\mathcal A}
+       |P_{1,n}(h)-P_{2,n}(h)|
+    =\begin{cases}
+       0,&amp;\inf\mathcal A&gt;0,\\
+       1,&amp;\inf\mathcal A=0 .
+     \end{cases}                                                \tag{9}
+\]</span> There is a finite bound as well. Choose any one sufficiently
+late <span class="math inline">\(n\)</span> for which the two classical
+readings are 1 and 0, and let <span class="math inline">\(M_n\)</span>
+bound the operator norm of the Hessian of both total potentials in (8).
+If the difference of the readings for every trial is at most <span
+class="math inline">\(\eta&lt;1\)</span> at that index, then the
+dimensional reduced action satisfies <span class="math display">\[
+        a\ \ge\
+        \frac{S_0(1-\eta)^2}{60\|\nabla F\|_\infty^2}
+                      \exp[-(1+M_n)L].                         \tag{10}
+\]</span> This bound can be extremely small. The common response
+condition enters at a fixed index. Sending that index to infinity on the
+right of (10) would lose the conclusion.</p>
+<p><strong>Proof.</strong> Duhamel gives <span class="math display">\[
+|P_{1,n}(h)-P_{2,n}(h)|
+        \le 2L\,\|W_n^{(1)}-W_n^{(2)}\|_\infty/h
+        \le 2L\delta_n/h.                                      \tag{11}
+\]</span> At fixed <span class="math inline">\(n\)</span> use the same
+moment comparison as for <a
+href="lean-verification-quantum-newton.html">regular force packets</a>.
+Let <span class="math inline">\(D(t)\)</span> be the sum of mean squared
+position and momentum errors from the corresponding classical orbit, in
+our dimensionless variables. Then <span
+class="math inline">\(D(-t_0)=15h\)</span>. The symmetrized current and
+force terms give <span class="math display">\[
+             D&#39;\le(1+M_n)D,\qquad
+|P_{j,n}(h)-P_{j,n}(0)|\le
+          \|\nabla F\|_\infty\sqrt{15h}\, e^{(1+M_n)L/2}.
+\]</span> Indeed the multiplication force error has norm at most <span
+class="math inline">\(M_n\)</span> times the position error in norm, and
+<span class="math inline">\(2uv\le u^2+v^2\)</span> applies to each
+pairing. Smooth bounded potentials with bounded derivatives at this
+index permit the calculation on the initial Gaussian by truncation of
+moments. The two classical readings give (10). Taking <span
+class="math inline">\(h\)</span> arbitrarily close to zero
+<em>after</em> fixing the guide gives the second line of (9), while (11)
+gives the first.</p>
+<p><strong>How much of the upper bound needs small potential?</strong>
+Even if the two real smooth bounded changes have no common height bound,
+but vanish inside <span class="math inline">\(r\le R_n\)</span>, the
+first line holds. For each fixed guide the operator is self-adjoint on
+<span class="math inline">\(H^2\)</span>. Evolve first without the
+guide. The relative-coordinate Hardy inequality as in <a
+href="recoil-at-a-distance.html">the recoil note, (7)–(8)</a> gives
+<span class="math inline">\(\|{-i h}\nabla\psi(t)\|\le C/h\)</span>
+uniformly in the core. The first position moment in norm is at most
+<span class="math inline">\(C_L/h\)</span> by integrating velocity. Cut
+this comparison solution to <span
+class="math inline">\(r&lt;R_n\)</span> by a smooth cutoff equal to one
+through <span class="math inline">\(R_n/2\)</span>, scaled from a fixed
+cutoff. Its omitted norm is <span class="math inline">\(O_L(1/(h
+R_n))\)</span>. The kinetic commutator divided by <span
+class="math inline">\(h\)</span> has norm at most <span
+class="math display">\[
+       \frac{\|\nabla\chi\|_\infty}{R_n}\|{-i h}\nabla\psi\|
+               +\frac{h\|\Delta\chi\|_\infty}{2R_n^2}.
+\]</span> The added potential kills the retained solution exactly.
+Duhamel, including the initial tail, gives an error <span
+class="math inline">\(O_L(1/(h R_n))\)</span> independently of the
+height. This is a statement of independence from distant boundary
+choices for actions bounded below.</p>
+<h2 id="which-returns-are-forbidden">6. Which returns are
+forbidden?</h2>
+<p>For the unmodified point quantum Hamiltonian the form and operator
+realizations here are fixed by the Coulomb bound on the full
+configuration space. At each <span class="math inline">\(h&gt;0\)</span>
+the orbit is globally unitary. <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf">OpenAI,
+Newtonian explosions V</a>, Theorem 1.1 and the single-launch example on
+p. 3 (passages), give the semiclassical answer after the lifetime of
+<span class="math inline">\(A\)</span>. For every compact position test
+the limit is zero. In their compactification the mass goes to joint
+position and momentum infinity. This is an order of limits, with the
+point Hamiltonian used at every positive <span
+class="math inline">\(h\)</span>. It selects neither returning branch of
+§4.</p>
+<p><strong>Theorem 5 (bounded extra force).</strong> Keep the launch in
+§5 and take any receding changes as in (6) with uniformly bounded
+gradients, including zero change. Allow arbitrary removal of the
+nonnegative soft cores specified in §5. At any fixed time beyond the
+explosion, the probability in a fixed bounded configuration region tends
+to zero jointly as <span class="math inline">\(h,\rho_n\to0\)</span>,
+including the classical softened case. Thus restricting to this class of
+changes makes the difference test vanish even for families containing
+zero. Large forces inside a close pair are still allowed without any
+uniform bound.</p>
+<p><strong>Proof.</strong> We give the additional position estimate
+needed beyond the momentum argument of <a
+href="recoil-at-a-distance.html">the recoil note, §§3–4</a>. Use its
+convex polyhedron <span class="math inline">\(G_*\)</span>, the maximum
+of <span class="math display">\[
+          \ell_{S,e}(q)=\sum_{i\in S}e\cdot q_i + A|S|^2
+\]</span> over subsets and signed coordinate axes, with <span
+class="math inline">\(A\)</span> chosen there for unit masses. An active
+face cuts only pairs whose normal distance from coincidence is at least
+6. Its gradient <span class="math inline">\(v_i\)</span> is tangent to
+every other pair plane. At shifts <span
+class="math inline">\(q-\xi\)</span>, <span
+class="math inline">\(|\xi|\le1\)</span>, cut pairs remain at distance
+at least 5 in the actual configuration. The classical supporting slopes
+can decrease at most at a fixed rate, also with the extra force, which
+adds at most <span class="math inline">\(\max|v_i|\|\nabla
+W_n\|_\infty\)</span> to the rate. On the ordinary exploding arc all
+active slopes go to positive infinity by the secant bound for <span
+class="math inline">\(G_*+Ct^2/2\)</span>. Choose a time before
+explosion with arbitrarily large value and slope, uniformly in those
+shifts. Every sufficiently late classical regularization agrees up to
+that time. The slope bound keeps the value large to the observation
+time.</p>
+<p>For waves let <span class="math inline">\(f\)</span> be a smooth
+increasing step, zero through 1 and one from 2. Take a smooth
+nonnegative increasing step <span class="math inline">\(\chi\)</span> of
+height one vanishing through a value larger than the maximum of <span
+class="math inline">\(G_*\)</span> over the test region enlarged by two
+units. Use the symbol <span class="math display">\[
+b_K(q,p)=\int\chi(G_*(q-\xi))\,f(v_{i(q-\xi)}\cdot p/K)
+                                           \,\kappa(\xi)d\xi,    \tag{12}
+\]</span> where <span class="math inline">\(i\)</span> selects the first
+active face, <span class="math inline">\(\kappa\)</span> is a smooth
+probability density supported in the unit ball and <span
+class="math inline">\(K&gt;1\)</span>. On a free line the selected slope
+is nondecreasing. Where <span class="math inline">\(f\)</span> is
+positive, <span class="math inline">\(G_*\)</span> is increasing. Thus
+<span class="math inline">\(p\cdot\nabla_q b_K\ge0\)</span> after
+smoothing. In the freely evolving Gaussian packet quantization <span
+class="math inline">\(Q_t\)</span> used in the recoil note the free
+derivative of the expectation is nonnegative. For the pair interactions
+the commutator divided by <span class="math inline">\(h\)</span> costs
+<span class="math inline">\(C/K+O(h^\infty)\)</span> by precisely the
+tangent cancellation, off-plane Gaussian tail and first Fourier moment
+bound there. The spatial factor in (12) is bounded by one and leaves all
+three estimates unchanged. The required polynomial momentum bound
+follows from Hardy and conservation since (6) bounds the added
+potential.</p>
+<p>Here are details for the arbitrary extra force. Each face term has
+the form <span class="math inline">\(a_i(q) f(v_i\cdot p/K)\)</span>
+with <span class="math inline">\(0\le a_i\le1\)</span>. With the
+modulation convention in the recoil note, packet quantization is an
+integral over packet centres <span class="math inline">\(z\)</span> of
+<span class="math display">\[
+a_i(z) M_{z,t}\, f(v_i\cdot P/K)\, M_{z,t}^*,\qquad P=-ih\nabla,
+\]</span> where <span class="math inline">\(M_{z,t}\)</span> multiplies
+by the normalized translated free window. This follows by Fourier
+inversion in packet momentum, and <span
+class="math inline">\(\int\|M_{z,t}^*\psi\|^2dz=\|\psi\|^2\)</span>.
+Multiplication by <span class="math inline">\(W_n\)</span> commutes with
+the windows. The multiplier commutator has norm at most <span
+class="math display">\[
+    \frac{h}{K}\, |v_i|\,\|\nabla W_n\|_\infty
+                     \int |\widehat {f&#39;}(u)|\,\frac{du}{2\pi}.
+\]</span> Indeed a momentum exponential translates by <span
+class="math inline">\(huv_i/K\)</span>, cancelling the <span
+class="math inline">\(1/u\)</span> in the Fourier representation of the
+step. The constant term commutes. Cauchy–Schwarz in <span
+class="math inline">\(z\)</span> preserves this norm bound.</p>
+<p>At a fixed time <span class="math inline">\(s&lt;0\)</span>
+sufficiently near the end, the symbol is one in a neighbourhood of the
+regular phase point, by the classical slope bound with threshold <span
+class="math inline">\(2K\)</span>. For this fixed <span
+class="math inline">\(s\)</span> the ordinary arc is separated from
+collisions and all sufficiently late remote changes. Compact-tube packet
+propagation, as in §2 of the recoil note, gives expectation tending to
+one. In particular no uniform derivative bound on the regularizers off
+the tube is needed. Integrating the derivative bound now gives a lower
+limit at the final time of at least <span
+class="math inline">\(1-C_L/K\)</span>. The symbol vanishes on the
+enlarged bounded region after allowing for the shifts in (12). The
+position marginal differs from the true law by convolution with the
+squared free window of width <span class="math inline">\(O_L(\sqrt
+h)\)</span>. Let <span class="math inline">\(K\)</span> tend to
+infinity. This proves the assertion. For sequences of actions bounded
+away from zero use the exterior cutoff argument instead to compare two
+responses, proving the last claim.</p>
+<p>In particular, no sequence of ordinary pair softenings alone reaches
+the returning histories even for one launch of the indicated kind. A
+selection principle that declares only such core changes admissible has
+no ambiguity of return in this bounded test. Conversely (9) requires
+stability under remote conservative forces with <em>small potential</em>
+but potentially very steep gradients. This hypothesis can be motivated
+by imposing locality of prediction under bounded changes of energy far
+outside every fixed configuration region. Newton’s laws and energy
+conservation do not imply it, as the construction itself
+demonstrates.</p>
+<h2 id="what-would-carry-over-to-quantum-gravity">7. What would carry
+over to quantum gravity?</h2>
+<p><a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf">OpenAI,
+Vacuum gravitational collapse I</a>, Theorem A and §7.1 (passages, <a
+href="https://github.com/arivero/navstokgap/blob/main/docs/newtonian-gravity/vacuum-collapse.md">coverage</a>),
+distinguishes the maximal globally hyperbolic development from its
+extensions. Under Hypothesis 7.1, Theorem 7.2 reports smooth vacuum
+futures in which the tidal reading on a fixed parallel axis of a
+crossing observer agrees to all orders at the crossing and distinguishes
+the extensions immediately afterwards. The conclusion uses the specified
+common set of observer launches. Our Newtonian construction has neither
+the same regularity assertion nor an open set of spacetime data. Its
+missing boundary is spatial infinity reached in finite absolute
+time.</p>
+<p><strong>A quantum probe on a prescribed extension.</strong> Suppose
+the local tidal approximation is valid, ignore backreaction and take one
+guided separation mode along the parallel axis. Choose curvature sign so
+that its acceleration is <span
+class="math inline">\(-(\omega^2+F(t))Q\)</span>, with <span
+class="math inline">\(F(t)\)</span> the corresponding tidal component.
+In physical proper time let <span class="math display">\[
+H_F=\frac{P^2}{2m}+\frac m2(\omega^2+F(t))Q^2,\qquad
+                  [Q,P]=i\hbar.
+\]</span> This ideal linear response law is an assumption. A freely
+oriented three-dimensional body can have transverse coupling. Take the
+same incoming state with finite second moments, and write <span
+class="math inline">\(V,C,B\)</span> for position variance, symmetrized
+covariance and momentum variance. Their equations give <span
+class="math display">\[
+V&#39;=2C/m,\quad C&#39;=B/m-m(\omega^2+F)V,\quad
+B&#39;=-2m(\omega^2+F)C .
+\]</span> Thus <span class="math inline">\(D=VB-C^2\ge\hbar^2/4\)</span>
+is constant and <span class="math inline">\(V&gt;0\)</span>. Eliminating
+the other moments gives the inverse relation <span
+class="math display">\[
+         F(t)=\frac{D}{m^2V^2}+\frac{(V&#39;)^2}{4V^2}
+                      -\frac{V&#39;&#39;}{2V}-\omega^2.                 \tag{13}
+\]</span> This is the covariance form of the oscillator <a
+href="thermal-action-central-force.html">Ermakov calculation</a>. Equal
+past data and equal curvature jets give equal variance jets by repeated
+differentiation. Equal variance functions on a future interval would
+give equal tidal functions there. Hence the distinct extensions of the
+cited theorem cannot all give a single predicted variance record even at
+the <strong>same positive</strong> <span
+class="math inline">\(\hbar\)</span>. Each chosen smooth coefficient
+separately gives a unitary quadratic evolution on the finite interval.
+No singularity of the quantum probe or finite experimental resolution
+follows from (13).</p>
+<p><strong>A local field test.</strong> Assume on each candidate smooth
+patch a canonically normalized scalar field in a locally Hadamard state.
+With signature <span class="math inline">\((-+++)\)</span> and <span
+class="math inline">\(c=1\)</span>, the leading singularity for a
+coordinate displacement <span class="math inline">\(s v\)</span>
+spacelike for the metric at <span class="math inline">\(x\)</span> is
+<span class="math display">\[
+      \lim_{s\to0}s^2 W_2(x,x+s v)=
+                  \frac{\hbar}{4\pi^2 g_x(v,v)} .               \tag{14}
+\]</span> Here <span class="math inline">\(W_2\)</span> is the scalar
+two-point function in the convention with <span
+class="math inline">\(\hbar\)</span> in the commutator. This follows
+from the unit diagonal coefficient, the squared-distance expansion and
+the subleading logarithm in <a
+href="https://arxiv.org/pdf/1412.5945#page=37">Khavkine and Moretti,
+(55)–(56)</a> (passage, converting the sign convention). In a fixed
+smooth identification of the two patches, equality of the local singular
+terms on a common open set of spacelike directions at each point forces
+equality of the quadratic forms. Thus one cannot transplant the
+<em>same</em> local two-point distribution unchanged to inequivalent
+metric germs with fixed normalization. This does not obstruct different
+states on different extensions, or assert that an incoming state has a
+Hadamard extension on any of them.</p>
+<p>The <a
+href="https://arxiv.org/abs/gr-qc/9603012">Kay–Radzikowski–Wald
+result</a> (abstract, Theorem 2) concerns base points of
+<strong>compactly generated</strong> Cauchy horizons. The hypotheses
+needed to apply it at these crossings have not been established here.
+Neither (13) nor (14) settles the renormalized stress or its
+gravitational backreaction. A dynamical quantum-gravity proposal would
+have to provide a rule for extension data, prove that backreaction
+prevents the crossing, or specify what observable replaces the classical
+family of futures. A lower bound on action alone supplies none of these
+rules.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p><strong>Narrowed.</strong> For positive masses, a complete ordinary
+past can admit many local returns through infinity. The classical
+transport ambiguity reaches positive volume. The conservative
+approximations and the action comparison use one chosen launch. A fixed
+finite position test gives a conditional action floor under uniform
+insensitivity to weak <em>potential</em> changes at infinity. Uniformly
+bounded additional forces or pair-core smoothing alone remove that
+difference even at zero action.</p>
+<p>The open issue is which access to the remote boundary the dynamics
+allows. In particular, can a closed source made of positive masses
+supply the steering, with its own energy, motion and recoil included?
+The potentials of §4 do not supply such a source. The result neither
+calibrates a universal <span class="math inline">\(\hbar\)</span> nor
+proves predictability in quantum gravity.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

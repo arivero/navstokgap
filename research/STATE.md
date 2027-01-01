@@ -32,6 +32,12 @@ explicit action floor for cold launches. A fixed smooth spread of
 velocities admits zero. What would require this independence in
 complete state, beyond convergence of coarse records?
 
+[The horizon at infinity](../notes/newtonian-horizon.md) admits
+different local returns of six positive masses. Uniform independence
+from distant guides of vanishing potential height requires an action
+gap for that launch. Bounded extra forces forbid return. Can a closed
+positive-mass source realize the required steering with recoil?
+
 [Recoil at a distance](../notes/recoil-at-a-distance.md) narrows the
 action question to uniform independence of one remote flight when its
 force senses the full binding of six bodies. Capping that response

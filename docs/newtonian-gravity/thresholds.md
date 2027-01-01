@@ -16,9 +16,22 @@ part (i) of Theorem 1.1. Positive volume does not imply an open set.
 The simple polyhedron in §3 of that note fixes the mass-squared term
 in the projected subset construction of Theorem 2.1, pp. 10–11.
 
+For the [horizon construction](../../notes/newtonian-horizon.md),
+Theorem B(iii) and the realization in §27.6 allow a normal past
+and a finite explosive end with log diameter asymptotic to an
+inverse power of remaining time. The individual recession estimate
+and the shrinking pair are important extra conclusions of Theorem
+27.1, via Theorem 23.1. The diameter statement alone would allow
+some masses to remain finite. The source stops ordinary solutions
+at their first singularity. The rules for joining orbits are new
+assumptions of the comparison.
+
 **Coverage.** PDF metadata and selected passages via pdftotext -layout,
 pp. 1–7, the projected subset argument on pp. 10–11 and the
-discussion of anomalous ends on p. 12. The
+discussion of anomalous ends on p. 12. Also §13.5, Proposition 13.4,
+the statements of Theorems 23.1 and 27.1, (26.5) and the accompanying
+recession discussion, §27.4 through (27.7) and the realization
+paragraphs of §27.6. The
 [Lean threshold declarations](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/One/NewtonianEscapeThreshold.lean)
 were read for the laboratory statement. No independent proof audit,
 compilation or visual formula check. Pages beyond the passages above

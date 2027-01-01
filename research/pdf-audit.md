@@ -13,12 +13,12 @@ Retired internal score reports and programme snapshots are preserved only in git
 
 ## Current artifact coverage
 
-The catalog covers **108 PDFs**.
+The catalog covers **109 PDFs**.
 
 | Classification | Count |
 | --- | --- |
 | current synthesis | 3 |
-| current technical manuscript | 79 |
+| current technical manuscript | 80 |
 | historical research snapshot | 2 |
 | orphan manuscript | 6 |
 | working manuscript | 18 |

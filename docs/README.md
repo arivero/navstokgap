@@ -14,6 +14,8 @@ history in which Newton carries interference from optics into mechanics.
 - OpenAI's [Newtonian escape thresholds](newtonian-gravity/thresholds.md)
   and [semiclassical propagation](newtonian-gravity/semiclassical.md)
   supply the phase volume and the outgoing slope construction.
+  The [vacuum collapse comparison](newtonian-gravity/vacuum-collapse.md)
+  distinguishes a relativistic Cauchy horizon from a Newtonian endpoint.
 
 - [Helium-6 charge readout](CouratinEtAl_Helium6_ChargeReadout.md) records
   the bare lithium count, nuclear recoil and the authors' beta correction.
