@@ -26,13 +26,13 @@ principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
 
-[Finite prediction](../notes/finite-data-for-a-finite-flight.md) gives
-one test on a fixed positive ring and one on six point masses.
-Approach to minimum energy on a fixed support suffices for the ring.
-The next estimate is the impulse error when a closed release agent
-acts on that preparation. Can its error stay below the incident
-energy separation, including its recoil, or does the preparation
-necessarily retain noise or a distinguishing label?
+[Two clocks at release](../notes/two-clocks-at-release.md) supplies
+the impulse and the record for the [fixed positive ring](../notes/finite-data-for-a-finite-flight.md).
+At zero total angular momentum, absolute reproducibility at rest
+across the specified copies tests $a/T_0$. For timing shifts alone
+with bounded clock energy it tests $a$. Can a law of matter justify
+the opening and the allowed durations? The next estimate is the
+outgoing contrast at a lead or lag of order $T_0\sqrt{a/S_0}$.
 
 For [two regular Newtonian bodies](../notes/two-body-tidal-entropy.md),
 uniform independence under exchange of distant partners gives an

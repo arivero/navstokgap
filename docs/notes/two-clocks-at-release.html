@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two clocks at release, reproducibility at rest and Newtonian similarity</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Two clocks at release, reproducibility at rest and Newtonian
+similarity</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/two-clocks-at-release.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/two-clocks-at-release.pdf">PDF</a></p><p><strong>6.1 Sol Max, 1 January 2027.</strong> Can a body at rest be
+sent on the two flights of the <a
+href="positive-ring-branching.html">positive ring</a> by a mechanism
+that pays for the launch and keeps the time itself? Here is one such
+mechanism. Open the same latch each time. Two clock coordinates of
+finite inertia move from their turns. A lead of one over the other sends
+the body through the ring. A small lag turns it back. The two clocks
+leave a record in the ratio of their final speeds. The trigger, the
+forces and the reading rule stay fixed.</p>
+<p>The two preparations can have <strong>identical energy</strong>,
+including the energy stored for the launch. Their deviations from rest
+go to zero. The reaction on the source carries the entire opposite
+angular momentum. The disagreement in one bounded reading tends to one
+classically. In the canonical wave dynamics it tends to zero at each
+fixed positive action. There is also a version with all initial
+velocities exactly zero in the classical trials.</p>
+<p>The scale of the discrepancy is important. Write <span
+class="math inline">\(a\)</span> for a trial reduced action, <span
+class="math inline">\(T_0\)</span> for the time unit of the whole
+mechanism, <span class="math inline">\(E_0\)</span> for its energy unit
+and <span class="math inline">\(S_0=E_0 T_0\)</span>. With <span
+class="math inline">\(h=a/S_0\)</span> the power separating the two
+timing regimes of our cold clock is <span class="math display">\[
+     t_*=T_0\sqrt h=\sqrt{\frac{a}{E_0/T_0}} .
+\]</span> A lead or lag <span class="math inline">\(o(t_*)\)</span>
+gives vanishing contrast. As <span class="math inline">\(h\to0\)</span>,
+offsets of size <span class="math inline">\(t_*h^{-\alpha}\)</span> with
+<span class="math inline">\(0&lt;\alpha&lt;1/2\)</span> give full
+contrast while tending to zero as a fraction of the flight time. The
+estimates leave a logarithmic range unresolved.</p>
+<p>This gives a qualification to an axiom of reproducibility. The
+fixed-mechanism test selects a gap in the allowed <span
+class="math inline">\(a\)</span> within the stated family of classical
+and canonical trials. Requiring the same <strong>fractional</strong>
+tolerance under all mechanical similarities can fail even at a single
+universal positive <span class="math inline">\(a\)</span>. With zero
+total angular momentum an <strong>absolute</strong> preparation
+tolerance instead depends on <span class="math inline">\(a/T_0\)</span>.
+Equal-density copies keep <span class="math inline">\(T_0\)</span>
+fixed. Even copies with a common finite store of energy can lose
+reproducibility if they are allowed arbitrarily long durations.</p>
+<p>The mechanism is a model of analytical mechanics. The gravitational
+source is an ideally rigid positive density, singular on a ring. The
+launcher adds designed smooth potentials and internal scalar degrees of
+freedom. We allow preparation on a support and its removal once without
+an impulse. All motion from that instant, including the production of
+the impulse and the timing of the reading, is autonomous. We do not
+derive a latch, a heat bath or a complete material model from pairwise
+gravity.</p>
+<h2 id="mathematical-time-measured-time-and-similar-motions">1.
+Mathematical time, measured time and similar motions</h2>
+<p>In the Scholium to the Definitions Newton distinguishes duration from
+its sensible measures by motion. In discussing the correction of common
+time he allows that there may be no exactly equable measuring motion. He
+mentions pendulum clocks and eclipses of the satellites of Jupiter. See
+<a
+href="https://www.gutenberg.org/files/76404/76404-h/76404-h.htm#Page_77">Definitions,
+Scholium, pp. 77–79</a> (Motte translation, Chittenden edition, 1846,
+passage).</p>
+<p>There is a separate, quantitative question. Which motions stay alike
+when the bodies and the times are scaled together? <a
+href="https://www.gutenberg.org/files/76404/76404-h/76404-h.htm#Page_99">Book
+I, Lemma X, Corollaries 1–5</a> compares initial departures with forces
+and squared times. <a
+href="https://www.gutenberg.org/files/76404/76404-h/76404-h.htm#Page_220">Book
+I, Proposition LXXII and Corollaries 1 and 3</a> gives equal circular
+periods at corresponding radii of similar equally attracting spheres,
+and compares attractions of similar solids of equal density. <a
+href="https://www.gutenberg.org/files/76404/76404-h/76404-h.htm#Page_323">Book
+II, Proposition XXXII</a> specifies corresponding particle motions in
+proportional times and an accelerative force scaling as speed squared
+divided by length (same edition, passages). Its contact and similarity
+hypotheses matter. It supplies no general uniqueness theorem for
+singular force gradients.</p>
+<p>Here <span class="math inline">\(t\)</span> is the mathematical
+parameter. The clocks are two positions <span
+class="math inline">\(s,z\)</span> with equations of motion, including
+the forces used to compare them. A duration is represented on a
+specified arc by distance divided by a calibrated rate. Elsewhere in the
+same mechanism that rule can be wrong. We will compute the correction.
+These are modern uses of the distinction. The rest axiom and the quantum
+conclusions are ours.</p>
+<h2 id="a-closed-launch-after-one-common-opening">2. A closed launch
+after one common opening</h2>
+<p>Use the <a href="positive-ring-branching.html">relative mechanical
+units of the ring, §4</a>. With length unit <span
+class="math inline">\(R_0\)</span>, source mass <span
+class="math inline">\(M\)</span>, particle mass <span
+class="math inline">\(m\)</span>, reduced mass <span
+class="math inline">\(\mu=mM/(M+m)\)</span> and the source mass unit
+<span class="math inline">\(M_0\)</span>, <span class="math display">\[
+T_0^2=\frac{R_0^3}{G M_0(1+m/M)},\qquad
+v_0=R_0/T_0,\qquad
+E_0=\mu v_0^2,\qquad S_0=\mu R_0^2/T_0 .
+                                                               \tag{1}
+\]</span> The identification <span
+class="math inline">\(a=\hbar\)</span> would give <span
+class="math inline">\(h=\epsilon=\hbar/S_0\)</span>, <span
+class="math inline">\(h_P=2\pi\hbar\)</span>. Timing offsets below are
+durations, independent of a time mesh. Work in the dimensionless
+variables until §8.</p>
+<p>After removing centre-of-mass motion let <span
+class="math inline">\(X\)</span> be particle position relative to the
+source, <span class="math inline">\(A\in SO(3)\)</span> the marked body
+orientation, <span class="math inline">\(Y=A^{-1}X\)</span> and <span
+class="math inline">\(J\)</span> the angular momentum in body axes. The
+mark allows the launcher to exert a torque about the symmetry axis even
+though gravity is insensitive to the mark. Use principal moments <span
+class="math inline">\(I_1=I_2\)</span>, <span
+class="math inline">\(I_3\)</span>, in units <span
+class="math inline">\(\mu R_0^2\)</span>. Choose <span
+class="math inline">\(\min I_j&gt;1/3\)</span>, possible by taking <span
+class="math inline">\(m/M\)</span> sufficiently small at fixed shape.
+There is no infinite mass limit.</p>
+<p>For the clocks take two internal translation coordinates with unit
+generalized masses and momenta <span
+class="math inline">\(p_s,p_z\)</span>. They are scalars under space
+rotations. The model assigns no separate orbital angular momentum to
+these modes. Its kinetic energy and released Hamiltonian are <span
+class="math display">\[
+\begin{aligned}
+K&amp;=\tfrac12\big(|P|^2+\sum_j J_j^2/I_j+p_s^2+p_z^2\big),\\
+H&amp;=K+\Phi(Y)+U(s,Y)+Z(z)+V_{\rm adj}(s,z,Y)+V_g(s,Y).
+\end{aligned}                                                    \tag{2}
+\]</span> Here <span class="math inline">\(P\)</span> is conjugate to
+<span class="math inline">\(X\)</span>. All couplings depend on internal
+coordinates. Restoring a free common centre gives conserved linear
+momentum. Simultaneous rotation of <span
+class="math inline">\(X,A\)</span> gives conserved total angular
+momentum. The source feels the torque opposite to the moment of the
+relative force. There is no prescribed function of time in (2). The
+scalar modes, as in the <a
+href="autonomous-finite-readout.html">autonomous clock comparison</a>,
+are ideal generalized coordinates with a positive kinetic energy.
+Gravitational cross forces between parts of a literal clock are not part
+of this model.</p>
+<p>The only nonsmooth force gradient is in <span
+class="math inline">\(\Phi\)</span>. In the equator put <span
+class="math inline">\(r=|Y|\)</span>, <span
+class="math inline">\(u=r-1\)</span>, <span
+class="math inline">\(\ell(v)=\log(1/v)\)</span> for small <span
+class="math inline">\(v&gt;0\)</span>. With specific orbital angular
+momentum one, the radial effective potential in a thin annulus is <span
+class="math display">\[
+    \Phi(r,0)+\frac{1}{2r^2}
+       =C_0-\frac12 u^2\ell(|u|)^{2p},\qquad p&gt;1
+.             \tag{3}
+\]</span> Use the actual three-dimensional potential of <a
+href="positive-ring-branching.html">the positive source, equations
+(3)–(5)</a>. Its force is bounded, its density diverges near the ring,
+and its spatial potential is <span class="math inline">\(C^1\)</span>.
+The incident critical solution has <span
+class="math inline">\(u=Y_0(t_c-t)\)</span> before arrival at <span
+class="math inline">\(t_c\)</span>, with <span class="math display">\[
+       Y_0(v)=\exp(-[(p-1)v]^{-1/(p-1)}) .
+\]</span> Choose a short regular terminal piece of this incoming
+trajectory. All launch and adjustment forces will have finished before
+it reaches the ring.</p>
+<p><strong>Two equal clock motions before the comparison.</strong>
+Choose a smooth path <span class="math inline">\(S(t)\)</span> for <span
+class="math inline">\(t\ge0\)</span>, equal to <span
+class="math inline">\(t^2/2\)</span> near zero, with <span
+class="math inline">\(0&lt;S&#39;\le1\)</span> thereafter and <span
+class="math inline">\(S(t)=t-b\)</span> after a short acceleration. For
+example smoothly change the velocity from <span
+class="math inline">\(t\)</span> to 1 between <span
+class="math inline">\(t=1/4\)</span> and <span
+class="math inline">\(1/2\)</span> by convex interpolation. Define <span
+class="math display">\[
+             Z(S(t))=(1-S&#39;(t)^2)/2 .
+\]</span> This defines a smooth bounded potential on the positive ray,
+equal to <span class="math inline">\(1/2-z\)</span> near zero and zero
+beyond the ramp. Extend it smoothly and boundedly to the left,
+nonnegative with bounded derivatives. Thus an initially resting clock
+rolls off a finite store of energy. On the ramp its reading requires the
+inverse <span class="math inline">\(S^{-1}\)</span>, near the turning
+point <span class="math inline">\(t=\sqrt{2z}\)</span> on the outgoing
+leg. In free flight a unit of distance marks one unit of time.</p>
+<p><strong>Launching the orbit and taking the torque.</strong> The
+following construction fixes <span class="math inline">\(U\)</span>
+once. Choose a smooth equatorial path <span
+class="math inline">\(x(t)\)</span> initially constant at <span
+class="math inline">\(x_0\)</span>, then coinciding on a final open
+interval with the ordinary incoming critical orbit, well before <span
+class="math inline">\(t_c\)</span>. Keep it inside the smooth outer part
+of the tube. One may interpolate its radius with a smooth cutoff there
+and set its polar angle derivative to <span
+class="math inline">\(j(t)/r(t)^2\)</span> with <span
+class="math inline">\(j\)</span> increasing smoothly from 0 to 1. Fix
+the final angular origin by integration. Start after the clocks have
+reached unit speed. Choose the source orientation <span
+class="math inline">\(A_c\)</span> as rotation around axis 3 with
+initial value identity and angular velocity <span
+class="math inline">\(-j/I_3\)</span>. Thus the total angular momentum
+is zero. Define <span class="math display">\[
+\begin{aligned}
+y&amp;=A_c^{-1}x,\qquad N=-A_c^{-1}\ddot x-\nabla\Phi(y),\\
+D&amp;=C_0+1/(2I_3)+1/2,\\
+u_0&amp;=D-\Phi(y)-\tfrac12|\dot x|^2-j^2/(2I_3)-S&#39;^2/2 .
+\end{aligned}
+\]</span> As functions of <span class="math inline">\(s=S(t)\)</span>
+prescribe <span class="math display">\[
+             U(s,Y)=u_0(s)+N(s)\cdot(Y-y(s))                    \tag{4}
+\]</span> near the path. Cut the linear part off smoothly in <span
+class="math inline">\(Y\)</span> outside a fixed ball, keeping all path
+values and first derivatives. The path is stationary near the initial
+turn, so only <span class="math inline">\(u_0\)</span> varies there,
+with slope <span class="math inline">\(-1\)</span> in <span
+class="math inline">\(s\)</span>. Both <span
+class="math inline">\(u_0,N\)</span> vanish on the final open interval
+by (3), the orbital equation and energy. Set <span
+class="math inline">\(U=0\)</span> thereafter. Extend to negative <span
+class="math inline">\(s\)</span> smoothly and boundedly, preserving
+<span class="math inline">\(U(s,Y)=U(0,Y)-s\)</span> near zero for all
+<span class="math inline">\(Y\)</span>. All derivatives of this
+auxiliary potential are bounded.</p>
+<p>Equation (4) gives the required relative acceleration. The body
+torque gives exactly <span class="math inline">\(-j&#39;\)</span> in
+axis 3 with no transverse component. The sum of orbital, rotational and
+<span class="math inline">\(s\)</span> energies including <span
+class="math inline">\(U\)</span> equals <span
+class="math inline">\(D\)</span> throughout. Differentiating, the first
+two equations give <span
+class="math inline">\(S&#39;(S&#39;&#39;+\partial_s U)=0\)</span>, which
+also fixes the clock equation by continuity at the start. Thus the
+variable rate and exchanged energy have been included. This realizes the
+motion under (2) before <span class="math inline">\(V_{\rm
+adj},V_g\)</span> act. On the final part of the launch, <span
+class="math inline">\(s\)</span> and <span
+class="math inline">\(z\)</span> coast and the source spins with <span
+class="math inline">\(J_3=-1\)</span>.</p>
+<p><strong>What is released.</strong> Let <span
+class="math inline">\(W(Y)\)</span> equal <span class="math display">\[
+  \Phi(Y)-\Phi(x_0)-\nabla\Phi(x_0)\cdot(Y-x_0)+k|Y-x_0|^2 .
+\]</span> Take <span class="math inline">\(k\)</span> one larger than
+the supremum of the absolute Taylor remainder divided by <span
+class="math inline">\(|Y-x_0|^2\)</span>. This is finite by local
+smoothness and global boundedness. As in the <a
+href="finite-data-for-a-finite-flight.html">minimum-energy
+preparation</a>, <span class="math inline">\(|Y-x_0|^2\le
+W\le(2k-1)|Y-x_0|^2\)</span>. The held Hamiltonian, with its minimum
+potential set to zero, is <span class="math display">\[
+                H_{\rm hold}=K+W(Y)+(s^2+z^2)/2 .               \tag{5}
+\]</span> It imposes no absolute orientation. For the common initial
+opening we replace (5) by (2), keeping all positions and momenta. This
+is a release of constraints and stored energy. For example the latch
+potential is the difference of the two potentials, plus a constant
+making it zero on the resting configuration. There it balances the two
+unit starting forces and gives no impulse when removed. The additive
+energy can be set so the two potentials agree there. Away from the
+minimum the work of switching must be included if the latch itself is
+modelled. We assume this one initial operation. No timing reference or
+applied impulse after opening is needed.</p>
+<h2 id="from-an-offset-of-the-clocks-to-opposite-exits">3. From an
+offset of the clocks to opposite exits</h2>
+<p>Vary only the initial data of the reference clock <span
+class="math inline">\(z\)</span>. For small signed <span
+class="math inline">\(\tau\)</span>, take the point of its free clock
+motion at signed time <span class="math inline">\(\tau\)</span> from the
+turn. Initially <span class="math display">\[
+     z=\tau^2/2,\qquad p_z=\tau,\qquad p_z^2/2+Z(z)=1/2 .
+\]</span> The rest of the system has exactly its resting data. At <span
+class="math inline">\(\tau\)</span> and <span
+class="math inline">\(-\tau\)</span> the held energies are equal, with
+excess <span class="math inline">\(\tau^2/2+\tau^4/8\)</span>. The
+running energies are equal even to the one at <span
+class="math inline">\(\tau=0\)</span>. On the coasting segment before
+the clocks interact their <strong>observable</strong> difference is
+exactly <span class="math inline">\(z-s=\tau\)</span>. The time
+translation here specifies two initial states of one degree of freedom,
+with the same opening event. It can equivalently be specified by the
+displayed position and velocity.</p>
+<p>Take a nonnegative nonzero smooth <span
+class="math inline">\(g\)</span> of compact support on a short interval
+of <span class="math inline">\(s\)</span> in the regular inward segment
+after (4) has ended. Write <span
+class="math inline">\(r_*(s)=|x(s+b)|\)</span> there. Choose <span
+class="math display">\[
+      V_{\rm adj}=\kappa g(s)\,w(z-s)\,[R(Y)-r_*(s)],           \tag{6}
+\]</span> where <span class="math inline">\(w\)</span> is a bounded
+smooth version of the identity near zero and <span
+class="math inline">\(R\)</span> a bounded smooth radial function equal
+to <span class="math inline">\(|Y|\)</span> on the tube of the passage.
+Take bounded derivatives and make <span class="math inline">\(R\)</span>
+constant at large radii. The number <span
+class="math inline">\(\kappa&gt;0\)</span> will be small and
+<strong>fixed</strong>. The gate <span
+class="math inline">\(V_g\)</span> acts later.</p>
+<p>On the nominal path both linear factors vanish, so (6) and all its
+first derivatives vanish. On all nearby equatorial paths the
+perturbation is radial. Thus the orbital angular momentum remains
+exactly one, the body spin remains <span
+class="math inline">\(-1\)</span> and the motion is still planar. During
+the pulse, with the cutoffs inactive, <span class="math display">\[
+\dot p_z=-\kappa g(s)(r-r_*),\qquad
+\dot p_s=-\kappa g&#39;(s)(z-s)(r-r_*)+
+     \kappa g(s)[r-r_*+(z-s)r_*&#39;]
+.                             \tag{7}
+\]</span> These are the reactions on the clocks. For the orbital energy
+<span class="math inline">\(E_{\rm orb}=|P|^2/2+\Phi(Y)\)</span> one has
+<span class="math inline">\(\dot E_{\rm orb}=-\kappa g(s)(z-s)\dot
+r\)</span> on these paths.</p>
+<p>Let <span class="math inline">\(d=E_{\rm orb}-C_0\)</span> after the
+pulse. On a fixed regular time interval enclosing the pulse, ordinary
+smooth dependence on <span class="math inline">\(\kappa,\tau\)</span>
+applies. At <span class="math inline">\(\kappa=0\)</span> the difference
+is <span class="math inline">\(\tau\)</span> throughout. Differentiating
+the work integral gives <span class="math display">\[
+\begin{aligned}
+d(\tau)&amp;=c_\kappa\tau+O_\kappa(\tau^2),\\
+c_\kappa&amp;=\kappa\int g(s)(-r_*&#39;(s))\,ds+O(\kappa^2)&gt;0 .
+\end{aligned}                                                    \tag{8}
+\]</span> The compact pulse and transverse clock motion allow fixed time
+endpoints for differentiation. Fix <span
+class="math inline">\(\kappa\)</span> so the remainder is less than half
+the leading term. In particular <span
+class="math inline">\(|d|\asymp|\tau|\)</span>. The first variations of
+<span class="math inline">\(s,z\)</span> from their pre-pulse coasts are
+<span class="math inline">\(O(\kappa|\tau|)\)</span> by (7) and smooth
+dependence. After the pulse, before the gate, conservation gives exactly
+<span class="math display">\[
+                 \tfrac12(p_s^2+p_z^2)=1-d .                   \tag{9}
+\]</span> Thus the energy transferred to the orbit is of first order in
+the offset, even though its cost above held rest is quadratic. The
+finite store pays the difference. Ignoring the reaction would violate
+(9).</p>
+<p><strong>Exact initial rest is possible as well.</strong> Instead
+start <span class="math inline">\(z=\lambda\)</span> with zero velocity,
+all other velocities zero. At the end of the ramp <span
+class="math inline">\(p_z=\sqrt{1-2\lambda}\)</span>. The variation
+<span class="math inline">\(\partial_\lambda z(t)|_0\)</span> on the
+coasting interval is therefore affine with slope <span
+class="math inline">\(-1\)</span>. Choose the support of <span
+class="math inline">\(g\)</span> away from its at most one zero. The
+first variation of <span class="math inline">\(d\)</span> is then the
+integral in (8) with this affine factor inserted, times <span
+class="math inline">\(\kappa\)</span>, up to <span
+class="math inline">\(O(\kappa^2)\)</span>. It is nonzero for the same
+sufficiently small choice of <span
+class="math inline">\(\kappa\)</span>. The signs of <span
+class="math inline">\(\lambda\)</span> give the two exits. The held
+excess is <span class="math inline">\(\lambda^2/2\)</span> and in this
+variant the running energies differ by <span
+class="math inline">\(2|\lambda|\)</span>. We use the equal-energy
+timing pair for the remaining estimates.</p>
+<p><strong>At the circle.</strong> The incoming data after (6) approach
+the critical orbit at a regular point. From there the radial speeds are
+<span class="math display">\[
+        \sqrt{u^2\ell(|u|)^{2p}+2d}.
+\]</span> The higher energy crosses and the lower turns. For <span
+class="math inline">\(d&gt;0\)</span> the time integral is dominated by
+the integrable critical reciprocal speed. For <span
+class="math inline">\(d&lt;0\)</span> set <span
+class="math inline">\(a_b\ell(a_b)^p=\sqrt{2|d|}\)</span> on the small
+branch. The round trip from <span class="math inline">\(2a_b\)</span> to
+the turning radius offset <span class="math inline">\(a_b\)</span> costs
+<span class="math inline">\(O(\ell(a_b)^{-p})\)</span>. The reciprocal
+speed beyond <span class="math inline">\(2a_b\)</span> is at most twice
+the critical one. These are the <a
+href="finite-data-for-a-finite-flight.html#a-single-fixed-positive-source">one-sided
+estimates</a> with a smoothly varying initial endpoint, which adds <span
+class="math inline">\(O(|\tau|)\)</span> to the incoming time. Hence on
+every sufficiently short closed interval strictly after <span
+class="math inline">\(t_c\)</span>, within the tube, the ungated radii
+approach <span class="math display">\[
+        1-Y_0(t-t_c)\quad(\tau&gt;0),\qquad
+        1+Y_0(t-t_c)\quad(\tau&lt;0).                              \tag{10}
+\]</span> They do so uniformly by monotonicity and continuity of the
+limiting quadratures. Both limits have the same past.</p>
+<h2 id="a-mark-that-the-clocks-keep">4. A mark that the clocks keep</h2>
+<p>Choose an interval <span class="math inline">\([t_1,t_2]\)</span>
+strictly inside the interval of (10). Fix a smooth radial <span
+class="math inline">\(0\le f(Y)\le1\)</span> equal to zero on a
+neighbourhood of the inner radii there and one on a neighbourhood of the
+outer radii. Take it constant outside a compact annulus on each side.
+Use <span class="math display">\[
+       V_g=\tfrac38 B(s) f(Y) ,                                 \tag{11}
+\]</span> where the smooth increasing step <span
+class="math inline">\(B\)</span> goes from zero to one on <span
+class="math inline">\([s_g,s_g+\Delta]\)</span>. Choose <span
+class="math inline">\(s_g+b\)</span> in the first third of <span
+class="math inline">\([t_1,t_2]\)</span> with a strict margin from <span
+class="math inline">\(t_1\)</span>, and <span
+class="math inline">\(0&lt;\Delta&lt;(t_2-t_1)/10\)</span>. The gate is
+fixed before <span class="math inline">\(\tau\)</span> varies.</p>
+<p>For small nonzero offsets the clocks arrive within <span
+class="math inline">\(O(|\tau|)\)</span> of their nominal times. During
+the comparison <span class="math inline">\(f\)</span> is on a plateau
+and exerts no force on the reference orbit. The inner case has free
+clock motion. On the outer plateau <span
+class="math inline">\(p_s\)</span> decreases according to <span
+class="math inline">\(p_s^2=p_{s,\rm in}^2-3B/4\)</span>. The speed
+stays above <span class="math inline">\(2/5\)</span>, so the ramp ends
+before <span class="math inline">\(t_2\)</span>. This proves consistency
+of the plateau calculation by following the ungated orbit until the ramp
+is over. Even at zero limiting offset the duration of a ramp which
+starts at unit speed is <span class="math display">\[
+          \int_{s_g}^{s_g+\Delta}
+               \frac{ds}{\sqrt{1-3B(s)f/4}} .                   \tag{12}
+\]</span> Distance alone undercounts the duration on the outer branch.
+The energy <span class="math inline">\(3/8\)</span> goes into the gate
+potential and the reaction changes the clock’s rate. The reference clock
+<span class="math inline">\(z\)</span> supplies an independent length
+comparison after (6).</p>
+<p>Write <span class="math inline">\((v_s,v_z)\)</span> for the outgoing
+clock speeds. After the ramp both are constant, since all subsequent
+potentials are independent of both readings along this motion. Then
+<span class="math display">\[
+\lim_{\tau\downarrow0}\frac{v_s(\tau)}{v_z(\tau)}=1,\qquad
+\lim_{\tau\downarrow0}\frac{v_s(-\tau)}{v_z(-\tau)}=\tfrac12.    \tag{13}
+\]</span> The record is whether the ratio is below <span
+class="math inline">\(3/4\)</span>. Equivalently compare the two travel
+distances late enough, using <span class="math inline">\(s-3z/4\)</span>
+at a common instant. Its sign is fixed on each branch after a common
+finite time. This is a relative motion of the clocks, invariant under an
+additive change of the mathematical time origin. The exact critical
+release can wait on the circle at least until the gate acts. The two
+nearby motions and their marks are fixed without a rule at the critical
+state.</p>
+<h2 id="the-size-of-an-error-through-the-passage">5. The size of an
+error through the passage</h2>
+<p>We need control with the source spinning and with no initial absolute
+direction assigned. Use <span
+class="math inline">\(P=-ih\nabla_X\)</span>, <span
+class="math inline">\(J_j=-ihD_j\)</span> for body rotation derivatives
+on <span class="math inline">\(SO(3)\)</span> and ordinary scaled
+momenta for <span class="math inline">\(s,z\)</span>. Use normalized
+Haar measure and Lebesgue measure on the translation variables. The
+kinetic energy has its nonnegative self-adjoint realization. The running
+potential is bounded with bounded continuous first derivatives in all
+the kinetic directions. In particular the torque is bounded because the
+gravitational field decays at large distance and the other nonconstant
+spatial profiles are cut off. Hence (2) is self-adjoint on the free
+domain. Use (5) with its confining form domain.</p>
+<p>Set <span class="math inline">\(V=A^{-1}P\)</span> and compare <span
+class="math inline">\((Y,s,z;V,p_s,p_z,J)\)</span> to the body
+coordinates of one noncritical reference flight, denoted by lower case
+or a subscript <span class="math inline">\(c\)</span>. Differences below
+are from that reference. Put <span class="math display">\[
+\begin{aligned}
+Q&amp;=\langle|\delta Y|^2+|\delta s|^2+|\delta z|^2\rangle,\\
+K_e&amp;=\langle|\delta V|^2+|\delta p_s|^2+|\delta p_z|^2+
+                                     |I^{-1/2}\delta J|^2\rangle .
+\end{aligned}
+\]</span> Here <span class="math inline">\(I\)</span> denotes the
+diagonal inertia matrix. The same expressions work for classical laws.
+Measuring errors in the rotating frame avoids localizing the overall
+orientation of a free assembly.</p>
+<p>Let <span class="math inline">\(F\)</span> be minus the
+body-coordinate gradient in <span class="math inline">\(Y\)</span> of
+the whole potential, <span class="math inline">\(F_s,F_z\)</span> the
+clock forces. The torque is <span class="math inline">\(-Y\times
+F\)</span>. For deviations <span class="math inline">\(w=(\delta
+Y,\delta s,\delta z)\)</span> define <span class="math display">\[
+       D_y w=(\delta Y,\delta s,\delta z,
+                              -I^{-1/2}(y\times\delta Y)).
+\]</span> Write <span class="math inline">\(k_e=(\delta V,\delta
+p_s,\delta p_z,I^{-1/2}\delta J)\)</span> and use real parts of inner
+products in expectations. Then <span class="math display">\[
+\begin{aligned}
+  Q&#39;/2 &amp;=\operatorname{Re}\langle k_e,D_y w\rangle,\\
+  K_e&#39;/2 &amp;=\operatorname{Re}\langle k_e,D_y(\delta F,\delta
+F_s,\delta F_z)\rangle
+                              +O(K_e+\sqrt{QK_e}).
+\end{aligned}                                                    \tag{14}
+\]</span></p>
+<p>To see the frame terms, classically <span class="math inline">\(\dot
+Y=V-\Omega\times Y\)</span>, <span class="math inline">\(\dot
+V=F-\Omega\times V\)</span>, <span
+class="math inline">\(\Omega=I^{-1}J\)</span>. In the squared position
+error only <span class="math inline">\(-\delta\Omega\times y\)</span>
+survives from rotation. In the velocity error the surviving term is
+<span class="math inline">\(-\delta\Omega\times V_c\)</span>, at cost
+<span class="math inline">\(O(K_e)\)</span>. The free rotor preserves
+the weighted spin error apart from the time derivatives of the reference
+since <span class="math inline">\(J_c\)</span> is axial and <span
+class="math inline">\(I_1=I_2\)</span>. In the torque difference the
+part <span class="math inline">\(-\delta Y\times F\)</span> costs <span
+class="math inline">\(O(\sqrt{QK_e})\)</span>. Reference speeds and
+forces are bounded uniformly for the short flights used here.</p>
+<p>For waves the frame terms are symmetrized products. Expanding the
+squared errors first uses <span
+class="math inline">\(|Y|^2=|X|^2\)</span>, <span
+class="math inline">\(|V|^2=|P|^2\)</span>, which commute with the free
+rotor, and <span class="math inline">\(J_3\)</span> commuting with its
+energy. Only the linear cross terms need differentiating against the
+rotating frame. This gives exactly the real pairings in (14) with the
+same bounds. One may truncate position moments and smooth the potential
+in <span class="math inline">\(C^1\)</span>, including the body
+derivatives. Against the unchanged reference, a uniform force and torque
+error <span class="math inline">\(\eta\)</span> adds <span
+class="math inline">\(O(\eta\sqrt{K_e})\)</span> to the second
+inequality. Integrate first for a fixed noncritical arc and fixed <span
+class="math inline">\(h&gt;0\)</span>, then use norm convergence by
+bounded-potential Duhamel and lower semicontinuity of the squared forms.
+The moment calculation therefore needs no uniform bound on the Hessian
+at the ring.</p>
+<h3 id="why-the-exponent-of-the-error-matters">Why the exponent of the
+error matters</h3>
+<p>A finite Lipschitz bound relative to each crossing would suffice for
+a sequential limit. For the timing scale we need its leading
+coefficient. The radial instability, the vertical restoring force and
+the reaction torque must be combined before estimating norms.</p>
+<p><strong>Proposition 1.</strong> At a fixed time <span
+class="math inline">\(t_f\)</span> just past the completed gate, still
+inside the short interval of (10), there are constants <span
+class="math inline">\(C,m_*&gt;0\)</span> independent of <span
+class="math inline">\(h,\tau\)</span> such that <span
+class="math display">\[
+      (Q+K_e)(t_f)\le C\,
+        \frac{(1+|\log |d||)^{m_*}}{|d|^2}\,(Q+K_e)(0).
+                                                               \tag{15}
+\]</span> This applies with either sign of <span
+class="math inline">\(d=d(\tau)\ne0\)</span>. At the end of the
+adjustment pulse, before approaching the ring, the corresponding factor
+is bounded independently of <span class="math inline">\(d\)</span>.</p>
+<p><strong>Secant estimate.</strong> At the reference point write <span
+class="math inline">\(a=|u|&gt;0\)</span> temporarily for the radial
+offset, <span class="math inline">\(L=\ell(a)\)</span>, and use the
+radial, azimuthal and vertical axes there. For every comparison point
+there exists <span class="math inline">\(0\le\theta\le1\)</span> such
+that, with <span class="math inline">\(q=2p\)</span>, <span
+class="math display">\[
+  (\delta F,\delta F_s,\delta F_z)
+      =\theta L^q\,(\delta Y_r,0,-\delta Y_3,0,0)
+                                   +O(L^{q-1})|w| .             \tag{16}
+\]</span> This is a pointwise vector bound on multiplication functions.
+To verify it, write <span class="math inline">\(n=(r-1,Y_3)\)</span> in
+cylindrical coordinates. In the normal plane the singular part of the
+force is <span class="math display">\[
+       (n_1,-n_2)\ell(|n|)^q+R(n),
+\quad |R(n)|\le C|n|\ell(|n|)^{q-1},\quad
+|\nabla R(n)|\le C\ell(|n|)^{q-1}.
+\]</span> These are direct derivatives of the two logarithmic terms of
+the source potential. The smooth terms and the gates have bounded
+derivatives in the tube. For <span class="math inline">\(n,n_c\)</span>
+let <span class="math inline">\(m\)</span> and <span
+class="math inline">\(M\)</span> be the smaller and larger norm. In the
+leading difference use the common logarithm <span
+class="math inline">\(\ell(M)\)</span>, so <span
+class="math inline">\(\theta=(\ell(M)/L)^q\)</span>. The error is
+bounded by <span class="math display">\[
+       m\,|\ell(m)^q-\ell(M)^q|
+                      \le C_q (M-m)\ell(M)^{q-1}.
+\]</span> For <span class="math inline">\(m&gt;0\)</span> put <span
+class="math inline">\(m/M=e^{-v}\)</span> and bound <span
+class="math inline">\(e^{-v}v(1+v)^{q-1}/(1-e^{-v})\)</span> on the
+positive ray. The case <span class="math inline">\(m=0\)</span> follows
+by continuity. For the remainder use its derivative when <span
+class="math inline">\(|n-n_c|&lt;M/2\)</span>, and the two value
+estimates otherwise. If <span class="math inline">\(|w|\le 1/L\)</span>
+and <span class="math inline">\(L\)</span> is large, passing to the
+reference frame changes the radial difference by <span
+class="math inline">\(O(|w|^2)\)</span> and rotates the force direction
+by <span class="math inline">\(O(|w|)\)</span>. The force is bounded, so
+both costs fit (16). For <span class="math inline">\(|w|&gt;1/L\)</span>
+use boundedness of the entire force and <span
+class="math inline">\(\theta=0\)</span>. Away from the ring use a
+bounded relative constant as in <a
+href="finite-data-for-a-finite-flight.html#crossing-the-nonsmooth-ring-with-recoil">the
+fixed-field estimate</a>.</p>
+<p><strong>Growth.</strong> Let <span
+class="math inline">\(a_b\ell(a_b)^p=\sqrt{2|d|}\)</span> for either
+sign, <span class="math inline">\(L_b=\ell(a_b)\)</span>. Use <span
+class="math inline">\(\Lambda=\ell(\max(|u|,a_b))^p\)</span> on the two
+small radial legs. Continue it boundedly, with bounded total log
+variation, in the regular parts. Put <span
+class="math inline">\(D=Q+K_e/\Lambda^2\)</span>. Away from <span
+class="math inline">\(|u|&lt;2a_b\)</span> on the legs, <span
+class="math inline">\(\Lambda=L^p\)</span>. In the pairing for <span
+class="math inline">\(D&#39;\)</span> the leading map on <span
+class="math inline">\(w\)</span> is <span
+class="math inline">\(D_y\)</span> applied after multiplication by <span
+class="math display">\[
+        \operatorname{diag}(1+\theta,1,1-\theta,1,1).
+\]</span> Its norm is at most 2. Indeed the radial direction costs no
+torque, and on the two transverse directions the multiplier from <span
+class="math inline">\(D_y\)</span> is at most <span
+class="math inline">\(\sqrt{1+r^2/\min I_j}&lt;2\)</span> close enough
+to the circle. The images of radial, azimuthal and vertical vectors are
+orthogonal because the top is axially symmetric. Using <span
+class="math inline">\(2\sqrt{QK_e}\le\Lambda D\)</span> in (14) now
+gives <span class="math display">\[
+D&#39;\le\left(2\Lambda+C\Lambda/L+C+
+                      2|(\log\Lambda)&#39;|\right)D
+.               \tag{17}
+\]</span> In particular the coefficient 2 has not been multiplied by a
+second independent estimate of the reaction.</p>
+<p>On each of these outer legs, <span class="math display">\[
+\int\Lambda\,dt\le L_b+O(1),\qquad
+\int\Lambda/L\,dt\le\log L_b+O(1).
+\]</span> Put <span class="math inline">\(v=|u|\)</span>. The measures
+are <span class="math inline">\(dv/v\)</span> and <span
+class="math inline">\(dv/(v\ell(v))\)</span>, each multiplied by <span
+class="math inline">\((1\pm [a_b L_b^p/(v\ell(v)^p)]^2)^{-1/2}\)</span>.
+The logarithmic slope of <span class="math inline">\(v\ell(v)^p\)</span>
+is at least <span class="math inline">\(1/2\)</span> on the chosen tube.
+For <span class="math inline">\(v\ge2a_b\)</span> the squared ratio is
+at most <span class="math inline">\(a_b/v\)</span>, so the correction to
+either integral is bounded.</p>
+<p>In the inner region use the crude coefficient <span
+class="math inline">\(C(\Lambda+1+\ell(|u|)^{2p}/\Lambda)\)</span> in
+addition to the variation term. On a turn the time is <span
+class="math inline">\(O(L_b^{-p})\)</span> and <span
+class="math inline">\(|u|\ge a_b\)</span>. On a crossing, <span
+class="math inline">\(\Lambda\asymp L_b^p\)</span> and <span
+class="math inline">\(dt\le |du|/(a_b L_b^p)\)</span>. Finiteness of
+<span class="math inline">\(\int_0^2(1+\log^+(1/v))^{2p}\,dv\)</span>
+bounds the resulting integral uniformly. The singular instant itself has
+zero measure. The total variation of <span
+class="math inline">\(\log\Lambda\)</span> on the two legs is at most
+<span class="math inline">\(2p\log L_b+O(1)\)</span>. Thus the logarithm
+of the gain is bounded by <span class="math inline">\(4L_b+O(1+\log
+L_b)\)</span>. Since <span
+class="math inline">\(e^{4L_b}=L_b^{4p}/(4d^2)\)</span> and <span
+class="math inline">\(L_b=O(1+|\log |d||)\)</span>, this proves (15).
+For example if the integrated remainder after <span
+class="math inline">\(4L_b\)</span> is bounded by <span
+class="math inline">\(C_1+C_2\log L_b\)</span>, one can take <span
+class="math inline">\(m_*=4p+C_2\)</span>. All other parts of the chosen
+flights lie in fixed regular neighbourhoods and cost bounded factors.
+For classical data coinciding initially with the reference, (14)–(17)
+also prove uniqueness through the transverse crossing, without imposing
+planarity on competitors.</p>
+<h2 id="a-physical-output-and-the-action-test">6. A physical output and
+the action test</h2>
+<p>The held ground energy <span class="math inline">\(m_h\)</span> of
+(5) obeys <span class="math inline">\(0\le m_h\le C_0&#39; h\)</span>
+for <span class="math inline">\(0&lt;h\le1\)</span>. For a trial state
+use a smooth packet of width <span class="math inline">\(\sqrt
+h\)</span> around the rest configuration in regular coordinates. The
+upper quadratic estimate for <span class="math inline">\(W\)</span> and
+the scaled kinetic energy give the bound. The ground state is simple by
+positivity improvement on the connected configuration manifold. The
+confining bound in (5) and compactness of the rotations give compact
+resolvent. The gap above this ground is bounded below on every closed
+positive band by the common form domain and min–max comparison of
+kinetic coefficients. The positive ground vector is invariant under
+simultaneous rotations. It selects no direction in space.</p>
+<p>The <span class="math inline">\(z\)</span> factor is the oscillator
+ground <span class="math inline">\(\phi_h(z)=(\pi
+h)^{-1/4}\exp(-z^2/(2h))\)</span>. Act on that factor alone by the time
+shift <span class="math inline">\(\exp(-i\tau H_z/h)\)</span>, where
+<span class="math inline">\(H_z=p_z^2/2+Z(z)\)</span>, before using (2).
+Write the resulting initial vector <span
+class="math inline">\(\psi_{h,\tau}\)</span>. This is a specification of
+clock phase. Its classical data are the signed turn data of §3. Since
+the unshifted state is real, the two opposite shifts are conjugates on
+that factor and have equal held and running mean energies. All
+potentials are real and contain only positions.</p>
+<p>The excess held energy is at most <span
+class="math inline">\(C\tau^2\)</span> uniformly for <span
+class="math inline">\(0&lt;h\le1\)</span>. Write <span
+class="math inline">\(G_z=z^2/2-Z(z)\)</span>. Along the clock motion
+the held oscillator energy differs from the mean of <span
+class="math inline">\(G_z\)</span> by a constant. Its derivative at zero
+vanishes by reality of the ground state. Its second derivative is <span
+class="math display">\[
+\left\langle p_z G_z&#39;&#39; p_z-\frac{h^2}{4}G_z^{(4)}
+                             -G_z&#39;Z&#39;\right\rangle .
+\]</span> This follows by two commutations with <span
+class="math inline">\(H_z\)</span>. It is uniformly bounded on the small
+shift interval by the bounded derivatives of <span
+class="math inline">\(Z\)</span> and the position and momentum second
+moments. Those are bounded by the oscillator input and bounded
+acceleration. The other factors have errors <span
+class="math inline">\(O(h)\)</span> in (14) at time zero by (5) and the
+upper bound on <span class="math inline">\(m_h\)</span>. The shifted
+clock has mean squared deviations <span
+class="math inline">\(O(h)\)</span> from the shifted classical centre by
+the bounded Hessian of <span class="math inline">\(Z\)</span> and the
+same elementary current inequality. Hence <span class="math display">\[
+             (Q+K_e)(0)\le C h                                  \tag{18}
+\]</span> relative to the signed launch, uniformly in small <span
+class="math inline">\(\tau\)</span>. The clock readings and the incident
+orbital momentum have rms error <span class="math inline">\(O(\sqrt
+h)\)</span> at the end of the adjustment, by (14).</p>
+<p>One can compare the incident energy itself at finite resolution.
+Choose a smooth bounded <span class="math inline">\(b_0\)</span> equal
+to the identity over the entire range of reference kinetic energies and
+constant at high energies. Use the bounded self-adjoint observable <span
+class="math display">\[
+      L_{\rm in}=b_0(|P|^2/2)+\Phi(Y).
+\]</span> The three <span class="math inline">\(V_j\)</span> commute
+with one another and <span class="math inline">\(|V|^2=|P|^2\)</span>.
+The function <span class="math inline">\(v\mapsto b_0(|v|^2/2)\)</span>
+and the potential are Lipschitz. Applying spectral calculus to each term
+separately and adding the two norm errors gives <span
+class="math inline">\(\|(L_{\rm in}-C_0-d)\psi\|\le C\sqrt h\)</span> at
+this stage. The spectral probability on the wrong side of <span
+class="math inline">\(C_0\)</span> is at most <span
+class="math inline">\(C h/d^2\)</span>. Thus the reaction and the launch
+error allow the first-order signal in (8) to survive whenever <span
+class="math inline">\(h=o(\tau^2)\)</span>. This intermediate comparison
+requires no measurement on the flight used for the final record.</p>
+<p><strong>Reading after the gate.</strong> In the region <span
+class="math inline">\(s,z&gt;S_*\)</span> beyond all couplings to the
+clocks, the full operator is <span class="math display">\[
+       H_\infty=\tfrac12(p_s^2+p_z^2)+H_{\rm int},
+\qquad H_{\rm int}=K_{\rm orbit+top}+\Phi(Y)+\tfrac38 f(Y).
+\]</span> Take the threshold <span class="math inline">\(S_*\)</span>
+just beyond the end of the ramp in (11) and beyond the reference clock’s
+initial acceleration potential. The launch can be placed late enough on
+the coasting segment for this ordering. At <span
+class="math inline">\(t_f\)</span> the two reference positions are a
+fixed positive margin to the right of <span
+class="math inline">\(S_*\)</span>, by making the gate narrow inside the
+available time interval. Both reference speeds exceed <span
+class="math inline">\(2/5\)</span>. The difference <span
+class="math inline">\(H-H_\infty\)</span> is a bounded multiplication
+operator supported where at least one of <span
+class="math inline">\(s,z\)</span> is at most <span
+class="math inline">\(S_*\)</span>.</p>
+<p>For an exact outgoing observable define the wave operator <span
+class="math display">\[
+       \Omega_h=\lim_{t\to\infty}
+       e^{itH/h}e^{-itH_\infty/h}\mathbf1_{\{p_s,p_z&gt;0\}}
+                                                               \tag{19}
+\]</span> in the strong topology. Its existence on this channel follows
+by integrating the derivative on packets with clock momentum smooth and
+compact in the open quadrant. Nonstationary phase gives integrable left
+tails in either free clock, with the other variables unitary. Density
+gives the isometry there. Define the record effect <span
+class="math display">\[
+       B_h=\Omega_h\mathbf1_{\{0&lt;p_s&lt;3p_z/4\}}\Omega_h^* .
+                                                               \tag{20}
+\]</span> Only the indicated escaping channel counts as yes. No
+asymptotic completeness claim is needed. This is a comparison of the two
+outgoing motions. It commutes with the released evolution by the
+intertwining identity. Classically use the same eventual outward speed
+ratio when both clocks escape freely to the right, and count all other
+histories as no.</p>
+<p>For clarity, we verify that (20) gives the reading on the flight at
+small <span class="math inline">\(h\)</span>. At <span
+class="math inline">\(t_f\)</span> use product cutoffs in the clock
+positions and momenta. Take the positions in fixed compact intervals
+right of <span class="math inline">\(S_*\)</span> by a margin <span
+class="math inline">\(b_*&gt;0\)</span>, and the momenta in compact
+intervals above <span class="math inline">\(v_*&gt;0\)</span>, on the
+chosen side of the ratio threshold. These intervals can be fixed
+separately for each branch by (13). First cut the positions, then the
+momenta by smooth contractions equal to one near the reference. The
+discarded norm is at most <span
+class="math inline">\(C\sqrt{Q+K_e}\)</span> by telescoping and spectral
+calculus.</p>
+<p>For either clock the free kernel after these cutoffs contains <span
+class="math display">\[
+     \frac{1}{2\pi h}\int
+          e^{i[(s-s&#39;)p-tp^2/2]/h}b_1(p)\,dp
+\]</span> on the left region <span class="math inline">\(s\le
+S_*\)</span> with <span class="math inline">\(s&#39;\ge
+S_*+b_*\)</span>. The absolute phase derivative before division by <span
+class="math inline">\(h\)</span> is at least <span
+class="math inline">\(s&#39;-s+tv_*\)</span>. Integrating by parts <span
+class="math inline">\(N\)</span> times and using <span
+class="math inline">\(t/(s&#39;-s+tv_*)\le1/v_*\)</span> bounds the
+kernel by <span class="math inline">\(C_N
+h^{N-1}(s&#39;-s+tv_*)^{-N}\)</span>. The Schur bound costs one power of
+the distance. Integrating in <span class="math inline">\(t\ge0\)</span>
+and dividing by <span class="math inline">\(h\)</span> in Duhamel gives
+<span class="math inline">\(O_N(h^{N-2})\)</span> for <span
+class="math inline">\(N&gt;2\)</span>. Thus <span
+class="math inline">\(\Omega_h\)</span> differs from the identity on the
+retained packet by <span class="math inline">\(O(h^\infty)\)</span>,
+uniformly for the stated cutoffs. The same bound compares its subsequent
+motion with free clock flight for every later time.</p>
+<p>Consequently, on the two families where (15) and (18) make the error
+vanish, (20) agrees in the limit with the sign comparison of the
+<strong>positions</strong> at any sufficiently late common instant.
+Indeed under free motion <span class="math inline">\(s-3z/4\)</span>
+gains <span class="math inline">\(t(p_s-3p_z/4)\)</span>. The rms
+deviation from the reference grows at most linearly with <span
+class="math inline">\(t\)</span> with vanishing coefficient, whereas the
+signed reference margin grows linearly with slope bounded away from
+zero. One can apply this estimate to the original state under <span
+class="math inline">\(H_\infty\)</span>, using the cutoff norm errors to
+compare the two evolutions. The result tolerates a whole late interval
+without specification of an exact terminal time. One can replace the
+sharp speed ratio by a smooth function equal to one for ratios below
+<span class="math inline">\(5/8\)</span> and zero above <span
+class="math inline">\(7/8\)</span> on the channel. The retained momentum
+rectangles fit strictly inside the two plateaus. At late times the same
+smoothing is possible on the position comparison. No discontinuity of a
+counter at the nominal reading is needed.</p>
+<h2 id="reproducibility-without-an-imposed-launch-impulse">7.
+Reproducibility without an imposed launch impulse</h2>
+<p>Consider the following version of <a
+href="finite-data-for-a-finite-flight.html">reproducibility at
+rest</a>.</p>
+<blockquote>
+<p>With one fixed held mechanism, let the excess mean energy above its
+lowest value tend to zero. After the same opening, the probability of
+one specified record should have a unique limit.</p>
+</blockquote>
+<p>No impulse is specified here. There is one unchanged Hamiltonian
+after release. Compare states at the same <span
+class="math inline">\(h\)</span> with mean held energy at most <span
+class="math inline">\(m_h+e\)</span>. Classically allow any ordinary
+evolution through the recording interval, and any continuation rule
+agreeing on unique arcs. Let <span
+class="math inline">\(\omega_{\mathcal A}(e)\)</span> be the supremum of
+the absolute differences of record probabilities over such pairs and
+over <span class="math inline">\(h\in\mathcal A\subset[0,1]\)</span>, a
+nonempty family. Use the channel record (20).</p>
+<p><strong>Theorem 2.</strong> For the fixed mechanism, <span
+class="math display">\[
+       \lim_{e\downarrow0}\omega_{\mathcal A}(e)
+       =\begin{cases}
+           0,&amp;\inf\mathcal A&gt;0,\\
+           1,&amp;\inf\mathcal A=0.
+         \end{cases}                                             \tag{21}
+\]</span> This is also true if one compares the two position readings at
+the same time sufficiently late in the sense of §6, even taking the
+supremum over all such times. Only the channel version assigns one
+number without choosing a time.</p>
+<p><strong>Proof.</strong> On a positive band the trace distance from
+the held ground state is at most <span
+class="math inline">\(\sqrt{e/g_*}\)</span> where <span
+class="math inline">\(g_*&gt;0\)</span> is the minimum spectral gap of
+(5) there. This follows by bounding the weight outside the simple ground
+state. Two states therefore differ on any common effect by at most <span
+class="math inline">\(2\sqrt{e/g_*}\)</span>, including after any common
+unitary evolution. This gives the first line.</p>
+<p>At zero use the two classical releases in §3. They lie under every
+positive excess bound for small enough opposite offsets, and have
+opposite records. Exact velocities zero with small initial displacements
+work as well. If the family approaches zero through positive <span
+class="math inline">\(h\)</span>, first fix the offsets small enough for
+the common excess bound. Then send <span
+class="math inline">\(h\)</span> to zero inside the family. Equations
+(15) and (18) and the outgoing estimate give opposite answers. This
+proves (21).</p>
+<p>The use of an exact preparation at the bottom of the held well is
+optional. At fixed <span class="math inline">\(h&gt;0\)</span>
+arbitrarily low positive temperatures approximate the ground state in
+trace norm, since the confining quadratic bounds and the compact rotor
+give finite heat traces. Their mean energies converge too. The shift of
+the <span class="math inline">\(z\)</span> factor preserves convergence
+of its position and momentum second moments by the free clock’s bounded
+force and the oscillator energy bound on the initial thermal tail. Thus
+one may first choose the offsets and <span
+class="math inline">\(h\)</span> and then a strictly positive
+temperature. Classically the held Gibbs measure concentrates on <span
+class="math inline">\(Y=x_0\)</span>, the resting clocks and zero
+velocities, with the common orientation left free. This follows in body
+coordinates by (5) and Gaussian concentration. At any fixed noncritical
+offset the reference flight is unique up to and through the gate by
+(14)–(17). Closeness there suffices for the clock record. No assertion
+about a cooling rate is needed.</p>
+<p><strong>How fine a clock shift can matter?</strong> Denote the
+absolute record contrast for the two shifted grounds by <span
+class="math inline">\(D_h(\tau)\)</span>, <span
+class="math inline">\(\tau&gt;0\)</span>. There are fixed <span
+class="math inline">\(C,m_*\)</span> and <span
+class="math inline">\(\tau_0&gt;0\)</span> so that for <span
+class="math inline">\(0&lt;h\le1\)</span> and <span
+class="math inline">\(0&lt;\tau&lt;\tau_0\)</span>, <span
+class="math display">\[
+1-C h\,\tau^{-2}(1+\log(1/\tau))^{m_*}
+       \ \le\ D_h(\tau)\ \le\
+               \min(1,2C_z\tau/\sqrt h).                       \tag{22}
+\]</span> For the lower bound, the norm errors from the two outgoing
+cutoffs are at most <span class="math inline">\(C\sqrt h\,\tau^{-1}
+(1+\log(1/\tau))^{m_*/2}\)</span> by (8), (15), (18), plus <span
+class="math inline">\(O(h^\infty)\)</span>. In each branch the retained
+vector, after applying <span class="math inline">\(\Omega_h\)</span>,
+lies fully in the correct range of the projection or its complement.
+Square the error in the opposite projection.</p>
+<p>For the upper bound apply the spectral theorem to the difference of
+the two initial vectors after a scalar phase adjustment, or use the <a
+href="record-distance-path-length.html">unitary path estimate</a>. One
+may take <span class="math display">\[
+C_z=\sqrt3/4+\|Z&#39;\|_\infty/\sqrt2 ,
+\qquad
+\|(H_z-Z(0))\phi_h\|\le C_z\sqrt h .
+\]</span> Indeed the rms kinetic term is <span
+class="math inline">\(\sqrt3 h/4\)</span> and the potential error costs
+at most <span
+class="math inline">\(\|Z&#39;\|_\infty\sqrt{h/2}\)</span>. The
+comparison is independent of the subsequent device. For the indicated
+Gaussian and <span class="math inline">\(\tau/\sqrt h\to
+l&lt;\infty\)</span> the upper limit improves to <span
+class="math inline">\(\sqrt{1-e^{-2l^2}}\)</span>. Near the turn replace
+<span class="math inline">\(Z\)</span> by its linear part. The exact
+constant-force Gaussians stay inside the linear region up to <span
+class="math inline">\(O(h^\infty)\)</span> tails on this time scale.
+Duhamel against the linear-growth difference preserves this error. In
+the coordinates scaled by <span class="math inline">\(\sqrt h\)</span>
+the packets then have common limiting centre in position, momentum
+offsets <span class="math inline">\(\pm l\)</span> and free shear
+tending to zero. Their squared overlap tends to <span
+class="math inline">\(e^{-2l^2}\)</span>. Trace distance bounds every
+later contrast.</p>
+<p>Thus if <span class="math inline">\(\tau=h^\gamma\)</span> with <span
+class="math inline">\(0&lt;\gamma&lt;1/2\)</span>, the contrast tends to
+one, while for <span class="math inline">\(\gamma&gt;1/2\)</span> it
+tends to zero. For any fixed <span
+class="math inline">\(0&lt;b&lt;1\)</span> let <span
+class="math inline">\(\tau_b(h)\)</span> be the infimum of positive
+shifts giving contrast at least <span class="math inline">\(b\)</span>.
+For small enough <span class="math inline">\(h\)</span> the set is
+nonempty and (22) gives <span class="math display">\[
+\frac{b\sqrt h}{2C_z}\le\tau_b(h)
+   \le \sqrt{\frac{C h}{1-b}}\,
+                      (1+\log(1/h))^{m_*/2}.
+\]</span> For the upper bound use the right side as the shift, which
+eventually lies between <span class="math inline">\(h\)</span> and <span
+class="math inline">\(\tau_0\)</span>. In particular <span
+class="math inline">\(\log\tau_b/\log h\to1/2\)</span>. At fixed <span
+class="math inline">\(\tau/\sqrt h\)</span> the overlap gives only an
+upper bound on this record. The logarithmic loss on the separated side
+is unresolved.</p>
+<p>In particular, at one specified sufficiently small <span
+class="math inline">\(\tau\)</span>, a common requirement <span
+class="math inline">\(D_h(\tau)\le b_*&lt;1\)</span> implies <span
+class="math display">\[
+            a\ \ge\
+       \frac{S_0(1-b_*)\tau^2}
+                   {C(1+\log(1/\tau))^{m_*}}.                  \tag{23}
+\]</span> The constants here depend on the constructed profiles. They
+are not a calibration of physical <span
+class="math inline">\(\hbar\)</span>. Fixing the clock comparison in
+(23) is essential.</p>
+<h2 id="scalability-and-the-clock-correction">8. Scalability and the
+clock correction</h2>
+<p>Make a physical copy with all lengths multiplied by <span
+class="math inline">\(\lambda&gt;0\)</span> and all masses by <span
+class="math inline">\(\nu&gt;0\)</span>. Keep <span
+class="math inline">\(G\)</span> fixed and scale the mechanisms with the
+same dimensionless shapes and inertias, including the latch, openings
+and clock potentials. This involves scaling the auxiliary spring
+energies. Arbitrary fixed laboratory springs would define a different
+problem. From (1), <span class="math display">\[
+\frac{T&#39;_0}{T_0}=\sqrt{\lambda^3/\nu},\qquad
+\frac{v&#39;_0}{v_0}=\sqrt{\nu/\lambda},\qquad
+\frac{E&#39;_0}{E_0}=\frac{\nu^2}{\lambda},\qquad
+\frac{S&#39;_0}{S_0}=\sqrt{\nu^3\lambda}.                          \tag{24}
+\]</span> The acceleration factor <span
+class="math inline">\(\nu/\lambda^2\)</span> is the squared speed factor
+divided by the length factor. The same change of scale applies to the
+motion of the hands, the work of the launch, the duration correction
+(12) and the energy paid at the gate. The classical speed ratio is
+invariant. Setting <span class="math inline">\(\nu=\lambda^3\)</span>
+gives the equal-density law with equal durations. Setting <span
+class="math inline">\(\nu=1\)</span> gives Kepler’s change of time at
+fixed masses.</p>
+<p>The canonical Schrödinger equation in the scaled coordinates has
+exactly the same dimensionless Hamiltonian formula with <span
+class="math inline">\(h&#39;=a&#39;/S&#39;_0\)</span>. The kinetic terms
+of the rotor and both clocks follow by scaling momenta as mass times
+speed and angular momenta as action. Exact covariance of the equations
+at a fixed dimensionless action requires <span
+class="math inline">\(a&#39;/a=\sqrt{\nu^3\lambda}\)</span> for <span
+class="math inline">\(a&gt;0\)</span>. Holding the dimensional value of
+<span class="math inline">\(a\)</span> fixed changes the dimensionless
+law. This distinction between units and physical similarity is also made
+in <a href="action-unit-dimensional-selection.html">the action scaling
+note</a>.</p>
+<p><strong>Corollary 3 (a failed scale-independent axiom).</strong> For
+copies with <span class="math inline">\(0\le a/S_0\le1\)</span>, uniform
+reproducibility in <em>fractional</em> energy excess and clock offset
+across the copies holds exactly when <span
+class="math inline">\(\inf(a/S_0)&gt;0\)</span>, by (21). In particular
+even with a fixed positive <span class="math inline">\(a\)</span> it
+fails along unbounded equal-density enlargements. Their action factor is
+<span class="math inline">\(\lambda^5\)</span> while both their time
+units and their corresponding classical orbital periods stay fixed in
+physical units. More generally, suppose that a fixed positive action is
+required to give identical output contrasts on all these copies for all
+fractional offsets. Choose an offset so small that its contrast on the
+first copy is below <span class="math inline">\(1/2\)</span> by (22).
+The same offset on arbitrarily large copies has contrast approaching
+one. Thus universal positive action and this exact similarity of
+response functions cannot coexist on that unbounded class.</p>
+<p><strong>Absolute timing.</strong> For the two ground-state clock
+shifts put <span class="math inline">\(\Delta t=T_0\tau\)</span> (each
+shift from the turn). Write <span class="math inline">\(\mathcal
+P=E_0/T_0\)</span> for the characteristic power and <span
+class="math inline">\(\Gamma=\mu/[M_0(1+m/M)]\)</span> for the fixed
+mass factor. Then <span class="math display">\[
+\mathcal P=\Gamma\,v_0^5/G,\qquad
+t_*=T_0\sqrt h
+        =\sqrt{\frac{a}{\mathcal P}}
+        =\sqrt{\frac{aG}{\Gamma v_0^5}},\qquad
+D_h\le \min(1,2 C_z|\Delta t|/t_*).                            \tag{25}
+\]</span> These are statements about this timing comparison. The first
+identity follows by eliminating <span class="math inline">\(R_0\)</span>
+from (1). The upper bound follows from (22). The lower estimate there
+reaches the same power up to logarithms. A speed cap <span
+class="math inline">\(v_0\le v_*\)</span> and an action floor <span
+class="math inline">\(a\ge a_*&gt;0\)</span> therefore give one absolute
+timing tolerance across similar copies of the clock. In particular with
+fixed mass and <span class="math inline">\(\lambda\to\infty\)</span> the
+fractional scale shrinks as <span
+class="math inline">\(\lambda^{-1/4}\)</span>, while the absolute scale
+<strong>grows</strong> as <span
+class="math inline">\(\lambda^{5/4}\)</span>. At fixed characteristic
+speed the absolute scale is unchanged.</p>
+<p>For comparison only, writing <span
+class="math inline">\(a=\hbar\)</span> and <span
+class="math inline">\(v_*=c\)</span> would put the Planck time divided
+by <span class="math inline">\(\sqrt\Gamma\)</span> in the lower bound
+for <span class="math inline">\(t_*\)</span>. No relativistic dynamics
+or speed cap has been derived. The upper estimate concerns a specified
+clock state and an operational contrast. It gives no universal shortest
+interval of mathematical time. In particular it differs from an orbital
+area calibration such as <a href="screened-orbit-action.html">the
+swept-area comparison</a>.</p>
+<p><strong>An unbounded-power counterexample in absolute units.</strong>
+There is even a sequence with fixed <span
+class="math inline">\(a&gt;0\)</span>, both the absolute lead and the
+absolute energy excess above held rest tending to zero, and a full
+contrast. Take <span class="math inline">\(\nu=\lambda^2\)</span>, <span
+class="math inline">\(\lambda\to\infty\)</span>, and <span
+class="math inline">\(\tau=\lambda^{-13/8}\)</span> in each copy. Then
+<span class="math display">\[
+\begin{aligned}
+T&#39;_0&amp;=\lambda^{1/2}T_0,\quad E&#39;_0=\lambda^3 E_0,\quad
+          h&#39;=\lambda^{-7/2}h,\\
+|\Delta t&#39;|&amp;=T_0\lambda^{-9/8},\qquad
+E&#39;_{\rm excess}=O(E_0\lambda^{-1/4}),\qquad
+             h&#39;/\tau^2=h\lambda^{-1/4}.
+\end{aligned}                                                    \tag{26}
+\]</span> Equation (22) gives the claim, including the logarithmic loss.
+This family pays for the gain. Its speed scale grows as <span
+class="math inline">\(\lambda^{1/2}\)</span>, the stored energy as <span
+class="math inline">\(\lambda^3\)</span> and the time unit as <span
+class="math inline">\(\lambda^{1/2}\)</span>. It violates a uniform
+speed or power bound. It is not a counterexample to fixed-system
+reproducibility.</p>
+<h2 id="how-much-does-rest-cost-in-physical-energy">9. How much does
+rest cost in physical energy?</h2>
+<p>Consider preparations with <strong>zero total angular
+momentum</strong> in the centre-of-mass frame. This is the conserved
+sector of both launches. In the wave problem require support on the
+invariant vectors for simultaneous rotations, a stronger condition than
+rotational invariance of a density matrix. It requires no chosen axis in
+space. Write <span class="math inline">\(\mathcal E\)</span> for the
+excess mean energy above held rest in physical units.</p>
+<p><strong>Theorem 4.</strong> For <span
+class="math inline">\(0&lt;h\le1\)</span> there is a constant <span
+class="math inline">\(c_0&gt;0\)</span> depending only on the
+dimensionless mechanism such that any two preparations in this sector,
+each with excess at most <span class="math inline">\(\mathcal
+E\)</span>, differ in probability on any common record by at most <span
+class="math display">\[
+          2\sqrt{\frac{\mathcal E T_0}{c_0 a}} .                \tag{27}
+\]</span> In particular this holds on every equal-density enlargement at
+one fixed positive <span class="math inline">\(a\)</span>, however large
+its stored energy.</p>
+<p>More precisely, specify a nonempty family of pairs <span
+class="math inline">\((a,T_0)\)</span>, <span
+class="math inline">\(a\ge0\)</span>, <span
+class="math inline">\(T_0&gt;0\)</span>. For each pair admit all similar
+copies with <span class="math inline">\(0\le a/(E_0T_0)\le1\)</span>.
+Then uniform reproducibility in <em>absolute</em> excess energy for (20)
+in this sector holds exactly when <span class="math display">\[
+                          \inf\frac{a}{T_0}&gt;0
+.                 \tag{28}
+\]</span> For necessity it suffices to admit a common fixed <span
+class="math inline">\(E_0&gt;0\)</span> along a sequence with <span
+class="math inline">\(a/T_0\to0\)</span>. One can set <span
+class="math inline">\(E_0,T_0\)</span> independently in (24), since the
+two linear forms in the logarithms of the scale factors are
+independent.</p>
+<p><strong>Proof of the estimate.</strong> We need the gap in the held
+system in the conserved sector, down to small <span
+class="math inline">\(h\)</span>. Its vectors are functions of <span
+class="math inline">\(Y,s,z\)</span> alone. The Haar factor integrates
+to one and the rotor energy becomes the squared norm of <span
+class="math inline">\(I^{-1/2}(Y\times P_Y)\)</span> divided by two,
+since differentiating the orientation at fixed <span
+class="math inline">\(X\)</span> rotates <span
+class="math inline">\(Y\)</span> oppositely. The unique positive ground
+vector of (5) belongs to this sector by symmetry.</p>
+<p>Write <span class="math inline">\(Y=x_0+\sqrt h\,\xi\)</span>, <span
+class="math inline">\((s,z)=\sqrt h\,\eta\)</span>, using the unitary
+change of measure. Divide the held operator by <span
+class="math inline">\(h\)</span>. With <span
+class="math inline">\(D_\xi=-i\nabla_\xi\)</span> its quadratic form is
+<span class="math display">\[
+\begin{aligned}
+&amp;\tfrac12\big(\|D_\xi u\|^2+\|\nabla_\eta u\|^2+
+   \|I^{-1/2}((x_0+\sqrt h\,\xi)\times D_\xi)u\|^2\big)\\
+&amp;\qquad+\int \left(\frac{W(x_0+\sqrt h\,\xi)}{h}
+                          +\tfrac12|\eta|^2\right)|u|^2\,d\xi\,d\eta .
+\end{aligned}
+\]</span> As <span class="math inline">\(h\downarrow0\)</span> its first
+two eigenvalues converge to those of the positive harmonic oscillator
+obtained by replacing <span class="math inline">\(x_0+\sqrt
+h\,\xi\)</span> in the kinetic coefficient by <span
+class="math inline">\(x_0\)</span> and the potential quotient by <span
+class="math inline">\(\xi^T W&#39;&#39;(x_0)\xi/2\)</span>. Indeed,
+compactly supported smooth trials give the upper bounds by Taylor
+expansion and the oscillator form core. Bounded form and norm give a
+bounded first Sobolev norm and bounded second position moment by (5).
+They give strong compactness in <span class="math inline">\(L^2\)</span>
+by local compactness and tightness. For the lower bounds take an
+orthonormal pair of lowest eigenvectors along a converging subsequence.
+On every ball, local uniform coefficient convergence and weak lower
+semicontinuity bound the limiting form of each linear combination from
+above by the lower limit of its forms. Exhaust space and apply min–max
+to the limiting orthonormal pair, and to the first vector alone.</p>
+<p>The limiting oscillator has a simple lowest level and a strictly
+positive first spacing. This proves a gap at least <span
+class="math inline">\(c_0h\)</span> in the sector, joining to the
+compact bands of §6. One may take <span
+class="math inline">\(c_0\)</span> to be the infimum of the first
+spacing of the divided forms for <span
+class="math inline">\(0&lt;h\le1\)</span>. Multiplication by <span
+class="math inline">\(E_0\)</span> gives <span class="math inline">\(c_0
+a/T_0\)</span>. The trace-distance proof of (21) gives (27) and
+sufficiency in (28). The division by <span
+class="math inline">\(h\)</span> here is a proof within the positive
+theories. It presupposes no uniform spacing as <span
+class="math inline">\(a\to0\)</span>.</p>
+<p><strong>Why duration matters.</strong> At zero the two classical
+launches have zero total angular momentum. Along a positive sequence
+with <span class="math inline">\(a/T_0\to0\)</span> use the fixed <span
+class="math inline">\(E_0\)</span> copies. Then <span
+class="math inline">\(h\to0\)</span>. Both shifted grounds stay in the
+sector. With <span class="math inline">\(\tau=h^{1/4}\)</span> their
+excesses are <span class="math inline">\(O(E_0\sqrt h)\)</span> and
+their contrast tends to one by (22). This proves necessity. For a fixed
+<span class="math inline">\(a&gt;0\)</span> the choice <span
+class="math inline">\(\nu=\sqrt\lambda\)</span>, <span
+class="math inline">\(\lambda\to\infty\)</span> realizes this case. The
+energy unit stays constant, <span
+class="math inline">\(T&#39;_0=\lambda^{5/4}T_0\)</span> and the speed
+scale falls as <span class="math inline">\(\lambda^{-1/4}\)</span>. Even
+a speed ceiling and a finite energy store allow this failure. The
+absolute timing offsets of this last pair grow as <span
+class="math inline">\((T&#39;_0)^{3/4}\)</span> at fixed <span
+class="math inline">\(a,E_0\)</span>.</p>
+<p>One can state the comparison in units of action without mentioning a
+gap of the support in the premise. Fix <span
+class="math inline">\(0&lt;b&lt;1\)</span> and let <span
+class="math inline">\(\mathcal E_b\)</span> be the infimum of the larger
+of the two excesses needed to obtain contrast at least <span
+class="math inline">\(b\)</span> on (20) in this sector. For
+sufficiently small <span class="math inline">\(h&gt;0\)</span>, <span
+class="math display">\[
+      \frac{c_0 b^2}4\,a\ \le\ \mathcal E_b T_0
+         \ \le\ C_b a(1+\log(1/h))^{m_*}.
+\]</span> The first inequality is (27). For the second use the explicit
+shift giving the upper bound on <span
+class="math inline">\(\tau_b\)</span> in §7 and its held cost at most
+<span class="math inline">\(C E_0\tau^2\)</span>. Both inequalities
+concern the same released mechanism and the same record. In the
+classical trial the infimum is zero.</p>
+<p>Thus a bound on the time scale of a release has a precise role in an
+energy criterion. For this shape the duration to the gate is a fixed
+multiple of <span class="math inline">\(T_0\)</span> in the limit. The
+speed of either clock on a particular part of the motion still requires
+(7) or (12). For states in other angular momentum sectors (21) remains
+valid on a fixed mechanism. The proof of (27) does not control the cost
+of changing the total angular momentum.</p>
+<h2 id="a-timing-axiom-that-survives-changes-of-size">10. A timing axiom
+that survives changes of size</h2>
+<p>There is a simpler, more general absolute bound when the energy of
+the shifted clock is limited. Compare the same preparation advanced or
+retarded by <span class="math inline">\(|\Delta t|\)</span> in that
+subsystem alone. Assume its generator <span
+class="math inline">\(H_c\)</span> is bounded below, with mean energy
+above its infimum at most <span class="math inline">\(E\)</span>. Use
+any subsequent common quantum channel and one probability effect. At
+<span class="math inline">\(a&gt;0\)</span> the difference obeys <span
+class="math display">\[
+                 D\le 2\sqrt{E|\Delta t|/a}.                    \tag{29}
+\]</span> Purify the common preparation, apply the two translations on
+the clock factor and subtract the infimum as a scalar phase. The squared
+vector distance is the mean of <span
+class="math inline">\(2(1-\cos(2x))\)</span> for <span
+class="math inline">\(x=|\Delta t|(H_c-\inf H_c)/a\)</span>. Since <span
+class="math inline">\(\sin^2 x\le x\)</span> for <span
+class="math inline">\(x\ge0\)</span>, this is at most <span
+class="math inline">\(4E|\Delta t|/a\)</span>. Trace distance and
+contraction give (29). No variance bound or identification of the clock
+coordinate with an ideal time is used.</p>
+<p>Consider the following weaker requirement than reproducibility under
+unrestricted scaling.</p>
+<blockquote>
+<p>At fixed finite clock energy budget, a lead or lag tending to zero in
+physical time must cease to change the probability of a common bounded
+record by an order-one amount.</p>
+</blockquote>
+<p>For this comparison only the clock is shifted. The two subsequent
+laws and reading rules must coincide. For any positive budget choose one
+fixed copy small enough in energy to include the turn. For its <span
+class="math inline">\(z\)</span> clock one can use <span
+class="math inline">\(E=E_0(\|Z\|_\infty+1/4)\)</span> for <span
+class="math inline">\(0\le h\le1\)</span>. Equation (29) gives
+uniformity over all such canonical clock comparisons if the allowed
+physical actions have a positive infimum. Conversely, if they accumulate
+at zero, even that one fixed mechanism violates uniformity by (22), and
+the classical branch alone violates it by (13). This necessity direction
+requires the indicated preparations and the ring law. The
+unlimited-power sequence in (26) spends unbounded clock energy and is
+excluded.</p>
+<p>This is a candidate principle of stability of synchronization. A
+fixed energy budget and a common protocol do not prove it in classical
+mechanics. The special gain mechanism here shows why even a smooth,
+fixed, finite-width answer can break it. Classifying physical clocks by
+their available energy is an extra choice. A bound on <strong>excess
+above held rest</strong> alone does not bound the energy of a running
+clock.</p>
+<h2 id="two-checks-on-the-physical-premise">11. Two checks on the
+physical premise</h2>
+<p>First, if the clock phase has a fixed smooth classical probability
+density <span class="math inline">\(w_0\)</span> and the two
+preparations merely translate that law by <span
+class="math inline">\(\pm\tau\)</span>, the total variation distance is
+at most <span class="math inline">\(|\tau|\int |w_0&#39;|\)</span>.
+Every common evolution and record assignment contracts it. A fixed
+timing spread thus permits continuous responses even in the zero-action
+theory. Such a spread is not a sequence approaching the unique resting
+turn in (5).</p>
+<p>Second, if the whole Hamiltonian is kept unchanged and its actual
+ground state is used at release, that state is stationary, and a
+classical minimizing point at rest can remain there. The stored work and
+the removal of one restraint in (2)–(5) are material premises.
+Conflating minimum held energy with minimum running energy would remove
+the launch. The two-clock model replaces an ideal applied impulse and an
+external terminal time, and retains a specified opening and a specially
+constructed mechanism.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p><strong>Reached for the launch estimate, narrowed for action
+necessity.</strong> Finite mass, angular recoil and motion of both
+clocks do not force a noise large enough to erase the two outcomes. For
+these fixed autonomous equations the relevant small parameter is the
+timing error in units of <span class="math inline">\(\sqrt{a/\mathcal
+P}\)</span>, up to logarithms. A reproducibility requirement on one
+mechanism selects a positive infimum in its admitted trial family.
+Across the copies of §9 at zero total angular momentum, absolute excess
+energy tests <span class="math inline">\(a/T_0\)</span>. For pure timing
+shifts at bounded running energy, the corresponding uniform condition
+tests <span class="math inline">\(a\)</span> itself.</p>
+<p>The open issue is whether the support, the trigger and the allowed
+durations can themselves be justified under a less prescribed law of
+matter. The sharp response when <span class="math inline">\(\tau/\sqrt
+h\)</span> stays finite is also open. Neither a universal positive
+action nor the conversion of mathematical duration into a fundamental
+physical tick follows from this construction.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

@@ -121,3 +121,18 @@ $\nu/\Omega=\sqrt n$. This is the ratio of the two frequencies
 deduced from the angle accumulated in half a radial period. It is
 the historical antecedent for the frequency comparison used in
 the [thermal note](../notes/thermal-action-central-force.md#entropy-of-the-three-oscillator-comparisons).
+
+## Mathematical time and similar motions
+
+Motte–Chittenden, 1846, passages. In the [Scholium to the Definitions,
+pp. 77–79](Newton_Principia_Motte1846.html#Page_77), Newton treats
+motions as potentially unequal measures of duration and discusses
+their correction. [Lemma X, pp. 99–100](Newton_Principia_Motte1846.html#Page_99)
+compares initial departures under forces. [Book I, Proposition LXXII,
+Corollaries 1 and 3, p. 220](Newton_Principia_Motte1846.html#Page_220)
+gives the equal-period comparison and extends the attraction scaling
+to like solids of equal density. [Book II, Proposition XXXII,
+pp. 323–324](Newton_Principia_Motte1846.html#Page_323) gives conditions
+for similar motions in proportional times. The recoiling clocks and
+the requirement of [reproducibility at rest](../notes/two-clocks-at-release.md)
+are modern constructions.
