@@ -1,6 +1,6 @@
 # Buckmaster's released statement on the forced-blowup announcement
 
-> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/statement.pdf); [local PDF](Buckmaster_Statement_2026-09-08.pdf).
+> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/statement.pdf); [original PDF](https://cims.nyu.edu/~tristanb/statement.pdf).
 > Metadata: Tristan Buckmaster, signed personal statement, 4 pages, undated in the file; released with the three preprints and read on 2026-09-08.
 > Extraction: `pdftotext -layout`; full transcription available in the file. Downloaded 2026-09-08.
 

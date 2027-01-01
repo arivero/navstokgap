@@ -4,7 +4,7 @@ Gonzalo de la Torre, Lluis Masanes, Anthony J. Short and Markus P. Müller,
 *Deriving quantum theory from its local structure and reversibility*,
 [arXiv:1110.5482v1](https://arxiv.org/abs/1110.5482v1), submitted 25 October
 2011; PDF prints 10 September 2018. Local original:
-[PDF](de-la-Torre-Masanes-Short-Mueller-2011.pdf).
+[PDF](https://arxiv.org/abs/1110.5482v1).
 
 The [B70 digest](interaction-source-companion.md) records selected pp. 1–4
 passages, theorem hypotheses, coordinator corrections and proof-audit limits.

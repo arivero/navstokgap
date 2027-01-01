@@ -1,6 +1,6 @@
 # Blowup for the Boussinesq equations with smooth forcing
 
-> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/boussinesq.pdf); [local PDF](AlpogeBuckmaster_Boussinesq_2026.pdf).
+> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/boussinesq.pdf); [original PDF](https://cims.nyu.edu/~tristanb/boussinesq.pdf).
 > Metadata: Levent Alpöge and Tristan Buckmaster; preprint, 76 pages, no arXiv identifier at retrieval.
 > Extraction: `pdftotext -layout`; selective reading notes. Downloaded 2026-09-08 from the author's institutional page.
 

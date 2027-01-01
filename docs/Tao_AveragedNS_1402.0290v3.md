@@ -1,6 +1,6 @@
 # Finite time blowup for an averaged three-dimensional Navier–Stokes equation
 
-> Source: [arXiv:1402.0290v3](https://arxiv.org/abs/1402.0290v3); [local PDF](Tao_AveragedNS_1402.0290v3.pdf).
+> Source: [arXiv:1402.0290v3](https://arxiv.org/abs/1402.0290v3); [original PDF](https://arxiv.org/abs/1402.0290v3).
 > Metadata: Terence Tao; first submitted 2014, version 3 dated 2015-04-01.
 > Extraction: `pdftotext -layout`; selective reading notes. Downloaded 2026-09-05.
 

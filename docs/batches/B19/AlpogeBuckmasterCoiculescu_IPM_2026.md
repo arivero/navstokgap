@@ -1,6 +1,6 @@
 # Extending the Córdoba–Martínez-Zoroa IPM blow-up to uniformly space-time smooth forcing
 
-> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/ipm.pdf); [local PDF](AlpogeBuckmasterCoiculescu_IPM_2026.pdf).
+> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/ipm.pdf); [original PDF](https://cims.nyu.edu/~tristanb/ipm.pdf).
 > Metadata: Levent Alpöge (Anthropic PBC / alpoge@fas.harvard.edu), Tristan Buckmaster (Courant, NYU), Matei P. Coiculescu (Courant, NYU); preprint, 57 pages, no arXiv identifier at retrieval.
 > Extraction: `pdftotext -layout`; selective reading notes. Downloaded 2026-09-08 from the author's institutional page.
 

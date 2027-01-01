@@ -1,6 +1,6 @@
 # Quantum Yang–Mills Theory
 
-> Source: [Clay PDF](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf); [local PDF](JaffeWitten_YangMills.pdf).
+> Source: [Clay PDF](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf); [original PDF](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).
 > Metadata: Arthur Jaffe and Edward Witten; official Millennium problem description, included in the 2006 Millennium Prize Problems volume.
 > Extraction: `pdftotext -layout`; source-facing notes, not a full transcription. Downloaded 2026-09-05.
 

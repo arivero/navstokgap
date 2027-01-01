@@ -217,3 +217,9 @@ root with `sha256sum -c docs/SHA256SUMS`.
 - [B52: clock-position local inverse audit](batches/B52/clock-position-source-companion.md): quantitative inverse-method precedent and corrected passage coverage.
 - [B63: single-calibration fibres](batches/B63/single-calibration-source-companion.md): inverse neighbourhood and conditional canonical-risk method audit.
 - [B65: correlated calibration response](batches/B65/correlated-response-source-companion.md): smooth inverse expansion and conditional-risk scope.
+
+## Retained openly licensed source PDFs
+
+- Ilya Chevyrev, [*Stochastic quantisation of Yang–Mills*](https://arxiv.org/abs/2202.13359v2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Oliver J. Wales and collaborators, [*Splitting and recombination of bright-solitary-matter waves*](https://doi.org/10.1038/s42005-020-0320-8), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Matthias Schemmel and William G. Boltz, [*Theoretical Knowledge in the Mohist Canon*](https://commons.wikimedia.org/wiki/File:Matthias_Schemel_and_William_G._Boltz_-_Theoretical_Knowledge_in_the_Mohist_Canon.pdf), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

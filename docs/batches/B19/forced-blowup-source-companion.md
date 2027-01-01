@@ -14,10 +14,10 @@ The files are therefore archived here as bytes, with checksums registered in
 
 | Local original | Source URL | Pages | SHA-256 |
 | --- | --- | --- | --- |
-| [IPM](AlpogeBuckmasterCoiculescu_IPM_2026.pdf) | `~tristanb/ipm.pdf` | 57 | `b3ebdbb8…c72a12` |
-| [Boussinesq](AlpogeBuckmaster_Boussinesq_2026.pdf) | `~tristanb/boussinesq.pdf` | 76 | `895a628d…a4a21b` |
-| [Euler](AlpogeBuckmaster_Euler_2026.pdf) | `~tristanb/euler.pdf` | 112 | `97ef408b…0ae8d8` |
-| [Statement](Buckmaster_Statement_2026-09-08.pdf) | `~tristanb/statement.pdf` | 4 | `8d772394…621f9d` |
+| [IPM](https://cims.nyu.edu/~tristanb/ipm.pdf) | `~tristanb/ipm.pdf` | 57 | `b3ebdbb8…c72a12` |
+| [Boussinesq](https://cims.nyu.edu/~tristanb/boussinesq.pdf) | `~tristanb/boussinesq.pdf` | 76 | `895a628d…a4a21b` |
+| [Euler](https://cims.nyu.edu/~tristanb/euler.pdf) | `~tristanb/euler.pdf` | 112 | `97ef408b…0ae8d8` |
+| [Statement](https://cims.nyu.edu/~tristanb/statement.pdf) | `~tristanb/statement.pdf` | 4 | `8d772394…621f9d` |
 
 Extraction used `pdftotext -layout`, the method already recorded for the Millennium
 comparison sources. The Euler text uses a private rate-list notation from p. 27 onward

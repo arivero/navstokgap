@@ -1,6 +1,6 @@
 # Blowup for the Euler equations with smooth forcing
 
-> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/euler.pdf); [local PDF](AlpogeBuckmaster_Euler_2026.pdf).
+> Source: [author-hosted PDF](https://cims.nyu.edu/~tristanb/euler.pdf); [original PDF](https://cims.nyu.edu/~tristanb/euler.pdf).
 > Metadata: attributed to Levent Alpöge and Tristan Buckmaster by the [released statement](Buckmaster_Statement_2026-09-08.md) and by reference [1] of the [Boussinesq preprint](AlpogeBuckmaster_Boussinesq_2026.md). The PDF itself carries no author byline and no acknowledgments section. Preprint, 112 pages, no arXiv identifier at retrieval.
 > Extraction: `pdftotext -layout`; selective reading notes. Downloaded 2026-09-08 from the author's institutional page.
 

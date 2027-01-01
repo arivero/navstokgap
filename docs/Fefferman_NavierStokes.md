@@ -1,6 +1,6 @@
 # Existence and Smoothness of the Navier–Stokes Equation
 
-> Source: [Clay PDF](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf); [local PDF](Fefferman_NavierStokes.pdf).
+> Source: [Clay PDF](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf); [original PDF](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf).
 > Metadata: Charles L. Fefferman; official Millennium problem description, included in the 2006 Millennium Prize Problems volume.
 > Extraction: `pdftotext -layout`; mathematical restatement, not a full transcription. Downloaded 2026-09-05.
 

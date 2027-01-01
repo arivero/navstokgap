@@ -7,8 +7,8 @@ Their scaling and dissipation calculations share useful structures but do
 not identify regularity, auxiliary relaxation or a physical energy gap.
 
 The definitions below come from the held Clay documents, passage-read at
-[Fefferman, pp. 1–2](../docs/Fefferman_NavierStokes.pdf) and
-[Jaffe–Witten, §§3–5, pp. 5–7](../docs/JaffeWitten_YangMills.pdf).
+[Fefferman, pp. 1–2](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) and
+[Jaffe–Witten, §§3–5, pp. 5–7](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).
 “Derived” labels elementary calculations under stated hypotheses;
 “cited” labels imported source results; proposed bridges name their
 missing transfer assumptions. The [source catalog](../docs/README.md)
@@ -118,7 +118,7 @@ $$
 
 It is degenerate along gauge directions. A gauge term yields a parabolic
 representative.
-[L, equations (1.1)–(1.2), (2.2)–(2.4)](../docs/Luscher_WilsonFlow_1006.4518v3.pdf)
+[L, equations (1.1)–(1.2), (2.2)–(2.4)](https://arxiv.org/abs/1006.4518v3)
 provides the concrete flow and gauge modification. The parameter $s$ is auxiliary.
 
 | Parameter | Meaning | Generator or operation |
@@ -202,7 +202,7 @@ derivatives and commutators. Navier–Stokes combines viscous diffusion and
 energy-conserving advection. For comparison, ordinary $L^2$ gradient descent of
 kinetic energy would give $\partial_tu=-u$.
 
-The model distinction is essential. [T, Theorem 1.5 and p. 10](../docs/Tao_AveragedNS_1402.0290v3.pdf)
+The model distinction is essential. [T, Theorem 1.5 and p. 10](https://arxiv.org/abs/1402.0290v3)
 supplies a cited example with averaged nonlinearity, energy cancellation and
 finite-time blowup. A regularity argument must therefore exploit structure
 beyond the properties shared with that averaged equation.

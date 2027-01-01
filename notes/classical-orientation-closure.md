@@ -262,7 +262,7 @@ This is a necessary ambient linear space, not the Lie algebra of an admissible
 group. Normalization, the second-order inequalities and later source steps
 remain. Neither local rotation averaging nor ancilla/discard closure was
 needed for this first-order restriction. Source: the
-[held original](../docs/batches/B70/de-la-Torre-Masanes-Short-Mueller-2011.pdf),
+[held original](https://arxiv.org/abs/1110.5482v1),
 PDF pp. 3–4, equations (4), (6), (8)–(14);
 [B77 derivation](classical-orientation-closure.md).
 

@@ -13,7 +13,7 @@ local factor is seven-dimensional.
 
 ## Source route and coverage
 
-Primary source: [archived B70 PDF](../B70/de-la-Torre-Masanes-Short-Mueller-2011.pdf),
+Primary source: [archived B70 PDF](https://arxiv.org/abs/1110.5482v1),
 SHA-256 `614d4e3910d7bc2483220a01ab561b175451d051de575ab2d8bbc9b896d5ec8f`.
 The file identifies itself as arXiv:1110.5482v1. Evidence level:
 **proof-audited** for printed pp. 3–4, equations (4), (6), (8)–(14), and the
