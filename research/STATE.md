@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-12-29. New research is mathematical physics. The
+Updated 2027-01-01. New research is mathematical physics. The
 [catalog](../notes/index.md) records earlier work and its limitations.
 
 ## Newton's central-force trajectory limit
@@ -25,6 +25,13 @@ Does the central-force argument in the *Principia* require a physical
 principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
+
+[Recoil at a distance](../notes/recoil-at-a-distance.md) narrows the
+action question to uniform independence of one remote flight when its
+force senses the full binding of six bodies. Capping that response
+admits zero. For ordinary pairwise gravity the next target is the
+interacting close-encounter impulse $I_L$ in (22) at fixed $L$ when
+$hR=O(\sqrt{1+\log R})$ in the note's units.
 
 A chain of stated premises names one: contact with a medium of finite heat, with
 conservation in each single case. [An impulse on a vibrating body at

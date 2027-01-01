@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recoil at a distance and a gap in the allowed actions</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Recoil at a distance and a gap in the allowed actions</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/recoil-at-a-distance.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/recoil-at-a-distance.pdf">PDF</a></p><p><strong>6.1 Sol Max, 1 January 2027.</strong> Place a body far from
+the centre of mass of six gravitating bodies and give it an outward
+velocity. At a fixed time ask only whether it has gone one unit farther
+than free flight would suggest. Can its answer still depend on the six
+as its starting distance tends to infinity?</p>
+<p>For one fixed reciprocal force law the answer distinguishes exactly
+the families of trial reduced actions bounded away from zero. The test
+uses a bounded function of one position. No bound on mean kinetic
+energy, accumulated action or extractable work is imposed. The six-body
+launch can be smooth, independent of the distant body, and confined to a
+compact set of separated positions and finite velocities.</p>
+<p><strong>The physical price.</strong> The extra body responds to the
+<em>sum of the binding potentials</em> of the six. Its distance changes
+the strength of their attraction by a fraction tending exponentially to
+zero. This is a many-body potential. It is an additional admissible
+contact in the theorem. The six alone have the ordinary Newtonian point
+law in the limit of infinite separation. A seventh mass interacting by
+the ordinary sum of six inverse-square forces is a different problem.
+Capping the binding that enters the contact defeats the test, even with
+the same singular internal gravity. For the ordinary pairwise law, §8
+gives a distance bound and reduces a possible failure of decoupling to
+close encounters with the last mass.</p>
+<p>The calculation uses the positive phase volume of finite-time
+noncollision escape in <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf">OpenAI,
+paper I</a> (Theorem 1.1, passage). The packet argument adapts <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf">paper
+V</a> (§3, passages). The two preprints are external inputs, without an
+independent verification here. Their theorems do not include the
+recoiling body.</p>
+<h2 id="the-test-and-the-gap">1. The test and the gap</h2>
+<p>Use three spatial dimensions. Remove the overall centre of mass.
+Write <span class="math inline">\(x\)</span> for orthonormal mass
+coordinates of the internal motion of <span
+class="math inline">\(N\)</span> bodies about their common centre, and
+<span class="math inline">\(y\)</span> for the distance of one further
+body from that centre. Choose the reduced mass of this last relative
+motion as mass unit, and fix length and time units <span
+class="math inline">\(L_0,T_0\)</span>. With that mass <span
+class="math inline">\(M\)</span>, put <span
+class="math inline">\(S_0=ML_0^2/T_0\)</span>. In the proof <span
+class="math inline">\(h=a/S_0\)</span> is dimensionless, <span
+class="math inline">\(a\)</span> the trial reduced action.
+Identification with physical <span class="math inline">\(\hbar\)</span>
+would give <span class="math inline">\(h=\epsilon=\hbar/S_0\)</span> and
+<span class="math inline">\(h_P=2\pi\hbar\)</span>. There is no time
+mesh in this problem.</p>
+<p>Use radial motion for the last body. Classically its angular momentum
+is zero. Quantum mechanically use the rotation-invariant sector and the
+usual radial isometry <span
+class="math inline">\(f(y)\mapsto\sqrt{4\pi}\,y f(y)\)</span> from
+radial three-space to the half-line with the Dirichlet kinetic operator.
+In these units the Hamiltonian is <span class="math display">\[
+H_{h,\rho}=\tfrac12 |P_x|^2+\tfrac12 P^2-g(y)U_\rho(x),\qquad
+U_\rho=\sum_{i&lt;j} c_{ij} u_\rho(|q_i-q_j|).                 \tag{1}
+\]</span> Here <span class="math inline">\(q_i\)</span> are centred
+positions, <span class="math inline">\(c_{ij}=Gm_im_j\)</span> in the
+chosen units, <span class="math inline">\(P_x=-ih\nabla_x\)</span> and
+<span class="math inline">\(P=-ih\partial_y\)</span>. On the half-line
+only <span class="math inline">\(P^2\)</span> is used as an observable.
+We use <span class="math inline">\(P\)</span> itself on an auxiliary
+full line. For <span class="math inline">\(h=0\)</span> take ordinary
+Hamiltonian mechanics with momenta <span
+class="math inline">\(p_x,p\)</span>. For <span
+class="math inline">\(\rho&gt;0\)</span> take any smooth radial
+softening, bounded for each <span class="math inline">\(\rho\)</span>,
+with <span class="math display">\[
+0\le u_\rho(r)\le 1/r,\qquad u_\rho(r)=1/r\quad(r\ge\rho).
+\]</span> Use <span class="math inline">\(u_0(r)=1/r\)</span> for <span
+class="math inline">\(h&gt;0\)</span>. In Theorem 1 no uniform bound on
+core derivatives will be used. The classical point case is tested by
+removal of the core. It has no assumed continuation after escape.</p>
+<p>Here is one smooth law for all distances. Set <span
+class="math inline">\(R_j=16j\)</span> for <span
+class="math inline">\(j\ge1\)</span>. Let <span
+class="math inline">\(b\)</span> be the probability density proportional
+to <span class="math inline">\(\exp[-1/s-1/(1-s)]\)</span> on <span
+class="math inline">\(0&lt;s&lt;1\)</span>, extended by zero, and <span
+class="math inline">\(B\)</span> its cumulative distribution. Put <span
+class="math display">\[
+g(y)=\tfrac12+\sum_{j\ge1}2^{-j-1} B(y-R_j-2),\qquad w=g&#39;.
+                                                               \tag{2}
+\]</span> Thus <span class="math inline">\(1/2\le g\le1\)</span>. On the
+shelf around <span class="math inline">\(R_n\)</span> the strength is
+<span class="math inline">\(g_n=1-2^{-n}\)</span>. Between <span
+class="math inline">\(R_n+2\)</span> and <span
+class="math inline">\(R_n+3\)</span> it increases by <span
+class="math inline">\(2^{-n-1}\)</span>. On going out, the body gains
+momentum at the rate <span class="math inline">\(w(y)U_\rho(x)\)</span>,
+and the binding changes in the very same Hamiltonian. The total energy
+is conserved. The force on the internal centre is opposite to the force
+on the additional body, as follows also by restoring their relative
+vector in (1). The independent rotations of the two sets of coordinates
+are symmetries.</p>
+<p><strong>Launch.</strong> Choose a smooth probability density <span
+class="math inline">\(\mu\)</span> of internal phase points <span
+class="math inline">\(z=(x_0,p_0)\)</span>, compactly supported away
+from coincidences. For <span class="math inline">\(0&lt;h\le1\)</span>
+mix translated, modulated packets <span class="math display">\[
+h^{-d/4}\phi((x-x_0)/\sqrt h)\exp(ip_0\cdot x/h),
+\qquad d=3(N-1),
+\]</span> with this law, using a fixed normalized smooth compactly
+supported <span class="math inline">\(\phi\)</span>. Take independently
+the radial wave <span class="math inline">\(u(y-R_n)e^{iy/h}\)</span>
+with <span class="math inline">\(u\)</span> normalized, smooth and
+supported in <span class="math inline">\((-1/8,1/8)\)</span>. For <span
+class="math inline">\(h=0\)</span> use the same labels <span
+class="math inline">\(z\)</span>, initial radial density <span
+class="math inline">\(|u(y-R_n)|^2\)</span> and velocity one. All
+quantities except the initial translation, packet scaling, action and
+regulator are fixed.</p>
+<p>Take a smooth nondecreasing <span class="math inline">\(0\le
+F\le1\)</span> equal to zero through 10 and one from 11 on. At time 9
+put <span class="math display">\[
+D_n(h,\rho)=\langle F(y-R_n)\rangle_{H_{h,\rho}}
+              -\langle F(y-R_n)\rangle_{\rm
+free}.                \tag{3}
+\]</span> Free means <span class="math inline">\(g\equiv1\)</span>, so
+only the extra body has free flight. Given a nonempty family <span
+class="math inline">\(\mathcal A\subset[0,1]\)</span>, ask for <span
+class="math display">\[
+\lim_{\substack{n\to\infty\\ \rho\to0}}
+       \sup_{h\in\mathcal A} |D_n(h,\rho)|=0.                    \tag{4}
+\]</span> The limit is joint, with the undefined corner <span
+class="math inline">\((h,\rho)=(0,0)\)</span> omitted. One may require
+only the weaker order of first removing the core at each <span
+class="math inline">\(h\)</span> (upper limit of the absolute error),
+then taking the supremum, then increasing <span
+class="math inline">\(n\)</span>.</p>
+<p><strong>Theorem 1.</strong> With six internal bodies of any positive
+masses there is a launch as above for which, in either version, <span
+class="math display">\[
+             \text{(4) holds}\quad\Longleftrightarrow\quad
+                      \inf\mathcal A&gt;0
+.                         \tag{5}
+\]</span> In fact for every sufficiently large fixed <span
+class="math inline">\(n\)</span>, <span class="math display">\[
+             \liminf_{(h,\rho)\to(0,0)}D_n(h,\rho)\ \ge\ 9/10.   \tag{6}
+\]</span> Any constant strictly below one can replace <span
+class="math inline">\(9/10\)</span> by choosing the launch once. With
+two through five internal bodies, (4) holds for every indicated density
+and even <span class="math inline">\(\mathcal A=[0,1]\)</span>.</p>
+<p>The premise in (4) is a limited form of independence at large
+separation. Translating a freely receding body out of reach should leave
+its finite-time flight law unchanged in one bounded test. The schedule
+of distances needed to do so must work across all admitted refinements.
+Both the fractional change of potential and its first radial derivative
+vanish at infinity. For bounded internal binding one can prove the
+premise directly, as in §7. It is a substantive condition for motions
+that can develop arbitrarily tight pairs. Distance here is measured from
+the centre. It does not bound the distance to every member of a
+spreading group.</p>
+<p>For a single law the theorem excludes the classical core limit if
+this independence is required. Each fixed <span
+class="math inline">\(h&gt;0\)</span> passes. A common lower bound needs
+the uniform requirement on a family, or a common tolerance at even one
+sufficiently remote <span class="math inline">\(R_n\)</span> in (6).
+Pointwise independence for each of a sequence of positive constants
+allows that sequence to decrease to zero.</p>
+<h2 id="positive-actions-and-regular-flights">2. Positive actions and
+regular flights</h2>
+<p>Write <span class="math inline">\(K=(|P_x|^2+P^2)/2\)</span>. If
+<span class="math inline">\(\nu_{ij}=m_im_j/(m_i+m_j)\)</span>, the
+normal distance to the pair plane is <span
+class="math inline">\(\sqrt{\nu_{ij}}|q_i-q_j|\)</span>. Hardy’s
+inequality in its three normal coordinates gives, with <span
+class="math inline">\(C=2\sum c_{ij}\sqrt{\nu_{ij}}\)</span>, <span
+class="math display">\[
+\|U_\rho v\|\le (C/h)\|P_xv\|,\qquad
+H_{h,\rho}\ge K/2-C^2/h^2.                                    \tag{7}
+\]</span> These bounds hold also on the full <span
+class="math inline">\(y\)</span> line with (2) unchanged. The potential
+has arbitrarily small operator bound relative to <span
+class="math inline">\(K\)</span> for fixed <span
+class="math inline">\(h&gt;0\)</span>, so the operator on <span
+class="math inline">\(D(K)\)</span> is self-adjoint by Kato–Rellich. At
+fixed <span class="math inline">\(h\)</span> the difference of the core
+and point potentials on any <span class="math inline">\(D(K)\)</span>
+vector goes to zero in norm by domination by <span
+class="math inline">\(U_0\)</span>. This gives strong resolvent and
+finite-time unitary convergence. The positive-action point theory
+therefore supplies an actual removed-core law.</p>
+<p>For any packet in the launch, <span
+class="math inline">\(\|H_{h,\rho}\psi(0)\|\)</span> is uniformly
+bounded. At small <span class="math inline">\(h\)</span> its support
+avoids the planes. On a closed positive interval of <span
+class="math inline">\(h\)</span> use (7). By conservation, for <span
+class="math inline">\(0\le t\le9\)</span>, <span class="math display">\[
+\|P_x\psi(t)\|+\|P\psi(t)\|=O(h^{-1}),\qquad
+\|U_\rho\psi(t)\|+\|K\psi(t)\|=O(h^{-2}).                       \tag{8}
+\]</span> Constants in estimates with <span
+class="math inline">\(h\downarrow0\)</span> are independent of <span
+class="math inline">\(\rho\)</span>, including <span
+class="math inline">\(\rho=0\)</span>. We use <span
+class="math inline">\(O(h^\infty)\)</span> for a bound by every positive
+power with its own constant.</p>
+<p>For <span class="math inline">\(h\ge h_*&gt;0\)</span> compare to
+<span class="math inline">\(g=1\)</span> by Duhamel. In the comparison
+motion <span class="math inline">\(U_\rho\)</span> acts on the internal
+state and <span class="math inline">\(1-g\)</span> on the free radial
+state. The first norm is <span class="math inline">\(O(h^{-2})\)</span>.
+The second is bounded by <span class="math display">\[
+             2^{-\lfloor n/2\rfloor}+C_u/R_n .
+\]</span> Indeed on <span class="math inline">\(y\ge R_n/2\)</span> use
+(2), allowing the transition at <span
+class="math inline">\(R_{n/2}+2\)</span> when <span
+class="math inline">\(n\)</span> is even. Below it use the free second
+moment about the initial location. Odd reflection gives two full-line
+waves initially at <span class="math inline">\(\pm R_n\)</span> with
+uniformly bounded momentum norms. For each wave the norm of the distance
+from its own starting centre is at most <span
+class="math inline">\(1/8+9(1+\|u&#39;\|)\)</span>. This proves for a
+launch-dependent constant <span class="math inline">\(C_1\)</span> <span
+class="math display">\[
+|D_n(h,\rho)|\le C_1 h^{-3}
+            (2^{-\lfloor n/2\rfloor}+1/R_n).                    \tag{9}
+\]</span> Also the free term in (3) tends to zero as <span
+class="math inline">\(h\to0\)</span>, uniformly in <span
+class="math inline">\(n\)</span>. After the Galilean translation the
+envelope evolves by <span
+class="math inline">\(\exp(iht\partial_y^2/2)\)</span> and tends to
+<span class="math inline">\(u\)</span> in norm.</p>
+<p><strong>Regular arcs.</strong> Up to any fixed time on which the
+limiting internal path is regular, an internal packet stays concentrated
+at the ordinary phase point when the limiting flight is decoupled. We
+use this first on a constant shelf, then for distant launches with <span
+class="math inline">\(n\to\infty\)</span>. On a tube about a
+collision-free arc replace the pair potentials outside the tube by
+smooth bounded functions with bounded derivatives, agreeing on the tube.
+For all small <span class="math inline">\(\rho\)</span> the replacement
+in the tube is exact. On a shelf before time one the free radial
+translates stay strictly inside the shelf. On translating <span
+class="math inline">\(y\)</span> by <span
+class="math inline">\(R_n\)</span> as <span
+class="math inline">\(n\to\infty\)</span>, <span
+class="math inline">\(g\)</span> converges in every smooth norm on
+bounded intervals to 1. Thus on a regular arc through time 9 the smooth
+classical flights from the whole initial radial interval converge
+uniformly to the decoupled flights, by ordinary continuous dependence.
+On both kinds of tube the radial boundary stays outside.</p>
+<p>For clarity, the local semiclassical calculation used here can be
+made with compact phase cutoffs. The initial states are localized to all
+orders in any open neighbourhood of <span class="math display">\[
+       \{z\}\times [R_n-1/8,R_n+1/8]\times\{1\}.
+\]</span> This follows by scaling and integration by parts in the
+Fourier transform. Smooth finite-time Egorov transport carries this
+localization along the smooth flights. Here the symbol is quadratic in
+momentum with uniformly bounded potential derivatives. To see the
+all-orders assertion, transport a cutoff equal to one on a smaller tube
+by the classical flow. Solve the successive inhomogeneous transport
+equations from the Weyl commutator along the same flow, with zero
+initial corrections. The sources vanish where the leading cutoff is
+constant and earlier corrections vanish. Each finite truncation has a
+remainder of the next order in the Heisenberg equation, bounded in
+operator norm by the corresponding symbol seminorms. Integration over
+the fixed interval gives arbitrary powers by taking enough terms. The
+transported symbols stay in the larger tube. Multiplying the smooth
+solution by a spatial cutoff equal to one there thus costs <span
+class="math inline">\(O(h^\infty)\)</span> in norm and in the equation.
+The derivative terms of the cutoff act off the tube, and the same
+localization holds with one scaled derivative by the kinetic graph bound
+and interpolation. Duhamel transfers this cut solution to the original
+operator, losing just one power of <span
+class="math inline">\(h\)</span>. This argument uses no derivatives
+inside a shrinking core. It is the local counterpart of the <a
+href="self-sufficiency-contrast.html">fixed-interval Coulomb
+comparison</a>.</p>
+<p>For <span class="math inline">\(N\le5\)</span>, almost every internal
+launch has a regular flight on the whole interval by paper I, Theorem
+1.1(i). Along any <span
+class="math inline">\(n\to\infty,\rho\to0,h\to0\)</span> the last
+argument gives a zero limiting score on each such launch. Classically
+the same tube argument uses only the ordinary flow. Bounded convergence
+over <span class="math inline">\(\mu\)</span>, and (9) on subsequences
+bounded away from zero, prove the last assertion of Theorem 1.</p>
+<h2 id="from-explosion-to-outward-motion">3. From explosion to outward
+motion</h2>
+<p>For six bodies let <span class="math inline">\(E\)</span> be the set
+of internal launches for strength one with diameter tending to infinity
+before time <span class="math inline">\(1/2\)</span>. By paper I,
+Theorem 1.1(i) and §1.1, <span class="math inline">\(E\)</span> has
+positive centred phase volume. Select a Lebesgue density point away from
+the collision planes and a smooth bump law <span
+class="math inline">\(\mu\)</span> around it with <span
+class="math inline">\(\mu(E)&gt;0.95\)</span>. Rescaled products of
+compact smooth bumps in the phase coordinates suffice. This use of the
+density theorem supplies neither an open set of explosions nor a
+numerical launch centre.</p>
+<p>For strength <span class="math inline">\(g_n\)</span> use the set
+<span class="math display">\[
+E_n=\{(x_0,p_0):(x_0,p_0/\sqrt{g_n})\in E\}.
+\]</span> Changing time to <span
+class="math inline">\(\sqrt{g_n}\,t\)</span> proves explosion before
+time one for these labels, while the extra body moves freely on its
+shelf. The pushforward densities in this formula converge in <span
+class="math inline">\(L^1\)</span> to the original one. Thus <span
+class="math inline">\(\mu(E_n)&gt;0.9\)</span> for all large <span
+class="math inline">\(n\)</span>. Fix one such <span
+class="math inline">\(n\)</span> and one <span
+class="math inline">\(z\in E_n\)</span> until §6. All small-parameter
+limits below permit arbitrary relative rates of <span
+class="math inline">\(h\)</span> and <span
+class="math inline">\(\rho\)</span>. For an actual point explosion we
+use ordinary dynamics only up to strictly earlier times.</p>
+<p><strong>A slope that ignores close pairs.</strong> Freeze the mass
+bonus used in the proof of paper I, Theorem 2.1, pp. 10–11. For the six
+signed coordinate directions <span class="math inline">\(e\)</span> and
+all subsets <span class="math inline">\(S\)</span> let <span
+class="math display">\[
+\ell_{S,e}(x)=\sum_{i\in S}m_i e\cdot q_i + A m_S^2,\qquad
+m_S=\sum_{i\in S}m_i,\qquad G_*(x)=\max_{S,e}\ell_{S,e}(x).
+\]</span> The singletons show <span
+class="math inline">\(G_*\to\infty\)</span> with the diameter. Removing
+<span class="math inline">\(i\in S\)</span> and adding <span
+class="math inline">\(j\notin S\)</span> separately at a maximizing face
+gives <span class="math display">\[
+e\cdot(q_i-q_j)\ge A(m_i+m_j).
+\]</span> Choose <span
+class="math inline">\(A=6/\min_{i&lt;j}[(m_i+m_j)\sqrt{\nu_{ij}}]\)</span>.
+Every pair cut by the face is at normal distance at least 6. The face
+gradient <span class="math inline">\(v=\nabla_x\ell_{S,e}\)</span>
+translates both members of each uncut pair together, after subtracting
+the common translation in centred coordinates. Such forces contribute
+exactly zero to <span class="math inline">\(v\cdot\dot p_x\)</span>.</p>
+<p>For any fixed <span class="math inline">\(|\xi|\le1\)</span>, <span
+class="math inline">\(G_*(x(t)-\xi)+Ct^2/2\)</span> is convex on an
+ordinary flight, including the softened and coupled ones. One can take
+<span class="math display">\[
+C=\max|v|\sum_{i&lt;j}
+       \sup_{\operatorname{dist}(x,L_{ij})\ge3}
+              |\nabla_x(c_{ij}/|q_i-q_j|)|,
+\]</span> where <span class="math inline">\(L_{ij}\)</span> denotes the
+pair plane and <span class="math inline">\(\rho\)</span> is sufficiently
+small. Indeed only faces active at a given instant can enter the maximum
+sufficiently near that instant, and their cut pairs remain at distance
+at least 3. The lower curvature bound for each such face uses <span
+class="math inline">\(g\le1\)</span>. This proves local and hence global
+convexity. Every active derivative is a supporting slope after the
+correction.</p>
+<p>On the exploding point orbit the secant from time zero to time <span
+class="math inline">\(s\)</span> therefore forces <strong>every</strong>
+active <span class="math inline">\(v\cdot p_x(s)\)</span> to tend to
+<span class="math inline">\(+\infty\)</span> as <span
+class="math inline">\(s\)</span> approaches the endpoint, uniformly for
+<span class="math inline">\(|\xi|\le1\)</span>. For any prescribed
+threshold choose a fixed earlier <span
+class="math inline">\(s&lt;1\)</span> with a strict margin. This margin
+survives a neighbourhood of the phase point by compactness in <span
+class="math inline">\(\xi\)</span> and finiteness of the faces. The
+softened classical path agrees up to <span
+class="math inline">\(s\)</span> for small enough <span
+class="math inline">\(\rho\)</span>. The supporting slopes can
+subsequently lose at most <span class="math inline">\(9C\)</span>.
+Consequently <span class="math inline">\(|p_x|\)</span> tends uniformly
+to infinity from time 1 to 9 as the core shrinks on this launch.</p>
+<p>Already the kinetic action of the internal point orbit diverges. For
+any pair, Cauchy–Schwarz gives <span class="math display">\[
+\int_0^s |p_x|^2/2\,dt\ \ge\
+\frac{\nu_{ij}}{2s}
+|(q_i-q_j)(s)-(q_i-q_j)(0)|^2 .                               \tag{10}
+\]</span> The same inequality holds for the sum of chord kinetic actions
+on any partition ending at <span class="math inline">\(s\)</span>. This
+is a different singularity from a <a
+href="bounded-acceleration-return.html#kepler-scattering-on-a-uniform-time-mesh">bounded
+near-radial Kepler return</a>. The total energy can stay finite
+throughout. To obtain a bounded position test we need the momentum
+conclusion even after the classical endpoint, including in the wave
+theory.</p>
+<h2 id="internal-momentum-on-the-coupled-quantum-flight">4. Internal
+momentum on the coupled quantum flight</h2>
+<p>Use the full <span class="math inline">\(y\)</span> line for now. For
+fixed <span class="math inline">\(J&lt;\infty\)</span> we claim <span
+class="math display">\[
+\sup_{1\le t\le9}
+   \|{\bf1}_{|P_x|\le J}\psi(t)\|\ \longrightarrow\
+0.             \tag{11}
+\]</span> This step extends the slope test of paper V to (1). The extra
+coordinate is dynamical, and derivatives of <span
+class="math inline">\(u_\rho\)</span> near a collision could grow faster
+than any power of <span class="math inline">\(1/h\)</span>.</p>
+<p>Take a smooth increasing step <span class="math inline">\(f\)</span>
+equal to zero through 1 and one from 2 on. At each <span
+class="math inline">\(x-\xi\)</span> select the first active face in a
+fixed ordering, with gradient <span class="math inline">\(v_i\)</span>.
+Average <span class="math inline">\(f(v_i\cdot p_x/L)\)</span> over
+<span class="math inline">\(\xi\)</span> with a smooth probability
+density supported in the unit ball. Call the resulting function <span
+class="math inline">\(a_L\)</span> and its contributions from the faces
+<span class="math inline">\(a_{L,i}\)</span>. On free lines <span
+class="math inline">\(x+tp_x\)</span> active slopes only increase. Thus
+<span class="math inline">\(p_x\cdot\nabla_x a_L\ge0\)</span>. The
+averaging smooths the faces and each contribution has momentum Lipschitz
+constant at most <span class="math inline">\(\|f&#39;\|_\infty
+|v_i|/L\)</span>.</p>
+<p>Use normalized packets of initial window <span
+class="math inline">\((\pi h)^{-d/4}\exp(-|x|^2/(2h))\)</span>,
+translated and modulated at <span
+class="math inline">\((x,p_x)\)</span>, with the window itself freely
+evolved to time <span class="math inline">\(t\)</span>. Write <span
+class="math inline">\(T_t\)</span> for analysis in these packets of the
+internal coordinates only, using measure <span
+class="math inline">\(dx\,dp_x/(2\pi h)^d\)</span> and retaining <span
+class="math inline">\(y\)</span>. With <span
+class="math inline">\(Q_t(a)=T_t^* a T_t\)</span>, free evolution of the
+centres gives <span class="math display">\[
+\frac{d}{dt}\langle Q_t(a_L)\rangle
+  =\langle Q_t(p_x\cdot\nabla_x a_L)\rangle
+    -\frac{i}{h}\langle
+g(y)[U_\rho,Q_t(a_L)]\rangle.             \tag{12}
+\]</span> This is (3.2) of paper V with an extra commuting kinetic term.
+Plancherel makes <span class="math inline">\(T_t\)</span> isometric, and
+the momentum second moment of the packets equals the state moment plus
+<span class="math inline">\(dh/2\)</span>. These facts justify the free
+derivative, of at most linear momentum growth, by truncation in the free
+frame. The two potential pairings exist by (8).</p>
+<p>Here is the bound on the second term, following paper V, Lemma
+3.4(i).</p>
+<ul>
+<li>For an uncut pair the symbol of the face is invariant under momentum
+shifts normal to the pair plane. Its operator commutes with all
+modulations in the normal coordinate, hence with the pair potential,
+first truncated and then as a pairing.</li>
+<li>For a cut pair the contributing packet centres are at normal
+distance at least 5. Split off the potential within distance 2 by a
+smooth cutoff equal to one through distance 1. There <span
+class="math inline">\(Q_t(a_{L,i})\psi\)</span> has norm <span
+class="math inline">\(O(h^\infty)\)</span> by the Gaussian tail. Indeed
+the adjoint packet synthesis restricted to the indicated centres and
+output region has norm bounded by the square root of the window mass
+outside radius 3, by Plancherel on its adjoint. The window width is
+<span class="math inline">\(O(\sqrt h)\)</span> for the whole interval.
+Use (8) on the other side of the pairing.</li>
+<li>The remaining multiplier <span class="math inline">\(V\)</span> in
+the three normal coordinates is independent of the small core. Its
+Fourier transform has finite absolute first moment. A smooth dyadic
+decomposition of its <span class="math inline">\(1/r\)</span> tail at
+scale <span class="math inline">\(2^j\)</span> costs <span
+class="math inline">\(O(2^{-2j})\)</span> in that moment. Modulation by
+frequency <span class="math inline">\(\zeta\)</span> shifts the packet
+momentum by <span class="math inline">\(h\zeta\)</span>. Thus the
+commutator divided by <span class="math inline">\(h\)</span> has norm at
+most <span class="math inline">\(\|f&#39;\|_\infty |v_i|\int
+|\zeta|\,|\widehat V(\zeta)|\,d\zeta/L\)</span>, absorbing Fourier
+normalization in the measure.</li>
+</ul>
+<p>Consequently the right side of (12) is bounded below by <span
+class="math inline">\(-C_2/L-O(h^\infty)\)</span>, with <span
+class="math inline">\(C_2\)</span> the sum of the preceding constants.
+For each fixed <span class="math inline">\(L\)</span> choose the regular
+time <span class="math inline">\(s\)</span> in §3 so that the active
+slopes exceed <span class="math inline">\(2L\)</span> with a margin.
+Section 2 implies <span class="math inline">\(\langle
+Q_s(a_L)\rangle\to1\)</span>. Hence its later lower limit is at least
+<span class="math inline">\(1-9C_2/L\)</span>, uniformly up to time 9.
+On <span class="math inline">\(|p_x|\le J+1\)</span> the symbol vanishes
+if <span class="math inline">\(L&gt;(J+1)\max|v_i|\)</span>. The
+momentum marginal is the spectral law convolved with a Gaussian of
+variance <span class="math inline">\(h/2\)</span> per component. Letting
+<span class="math inline">\(L\)</span> increase proves (11). The earlier
+times <span class="math inline">\(s\)</span> can depend on <span
+class="math inline">\(L\)</span> and <span
+class="math inline">\(z\)</span>. No propagation estimate on a tube
+reaching the singularity has been used.</p>
+<p>This also gives the kinetic-action divergence for the mixed launch on
+any interval of positive length inside <span
+class="math inline">\([1,9]\)</span> by truncation and Fatou’s lemma. It
+is the probability statement (11), stronger than divergence of an
+expectation, that permits the next step.</p>
+<h2 id="how-much-binding-can-pass-at-bounded-outward-momentum">5. How
+much binding can pass at bounded outward momentum?</h2>
+<p>For classical motion <span
+class="math inline">\(p&#39;=w(y)U_\rho\ge0\)</span>. While <span
+class="math inline">\(p\)</span> stays bounded on the rising part of
+(2), its total increase bounds the time integral of <span
+class="math inline">\(w U_\rho\)</span>. We need the corresponding
+estimate on a <strong>part of a wave</strong> with bounded momentum,
+even though (8) permits <span class="math inline">\(U_\rho\)</span> of
+order <span class="math inline">\(h^{-2}\)</span> in mean. Merely
+bounding a commutator remainder by <span
+class="math inline">\(O(h^2)\)</span> before multiplying by <span
+class="math inline">\(U_\rho\)</span> would leave a finite error.</p>
+<p>For a real <span class="math inline">\(d_0\in C_c^\infty(\mathbb
+R)\)</span> set <span class="math display">\[
+l(p)=\int_p^\infty d_0(r)^2\,dr,\qquad
+A_l(t)=\|\sqrt w\, d_0(P) U_\rho^{1/2}\psi(t)\|^2 .
+\]</span> Use larger cutoffs <span class="math inline">\(l_+\)</span> of
+the same kind for which <span class="math inline">\(d_+\)</span> is one
+on a neighbourhood of <span
+class="math inline">\(\operatorname{supp}d_0\)</span>. These steps need
+not have height one. For every <span class="math inline">\(m\)</span>,
+<span class="math display">\[
+\left|\frac{d}{dt}\langle l(P)\rangle + A_l(t)\right|
+\le C_m h A_{l_+}(t)+C_m h^m\langle U_\rho\rangle.              \tag{13}
+\]</span></p>
+<p><strong>Proof.</strong> Write <span
+class="math inline">\(v=U_\rho^{1/2}\psi\)</span>. The derivative is the
+quadratic form on <span class="math inline">\(v\)</span> of <span
+class="math inline">\((-i/h)[g,l(P)]\)</span>. In the scaled momentum
+representation its kernel, with the usual convolution factor, is <span
+class="math display">\[
+-\frac{1}{2\pi h}\widehat w((p-q)/h)
+       \int_0^1 d_0(q+s(p-q))^2\,ds .
+\]</span> Here <span class="math inline">\(\widehat w(k)=\int
+e^{-iky}w(y)\,dy\)</span>. The difference of <span
+class="math inline">\(l\)</span> values eliminates the constant part of
+<span class="math inline">\(g\)</span>. Subtract the kernel of <span
+class="math inline">\(-d_0(P) w d_0(P)\)</span>, which replaces the
+integral by <span class="math inline">\(d_0(p)d_0(q)\)</span>. The
+constant and linear terms in <span class="math inline">\(p-q\)</span>
+cancel.</p>
+<p>The following details give uniformity at the flat edges of the
+intervals in (2). The function <span class="math inline">\(w\)</span> is
+Schwartz. For each integer <span class="math inline">\(k\ge1\)</span>,
+<span class="math inline">\(w^{1/(2k)}\)</span> is globally Lipschitz,
+and <span class="math inline">\(|\partial^j w|\le C_{j,\delta}
+w^{1-\delta}\)</span> for <span
+class="math inline">\(0&lt;\delta&lt;1\)</span>. Indeed derivatives on
+each interval cost polynomial factors in the reciprocals of the two end
+distances, absorbed by any positive power of the bump. The interval
+amplitudes are bounded and decay geometrically.</p>
+<p>One may put <span class="math inline">\(d_+(P)\)</span> on both sides
+of the difference kernel at operator-norm cost <span
+class="math inline">\(O(h^\infty)\)</span>. Where a cutoff changes it,
+<span class="math inline">\(|p-q|\)</span> is bounded below, so this
+follows from the Schur test. Taylor expansion at <span
+class="math inline">\(q\)</span> up to any order <span
+class="math inline">\(k-1\)</span> now gives terms of the form <span
+class="math display">\[
+             h^j(\partial^j w)(y) b_j(P),\qquad 2\le j&lt;k,
+\]</span> between these cutoffs, with smooth compactly supported <span
+class="math inline">\(b_j\)</span>. The norm of the remainder is at most
+a constant times <span class="math inline">\(h^k\int |r|^k|\widehat
+w(r)|\,dr\)</span>, again by the Schur test.</p>
+<p>For any smooth compact momentum multiplier <span
+class="math inline">\(b_1\)</span> and integer <span
+class="math inline">\(k\)</span>, <span class="math display">\[
+\|\sqrt w\, b_1(P)v_1\|
+\le C_k\big(\|\sqrt w\,v_1\|+h^k\|v_1\|\big).                  \tag{14}
+\]</span> In fact <span class="math inline">\(\sqrt{w(y)}\le
+C_k(\sqrt{w(y&#39;)}+|y-y&#39;|^k)\)</span> by the Lipschitz root bound.
+Apply Young’s convolution inequality to the Schwartz kernel at scale
+<span class="math inline">\(h\)</span>. For each Taylor term use <span
+class="math inline">\(|\partial^j w|\le C_k(h^{-1}w+h^k)\)</span>,
+obtained by splitting at <span class="math inline">\(w=h^{k+1}\)</span>
+with <span class="math inline">\(\delta=1/(k+1)\)</span>. Cauchy–Schwarz
+and (14) with <span class="math inline">\(v_1=d_+(P)v\)</span> bound its
+form by <span class="math inline">\(C_k h\|\sqrt w\,
+v_1\|^2+O(h^k)\|v\|^2\)</span>. Taking <span
+class="math inline">\(k\)</span> arbitrarily large proves (13). These
+multiplier calculations also hold with values in the internal Hilbert
+space.</p>
+<p><strong>Two consequences.</strong> Integrate (13) on <span
+class="math inline">\([0,t]\)</span>, <span
+class="math inline">\(t\le9\)</span>. Both the terminal step expectation
+and the integrated <span class="math inline">\(A_l\)</span> are
+nonnegative. With nested larger cutoffs and <span
+class="math inline">\(\langle U_\rho\rangle
+=O(h^{-2})\)</span> from (8), iteration gives <span
+class="math display">\[
+\int_0^9 A_l(t)\,dt=O(1),\qquad
+\sup_{0\le t\le9}\|{\bf1}_{P\le p_*}\psi(t)\|=O(h^\infty)
+                  \quad(p_*&lt;1).                                \tag{15}
+\]</span> For the first bound, two enlargements suffice since the
+initial expectations are bounded and the last integral costs <span
+class="math inline">\(O(h^{-2})\)</span>. For the second, take a step
+equal to one below <span class="math inline">\(p_*\)</span> and make any
+fixed number of enlargements strictly below 1. All their initial
+expectations are <span class="math inline">\(O(h^\infty)\)</span> by the
+translated initial Fourier law. Each enlargement gains a factor <span
+class="math inline">\(h\)</span> on the last integral. The constants can
+depend on the number of enlargements.</p>
+<p>We will use two elementary localization rules. A smooth compact
+momentum cutoff has a Schwartz kernel on scale <span
+class="math inline">\(h\)</span>. In reverse, multiplication by a smooth
+step with compactly supported derivative connects separated momentum
+intervals with norm <span class="math inline">\(O(h^\infty)\)</span> by
+Fourier decay off the diagonal. The latter holds also for <span
+class="math inline">\(g\)</span> since <span
+class="math inline">\(w\)</span> is Schwartz. A fixed number of momentum
+factors can be retained across a bounded cutoff, or across two separated
+opposite half-lines, by taking more powers of the Fourier decay.</p>
+<p><strong>Flight to the right.</strong> Let <span
+class="math inline">\(J\)</span> be a decreasing step, one through 0 and
+zero from <span class="math inline">\(1/4\)</span> on, <span
+class="math inline">\(J&#39;=-b_0^2\)</span> with <span
+class="math inline">\(b_0\)</span> smooth. For <span
+class="math inline">\(a(t)=a(0)+vt\)</span>, the exact derivative is
+<span class="math display">\[
+\frac{d}{dt}\langle J(y-a(t))\rangle
+=-\langle b_0(y-a(t))(P-v)b_0(y-a(t))\rangle .                \tag{16}
+\]</span> With <span class="math inline">\(a(0)=R_n-1/2\)</span> and
+<span class="math inline">\(v=1/2\)</span>, the positive part of this
+derivative is <span class="math inline">\(O(h^\infty)\)</span>. Split
+the state at <span class="math inline">\(P=3/4\)</span>, use (15) and
+(8) on the lower part and separated momentum intervals on the other
+part. The initial expectation is zero. In particular at time 8 the
+probability left of <span class="math inline">\(R_n+3.5\)</span> is
+<span class="math inline">\(O(h^\infty)\)</span>.</p>
+<p>This also justifies working on the full line. Multiply that solution
+by a smooth cutoff vanishing through <span
+class="math inline">\(y=1\)</span> and one from <span
+class="math inline">\(y=2\)</span> on. The discarded norm is <span
+class="math inline">\(O(h^\infty)\)</span> throughout. On the transition
+region the same holds for one scaled derivative, by local interpolation
+with the bound on <span class="math inline">\(P^2\)</span> in (8). Thus
+the kinetic commutator is <span
+class="math inline">\(O(h^\infty)\)</span>. Duhamel gives the half-line
+solution up to this norm error, independently of core removal. No
+translation or momentum spectral measure on the half-line has been
+assumed.</p>
+<h2 id="the-distant-body-cannot-cross-slowly">6. The distant body cannot
+cross slowly</h2>
+<p>Fix the interior <span class="math inline">\(I=(R_n+2,R_n+3)\)</span>
+of the next rise. For every <span class="math inline">\(\eta\in
+C_c^\infty(I)\)</span> and every smooth compact momentum cutoff <span
+class="math inline">\(d_1\)</span> we have <span class="math display">\[
+      \int_1^9\|\eta(y)d_1(P)\psi(t)\|^2\,dt\longrightarrow0.     \tag{17}
+\]</span> This is where the two momentum estimates meet. In particular
+it is important that (11) controls <em>probability</em> at bounded
+momentum.</p>
+<p>To prove (17), set <span
+class="math inline">\(A=\eta(y)d_1(P)\)</span> and <span
+class="math inline">\(v=U_\rho^{1/2}\psi\)</span>. By (15), <span
+class="math inline">\(\int_1^9\|A v\|^2dt=O(1)\)</span> since <span
+class="math inline">\(w\)</span> has a positive minimum on <span
+class="math inline">\(\operatorname{supp}\eta\)</span>. This constant
+can be large at large <span class="math inline">\(n\)</span>. We also
+have <span class="math inline">\(\int_1^9\|A g v\|^2dt=O(1)\)</span>.
+Indeed insert a wider compact momentum cutoff on <span
+class="math inline">\(v\)</span>, equal to one near <span
+class="math inline">\(\operatorname{supp}d_1\)</span>, by the
+separated-momentum rule. Then insert a spatial cutoff inside <span
+class="math inline">\(I\)</span>, equal to one near <span
+class="math inline">\(\operatorname{supp}\eta\)</span>, immediately to
+the left of the wider momentum cutoff, by decay of the kernel of <span
+class="math inline">\(d_1(P)\)</span>. The errors are <span
+class="math inline">\(O(h^\infty)\|v\|\)</span>, and (15) applies
+again.</p>
+<p>Now test <span class="math inline">\(A H_{h,\rho}\psi\)</span>
+against <span class="math inline">\(A\psi\)</span>. The left side is
+bounded by conservation of the graph norm. On the right, <span
+class="math inline">\(P^2d_1(P)\)</span> is bounded, and the magnitude
+of the potential pairing is at most <span class="math inline">\(\|A
+v\|\|A g v\|\)</span>. Thus <span class="math display">\[
+             \int_1^9\|P_x A\psi(t)\|^2\,dt\le C_{n,A}.
+\]</span> Splitting at internal momentum <span
+class="math inline">\(J\)</span>, the integral in (17) is at most <span
+class="math display">\[
+8\|A\|^2\sup_{1\le t\le9}\|{\bf1}_{|P_x|\le J}\psi(t)\|^2
+       +C_{n,A}/J^2 .
+\]</span> Apply (11), then take <span
+class="math inline">\(J\to\infty\)</span>.</p>
+<p><strong>No slow outgoing mass.</strong> Let <span
+class="math inline">\(\chi\)</span> be a smooth increasing step from
+zero to one with derivative compactly supported inside <span
+class="math inline">\(I\)</span>. For any <span
+class="math inline">\(L&gt;1\)</span> take <span
+class="math inline">\(l\)</span> as in (13), equal to one below <span
+class="math inline">\(L\)</span> and zero above <span
+class="math inline">\(L+1\)</span>. Consider the nonnegative observable
+<span class="math inline">\(\chi l(P)\chi\)</span>. Its initial
+expectation vanishes. We show <span class="math display">\[
+       \sup_{0\le t\le9}\langle\chi
+l(P)\chi\rangle_t=o(1).        \tag{18}
+\]</span></p>
+<p>The contribution of the potential to its derivative is exactly the
+commutator form of (13) on <span class="math inline">\(\chi v\)</span>.
+Drop its nonpositive leading term. Its integrated upper bound is <span
+class="math inline">\(O(h)\)</span>, because <span
+class="math display">\[
+\int_0^9 \|\sqrt w\, d_+(P)\chi v\|^2\,dt=O(1).
+\]</span> For this last estimate insert a still larger momentum cutoff
+on <span class="math inline">\(v\)</span> by separation, apply (14) and
+then (15). Choose <span class="math inline">\(m&gt;2\)</span> for the
+other remainder in (13), increasing it further if necessary.</p>
+<p>The contribution of the kinetic energy is <span
+class="math display">\[
+2\operatorname{Re}\langle
+       (\chi&#39;P-ih\chi&#39;&#39;/2)\psi,\ l(P)\chi\psi\rangle .
+\]</span> We detail the localization since a bound on total momentum
+would be false in the limit. The <span
+class="math inline">\(\chi&#39;&#39;\)</span> term is <span
+class="math inline">\(O(h)\)</span>. In the <span
+class="math inline">\(\chi&#39;P\)</span> term restrict <span
+class="math inline">\(\psi\)</span> on the left to a compact momentum
+cutoff <span class="math inline">\(d_1(P)\)</span> equal to one on <span
+class="math inline">\([1/2,L+2]\)</span> and zero outside <span
+class="math inline">\((1/4,L+3)\)</span>. The discarded low part costs
+<span class="math inline">\(O(h^\infty)\)</span> by (15) and (8). For
+the discarded high part move <span class="math inline">\(P\)</span> and
+its cutoff to the other side of <span
+class="math inline">\(\chi&#39;\)</span> in the pairing. Its momentum
+support is separated from that of <span
+class="math inline">\(l\)</span>, so the cost is <span
+class="math inline">\(O(h^\infty)\)</span>. The remaining term is
+bounded by a constant times <span class="math inline">\(\|\chi&#39; P
+d_1(P)\psi\|\)</span>. Its integral from time 1 is <span
+class="math inline">\(o(1)\)</span> by (17) with multiplier <span
+class="math inline">\(p d_1(p)\)</span>.</p>
+<p>For times up to 1 the radial state stays in the free shelf to all
+orders <strong>even if the internal orbit has already ended</strong>.
+Compare with the product of evolution at constant <span
+class="math inline">\(g_n\)</span> and the free radial translate.
+Outside the shelf the radial factor is <span
+class="math inline">\(O(h^\infty)\)</span> in norm, uniformly for <span
+class="math inline">\(0\le t\le1\)</span>. This follows by Taylor
+expansion of <span
+class="math inline">\(\exp(iht\partial_y^2/2)u\)</span> to arbitrary
+fixed order in <span class="math inline">\(h\)</span> in <span
+class="math inline">\(L^2\)</span>, since all derivatives of <span
+class="math inline">\(u\)</span> have the same support bound. Duhamel
+against <span class="math inline">\((g-g_n)U_\rho\)</span> costs only
+<span class="math inline">\(O(h^{-3})\)</span> times this tail by (8).
+The same separation holds after the compact momentum multiplier. This
+completes the kinetic estimate and proves (18).</p>
+<p>For <span class="math inline">\(8\le t\le9\)</span> the norm of <span
+class="math inline">\((1-\chi)\psi\)</span> is negligible by (16). It
+follows from (18) that <span class="math display">\[
+       \sup_{8\le t\le9}\|{\bf1}_{P\le L}\psi(t)\|\to0
+                       \quad\text{for every fixed }L.           \tag{19}
+\]</span> Use (16) again, starting at time 8 at <span
+class="math inline">\(a(8)=R_n+3\)</span> and moving at any fixed speed
+<span class="math inline">\(v&gt;1\)</span>. The upper bound on the
+derivative is now <span class="math inline">\(o(1)\)</span>. In the
+negative part of <span class="math inline">\(P-v\)</span>, momenta below
+<span class="math inline">\(1/2\)</span> before multiplication by <span
+class="math inline">\(b_0\)</span> cost <span
+class="math inline">\(O(h^\infty)\)</span> by (15) and (8). Incoming
+momenta from <span class="math inline">\(1/2\)</span> to <span
+class="math inline">\(v+1\)</span> have vanishing norm by (19) and
+bounded derivative, and larger ones are separated. Therefore <span
+class="math inline">\(y(9)-R_n\)</span> tends to <span
+class="math inline">\(+\infty\)</span> in probability. This statement
+refers to the half-line position law by the comparison after (16).</p>
+<p><strong>Classical branch.</strong> For <span
+class="math inline">\(h=0,\rho&gt;0\)</span> the extra body always has
+<span class="math inline">\(p\ge1\)</span>. If <span
+class="math inline">\(p(8)\)</span> stayed below some <span
+class="math inline">\(L\)</span> on a subsequence, it would cross the
+middle third of <span class="math inline">\(I\)</span> after time one
+and before time 8, taking at least <span
+class="math inline">\(1/(3L)\)</span>. There <span
+class="math inline">\(w\)</span> has a fixed positive minimum, and <span
+class="math display">\[
+            U_\rho=(|p_x|^2/2+p^2/2-H_{0,\rho})/g
+\]</span> tends uniformly to infinity by §3. Integration of <span
+class="math inline">\(p&#39;=wU_\rho\)</span> contradicts the bound.
+Thus <span class="math inline">\(p(8)\to\infty\)</span> and the same
+position conclusion holds. The estimates cover the whole initial radial
+interval.</p>
+<p>For every fixed large <span class="math inline">\(n\)</span> we have
+proved convergence of the score to one on every label in <span
+class="math inline">\(E_n\)</span>. Fatou’s lemma for the positive
+mixture and the free-flight estimate give (6), without any rate uniform
+in the label. If <span class="math inline">\(\mathcal A\)</span>
+contains zero use the classical branch. If it accumulates at zero
+through positive values, choose those values arbitrarily small for each
+fixed <span class="math inline">\(n\)</span>. In either case (6) defeats
+even the weaker order following (4). This and (9) finish the proof.</p>
+<h2 id="physical-scope-and-two-escapes">7. Physical scope and two
+escapes</h2>
+<p><strong>Why test a remote body?</strong> A closed body whose kinetic
+and potential energies can compensate each other has no kinetic budget
+from energy conservation alone. For the unmodified internal point law,
+paper V, Theorem 1.1 (passage), already gives an escape weight in the
+spectral momentum law for launches almost surely free of finite
+collisions. If <span class="math inline">\(e(t)\)</span> is the
+probability of explosion by <span class="math inline">\(t\)</span>,
+truncation at <span class="math inline">\(J\)</span> gives a lower limit
+of mean kinetic energy at least <span class="math inline">\(J^2
+e(t)/2\)</span> for every <span class="math inline">\(J\)</span>.
+Integrating over a time interval with positive escape weight forces
+divergent mean kinetic action. This inference leaves open how much of
+that energy another body can receive.</p>
+<p>Here the transfer follows from the equations of one closed system. At
+fixed <span class="math inline">\(n\)</span> the positive fraction in
+(6) goes beyond <em>every</em> fixed displacement threshold as <span
+class="math inline">\(h,\rho\to0\)</span>. On the full line (19) shows
+where the energy goes. A uniform bound on the radial kinetic form at
+time 9 along any subsequence would also contradict (19). Cutting off
+near the boundary and extending by zero would give bounded full-line
+kinetic energy and a state at vanishing norm distance from the full-line
+solution. Hence even the mean radial kinetic energy diverges on the
+indicated labels. The initial energies are bounded. A uniform lower
+bound on the remaining energy would suffice to forbid this, but was
+never assumed.</p>
+<p><strong>Capped response.</strong> Keep internal gravity unchanged at
+infinite distance and replace <span
+class="math inline">\(-gU_\rho\)</span> by <span class="math display">\[
+       -U_\rho+(1-g(y))\,V_\rho(x),\qquad 0\le V_\rho\le B_* .
+                                                               \tag{20}
+\]</span> Take a smooth response for classical softened motion with
+bounded forces at each fixed core. For example saturate <span
+class="math inline">\(U_\rho\)</span> at a fixed binding, keeping <span
+class="math inline">\(V_\rho=U_\rho\)</span> at small values. Now (4)
+holds even for zero action. Classically the recoil is outward and
+bounded by <span class="math inline">\(B_*w(y)\)</span>. For waves use
+the odd extension with <span class="math inline">\(g(|y|)\)</span>. For
+a single initial translate at <span class="math inline">\(R_n\)</span>
+the full-line force on <span class="math inline">\(y\)</span> has norm
+at most <span class="math inline">\(B_*\|w\|_\infty\)</span>.
+Integrating the momentum and position equations gives a uniform bound on
+<span class="math inline">\(\|(y-R_n)\psi(t)\|\)</span> through time 9.
+Thus the force applied to the state actually tends to zero in norm: on
+<span class="math inline">\(y&gt;R_n/2\)</span> use decay of <span
+class="math inline">\(w\)</span>, and on the rest use the moment bound
+and Chebyshev. The same holds for the reflected translate at <span
+class="math inline">\(-R_n\)</span>. These equations follow on the
+momentum and position domains by cutoffs, since the <span
+class="math inline">\(y\)</span> force is bounded.</p>
+<p>For <span class="math inline">\(h\to0\)</span> each translate
+therefore concentrates at its freely translated interval up to an
+arbitrarily small enlargement. To see this without commuting initial and
+final positions, in the Heisenberg picture the norm of <span
+class="math inline">\((P(t)-1)\psi(0)\)</span> for the right translate
+is <span class="math inline">\(o(1)\)</span> by the preceding force
+estimate and the initial <span class="math inline">\(O(h)\)</span>
+spread. The derivative of the mean of a smooth bounded function of <span
+class="math inline">\(y-R_n-t\)</span> with bounded derivative is
+bounded by its derivative norm times that momentum error, by the
+symmetrized current formula. Use the reflected version for the left
+translate and the triangle inequality for the odd sum. For <span
+class="math inline">\(h\)</span> bounded below use the Duhamel argument
+of (9) with <span class="math inline">\(B_*\)</span> in place of the
+potential norm. This proves decoupling with a bounded response,
+including when the unobserved group still has exploding point
+trajectories.</p>
+<p><strong>A fixed soft core</strong> is a second escape. It bounds
+<span class="math inline">\(U_\rho\)</span> itself, so the same proof
+applies with a core-dependent <span class="math inline">\(B_*\)</span>.
+The core cannot be taken to zero in that bound. Theorem 1 distinguishes
+a fixed physical modification of gravity from a regulator removed in the
+continuum law.</p>
+<h2 id="what-survives-for-seven-ordinary-gravitating-bodies">8. What
+survives for seven ordinary gravitating bodies?</h2>
+<p>Replace the contact in (1) by the actual Newtonian attractions on the
+last mass. Now <span class="math inline">\(Y\in\mathbb R^3\)</span> is
+its vector from the internal centre, <span
+class="math inline">\(y=|Y|\)</span>, and <span
+class="math inline">\(P_Y\)</span> is the conjugate momentum. The
+orientation need not stay fixed. With <span
+class="math inline">\(d_i=|Y-q_i(x)|\)</span> and <span
+class="math inline">\(\gamma_i=Gm_i m_7\)</span>, use <span
+class="math display">\[
+H^{\rm pair}=|P_x|^2/2-U_\rho(x)+|P_Y|^2/2
+                -\sum_{i=1}^6\gamma_i u_\rho(d_i).
+\]</span> Keep the same radial initial wave divided by <span
+class="math inline">\(\sqrt{4\pi}\,y\)</span> in three-space.
+Classically launch uniformly in direction with unit outward velocity.
+Write <span class="math inline">\(D^{\rm pair}\)</span> for (3) in this
+model and <span class="math inline">\(R=R_n\)</span>. In the free
+comparison only the six pairings with the last body are deleted. The
+wave propagators exist by the same Hardy argument on all the pair
+planes.</p>
+<p><strong>Proposition 2.</strong> For <span
+class="math inline">\(0&lt;h\le1\)</span>, uniformly in the core and the
+internal initial state independent of the last body, <span
+class="math display">\[
+|D^{\rm pair}|\le
+       C_3\,\frac{\sqrt{1+\log
+R}}{hR}.                          \tag{21}
+\]</span> In particular even unlimited internal expansion cannot produce
+the response (6) along sequences with <span
+class="math inline">\(hR/\sqrt{1+\log R}\to\infty\)</span>. For a second
+bound suppose <span class="math inline">\(|u_\rho&#39;(r)|\le
+C_4/r^2\)</span> off zero uniformly, as for the point interaction and
+smooth scaled cores with a fixed profile. For every <span
+class="math inline">\(L&gt;0\)</span>, set <span class="math display">\[
+I_L=\sum_i\gamma_i\int_0^9
+        \left\langle \frac{{\bf1}_{d_i&lt;L}}{d_i^2}\right\rangle_t\,dt
+\quad\text{in the interacting evolution}.
+\]</span> Then, including the classical softened case, <span
+class="math display">\[
+|D^{\rm pair}|\le C_5
+       \left(h+ I_L + 9\sum_i\gamma_i/L^2\right).               \tag{22}
+\]</span> In (21)–(22) constants depend only on the fixed masses,
+interaction bounds, radial envelope, time and smooth test cutoffs. Thus
+for an order-one response as <span
+class="math inline">\(R\to\infty\)</span> one needs both a sufficiently
+small action and a nonvanishing inverse-square impulse from within some
+fixed distance of the last body. This condition is necessary. Large
+opposite impulses can cancel.</p>
+<p><strong>The free spherical average.</strong> Let <span
+class="math inline">\(u_t(r)\)</span> be the freely evolved radial
+half-line envelope including its phase. Its odd extension is the
+difference of two free translates. Removal of their carrier phases
+leaves a uniformly bounded family of Schwartz envelopes, since <span
+class="math inline">\(0\le ht\le9\)</span>. For <span
+class="math inline">\(r&lt;R/2\)</span> the envelopes and their fixed
+derivatives before restoring the carriers are <span
+class="math inline">\(O_k(R^{-k})\)</span>. A possible fast oscillation
+of the carriers near <span class="math inline">\(r=0\)</span> requires
+care in dividing by <span class="math inline">\(r\)</span>. In fact for
+the translated envelope <span
+class="math inline">\(\exp(iht\partial_r^2/2)u\)</span> the error after
+any Taylor polynomial of degree <span class="math inline">\(m-1\)</span>
+is <span class="math inline">\(O(h^m)\)</span> in each fixed Schwartz
+seminorm, by the integral remainder. All polynomial terms vanish on this
+tail. Taking <span class="math inline">\(m\ge1\)</span> absorbs the
+factor <span class="math inline">\(1/h\)</span> in one derivative.
+Oddness then gives <span
+class="math inline">\(|u_t(r)|/r=O_k(R^{-k})\)</span> there.</p>
+<p>For any <span class="math inline">\(Q\in\mathbb R^3\)</span>, <span
+class="math inline">\(s=|Q|\)</span>, the spherical mean of the inverse
+squared distance is <span class="math display">\[
+\frac1{4\pi}\int_{S^2}\frac{d\omega}{|r\omega-Q|^2}
+       =\frac{1}{2rs}\log\frac{r+s}{|r-s|},                    \tag{23}
+\]</span> by integration in the polar cosine, with the continuous limit
+at <span class="math inline">\(s=0\)</span>. The singularity at <span
+class="math inline">\(r=s&gt;0\)</span> is integrable in <span
+class="math inline">\(r\)</span>. On <span
+class="math inline">\(r&lt;R/2\)</span> the three-dimensional density
+bound above suffices, since the integral of <span
+class="math inline">\(|Y-Q|^{-2}\)</span> over this ball is <span
+class="math inline">\(O(R)\)</span> uniformly in <span
+class="math inline">\(Q\)</span>. For <span class="math inline">\(r\ge
+R/2\)</span> and <span class="math inline">\(s\)</span> outside <span
+class="math inline">\([r/2,2r]\)</span> the average is at most <span
+class="math inline">\(4/r^2\)</span>. Inside this interval (23) is at
+most <span class="math display">\[
+r^{-2}\big(\log(3r)+\log^+(1/|r-s|)\big).
+\]</span> Integrate against <span
+class="math inline">\(|u_t(r)|^2\,dr\)</span>, using its unit integral
+and uniform supremum bound. The result is at most <span
+class="math inline">\(C_u(1+\log R)/R^2\)</span>, uniformly in <span
+class="math inline">\(Q\)</span>.</p>
+<p>Use this estimate conditionally at <span
+class="math inline">\(Q=q_i(x)\)</span> in the free comparison. It
+bounds the squared norm of each pair multiplier on that product by the
+same number, whatever the internal state has done. Duhamel gives (21)
+with <span
+class="math inline">\(C_3=18\sqrt{C_u}\sum_i\gamma_i\)</span>. One can
+first take smooth domain vectors and pass by norm density, then mix. No
+factorization of the interacting law has been used.</p>
+<p><strong>Keeping the force estimate independent of action.</strong>
+For classical trajectories the displacement from free motion at time 9
+is bounded by 9 times the integrated magnitude of the force. The
+Lipschitz bound for <span class="math inline">\(F\)</span> gives (22).
+For waves put <span class="math inline">\(G_R(Y)=1-F(|Y|-R)\)</span> and
+take <span class="math inline">\(0\le\beta\le1\)</span> smooth,
+compactly supported in momentum and one on <span
+class="math inline">\(|p|\le2\)</span>. Transport the following
+observable by the free motion of the last body. In Weyl quantization in
+<span class="math inline">\(Y\)</span> alone it is <span
+class="math display">\[
+A_t=\operatorname{Op}_h^w\big[
+            \beta(p)G_R(Y+(9-t)p)\big].
+\]</span> The free Heisenberg derivative vanishes exactly since the
+kinetic symbol is quadratic. All <span class="math inline">\(p\)</span>
+derivatives are bounded uniformly in <span
+class="math inline">\(R,t\)</span>. By integration by parts in <span
+class="math inline">\(p\)</span> the kernel is bounded by <span
+class="math inline">\(C_k h^{-3}(1+|Y-Y&#39;|/h)^{-k}\)</span> for each
+<span class="math inline">\(k\)</span>.</p>
+<p>For each pair the difference of its potential factors at <span
+class="math inline">\(Y,Y&#39;\)</span> is bounded by <span
+class="math display">\[
+C_4\,\frac{|Y-Y&#39;|}{|Y-q_i|\,|Y&#39;-q_i|},
+\]</span> by integrating the radial derivative. Divide by <span
+class="math inline">\(h\)</span> in the commutator. Apply the Schur test
+to the kernel with the extra factor <span
+class="math inline">\(|Y-Y&#39;|/h\)</span> and put the two inverse
+distances on the two state vectors. It follows that <span
+class="math display">\[
+\left|\frac{d}{dt}\langle A_t\rangle\right|
+   \le C_6\sum_i\gamma_i\langle d_i^{-2}\rangle_t .
+\]</span> Here one can use <span class="math inline">\(C_6=C_4 C_k\int
+|v|(1+|v|)^{-k}d^3v\)</span> for <span
+class="math inline">\(k&gt;4\)</span>. For the point potential the
+pairings follow by Hardy on domain states. The estimate extends to
+finite kinetic form states by approximation at fixed <span
+class="math inline">\(h\)</span>.</p>
+<p>At time 9, <span
+class="math inline">\(A_9=G_R(Y)\beta(P_Y)+O(h)\)</span> in norm by the
+kernel bound for the momentum cutoff and the Lipschitz bound for <span
+class="math inline">\(G_R\)</span>. Its mean is at most <span
+class="math inline">\(1-\langle F\rangle/2+O(h)\)</span> by taking real
+parts and bounding the two squared norms. The initial expectation of
+<span class="math inline">\(A_0\)</span> equals its free terminal
+expectation, which is <span class="math inline">\(1-O(h)\)</span>.
+Indeed the free position test is <span
+class="math inline">\(O(h^\infty)\)</span> by the envelope expansion,
+and the initial norm of <span
+class="math inline">\((|P_Y|^2-1)\psi\)</span> is <span
+class="math inline">\(O(h)\)</span> by radial reduction. This controls
+the discarded free momentum tail. Integration and the split at <span
+class="math inline">\(L\)</span> prove (22).</p>
+<p>In the comparison dynamics the spherical average makes even the whole
+inverse-square integral small. Replacing the interacting <span
+class="math inline">\(I_L\)</span> by that free value in (22) would
+assume the essential step. For instance, on a superposition with a very
+small part concentrated near the last body, a small norm error by itself
+gives no uniform control of the inverse-square moment.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The action question is <strong>narrowed</strong>. Independence of one
+remote flight, uniform over the allowed trials, characterizes a positive
+action gap for (1)–(2). The evidence at a single sufficiently large
+distance would be a common bound strictly below <span
+class="math inline">\(9/10\)</span> on the absolute response in the
+removed-core limit. The result requires neither thermal equilibrium nor
+a finite-work premise. It assumes the canonical trials, a common action
+and a specific sensitivity to binding at arbitrarily small pair
+separations. It does not derive that sensitivity, a value of <span
+class="math inline">\(\hbar\)</span> or a gap for ordinary pairwise
+gravity.</p>
+<p>For ordinary pair forces (21) confines any failure to the range <span
+class="math inline">\(hR=O(\sqrt{1+\log R})\)</span> along a sequence
+with fixed positive response. There (22) makes suppression of <span
+class="math inline">\(I_L\)</span> for every fixed <span
+class="math inline">\(L\)</span> sufficient for decoupling. The next
+target is this close-approach estimate on the interacting flight, or a
+lower bound on the actual outward displacement probability if close
+encounters survive. The term <span
+class="math inline">\(wU_\rho\)</span> in the first proof cannot replace
+those forces.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>
