@@ -148,10 +148,12 @@ canonical action uses the same two positive temperatures in every trial
 and a work response below its classical value.
 [Oscillator entropy](../notes/thermal-action-central-force.md#from-the-finite-force-to-a-thermodynamic-question) · [Kepler converse](../notes/thermal-action-central-force.md#two-short-force-changes-on-a-kepler-orbit).
 
-For one continuous inward force at nonzero speed, placing each impulse
-before or after free flight gives opposite limiting departures from a
-circle. A nonnegative spherical mass instead gives unique nonradial
-motion under joint source and time refinement.
+A nonnegative spherical mass gives unique nonradial motion under joint
+source and time refinement. A [positive axisymmetric source](../notes/positive-ring-branching.md)
+admits different departures at a moving circle above a sharp logarithmic
+concentration threshold. The action bound needs uniform source independence
+at a sharp launch. Can unconstrained gravitating matter sustain the ring
+during the passage?
 For one fixed finite spherical source, bounded physical speed and energy
 force the full polygon and summed one-step least actions to converge to the
 orbital action, even as the pericentre shrinks. The result includes a
