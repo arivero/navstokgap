@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tidal entanglement of two Newtonian bodies and a conditional action gap</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#22201c;--muted:#6b6459;--rule:#e2ddd2;--accent:#7a3b12;
+--card:#fff;--code:#f2efe8}
+@media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#e9e4d9;--muted:#9c948a;
+--rule:#332f26;--accent:#d99a5b;--card:#1e1c15;--code:#211f18}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.65 Charter,Georgia,"Iowan Old Style",serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem 5rem}
+header.site{border-bottom:1px solid var(--rule);margin-bottom:2rem;
+padding:1.6rem 0 1.1rem}
+header.site a.home{color:var(--fg);text-decoration:none;font-weight:600;
+letter-spacing:-.01em}
+nav.site{margin-top:.5rem;font-size:.86rem;color:var(--muted)}
+nav.site a{color:var(--muted);text-decoration:none;margin-right:1.1rem}
+nav.site a:hover{color:var(--accent)}
+h1{font-size:1.85rem;line-height:1.22;letter-spacing:-.015em;margin:.2rem 0 1rem}
+h2{font-size:1.28rem;margin:2.6rem 0 .5rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.8rem 0 .4rem}
+a{color:var(--accent)}
+p,li{overflow-wrap:break-word}
+.lede{font-size:1.06rem;color:var(--muted)}
+.track{border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:2.4rem}
+.track p.blurb{color:var(--muted);font-size:.95rem;margin:.1rem 0 1rem}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.notes li:last-child{border-bottom:0}
+ul.notes a{text-decoration:none;font-weight:600}
+ul.notes a:hover{text-decoration:underline}
+ul.notes .pdf{float:right;font-size:.76rem;color:var(--muted);
+text-decoration:none;font-weight:400;margin-left:.6rem}
+ul.notes .pdf:hover{color:var(--accent)}
+.hl{background:var(--card);border:1px solid var(--rule);border-radius:9px;
+padding:.9rem 1.1rem;margin:.9rem 0}
+.hl h3{margin:0 0 .3rem;font-size:1rem}
+.hl h3 a{text-decoration:none}
+.hl p{margin:0;font-size:.93rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;
+display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:.42rem .5rem;text-align:left;
+vertical-align:top}
+th{font-weight:600}
+code{background:var(--code);padding:.08em .32em;border-radius:3px;
+font:.87em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:var(--code);padding:.85rem 1rem;border-radius:7px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.1rem 0 .1rem 1rem;
+border-left:3px solid var(--rule);color:var(--muted)}
+footer.site{border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1rem;
+font-size:.83rem;color:var(--muted)}
+footer.site p{margin:.5rem 0}
+footer.site strong{color:var(--fg)}
+.meta{font-size:.85rem;color:var(--muted);margin:-.5rem 0 1.5rem}
+mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.5rem}
+ul.notes .pdf{float:none;display:block;margin:.1rem 0 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],
+displayMath:[['$$','$$'],['\\[','\\]']],tags:'none'},
+options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body>
+<header class="site"><div class="wrap">
+<a class="home" href="../index.html">navstokgap</a>
+<nav class="site">
+<a href="../index.html">Research map</a>
+<a href="../archive.html">Note archive</a>
+<a href="../tutorial.html">Tutorial</a>
+<a href="../papers.html">Papers</a>
+<a href="../ledger.html">Claim ledger</a>
+<a href="../sources.html">Sources</a>
+<a href="https://github.com/arivero/navstokgap">Repository</a>
+<a href="https://github.com/arivero/navstokgap/issues">Issues</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Tidal entanglement of two Newtonian bodies and a conditional action
+gap</h1><p class="meta"><a href="https://github.com/arivero/navstokgap/blob/main/notes/two-body-tidal-entropy.md">Markdown source</a> &middot; <a href="https://github.com/arivero/navstokgap/blob/main/out/papers/two-body-tidal-entropy.pdf">PDF</a></p><p><strong>6.1 Sol Max, 1 January 2027.</strong> Two freely falling
+bodies start at rest in independent clouds of fixed width. The force
+between them can go uniformly to zero on every classical path used here
+and still produce arbitrarily large entanglement in the wave theory. The
+controlling ratio is <span class="math display">\[
+          \lambda=\frac{Gm_1m_2\,T\,d^2}{a\,D^3},
+\]</span> where <span class="math inline">\(D\)</span> is the initial
+distance between the centres, <span class="math inline">\(d\)</span> the
+fixed length unit of the clouds, <span class="math inline">\(T\)</span>
+the flight time and <span class="math inline">\(a\)</span> the trial
+reduced action. For large <span class="math inline">\(\lambda\)</span>
+and large <span class="math inline">\(D/d\)</span> the entropy in
+natural units is <span class="math inline">\(3\log\lambda\)</span> plus
+an explicit constant and <span class="math inline">\(o(1)\)</span>. The
+constant contains the determinant of the Newtonian tidal tensor.</p>
+<p>Here is the implication for action selection. Make two independent
+copies of the flight. At the end exchange the second bodies, keeping the
+first bodies in place. If sufficiently distant bodies are independent in
+<strong>complete state</strong>, this exchange must become undetectable.
+For the cold preparations below, uniformity of this condition over the
+admitted actions is equivalent to a positive lower bound on them.
+Section 4 gives a bound in physical units from a single tolerance and a
+specified minimum distance beyond which it holds.</p>
+<p>There is a price for using just the ordinary two-body force. The <a
+href="recoil-at-a-distance.html">remote recoil argument</a> uses a
+special binding-dependent interaction and a fixed smooth position test.
+Here the state comparison can resolve arbitrarily small differences of
+momentum. A test of coarse trajectories misses the effect. Even the
+complete-state test admits zero for a smooth fixed spread of launch
+velocities in §5. No finite collision, six-body explosion or additional
+force enters this paper.</p>
+<p><strong>Source scope.</strong> Entanglement by a gravitational phase
+and entanglement of released masses are established subjects (<a
+href="https://arxiv.org/abs/1707.06050">Bose et al.</a>, <a
+href="https://arxiv.org/abs/1707.06036">Marletto and Vedral</a> and <a
+href="https://arxiv.org/abs/1906.08808">Krisnanda et al.</a>,
+abstracts). <a
+href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf">OpenAI,
+paper V</a>, Theorem 12.3 and the remarks on pp. 85–86 (passages), give
+divergent particle entropies for six or more bodies with a strictly
+positive continuous limiting density under the stated volume conditions.
+Their construction uses information carried by complete orbits. They
+explicitly leave the need for six open in the broader entanglement
+discussion. Our launch has a singular momentum law in the limit. We do
+not settle the minimum number for their density hypothesis. The
+calculation below is independent of the explosion papers. It concerns a
+prescribed instantaneous potential, with no conclusion about a mediator
+or literature priority.</p>
+<h2 id="what-is-exchanged">1. What is exchanged?</h2>
+<p>Put <span class="math inline">\(k=Gm_1m_2\)</span>, <span
+class="math inline">\(S_0=kT/d\)</span>, <span
+class="math inline">\(h=a/S_0\)</span> and <span
+class="math inline">\(R=D/d\)</span>. If <span
+class="math inline">\(a=\hbar\)</span> then <span
+class="math inline">\(h=\epsilon\)</span> and <span
+class="math inline">\(h_P=2\pi\hbar\)</span>. Use units <span
+class="math inline">\(d,T,S_0\)</span>, keeping these fixed while <span
+class="math inline">\(h\)</span> varies. Write <span
+class="math inline">\(e\)</span> for a unit vector along the line of
+centres. In coordinates relative to the two initial centres the exact
+equation is <span class="math display">\[
+ih\partial_t\psi=H_R\psi,\qquad
+H_R=-\tfrac12 h^2(\alpha_1\Delta_x+\alpha_2\Delta_y)-W_R,
+\qquad W_R=|Re+y-x|^{-1},\qquad
+\alpha_i=\frac{kT^2}{m_i d^3}.                                  \tag{1}
+\]</span> The final time is one. For <span
+class="math inline">\(0&lt;h\le1\)</span> start with <span
+class="math inline">\(\psi_0=f(x)g(y)\)</span>, where <span
+class="math inline">\(f,g\)</span> are normalized smooth functions
+supported inside the unit ball of three-space. They may be taken real.
+For <span class="math inline">\(h=0\)</span> use independent positions
+with densities <span class="math inline">\(u=|f|^2\)</span>, <span
+class="math inline">\(v=|g|^2\)</span> and both momenta zero. This is
+the classical limit of the product waves. Use the usual self-adjoint
+operator on <span class="math inline">\(H^2\)</span> by
+relative-coordinate Hardy and Kato–Rellich. At the large <span
+class="math inline">\(R\)</span> in the classical argument all the
+indicated trajectories exist for the full flight.</p>
+<p>For a final two-body state <span class="math inline">\(\rho\)</span>
+write <span class="math inline">\(\sigma=\rho\otimes\rho\)</span> and
+let <span class="math inline">\(S\)</span> exchange only the two <span
+class="math inline">\(y\)</span> factors. Define the distinguishability
+<span class="math display">\[
+          d_{\rm ex}=\tfrac12\|\sigma-S\sigma S^*\|_1
+.             \tag{2}
+\]</span> Classically use total variation distance with the same range
+<span class="math inline">\([0,1]\)</span>. This tests whether the
+assignment to partners matters. Independent bodies give zero for either
+definition. This is a premise about what states and comparisons the
+theory admits. No mechanical implementation of an exchange operation is
+required to define the distance.</p>
+<p>For pure states with reduced density <span
+class="math inline">\(\rho_1\)</span>, write <span
+class="math inline">\(\mathcal P=\operatorname{Tr}\rho_1^2\)</span>.
+Direct integration, or a Schmidt expansion of the two copies, gives
+<span class="math display">\[
+\langle\psi\otimes\psi,S(\psi\otimes\psi)\rangle=\mathcal P,
+\qquad d_{\rm ex}=\sqrt{1-\mathcal P^2}.                        \tag{3}
+\]</span> The second equality follows by diagonalizing the difference of
+the two rank-one states on their span. In particular all one-body phases
+and unitaries can be removed in the purity calculation.</p>
+<p><strong>Theorem 1 (uniform separation).</strong> For a nonempty <span
+class="math inline">\(\mathcal A\subset[0,1]\)</span> and the
+preparations above, <span class="math display">\[
+\lim_{R\to\infty}\sup_{h\in\mathcal A} d_{\rm ex}(R,h)=0
+                   \quad\Longleftrightarrow\quad
+                    \inf\mathcal
+A&gt;0.                            \tag{4}
+\]</span> For each sufficiently large fixed <span
+class="math inline">\(R\)</span>, <span class="math inline">\(d_{\rm
+ex}(R,0)=1\)</span> and <span class="math inline">\(d_{\rm
+ex}(R,h)\to1\)</span> as <span
+class="math inline">\(h\downarrow0\)</span>. For fixed positive actions
+bounded away from zero the waves approach independent free motion. The
+dependence on distance between these regimes is given next.</p>
+<h2 id="the-exact-force-on-regular-trajectories">2. The exact force on
+regular trajectories</h2>
+<p>Put <span class="math inline">\(D_e=3ee^{\mathsf T}-I\)</span>. Its
+eigenvalues are <span class="math inline">\(2,-1,-1\)</span>. Write
+<span class="math inline">\(X=(x,y)\)</span>, <span
+class="math inline">\(A=\operatorname{diag}(\alpha_1 I,\alpha_2
+I)\)</span>. For large <span class="math inline">\(R\)</span> the flow
+from zero momentum has a smooth action function <span
+class="math inline">\(S_R(t,X)\)</span> on a fixed box containing the
+moving support. It satisfies <span class="math display">\[
+\partial_t S_R=W_R-\tfrac12\nabla S_R\cdot A\nabla S_R,\qquad
+S_R(0,X)=0.
+\]</span> Here and below boxes can be enlarged by a fixed margin before
+increasing <span class="math inline">\(R\)</span>. On each such box
+derivatives of <span class="math inline">\(W_R\)</span> of order <span
+class="math inline">\(j\)</span> are <span
+class="math inline">\(O_j(R^{-1-j})\)</span>. The characteristic
+equations are <span class="math inline">\(\dot X=A p\)</span>, <span
+class="math inline">\(\dot p=\nabla W_R\)</span>. They move a starting
+point by <span class="math inline">\(O(R^{-2})\)</span> and the
+derivative of the final position in the starting point is <span
+class="math inline">\(I+O(R^{-3})\)</span>. These estimates follow by
+integrating the equations and their first variations up to time one.
+Differentiating again gives bounded higher derivatives by induction,
+with each positive-order derivative of the momentum <span
+class="math inline">\(O(R^{-3})\)</span>. The near-identity map on the
+larger convex box has a smooth inverse on the smaller one, by
+contraction. Thus there is no caustic. Integrate the Lagrangian along
+the characteristics to get <span class="math inline">\(S_R\)</span> with
+<span class="math inline">\(\nabla S_R=p\)</span>. In every fixed smooth
+norm on the box, <span class="math display">\[
+S_R(1,X)=W_R(X)+O(R^{-4}),\qquad
+M_R(X):=R^3\partial_x\partial_y S_R(1,X)=-D_e+O(R^{-1}).       \tag{5}
+\]</span> The first error follows by integrating the quadratic term in
+the action equation. The second follows by expanding the potential. In
+particular <span class="math inline">\(y\mapsto \partial_x
+S_R(1,x,y)\)</span> is injective for fixed <span
+class="math inline">\(x\)</span> on the box. Multiply its differences by
+<span class="math inline">\(R^3\)</span> and compare to the invertible
+linear map <span class="math inline">\(-D_e\)</span> along the
+segment.</p>
+<p><strong>Classical exchange.</strong> The final positions have a
+smooth density. In the original pairing <span
+class="math inline">\(p_x=\partial_x S_R(1,x,y)\)</span> with
+probability one. After exchange, <span class="math inline">\(y\)</span>
+comes independently from the other flight. For each <span
+class="math inline">\((x,p_x)\)</span> at most one such <span
+class="math inline">\(y\)</span> satisfies the relation, a null event.
+This proves mutual singularity and the classical assertion in Theorem 1.
+The mismatch in momentum is only <span
+class="math inline">\(O(R^{-3})\)</span>. A uniformly Lipschitz
+comparison of the two phase records loses it. Indeed couple the original
+sample with the exchanged sample by permuting the two independent
+initial <span class="math inline">\(y\)</span> labels before running the
+second experiment. The uncoupled records then coincide after exchange.
+The force itself gives at most <span
+class="math inline">\(O(R^{-2})\)</span> changes in each flight, and the
+common constant acceleration cancels, leaving <span
+class="math inline">\(O(R^{-3})\)</span>.</p>
+<p><strong>Uniform wave approximation.</strong> For any integer <span
+class="math inline">\(J\ge0\)</span> at the final time write <span
+class="math display">\[
+\psi=e^{i S_R/h}a_{R,h}+r_J,\qquad
+a_{R,h}=\sum_{j=0}^J h^j a_j(1,X),\qquad \|r_J\|\le C_J h^{J+1}.
+                                                                  \tag{6}
+\]</span> The amplitudes are smooth and supported in a fixed box with
+uniform bounds in each fixed smooth norm. To verify (6) use the
+transport operator <span class="math display">\[
+L=\partial_t+(A\nabla S_R)\cdot\nabla+
+                      \tfrac12\operatorname{div}(A\nabla S_R).
+\]</span> Solve <span class="math inline">\(L a_0=0\)</span> from <span
+class="math inline">\(fg\)</span> and <span class="math inline">\(L
+a_j=(i/2)\operatorname{div}(A\nabla
+a_{j-1})\)</span> from zero for <span
+class="math inline">\(j&gt;0\)</span>. The support follows the regular
+flow, and <span class="math inline">\(a_0(1)=fg+O(R^{-2})\)</span> in
+each fixed smooth norm. Extend the amplitudes by zero. The residual is
+<span class="math inline">\(h^{J+2}\)</span> times a uniformly smooth
+compact amplitude times the phase. Unitarity and Duhamel prove (6) for
+the actual Coulomb Hamiltonian.</p>
+<p>We record a moment estimate for the entropy below. The same residual
+has graph norm <span class="math inline">\(O(h^{J+2})\)</span> for <span
+class="math inline">\(H_R\)</span>, and its first position moment in
+norm has that bound. This uses only its support away from the pole and
+scaled differentiation. Hence <span class="math display">\[
+\|H_R r_J\|=O(h^{J+1}),\qquad
+\|h\nabla r_J\|+\||X|r_J\|=O(h^J).                             \tag{7}
+\]</span> The kinetic estimate follows from <span
+class="math inline">\(H_R\ge c(-h^2\Delta)-C/h^2\)</span> by Hardy,
+uniformly under translation of the pole. For the position estimate
+propagate each residual by the exact group. The same energy bound
+controls its scaled derivative throughout the interval, and the position
+norm increases by at most the integral of the velocity norm, by the
+current identity with truncated weights. Integrate the Duhamel formula
+including its <span class="math inline">\(1/h\)</span> factor.</p>
+<p>For <span class="math inline">\(h\ge h_*&gt;0\)</span> compare
+instead with free evolution. The freely evolved product has uniformly
+bounded Schwartz seminorms for <span class="math inline">\(0\le
+t\le1\)</span>. On <span class="math inline">\(|y-x|\le R/2\)</span> the
+potential is bounded by <span class="math inline">\(2/R\)</span>. On the
+tail within one unit of the pole use local square integrability of <span
+class="math inline">\(1/r\)</span> in three relative dimensions and
+rapid decay, integrating also in the centre coordinate. On the remaining
+tail the potential is bounded by one. Thus the product error in norm is
+<span class="math inline">\(O(1/(hR))\)</span> by Duhamel. This proves
+the positive-gap direction of (4).</p>
+<h2 id="the-distribution-of-entanglement">3. The distribution of
+entanglement</h2>
+<p>In the rest of the wave calculation take <span
+class="math inline">\(h&gt;0\)</span> and write <span
+class="math inline">\(\lambda=1/(hR^3)\)</span>. Let <span
+class="math inline">\(\widehat v(\xi)=\int e^{-i\xi\cdot
+y}v(y)\,dy\)</span> and <span class="math inline">\(\mathcal H(u)=-\int
+u\log u\)</span>, in the dimensionless coordinates of (1). All entropies
+use natural logarithms.</p>
+<p><strong>Theorem 2.</strong> As <span
+class="math inline">\(R\to\infty\)</span> and <span
+class="math inline">\(h\to0\)</span>, if <span
+class="math inline">\(\lambda\to\lambda_0&lt;\infty\)</span> then <span
+class="math display">\[
+\mathcal P\ \longrightarrow\
+\iint u(x)u(x&#39;)|\widehat v(\lambda_0
+D_e(x-x&#39;))|^2\,dx\,dx&#39;.  \tag{8}
+\]</span> This is one at zero and strictly less than one for each
+positive <span class="math inline">\(\lambda_0\)</span>. If <span
+class="math inline">\(\lambda\to\infty\)</span>, then <span
+class="math display">\[
+\begin{aligned}
+\mathcal P&amp;\sim \frac{(2\pi)^3}{2\lambda^3}
+                       \int u^2\,\int v^2,\\
+-\operatorname{Tr}\rho_1\log\rho_1
+    &amp;=3\log\lambda+\mathcal H(u)+\mathcal H(v)
+                            +\log 2-3\log(2\pi)+o(1).
+\end{aligned}                                                    \tag{9}
+\]</span> There is no upper restriction on how fast <span
+class="math inline">\(\lambda\)</span> grows. Replacing the potential by
+its quadratic Taylor polynomial in the wave phase alone would require
+extra control when <span class="math inline">\(\lambda/R\)</span> is
+large.</p>
+<p><strong>Finite ratio.</strong> Subtract the single-body phases by
+using <span class="math display">\[
+\Phi_R(x,y)=R^3[S_R(x,y)-S_R(x,0)-S_R(0,y)+S_R(0,0)]
+\]</span> at time one. Integrating (5) twice gives <span
+class="math inline">\(\Phi_R=-x\cdot D_e y+O(R^{-1})\)</span> in each
+fixed smooth norm. By (6) the wave after local unitaries converges in
+norm to <span class="math inline">\(f(x)g(y)\exp(-i\lambda_0 x\cdot D_e
+y)\)</span>. Taking the partial trace gives (8). Equality in <span
+class="math inline">\(|\widehat v(\xi)|\le1\)</span> requires constant
+phase on the positive set of <span class="math inline">\(v\)</span>,
+which contains a ball. Thus equality requires <span
+class="math inline">\(\xi=0\)</span>.</p>
+<p><strong>All fixed trace powers.</strong> For any integer <span
+class="math inline">\(m\ge2\)</span>, <span class="math display">\[
+\begin{aligned}
+\lambda^{3(m-1)}\operatorname{Tr}\rho_1^m
+   &amp;=(2\pi)^{3(m-1)}
+     \int\frac{|a_0(1,x,y)|^{2m}}{|\det M_R(x,y)|^{m-1}}\,dx\,dy\\
+   &amp;\quad +O_m(\lambda^{-1}+h),\qquad \lambda\ge1.
+\end{aligned}                                                    \tag{10}
+\]</span> Take <span class="math inline">\(J\ge3(m-1)\)</span> in (6).
+The error in the trace power from dropping <span
+class="math inline">\(r_J\)</span> is <span
+class="math inline">\(O_m(h^{J+1})\)</span> by trace-norm contraction
+under partial trace and telescoping. This suffices even after
+multiplication by <span class="math inline">\(\lambda^{3(m-1)}\)</span>
+since <span class="math inline">\(\lambda\le1/h\)</span>.</p>
+<p>Write out the trace integral. The amplitude is the product over <span
+class="math inline">\(j=1,\ldots,m\)</span> of <span
+class="math inline">\(a_{R,h}(x_j,y_j)\overline{a_{R,h}(x_{j+1},y_j)}\)</span>,
+with <span class="math inline">\(x_{m+1}=x_1\)</span>. The phase divided
+by <span class="math inline">\(\lambda\)</span> is <span
+class="math display">\[
+         \sum_{j=1}^m
+              [\Phi_R(x_j,y_j)-\Phi_R(x_{j+1},y_j)].
+\]</span> Subtract the telescoping sum obtained with every <span
+class="math inline">\(y_j\)</span> replaced by <span
+class="math inline">\(y_m\)</span>. Use coordinates <span
+class="math inline">\(x_m,y_m\)</span> and, for <span
+class="math inline">\(j&lt;m\)</span>, <span
+class="math inline">\(u_j=x_j-x_{j+1}\)</span>, <span
+class="math inline">\(v_j=y_j-y_m\)</span>, with unit absolute Jacobian.
+The phase divided by <span class="math inline">\(\lambda\)</span>
+becomes <span class="math inline">\(\sum_{j&lt;m} u_j\cdot z_j\)</span>,
+where <span class="math display">\[
+z_j=\int_0^1\left[
+   \nabla_x\Phi_R(x_{j+1}+s u_j,y_m+v_j)
+  -\nabla_x\Phi_R(x_{j+1}+s u_j,y_m)\right]ds .
+\]</span> For fixed <span class="math inline">\(x\)</span> variables and
+<span class="math inline">\(y_m\)</span>, each derivative in <span
+class="math inline">\(v_j\)</span> is <span
+class="math inline">\(-D_e+O(R^{-1})\)</span>. On the convex boxes of
+support the change from <span class="math inline">\(v_j\)</span> to
+<span class="math inline">\(z_j\)</span> is injective with uniformly
+smooth inverse, by the same segment argument as in (5). Allow a fixed
+margin about the supports to extend the transformed amplitude by zero.
+The only stationary point in the difference variables has all <span
+class="math inline">\(u_j=z_j=0\)</span>. There the inverse Jacobian is
+<span class="math inline">\(|\det M_R(x_m,y_m)|^{-(m-1)}\)</span>.</p>
+<p>For a compact smooth amplitude <span class="math inline">\(b\)</span>
+in <span class="math inline">\(u,z\)</span> of dimension <span
+class="math inline">\(l\)</span> each, Fourier inversion gives <span
+class="math display">\[
+\int e^{i\lambda u\cdot z} b(u,z)\,du\,dz
+     =(2\pi/\lambda)^l [b(0,0)+O(\lambda^{-1})].
+\]</span> Indeed transform in <span class="math inline">\(z\)</span>,
+set <span class="math inline">\(\xi=-\lambda u\)</span> and replace
+<span class="math inline">\(\widehat b(-\xi/\lambda,\xi)\)</span> by
+<span class="math inline">\(\widehat b(0,\xi)\)</span> using one
+derivative and uniform rapid decay. Here <span
+class="math inline">\(l=3(m-1)\)</span> and the required seminorms are
+uniform. Replacing the leading diagonal amplitude by <span
+class="math inline">\(|a_0|^{2m}\)</span> costs <span
+class="math inline">\(O_m(h)\)</span> after scaling. This proves
+(10).</p>
+<p>For <span class="math inline">\(m=2\)</span>, (10) gives purity
+tending to zero even at each fixed sufficiently large <span
+class="math inline">\(R\)</span> as <span
+class="math inline">\(h\to0\)</span>. Together with §2 and (3), this
+finishes Theorem 1. In the joint limit use <span
+class="math inline">\(|\det D_e|=2\)</span> and <span
+class="math inline">\(a_0\to fg\)</span> to obtain the first formula in
+(9).</p>
+<p><strong>The small eigenvalues.</strong> Let <span
+class="math inline">\(p_i\)</span> be the nonzero eigenvalues of <span
+class="math inline">\(\rho_1\)</span> with multiplicities and give <span
+class="math inline">\(Z=\lambda^3p_i\)</span> probability <span
+class="math inline">\(p_i\)</span>. By (10) its moments converge to
+those of <span class="math display">\[
+       Z_\infty=\frac{(2\pi)^3}{2}\,u(X)v(Y),\qquad
+                   X\sim u,\quad Y\sim v\quad\text{independent}.
+\]</span> The limit has bounded support. Tightness follows from the
+first moment, and higher moments give uniform integrability of each
+lower power, so moment determinacy gives weak convergence. The positive
+part of <span class="math inline">\(\log Z\)</span> is uniformly
+integrable. The negative part needs a separate estimate.</p>
+<p>After removal of the local phases as above write <span
+class="math inline">\(\widetilde\rho_1\)</span> for the resulting first
+marginal. Extend the single-body phases smoothly with fixed cutoffs
+outside the support box. For <span
+class="math inline">\(\lambda\ge1\)</span> put <span
+class="math inline">\(L_\lambda=-\lambda^{-2}\Delta_x+|x|^2\)</span>.
+Then <span class="math display">\[
+            \operatorname{Tr} L_\lambda\widetilde\rho_1\le C .
+\]</span> For the main term in (6), differentiation of the remaining
+phase costs <span class="math inline">\(O(\lambda)\)</span> on a fixed
+support. For the residual, (7) with <span
+class="math inline">\(J\ge2\)</span> bounds the unscaled derivative by
+<span class="math inline">\(O(h^{J-1})\)</span> and the cost of
+differentiating the local unitaries by <span
+class="math inline">\(O(h^J)\)</span>. The oscillator partition function
+is <span
+class="math inline">\([2\sinh(\beta/\lambda)]^{-3}\le(\lambda/(2\beta))^3\)</span>.</p>
+<p>Let <span class="math inline">\(s\)</span> be the total weight of
+<span class="math inline">\(Z&lt;\delta&lt;1\)</span>. Apply the Gibbs
+entropy inequality to the normalized spectral part of <span
+class="math inline">\(\widetilde\rho_1\)</span> on this set, of energy
+at most <span class="math inline">\(C/s\)</span>. For <span
+class="math inline">\(s&gt;0\)</span> this gives <span
+class="math display">\[
+\sum_{Z&lt;\delta} p_i\log\frac1{\lambda^3p_i}
+       \le \beta C+s\log\frac{1}{(2\beta)^3s}.
+\]</span> Take <span class="math inline">\(\beta=s\)</span>. The
+limiting upper weight goes to zero with <span
+class="math inline">\(\delta\)</span> because <span
+class="math inline">\(Z_\infty&gt;0\)</span> almost surely. This proves
+the required log integrability. Now the entropy is <span
+class="math inline">\(3\log\lambda-\mathbb E\log Z\)</span>. Evaluation
+of the limiting expectation proves (9).</p>
+<h2 id="a-lower-bound-with-all-constants">4. A lower bound with all
+constants</h2>
+<p>A common tolerance is enough. Suppose for this release the purity is
+at least <span class="math inline">\(1/2\)</span> at
+<strong>every</strong> <span class="math inline">\(R\ge R_0\)</span> for
+every admitted positive trial. Independent free motion has purity one.
+The classical analogue of the tolerance, <span
+class="math inline">\(d_{\rm ex}\le\sqrt3/2\)</span>, fails by §2.</p>
+<p>Define <span class="math display">\[
+\begin{aligned}
+\lambda_*&amp;=[4(2\pi)^3\|u\|_\infty\|v\|_\infty]^{1/3},\\
+C_*&amp;=128\lambda_*+
+  \sum_{i=1}^2\alpha_i\left(
+  \frac{\|\Delta f_i\|_2}{2\lambda_*}
+       +2\|\nabla f_i\|_2+\frac{8\lambda_*}{3}\right),
+               \qquad (f_1,f_2)=(f,g),\\
+R_*&amp;=\max(4,R_0,16 C_*).
+\end{aligned}
+\]</span> Then the admitted reduced actions obey <span
+class="math display">\[
+                 a&gt;\frac{kT}{d\,\lambda_*
+R_*^3}.                \tag{11}
+\]</span> This bound needs no unspecified large-distance constant from
+(6).</p>
+<p><strong>Proof.</strong> Choose <span class="math inline">\(R\)</span>
+so <span class="math inline">\(h=1/(\lambda_*R^3)\)</span>. For <span
+class="math inline">\(\psi_{\rm fr}(t)=e^{itW_R/h}fg\)</span>, Duhamel
+applied to the discarded kinetic operator bounds the norm error at time
+one by <span class="math display">\[
+\sum_{i=1}^2\alpha_i\left(
+\tfrac h2\|\Delta f_i\|_2+
+\frac{\|\nabla f_i\|_2}{2(R-2)^2}
+     +\frac{1}{6h(R-2)^4}\right).
+\]</span> Indeed on the support <span class="math inline">\(\Delta_i
+W_R=0\)</span>, <span class="math inline">\(|\nabla_i
+W_R|\le(R-2)^{-2}\)</span>, and the terms linear and quadratic in <span
+class="math inline">\(t\)</span> integrate to <span
+class="math inline">\(1/2\)</span> and <span
+class="math inline">\(1/3\)</span>. The expansion through degree two in
+<span class="math inline">\(y-x\)</span> has error at most <span
+class="math inline">\(8/(R-2)^4\)</span> by the third directional
+derivative bound <span class="math inline">\(6/r^4\)</span> for a unit
+direction. The constant, linear and single-body quadratic pieces are
+local phases. Thus for <span class="math inline">\(R\ge4\)</span> the
+norm error relative to a wave with just the mixed phase <span
+class="math inline">\(-\lambda_*x\cdot D_e y\)</span>, up to local
+phases, is at most <span class="math inline">\(C_*/R\)</span>.</p>
+<p>The purity of the mixed-phase wave is bounded using (8) and
+Plancherel by <span class="math display">\[
+       \frac{\|u\|_\infty}{2\lambda_*^3}\int |\widehat v|^2
+       \le \frac{(2\pi)^3\|u\|_\infty\|v\|_\infty}{2\lambda_*^3}
+       =\frac18 .
+\]</span> By (3) the error in purity is at most four times the norm
+error. If (11) fails, the chosen <span class="math inline">\(R\)</span>
+is at least <span class="math inline">\(R_*\)</span>, giving purity at
+most <span class="math inline">\(1/8+1/4&lt;1/2\)</span>, a
+contradiction.</p>
+<h2 id="which-part-of-the-premise-does-the-work">5. Which part of the
+premise does the work?</h2>
+<p><strong>Loss of coherence alone.</strong> Change the input to
+independent mixed states with the <em>same</em> limiting phase law as in
+§1. For example mix packets of width <span class="math inline">\(\sqrt
+h\)</span> with centres drawn from <span
+class="math inline">\(u,v\)</span> and zero mean momentum, as in the <a
+href="zero-branch-reachability.html">incoherent swarm in §3c</a>
+construction. At every sufficiently large fixed <span
+class="math inline">\(R\)</span> one still has <span
+class="math inline">\(d_{\rm ex}\to1\)</span>. The purity identity (3)
+is no longer applicable.</p>
+<p>Indeed at fixed <span class="math inline">\(R\)</span> the limiting
+support follows regular orbits through time one. The final Husimi laws
+converge weakly to the classical graph law in §2. For the indicated
+mixture this follows by propagating each packet on its regular arc, then
+integrating. More generally it holds for any normalized incoming Husimi
+laws converging weakly to the specified cold probability. Localize with
+a smooth compact phase cutoff equal to one near that compact support and
+confined to regular arcs. Its Weyl quantization differs in norm by <span
+class="math inline">\(O(h)\)</span> from the coherent-state quantization
+by Gaussian smoothing. The discarded squared norm in a purification
+tends to zero by the same comparison for the square of the cutoff. Apply
+the compact-tube transport argument of <a
+href="recoil-at-a-distance.html">the recoil note, §2</a> to the
+localized state. Taking products of two independent copies and permuting
+their factors commutes with the product Husimi measurement. The
+resulting two classical limits are mutually singular. Their total
+variation distance is one, and is bounded by the lower limit of the
+measured distances by testing bounded continuous functions. Trace
+distance bounds every measured distance from above. This proves the
+claim without any inference about entanglement of the mixed states.</p>
+<p><strong>A fixed spread of momenta.</strong> Choose independent smooth
+compact probability densities <span
+class="math inline">\(w_1(x,p_x)\)</span> and <span
+class="math inline">\(w_2(y,p_y)\)</span> on full phase space. For
+positive <span class="math inline">\(h\)</span> mix independent
+normalized Gaussian packets of spatial scale <span
+class="math inline">\(\sqrt h\)</span> with these centre laws. For zero
+action take the laws themselves. Then for all <span
+class="math inline">\(0\le h\le1\)</span>, <span class="math display">\[
+                       d_{\rm ex}(R,h)=O(R^{-3}).               \tag{12}
+\]</span> In particular smooth momentum spreads can be arbitrarily
+narrow provided they stay fixed as the action goes to zero. The
+constants in (12) can depend on their derivatives.</p>
+<p>To verify this let <span class="math inline">\(F_{\rm lin}\)</span>
+denote the time-one phase map under the constant force at the initial
+centres, and <span class="math inline">\(F_R\)</span> the interacting
+map on a neighbourhood of the compact launch set. The constant force
+translates the free flights independently. Throughout a fixed box
+containing these flights both the difference of the forces and its
+derivative are <span class="math inline">\(O(R^{-3})\)</span>.
+Consequently <span class="math inline">\(F_{\rm lin}^{-1} F_R\)</span>
+is <span class="math inline">\(O(R^{-3})\)</span> close to the identity
+in <span class="math inline">\(C^1\)</span> on the launch set. Changing
+variables in <span class="math inline">\(w_1w_2\)</span> shows that its
+pushforward under this map differs in <span
+class="math inline">\(L^1\)</span> by <span
+class="math inline">\(O(R^{-3})\)</span>, proving the classical
+comparison with a product. One may extend the force smoothly outside a
+larger fixed tube for this calculation.</p>
+<p>For the quantum comparison propagate each wave with the potential
+linearized along its true centre trajectory. The exact solution for this
+affine potential is, up to phase, the free Gaussian shape translated and
+modulated to the true final centre. The norm error for the original wave
+is <span class="math inline">\(O(R^{-3})\)</span> uniformly in <span
+class="math inline">\(h\)</span>. In fact, on distances at most <span
+class="math inline">\(R/8\)</span> from the trajectory the Taylor
+remainder is bounded by <span class="math inline">\(C R^{-3}\)</span>
+times squared distance, hence its norm on the Gaussian is <span
+class="math inline">\(O(hR^{-3})\)</span>. Cut off the comparison
+solution smoothly between distances <span
+class="math inline">\(R/16\)</span> and <span
+class="math inline">\(R/8\)</span>. The omitted tail and all cutoff
+commutators are bounded by arbitrary powers of <span
+class="math inline">\(h/R^2\)</span> by Gaussian decay, including the
+moving-centre term. The retained support stays off the pole. Duhamel
+divides the residual by <span class="math inline">\(h\)</span>. All
+bounds are uniform on the compact launch set.</p>
+<p>The free shape is independent of the centre. Thus the mixture of
+comparison projectors is the constant-force evolution of the Gaussian
+mixture with label law <span class="math inline">\((F_{\rm
+lin}^{-1}F_R)_*(w_1 w_2)\)</span>. The trace-norm error from changing
+these labels back is bounded by the preceding <span
+class="math inline">\(L^1\)</span> error, independently of the size of
+the packets. Adding the integrated projector error proves closeness to a
+product, hence (12) by the triangle inequality on two copies.</p>
+<p><strong>Interpretation.</strong> Complete-state independence is a way
+of saying that two systems prepared independently may be reassigned to
+fresh partners after a distant flight, with no detectable change in
+<em>any</em> subsequent use. This premise is independent of a numerical
+action budget. It is substantially stronger than small trajectory
+changes or weak convergence to independent laws. The classical cold
+graph and the spread example test that difference on the same force.
+Neither a trace distance for fixed positive action nor the choice of a
+coherent preparation by itself entails the uniform premise. Nothing here
+gives a practical comparison at arbitrary resolution.</p>
+<h2 id="consequence-for-state">Consequence for STATE</h2>
+<p>The action question is <strong>narrowed</strong> on ordinary regular
+inverse-square flights. The tidal entropy and the finite bound (11)
+require no explosion input. The open physical issue is whether
+independent preparation requires uniform freedom to exchange distant
+partners in complete state, and whether the admissible launches include
+the cold family at every trial action. A fixed smooth velocity spread or
+only weak independence permits zero. The criterion supplies neither the
+common canonical state law nor a calibration of physical <span
+class="math inline">\(\hbar\)</span>. It does not settle the distant
+<strong>position</strong> test for seven ordinary gravitating
+bodies.</p>
+
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>Comments, corrections and questions are welcome as repository
+issues.</strong> Open one at <a href="https://github.com/arivero/navstokgap/issues">https://github.com/arivero/navstokgap/issues</a>, or go
+straight to <a href="https://github.com/arivero/navstokgap/issues/new">a new issue</a>. Corrections to a
+quoted source, a dating or a proof are especially wanted: every note names the
+premises it uses, so a disputed premise can be pointed at directly.</p>
+<p>Research repository <a href="https://github.com/arivero/navstokgap">arivero/navstokgap</a>. Pages generated
+by <code>scripts/build_site.py</code>; every note is also the Markdown source
+in <code>notes/</code>; selected manuscripts have a typeset PDF in
+<code>out/papers/</code>. Notes are
+working research, not peer-reviewed publications, and each states its own
+status.</p>
+</div></footer>
+</body></html>

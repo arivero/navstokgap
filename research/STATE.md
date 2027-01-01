@@ -26,6 +26,12 @@ principle that excludes zero action under arbitrarily fine subdivision?
 A physical premise specifies which motions or continuations the dynamics
 admit. It needs a justification independent of $\hbar$.
 
+For [two regular Newtonian bodies](../notes/two-body-tidal-entropy.md),
+uniform independence under exchange of distant partners gives an
+explicit action floor for cold launches. A fixed smooth spread of
+velocities admits zero. What would require this independence in
+complete state, beyond convergence of coarse records?
+
 [Recoil at a distance](../notes/recoil-at-a-distance.md) narrows the
 action question to uniform independence of one remote flight when its
 force senses the full binding of six bodies. Capping that response
